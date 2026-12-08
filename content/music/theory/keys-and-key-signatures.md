@@ -1,8 +1,8 @@
 ---
-title: 調と調号——♯・♭の順、調号から調を読む規則、15の調号の一覧、五度圏、属調・下属調・平行調・同主調
+title: 調と調号
 slug: keys-and-key-signatures
 section: theory
-summary: 調号の♯（ヘハトニイホロ）と♭（ロホイニトハヘ）の順、ト音記号とヘ音記号での位置、最後の♯の半音上・最後から2番目の♭で長調の主音を読む規則、♯7つから♭7つまでの長調と平行短調の一覧（日本語・ドイツ語）、五度圏、属調・下属調・平行調・同主調と近親調を、長音階を組み立てて検算した表と図で示す。
+summary: 調は主音と音階で決まり、必要な♯・♭をまとめて書いたものが調号。五度圏で調どうしの近さが分かる。
 updated: 2026-12-08
 sources:
   - 'Open Music Theory 第1版（LibreTexts）「Key Signatures」 https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_1e_(Wharton_and_Shaffer_Eds)/01%3A_Fundamentals/1.10%3A_Key_Signatures 閲覧日 2026-12-08'
@@ -11,7 +11,7 @@ sources:
   - 'Steinberg Media Technologies「Bravura」（SMuFL 準拠の楽譜用フォント、SIL Open Font License 1.1） https://github.com/steinbergmedia/bravura 閲覧日 2026-12-08'
 ---
 
-[楽典の目次](/music/theory/theory-guide/)の6番目の頁。ある音を中心（主音）にして、長音階または短音階の音で組み立てた音楽のまとまりを調（key）という。主音の名前と長短を合わせて「ハ長調」「イ短調」と呼ぶ。曲の初めに書く♯・♭の組を調号（key signature）といい、調ごとに決まっている。
+ある音を中心（主音）にして、長音階または短音階の音で組み立てた音楽のまとまりを調（key）という。主音の名前と長短を合わせて「ハ長調」「イ短調」と呼ぶ。曲の初めに書く♯・♭の組を調号（key signature）といい、調ごとに決まっている。
 
 ## 要点
 
@@ -38,7 +38,7 @@ sources:
 
 ## 調号の一覧
 
-下の表は、ハから完全5度ずつ上（♯の側）と下（♭の側）へ主音を移しながら長音階を組み立て、出てきた♯・♭を数えて作った。上の2つの規則と、平行短調（短3度下）の関係も計算で照合している。
+下の表は、♯7つから♭7つまでの長調と、その平行短調（短3度下）の一覧である。
 
 | 調号 | 長調 | ドイツ語 | 平行短調 | ドイツ語 |
 |---|---|---|---|---|
@@ -99,7 +99,5 @@ sources:
 | 同主調（主音が同じ） | 変ホ短調 | ♭6 |
 
 調号が1つまでしか違わない調を近親調（closely related keys）という。主調のほかに、属調・下属調・平行調と、属調と下属調それぞれの平行調の5つである。[（Open Music Theory）](https://viva.pressbooks.pub/openmusictheory/chapter/extended-tonicization-and-modulation-to-closely-related-keys/) 同主調は調号が3つ違うので、この定義では近親調に入らない。
-
-譜例の音符と記号の字形は、Steinberg Media Technologies の楽譜用フォント Bravura（SIL Open Font License 1.1）の輪郭を用いた。
 
 前：[音階](/music/theory/scales/)　／　次：[和音](/music/theory/chords/)　／　[楽典の目次](/music/theory/theory-guide/)

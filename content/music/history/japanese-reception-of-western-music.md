@@ -1,8 +1,8 @@
 ---
-title: 日本の洋楽受容——薩摩バンド、《君が代》、音楽取調掛、奏楽堂、新交響楽団
+title: 日本の洋楽受容
 slug: japanese-reception-of-western-music
 section: history
-summary: 明治初めから昭和の戦後までに、西洋の音楽が日本に取り入れられた経緯を、1869年の薩摩バンドとフェントン、《君が代》の2つの旋律とエッケルトの編曲、1879年の音楽取調掛とメーソン、『小学唱歌集』、1887年の東京音楽学校、1890年の奏楽堂と1903年のオペラ上演、1926年の新交響楽団からNHK交響楽団までの順に、資料にもとづいて年表で整理する。
+summary: 明治の軍楽隊と学校唱歌から、昭和の交響楽団まで。西洋の音楽が日本に入ってきた経緯。
 updated: 2026-12-08
 aliases: ["洋楽受容", "音楽取調掛", "薩摩バンド"]
 sources:
@@ -82,7 +82,7 @@ sources:
 
 ### 日本で最初に西洋の楽器を組織的に学んだのは誰か
 
-この頁の資料の範囲では、1869年に横浜でフェントンに学んだ薩摩藩の楽隊（薩摩バンド）である。それ以前にも、1844年にオランダ船の吹奏楽隊が長崎に、1853年にペリーの艦隊の軍楽隊が久里浜に上陸している。[（Cambridge University Press）](https://www.cambridge.org/core/books/britain-japan-biographical-portraits-vol-ix/john-william-fenton-18311890-and-the-japanese-national-anthem-kimigayo/48E0966008109E82779039A0F445571D)
+1869年に横浜でフェントンに学んだ薩摩藩の楽隊（薩摩バンド）が、最初の例として挙げられる。それ以前にも、1844年にオランダ船の吹奏楽隊が長崎に、1853年にペリーの艦隊の軍楽隊が久里浜に上陸している。[（Cambridge University Press）](https://www.cambridge.org/core/books/britain-japan-biographical-portraits-vol-ix/john-william-fenton-18311890-and-the-japanese-national-anthem-kimigayo/48E0966008109E82779039A0F445571D)
 
 ### 現行の《君が代》の作曲者は誰か
 

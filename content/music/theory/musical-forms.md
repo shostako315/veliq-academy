@@ -1,8 +1,8 @@
 ---
-title: 楽曲の形式——二部形式、三部形式、ロンド形式、ソナタ形式、変奏曲、フーガ
+title: 楽曲の形式
 slug: musical-forms
 section: theory
-summary: 二部形式（前半の属調・平行調への移行と再現を含む二部形式）、三部形式とメヌエット・トリオ、ロンド形式（A B A C A）、ソナタ形式（提示部・展開部・再現部・コーダと主題の調）、変奏曲、フーガの提示部（主唱・答唱・対唱）を、部分の並びの図で示す。
+summary: 部分をどう並べ、どこで戻るかの型。二部・三部・ロンド・ソナタ・変奏・フーガを図で示す。
 updated: 2026-12-08
 sources:
   - 'Open Music Theory「Binary Form」 https://viva.pressbooks.pub/openmusictheory/chapter/binary-form/ 閲覧日 2026-12-08'
@@ -12,7 +12,7 @@ sources:
   - 'James Hepokoski and Warren Darcy『Elements of Sonata Theory』Oxford University Press, 2006, 第2章「Sonata Form as a Whole」 https://www.some.ox.ac.uk/wp-content/uploads/2020/08/31.-Hepokoski-and-Darcy-2006-Sonata-form-as-a-whole.pdf 閲覧日 2026-11-04'
 ---
 
-[楽典の目次](/music/theory/theory-guide/)の11番目の頁。楽曲の部分をどう並べ、どの部分が戻ってくるかの型を形式（form）という。形式は、旋律の素材（主題）がどこで繰り返され、調がどう移るかで見分ける。図では、同じ記号は同じ素材、′（ダッシュ）は少し変えた再現を表す。
+楽曲の部分をどう並べ、どの部分が戻ってくるかの型を形式（form）という。形式は、旋律の素材（主題）がどこで繰り返され、調がどう移るかで見分ける。図では、同じ記号は同じ素材、′（ダッシュ）は少し変えた再現を表す。
 
 ## 要点
 

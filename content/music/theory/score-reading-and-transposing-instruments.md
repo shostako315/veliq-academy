@@ -1,8 +1,8 @@
 ---
-title: 移調楽器とスコアの読み方——スコアの段の並び、記譜音と実音、パート譜の調
+title: 移調楽器とスコアの読み方
 slug: score-reading-and-transposing-instruments
 section: theory
-summary: 管弦楽のスコアの段の並び（木管・金管・打楽器・弦）、移調楽器（B♭管・A管・E♭管のクラリネット、F管ホルン、サクソフォーン、オクターヴ移調の楽器）で記譜の C4 が鳴る音、パート譜の調の求め方、スコアを読む手順を、計算した表と譜例で示す。
+summary: 総譜の段の並びと、書かれた音と実際に鳴る音が違う移調楽器の読み方。
 updated: 2026-12-08
 sources:
   - 'Mark Gotham ほか『Introduction to Music Theory』（intmus.github.io）「Instrumental Transpositions and Ranges」 https://intmus.github.io/inttheory/12-reading-scores/a1-insttransandrange.html 閲覧日 2026-12-08'
@@ -11,7 +11,7 @@ sources:
   - 'Steinberg Media Technologies「Bravura」（SMuFL 準拠の楽譜用フォント、SIL Open Font License 1.1） https://github.com/steinbergmedia/bravura 閲覧日 2026-12-08'
 ---
 
-[楽典の目次](/music/theory/theory-guide/)の13番目の頁。管弦楽の総譜（スコア、score）は、すべての楽器のパートを縦にそろえて書いた楽譜である。スコアを読むには、段の並び方と、楽譜に書かれた音と実際に鳴る音が違う楽器（移調楽器）の扱いを知る必要がある。
+管弦楽の総譜（スコア、score）は、すべての楽器のパートを縦にそろえて書いた楽譜である。スコアを読むには、段の並び方と、楽譜に書かれた音と実際に鳴る音が違う楽器（移調楽器）の扱いを知る必要がある。
 
 ## 要点
 
@@ -73,7 +73,5 @@ sources:
 2. 各段の音部記号と調号を確かめる。移調楽器の段には、ほかの段と違う調号が付く。
 3. 旋律を受け持つ段を探し、弦の第1ヴァイオリンや木管の上の段から読む。
 4. 和音は、低音（チェロとコントラバス、ファゴット）から根音と転回形を読み、上の段の音で和音の種類を確かめる。移調楽器の音は実音に直して数える。
-
-譜例の音符と記号の字形は、Steinberg Media Technologies の楽譜用フォント Bravura（SIL Open Font License 1.1）の輪郭を用いた。
 
 前：[速度・強弱・発想の用語](/music/theory/tempo-dynamics-expression/)　／　[楽典の目次](/music/theory/theory-guide/)

@@ -1,8 +1,8 @@
 ---
-title: 速度・強弱・発想の用語——Allegro は「陽気な」、メトロノーム記号、p と f
+title: 速度・強弱・発想の用語
 slug: tempo-dynamics-expression
 section: theory
-summary: 速度標語（Grave から Presto まで）のもとのイタリア語の意味と、速さと同時に性格を示すこと、メルツェルのメトロノームとベートーヴェンの1817年のメトロノーム記号、速さの変化の用語、強弱記号、発想と奏法の用語を表で示す。
+summary: 楽譜に書かれるイタリア語の用語。速度標語は速さだけでなく、曲の性格も示す。
 updated: 2026-12-08
 sources:
   - 'BBC Music Magazine（classical-music.com）「What does allegro mean in music?」 https://www.classical-music.com/apple-news-ingest/what-does-allegro-mean-in-music 閲覧日 2026-12-08'
@@ -13,7 +13,7 @@ sources:
   - 'Steinberg Media Technologies「Bravura」（SMuFL 準拠の楽譜用フォント、SIL Open Font License 1.1） https://github.com/steinbergmedia/bravura 閲覧日 2026-12-08'
 ---
 
-[楽典の目次](/music/theory/theory-guide/)の12番目の頁。楽譜には音符のほかに、速さ・強さ・表情を指示する語や記号が書かれる。17世紀以降、これらの語はイタリア語で書く習慣が広まり、ほかの国の作曲家もイタリア語を使った。[（BBC Music Magazine）](https://www.classical-music.com/apple-news-ingest/what-does-allegro-mean-in-music) [（Britannica）](https://www.britannica.com/art/tempo-music)
+楽譜には音符のほかに、速さ・強さ・表情を指示する語や記号が書かれる。17世紀以降、これらの語はイタリア語で書く習慣が広まり、ほかの国の作曲家もイタリア語を使った。[（BBC Music Magazine）](https://www.classical-music.com/apple-news-ingest/what-does-allegro-mean-in-music) [（Britannica）](https://www.britannica.com/art/tempo-music)
 
 ## 要点
 
@@ -100,7 +100,5 @@ sources:
 | legato | 音と音をなめらかにつないで |
 | staccato | 音を短く切って |
 | tenuto（ten.） | 音の長さを十分に保って |
-
-譜例の音符と記号の字形は、Steinberg Media Technologies の楽譜用フォント Bravura（SIL Open Font License 1.1）の輪郭を用いた。
 
 前：[楽曲の形式](/music/theory/musical-forms/)　／　次：[移調楽器とスコアの読み方](/music/theory/score-reading-and-transposing-instruments/)　／　[楽典の目次](/music/theory/theory-guide/)
