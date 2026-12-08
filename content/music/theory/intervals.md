@@ -2,6 +2,7 @@
 title: 音程
 slug: intervals
 section: theory
+order: 5
 summary: 2つの音の隔たりを音程という。度数と、長・短・完全・増・減の組み合わせで呼ぶ。
 updated: 2026-12-08
 sources:

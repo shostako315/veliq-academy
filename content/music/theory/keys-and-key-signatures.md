@@ -2,6 +2,7 @@
 title: 調と調号
 slug: keys-and-key-signatures
 section: theory
+order: 7
 summary: 調は主音と音階で決まり、必要な♯・♭をまとめて書いたものが調号。五度圏で調どうしの近さが分かる。
 updated: 2026-12-08
 sources:

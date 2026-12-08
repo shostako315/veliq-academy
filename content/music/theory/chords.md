@@ -2,6 +2,7 @@
 title: 和音
 slug: chords
 section: theory
+order: 8
 summary: 3度ずつ積み重ねた3つの音が三和音、4つの音が七の和音。種類、転回形、和音記号を扱う。
 updated: 2026-12-08
 sources:

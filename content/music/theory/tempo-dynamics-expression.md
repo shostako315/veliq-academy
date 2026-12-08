@@ -2,6 +2,7 @@
 title: 速度・強弱・発想の用語
 slug: tempo-dynamics-expression
 section: theory
+order: 13
 summary: 楽譜に書かれるイタリア語の用語。速度標語は速さだけでなく、曲の性格も示す。
 updated: 2026-12-08
 sources:

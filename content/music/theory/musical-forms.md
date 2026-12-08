@@ -2,6 +2,7 @@
 title: 楽曲の形式
 slug: musical-forms
 section: theory
+order: 12
 summary: 部分をどう並べ、どこで戻るかの型。二部・三部・ロンド・ソナタ・変奏・フーガを図で示す。
 updated: 2026-12-08
 sources:

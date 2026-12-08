@@ -2,6 +2,7 @@
 title: 五線と音部記号
 slug: staff-and-clefs
 section: theory
+order: 3
 summary: 五線は線と間の位置で音の高さを表す。どの線がどの音かは、ト音・ヘ音・ハ音の音部記号が決める。
 updated: 2026-12-08
 sources:

@@ -2,6 +2,7 @@
 title: 和声の機能と終止
 slug: harmonic-function-and-cadences
 section: theory
+order: 9
 summary: 調の中の和音には主・下属・属の3つの働きがある。その並びで区切りを作るのが終止。
 updated: 2026-12-08
 sources:

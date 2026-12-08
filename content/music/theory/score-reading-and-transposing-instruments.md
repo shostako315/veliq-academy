@@ -2,6 +2,7 @@
 title: 移調楽器とスコアの読み方
 slug: score-reading-and-transposing-instruments
 section: theory
+order: 14
 summary: 総譜の段の並びと、書かれた音と実際に鳴る音が違う移調楽器の読み方。
 updated: 2026-12-08
 sources:

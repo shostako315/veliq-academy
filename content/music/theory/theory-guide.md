@@ -2,6 +2,7 @@
 title: 楽典の目次
 slug: theory-guide
 section: theory
+order: 1
 summary: 楽譜の読み書きと、音の組み立ての基礎を、順に読める13の頁にまとめた。
 updated: 2026-12-08
 aliases: ["楽典", "楽典の目次"]

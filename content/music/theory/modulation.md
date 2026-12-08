@@ -2,6 +2,7 @@
 title: 転調
 slug: modulation
 section: theory
+order: 11
 summary: 曲の途中で主音が移り、別の調になること。近い調へは、両方の調にある和音を橋にして移る。
 updated: 2026-12-08
 sources:

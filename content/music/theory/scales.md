@@ -2,6 +2,7 @@
 title: 音階
 slug: scales
 section: theory
+order: 6
 summary: 音階は、1オクターヴの中の全音と半音の並び方。長音階、3つの短音階、教会旋法を扱う。
 updated: 2026-12-08
 sources:

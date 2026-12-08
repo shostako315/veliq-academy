@@ -2,6 +2,7 @@
 title: 音名と階名
 slug: note-names
 section: theory
+order: 2
 summary: 音の高さそのものの名前が音名、調の中での位置の名前が階名。日本語・英語・ドイツ語・イタリア語の呼び方を並べる。
 updated: 2026-12-08
 sources:

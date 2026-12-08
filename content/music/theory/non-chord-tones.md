@@ -2,6 +2,7 @@
 title: 非和声音
 slug: non-chord-tones
 section: theory
+order: 10
 summary: 旋律の音のうち、そのとき鳴っている和音に含まれない音。入り方と出方で7種類に分ける。
 updated: 2026-12-08
 sources:

@@ -2,6 +2,7 @@
 title: 音価と拍子
 slug: note-values-and-meter
 section: theory
+order: 4
 summary: 音符の形は長さの比を表し、拍子記号が1小節の拍の数とまとまり方を決める。
 updated: 2026-12-08
 sources:

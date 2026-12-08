@@ -1623,7 +1623,11 @@ def build_indexes(S):
             continue
         path = f"/music/{s}/"
         bc, bld = crumbs([("トップ", "/"), ("音楽", "/music/"), (n, path)])
-        page(S, path, n, f"{n}の記事{len(arts)}本。", bc + f'<header class="va-hd"><h1>{esc(n)}</h1><p class="va-lede">記事 {len(arts)}本。新しい順。</p></header>' +
+        # 楽典は読む順に並べる（front matter の order。無いものは後ろへ、新しい順）
+        ordered = any(x.get("order") for x in arts)
+        if ordered:
+            arts = sorted(arts, key=lambda x: (int(x.get("order") or 999),))
+        page(S, path, n, f"{n}の記事{len(arts)}本。", bc + f'<header class="va-hd"><h1>{esc(n)}</h1><p class="va-lede">記事 {len(arts)}本。{"読む順。" if ordered else "新しい順。"}</p></header>' +
              rows([(a["path"], a["title"], a.get("summary")) for a in arts]), [bld], s,
              max(str(a.get("updated", "")) for a in arts) or None)
 
