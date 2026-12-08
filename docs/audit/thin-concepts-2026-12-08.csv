@@ -1,0 +1,9 @@
+dept,section,slug,chars,h2,h3,tables,years,sources,updated,path,in_events_prog
+music,concepts,concept-key-tonality,1350,5,3,0,3,2,2026-11-10,content/music/concepts/concept-key-tonality.md,
+music,concepts,concept-symphony,1457,4,3,0,7,2,2026-11-10,content/music/concepts/concept-symphony.md,
+music,concepts,concept-orchestra,1466,3,7,0,2,2,2026-11-10,content/music/concepts/concept-orchestra.md,
+music,concepts,concept-counterpoint,1703,4,5,0,1,4,2026-11-10,content/music/concepts/concept-counterpoint.md,
+music,concepts,concept-fugue,1770,3,7,0,14,2,2026-11-10,content/music/concepts/concept-fugue.md,
+music,concepts,concept-concerto,1928,4,6,0,18,3,2026-11-10,content/music/concepts/concept-concerto.md,
+music,concepts,concept-sonata-form,2041,5,7,0,7,3,2026-12-08,content/music/concepts/concept-sonata-form.md,
+music,concepts,concept-opera,2205,7,3,1,8,2,2026-12-08,content/music/concepts/concept-opera.md,

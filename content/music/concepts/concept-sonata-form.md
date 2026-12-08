@@ -4,10 +4,11 @@ slug: concept-sonata-form
 section: concepts
 summary: 提示部・展開部・再現部の3つの部分からなる楽章の形式で、遅い序奏と終結部（コーダ）が付くことがある。「第1楽章形式」「ソナタ・アレグロ形式」とも呼ばれる。18世紀後半に成熟し、19世紀半ばごろまで交響曲・弦楽四重奏曲・ソナタなどの器楽の中心的な形式だった。17〜18世紀初めの二部形式から発展し、調の対比を土台にする。
 related: [/music/history/classical-era-music/, /music/eras/classical/, /music/works/mozart-symphony-41/, /music/works/beethoven-symphony-3/, /music/works/brahms-symphony-4/]
-updated: 2026-11-10
+updated: 2026-12-08
 sources:
   - "Encyclopædia Britannica「Sonata form」（別名、3つの部分、序奏とコーダ、二部形式からの発展、提示部の調の選び方、主題の数の例、展開部と再現部、提示部の反復、作品例と年）. https://www.britannica.com/art/sonata-form（閲覧日 2026-11-10）"
   - "Encyclopædia Britannica「Tonality」（調からの離脱と回帰がつくる緊張と解決が、ソナタなど18世紀の形式の土台になったこと）. https://www.britannica.com/art/tonality（閲覧日 2026-11-10）"
+  - "Veliq Academy「西洋音楽史の通史」（1793年のコッホによる交響曲の第1アレグロの記述、レイハの「大きな二部形式」、1820年代半ばから知られた「ソナタ形式」の語とマルクスの1838年・1845年の論述、ヘポコスキとダーシーの2006年の『ソナタ理論の諸要素』）. https://veliq-academy.com/music/history/western-music-history/（閲覧日 2026-12-08）"
 ---
 
 > 要点
@@ -55,6 +56,12 @@ sources:
 ### 終結部（コーダ）
 
 再現部の後にも対立が残るとき、それを締めくくる。ベートーヴェンのピアノ・ソナタ第23番《熱情》（1804〜05年）の終結部は長く、第2の展開部のように働く。[（Britannica）](https://www.britannica.com/art/sonata-form)
+
+## 語と理論の歴史
+
+「ソナタ形式」は、この形式が成熟した時代の語ではない。1793年にコッホ（Heinrich Christoph Koch）は交響曲の第1アレグロを、2つの部分と3つの主要な楽節からなるものとして記述した。レイハ（Anton Reicha）はこの形を「大きな二部形式」（grande coupe binaire）と呼んだ。「ソナタ形式」（Sonatenform）の語は1820年代半ばにはマルクス（Adolf Bernhard Marx）の周囲で知られており、マルクスが1838年と1845年の論述で、この語を単一楽章の形の名として定着させた。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)ヘポコスキ（James Hepokoski）とダーシー（Warren Darcy）は『ソナタ理論の諸要素』（2006年）で、18世紀後半のソナタの規範と型を論じた。
+
+古典派の時代の作曲家の位置づけは、[古典派の音楽（1750〜1820年）](/music/eras/classical/)の記事にある。
 
 ## よくある質問
 

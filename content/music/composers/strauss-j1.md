@@ -4,12 +4,14 @@ slug: strauss-j1
 section: composers
 summary: 1804年にウィーン近郊のレオポルトシュタットで生まれ、1849年にウィーンで没したオーストリアの作曲家・楽長。ランナーの四重奏団でヴィオラを弾いたのち自分の楽団を率い、1846年に宮廷舞踏会音楽監督の称号を受けた。1848年に《ラデツキー行進曲》作品228を初演した。ヨハン2世・ヨーゼフ・エドゥアルトの父。
 aliases: ["シュトラウス1世", "ヨハン・シュトラウス（父）", "Johann Strauss I", "Johann Strauss Vater"]
-updated: 2026-11-18
+updated: 2026-12-08
 sources:
   - "Werner Bodendorff「Strauss, Johann (Vater)」Neue Deutsche Biographie 25 (2013), S. 497–498（生没日と場所、両親、製本職人の修業1817〜22年、ポリシャンスキー、パーマー、1823年からランナーの四重奏団、1827年の12人の楽団、演奏旅行と1838年のロンドン、1846年の宮廷舞踏会音楽監督、《ラデツキー行進曲》と1848年8月31日の初演、《ローレライ＝ラインの響き》作品154、1848年の革命への態度、猩紅熱による死、作品数）. https://www.deutsche-biographie.de/118619098.html（閲覧日 2026-11-18）"
   - "Eusebius Mandyczewski「Strauß, Johann」Allgemeine Deutsche Biographie 36 (1893), S. 548–550（楽団の設立年の別の記述、出版された作品数241）. https://www.deutsche-biographie.de/118619098.html（閲覧日 2026-11-18）"
   - "Ernst Hilmar「Lanner, Joseph」Neue Deutsche Biographie 13 (1982), S. 619–620（1819年の合奏団へのシュトラウスの参加、1825年の楽団の分割と決裂）. https://www.deutsche-biographie.de/sfz48169.html（閲覧日 2026-11-18）"
   - "Norbert Rubey「The Origins of the Radetzky-March」Wiener Institut für Strauss-Forschung（初演の日と場所、催しの目的、主題の出どころ）. https://www.johann-strauss.at/en/forschung/forschungssplitter/radetzky-marsch-entstehung/（閲覧日 2026-11-18）"
+  - "EBSCO Research Starters「Spread of the Waltz」（ワルツの語と舞踊、1790年代の楽譜、1800年代のウィーンの舞踏場とアポロザール、ランナーとシュトラウス1世が1825年まで同じ楽団、シュトラウス1世を「ワルツの創始者」とする記述、ヨハン2世の兄弟ヨーゼフとエドゥアルトも指揮者）. https://www.ebsco.com/research-starters/history/spread-waltz/（閲覧日 2026-12-08）"
+  - "EBSCO Research Starters「Johann Strauss」（1842年に家族を離れたシュトラウス1世と1849年の猩紅熱による死、ヨハン2世の1844年10月15日の最初の演奏会と1849年の父の楽団の継承、技師であった弟ヨーゼフが1853年頃に指揮者に駆り出されたこと、エドゥアルトが兄の勧めで指揮者になったこと）. https://www.ebsco.com/research-starters/history/johann-strauss/（閲覧日 2026-12-08）"
 ---
 
 > 要点
@@ -55,10 +57,31 @@ NDB は器楽作品を300曲以上、うちワルツを150曲以上としてい�
 - 《ラデツキー行進曲》作品228（1848年）
 - ワルツ《ローレライ＝ラインの響き（Lorely-Rhein-Klänge）》作品154（1843年）
 
+## ウィーンのワルツの中で
+
+ワルツという語が舞曲の種類として印刷物に現れたのは1790年代で、ウィーンでは1800年代の最初の10年に大きな舞踏場が開いた。アポロザールは最大6000人の踊り手を収容した。ランナー（1801〜1843年）とシュトラウス1世（1804〜1849年）は1825年まで同じ楽団で演奏し、EBSCO はシュトラウス1世を「ワルツの創始者」として知られるとしている。[（EBSCO）](https://www.ebsco.com/research-starters/history/spread-waltz/)2人の関係は、NDB のランナーの項では1819年の合奏団から1825年9月の決裂までに当たる。[ランナー](/music/composers/lanner/)の記事に詳しい。
+
 ## 家族
 
 息子のヨハン（2世）、ヨーゼフ、エドゥアルトがいずれも楽長・作曲家になった。
 
+| 人物 | 事項 |
+|---|---|
+| ヨハン・シュトラウス2世（1825〜1899） | 1844年10月15日、ヒーツィングのドンマイヤー・カジノで最初の演奏会を開く。1849年に父の楽団を継ぐ。[ヨハン・シュトラウス2世](/music/composers/strauss-j2/) |
+| ヨーゼフ・シュトラウス（1827〜1870） | 技師。1853年頃に指揮者になる。[ヨーゼフ・シュトラウス](/music/composers/strauss-josef/) |
+| エドゥアルト・シュトラウス | 兄ヨハン2世の勧めで指揮者になった |
+
+EBSCO によれば、シュトラウス1世は1842年に家族のもとを離れ、エミリー・トラムプシュ（Emilie Trampusch）と暮らした。1849年に猩紅熱で没した。[（EBSCO）](https://www.ebsco.com/research-starters/history/johann-strauss/)
+
+## 記事のある作品
+
+- [《ラデツキー行進曲》作品228](/music/works/strauss-j1-radetzky-march/)：1848年8月31日、ウィーンのヴァッサー・グラシで初演された。
+
 ## もっと深く
 
 - **楽団の設立年**：NDB（2013年）は1827年、ADB（1893年）は1825年としている。ランナーとの決裂が1825年9月であることは、ランナーの項の NDB に書かれている。
+
+## 関連記事
+
+- [ロマン派の音楽（1820〜1900年）](/music/eras/romantic/)
+- [ヨハン・シュトラウス2世《美しく青きドナウ》](/music/works/strauss-j2-blue-danube/)
