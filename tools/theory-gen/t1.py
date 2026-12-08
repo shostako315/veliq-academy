@@ -1,0 +1,18 @@
+from music import *
+parts=[]
+b,w,h,hi=note_row([P.parse(x) for x in "C4 D4 E4 F4 G4 A4 B4 C5 D5 E5 F5 G5 A5 B5 C6".split()],"g",labels=list("CDEFGABCDEFGABC"),gap=12)
+parts.append(svg(w,h,b,"treble"))
+b,w,h,hi=note_row([P.parse(x) for x in "E2 G2 C3 F3 C4 E4".split()],"f",kind="quarter",labels=["E2","G2","C3","F3","C4","E4"])
+parts.append(svg(w,h,b,"bass"))
+b,w,h,hi=note_row([P.parse("C4")],"alto",labels=["C4"]); parts.append(svg(w,h,b,"alto"))
+b,w,h,hi=note_row([P.parse("C4")],"tenor",labels=["C4"]); parts.append(svg(w,h,b,"tenor"))
+b,w,h,hi=note_row([],"g",keysig=7,width=160); parts.append(svg(w,h,b,"7 sharps"))
+b,w,h,hi=note_row([],"g",keysig=-7,width=160); parts.append(svg(w,h,b,"7 flats"))
+b,w,h,hi=note_row([],"f",keysig=7,width=160); parts.append(svg(w,h,b,"bass 7 sharps"))
+b,w,h,hi=note_row([P.parse(x) for x in "F#4 Bb4 Ebb5 C##5 G4".split()],"g",kind="half",time=(3,4))
+parts.append(svg(w,h,b,"acc"))
+b,w,h,hi=note_row([chord(P.parse("C4"),SEVENTHS["属七の和音"]),chord(P.parse("F#4"),TRIADS["長三和音"]),[P.parse("C4"),P.parse("D4"),P.parse("E4")]],"g",labels=["C7","F#","cluster"])
+parts.append(svg(w,h,b,"chords"))
+kb,end,wh=keyboard(10,20,marks={60:None,64:None,67:None,61:None},labels={60:"C4",62:"D"},blabels={61:"C♯"})
+parts.append(svg(end+10,140,kb,"kb"))
+open('t1.html','w').write('<!doctype html><meta charset=utf-8><body style="font-family:sans-serif;width:375px;margin:0;padding:16px">'+''.join(parts))

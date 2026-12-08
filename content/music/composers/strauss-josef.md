@@ -4,11 +4,13 @@ slug: strauss-josef
 section: composers
 summary: 1827年にウィーン近郊のマリアヒルフで生まれ、1870年にウィーンで没したオーストリアの作曲家・指揮者。ヨハン・シュトラウス1世の次男。ポリテクニクムで機械工学を学んで技師として働いたのち、1853年に兄ヨハン2世の代役として楽団を指揮し、ワルツ《天体の音楽》作品235などを書いた。
 aliases: ["ヨーゼフ", "Josef Strauss", "Joseph Strauss"]
-updated: 2026-11-18
+updated: 2026-12-08
 sources:
   - "Werner Bodendorff「Strauss, Josef」Neue Deutsche Biographie 25 (2013), S. 500–501（生没日と場所、両親と兄弟、ショッテン・ギムナジウム、プラヒーのピアノ、1841〜46年のポリテクニクム、技師の仕事、1852年の公式集、道路清掃機、1853年7月23日の初めての指揮と作品1、主要作品と年、《ピツィカート・ポルカ》、作品数、ワルシャワでの発作と1870年6月1日の再発、死去）. https://www.deutsche-biographie.de/sfz128467.html（閲覧日 2026-11-18）"
   - "IMSLP「Sphärenklänge Walzer, Op.235 (Strauss, Josef)」（初演1868年1月21日、ゾフィーエンザール）. https://imslp.org/wiki/Sph%C3%A4renkl%C3%A4nge_Walzer,_Op.235_(Strauss,_Josef)（閲覧日 2026-11-18）"
   - "IMSLP「Pizzicato-Polka (Strauss Jr., Johann)」（兄ヨハンとの共作、1869年6月24日パヴロフスクでの初演）. https://imslp.org/wiki/Pizzicato-Polka_(Strauss_Jr.,_Johann)（閲覧日 2026-11-18）"
+  - "EBSCO Research Starters「Spread of the Waltz」（ワルツの語と舞踊、1790年代の楽譜、1800年代のウィーンの舞踏場とアポロザール、ランナーとシュトラウス1世が1825年まで同じ楽団、シュトラウス1世を「ワルツの創始者」とする記述、ヨハン2世の兄弟ヨーゼフとエドゥアルトも指揮者）. https://www.ebsco.com/research-starters/history/spread-waltz/（閲覧日 2026-12-08）"
+  - "EBSCO Research Starters「Johann Strauss」（1842年に家族を離れたシュトラウス1世と1849年の猩紅熱による死、ヨハン2世の1844年10月15日の最初の演奏会と1849年の父の楽団の継承、技師であった弟ヨーゼフが1853年頃に指揮者に駆り出されたこと、エドゥアルトが兄の勧めで指揮者になったこと）. https://www.ebsco.com/research-starters/history/johann-strauss/（閲覧日 2026-12-08）"
 ---
 
 > 要点
@@ -50,3 +52,41 @@ NDB は、150曲を超えるワルツのほか、ポルカ、カドリーユ、�
 - ワルツ《デリリエン》作品212（1867年）
 - ワルツ《天体の音楽》作品235（1868年）
 - 《ピツィカート・ポルカ》（1869年、兄ヨハン2世との共作）[（IMSLP）](https://imslp.org/wiki/Pizzicato-Polka_(Strauss_Jr.,_Johann))
+
+## ウィーンのワルツの中で
+
+ワルツ（waltz）という語が舞曲の種類として印刷物に現れたのは1790年代で、ウィーンでは1800年代の最初の10年に大きな舞踏場が開いた。そのひとつアポロザールは、最大6000人の踊り手を収容した。ランナーとヨハン・シュトラウス1世は1825年まで同じ楽団で演奏し、ヨハン・シュトラウス1世はワルツの創始者とされる。ヨーゼフはこの2人の次の世代にあたる。[（EBSCO）](https://www.ebsco.com/research-starters/history/spread-waltz/)[ランナー](/music/composers/lanner/)、[ヨハン・シュトラウス1世](/music/composers/strauss-j1/)の記事に、この世代の経歴がある。
+
+ヨーゼフは技師として働いていたが、EBSCO によれば1853年頃に楽団の指揮者に引き入れられた。NDB はこれを1853年7月23日の兄ヨハンの代役とする。弟のエドゥアルトも、のちにヨハン2世の勧めで同じ道に入った。[（EBSCO）](https://www.ebsco.com/research-starters/history/johann-strauss/)
+
+## 関係の深い人物
+
+| 人物 | 関係 | 記事 |
+|---|---|---|
+| ヨハン・シュトラウス1世（1804〜1849） | 父。ワルツの創始者とされ、《ラデツキー行進曲》の作曲者 | [ヨハン・シュトラウス1世](/music/composers/strauss-j1/) |
+| ヨハン・シュトラウス2世（1825〜1899） | 兄。1849年に父の楽団を継ぎ、1856年から1886年まで楽団とヨーロッパを巡った。《ピツィカート・ポルカ》を共作 | [ヨハン・シュトラウス2世](/music/composers/strauss-j2/) |
+| エドゥアルト・シュトラウス | 弟。兄ヨハンの勧めで指揮者になった | — |
+| ヨーゼフ・ランナー（1801〜1843） | 父の最初の楽団仲間。1825年に決裂した | [ヨーゼフ・ランナー](/music/composers/lanner/) |
+| ヴェンツェル・プラヒー | ヨーゼフにピアノを教えた | — |
+
+ヨハン2世の経歴は EBSCO と NDB による。[（EBSCO）](https://www.ebsco.com/research-starters/history/johann-strauss/)
+
+## 記事のある作品
+
+| 作品 | 年 | 事項 |
+|---|---|---|
+| [ワルツ《オーストリアの村つばめ》作品164](/music/works/strauss-josef-dorfschwalben/) | 1864年（IMSLP は1864年または65年） | 1865年に出版 |
+| [ワルツ《天体の音楽》作品235](/music/works/strauss-josef-spharenklange/) | 1868年 | 1868年1月21日にゾフィーエンザールで初演。演奏時間は約9分 |
+| [《ピツィカート・ポルカ》](/music/works/strauss-j2-pizzicato-polka/) | 1869年 | 兄との共作。6月24日（旧暦6月12日）にパヴロフスクで初演、11月14日にウィーンで初演。全曲を弦のピッツィカートで弾く |
+
+## もっと深く
+
+- **指揮者になった年**：NDB は1853年7月23日の兄の代役とし、EBSCO は1853年頃とする。
+- **生年と没年の月日**：本記事は NDB に従い、1827年8月20日に生まれ、1870年7月22日に没したとする。
+- **本記事で扱わなかった事項**：ヨーゼフの150曲を超えるワルツの全作品表と、各曲の初演日は、今回確認できた資料に揃っていないため書いていない。
+
+## 関連記事
+
+- [ロマン派の音楽（1820〜1900年）](/music/eras/romantic/)
+- [ヨハン・シュトラウス1世《ラデツキー行進曲》](/music/works/strauss-j1-radetzky-march/)
+- [ヨハン・シュトラウス2世《美しく青きドナウ》](/music/works/strauss-j2-blue-danube/)
