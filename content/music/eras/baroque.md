@@ -2,7 +2,7 @@
 title: バロックの音楽（1600〜1750年）
 slug: baroque
 section: eras
-summary: 1600年頃から1750年頃までを、オペラの誕生と通奏低音、公開歌劇場の成立、協奏曲と鍵盤音楽、ライプツィヒのバッハとロンドンのヘンデルの順にまとめた通史。年代は EBSCO と、本サイトのバロックの記事の年表による。
+summary: 1600年頃から1750年頃までの音楽。オペラと通奏低音が生まれ、協奏曲とフーガが発達した。
 updated: 2026-12-08
 sources:
   - "EBSCO Research Starters「Emergence of Baroque Music」（1600〜1750年の区分、16世紀末のサン・マルコ大聖堂のコンチェルタート様式、フィレンツェのカメラータ、ペーリの《ダフネ》と《エウリディーチェ》、1602年のカッチーニ『新音楽』、1607年の《オルフェオ》、「バロック」の語が18世紀に軽蔑の意味で使われたこと）. https://www.ebsco.com/research-starters/history/emergence-baroque-music（閲覧日 2026-12-08）"
@@ -26,7 +26,7 @@ sources:
 | 中期 | 1650年頃〜1700年頃 | リュリのフランス語のオペラ、ブクステフーデ、コレッリ、パーセル |
 | 後期 | 1700年頃〜1750年 | ヴィヴァルディの協奏曲、バッハのライプツィヒ、ヘンデルのロンドン |
 
-EBSCO は区分を1600〜1750年とする。「バロック」の語は18世紀には軽蔑の意味で使われ、20世紀に17世紀の音楽への評価が高まるにつれて、その意味を失った。[（EBSCO）](https://www.ebsco.com/research-starters/history/emergence-baroque-music)
+「バロック」の語は、18世紀には軽蔑の意味で使われた。20世紀に17世紀の音楽への評価が高まり、その意味は失われた。[（EBSCO）](https://www.ebsco.com/research-starters/history/emergence-baroque-music)
 
 ## 社会と音楽の場
 
@@ -34,29 +34,29 @@ EBSCO は区分を1600〜1750年とする。「バロック」の語は18世紀�
 
 - **宮廷**：リュリは1653年に「小ヴァイオリン隊」の指揮者となり、1661年に国王の室内音楽の総監督となった。ルイ14世の宮廷で、1673年からフランス語の抒情悲劇を上演した。[（Veliq Academy）](https://veliq-academy.com/music/history/baroque-music/)
 - **教会**：バッハは1723年からライプツィヒの聖トーマス教会のカントルを務めた。ブクステフーデは1668年からリューベックの聖マリア教会のオルガニストを務めた。[（Veliq Academy）](https://veliq-academy.com/music/history/baroque-music/)
-- **公開の歌劇場**：1637年、ヴェネツィアでマネッリの《アンドロメダ》が上演された。興行主は会場を借り、公衆に入場券を売って上演を続けられるだけの収入を得た。1637〜1650年にヴェネツィアでは約50の新作オペラが競い合った。[（EBSCO）](https://www.ebsco.com/research-starters/history/birth-opera/)
+- **公開の歌劇場**：1637年、ヴェネツィアでマネッリの《アンドロメダ》が上演された。興行主は会場を借り、公衆に入場券を売った。その収入で上演を続けた。1637〜1650年には、ヴェネツィアで約50の新作オペラが競い合った。[（EBSCO）](https://www.ebsco.com/research-starters/history/birth-opera/)
 
 ## 様式・形式・楽器の変化
 
 ### オペラの誕生
 
-フィレンツェでは、古代ギリシャ劇の再現を論じる人々の集まり（カメラータ）の周辺で、全曲を歌で進める劇が試みられた。ペーリ（Jacopo Peri）の《ダフネ》は1598年に完成し、台本はリヌッチーニ（Ottavio Rinuccini）で、EBSCO はこれを最初のオペラとする。[（EBSCO）](https://www.ebsco.com/research-starters/history/birth-opera/)音楽が残る最初のオペラは《エウリディーチェ》で、1600年10月6日、フランス王アンリ4世とマリア・デ・メディチの婚礼の祝いの中で初演された。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)1602年にはカッチーニが独唱歌曲集『新音楽』を出した。[（EBSCO）](https://www.ebsco.com/research-starters/history/emergence-baroque-music)
+フィレンツェでは、古代ギリシャ劇の再現を論じる人々の集まり（カメラータ）の周辺で、全曲を歌で進める劇が試みられた。最初のオペラとされるのは、ペーリ（Jacopo Peri）の《ダフネ》である。1598年に完成し、台本はリヌッチーニ（Ottavio Rinuccini）が書いた。[（EBSCO）](https://www.ebsco.com/research-starters/history/birth-opera/)音楽が残る最初のオペラは《エウリディーチェ》である。1600年10月6日、フランス王アンリ4世とマリア・デ・メディチの婚礼の祝いの中で初演された。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)1602年にはカッチーニが独唱歌曲集『新音楽』を出した。[（EBSCO）](https://www.ebsco.com/research-starters/history/emergence-baroque-music)
 
-モンテヴェルディ（Claudio Monteverdi）の《オルフェオ》は、1607年2月24日にマントヴァの公爵宮殿で初演された。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)1610年には《聖母マリアの夕べの祈り》を書いている。[（EBSCO）](https://www.ebsco.com/research-starters/music/baroque-period/)詳しくは[《オルフェオ》](/music/works/monteverdi-orfeo/)、[《聖母マリアの夕べの祈り》](/music/works/monteverdi-vespers/)の記事にある。
+モンテヴェルディ（Claudio Monteverdi）の《オルフェオ》は、1607年2月24日にマントヴァの公爵宮殿で初演された。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)1610年には《聖母マリアの夕べの祈り》を書いた。[（EBSCO）](https://www.ebsco.com/research-starters/music/baroque-period/)詳しくは[《オルフェオ》](/music/works/monteverdi-orfeo/)、[《聖母マリアの夕べの祈り》](/music/works/monteverdi-vespers/)の記事にある。
 
 ### 通奏低音と協奏曲
 
-低音の旋律をチェロやファゴットなどが弾き、チェンバロやオルガン、リュートが数字などの指示に従って和音を加える通奏低音は、ほとんどの合奏の基礎になった。アガッツァーリは1607年の論考で、その奏法を説明した。[（Veliq Academy）](https://veliq-academy.com/music/history/baroque-music/)
+通奏低音では、チェロやファゴットなどが低音の旋律を弾く。その上で、チェンバロやオルガン、リュートが数字などの指示に従って和音を加える。通奏低音は、ほとんどの合奏の基礎になった。アガッツァーリは1607年の論考で、その奏法を説明した。[（Veliq Academy）](https://veliq-academy.com/music/history/baroque-music/)
 
-協奏曲は、独奏者または独奏群と合奏が交互に演奏する。コレッリの《合奏協奏曲集》作品6は1714年に出版された。ヴィヴァルディの《調和の霊感》作品3は1711年にアムステルダムで出版され、《四季》は1725年に出版された作品8の最初の4曲である。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)バッハは《ブランデンブルク協奏曲》を、1721年3月24日付の献辞でブランデンブルク辺境伯に献呈した。
+協奏曲では、独奏者または独奏群と合奏が交互に演奏する。コレッリの《合奏協奏曲集》作品6は1714年に出版された。ヴィヴァルディの《調和の霊感》作品3は、1711年にアムステルダムで出版された。《四季》は、1725年に出版された作品8の最初の4曲である。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)バッハは《ブランデンブルク協奏曲》を、1721年3月24日付の献辞でブランデンブルク辺境伯に献呈した。
 
 ### 鍵盤音楽
 
-フレスコバルディは1608年にサン・ピエトロ大聖堂のオルガニストとなった。バッハは1705年にリューベックのブクステフーデを訪ねた。クープランは1713年に『クラヴサン曲集』第1巻を出し、スカルラッティの『チェンバロ練習曲集』は1738年にロンドンで出た。バッハの《平均律クラヴィーア曲集》は第1巻が1722年、第2巻が1742年にまとめられた。[（Veliq Academy）](https://veliq-academy.com/music/history/baroque-music/)
+フレスコバルディは1608年にサン・ピエトロ大聖堂のオルガニストとなった。バッハは1705年にリューベックのブクステフーデを訪ねた。クープランは1713年に『クラヴサン曲集』第1巻を出した。スカルラッティの『チェンバロ練習曲集』は1738年にロンドンで出た。バッハの《平均律クラヴィーア曲集》は第1巻が1722年、第2巻が1742年にまとめられた。[（Veliq Academy）](https://veliq-academy.com/music/history/baroque-music/)
 
 ### 理論と奏法
 
-ラモーは1722年に『和声論』を出し、和音を根本の和声の「転回」として捉える考えを示した。クヴァンツの『フルート奏法試論』は1752年、C. P. E. バッハの『正しいクラヴィーア奏法試論』は1753年（第2部は1762年）に出た。[（Veliq Academy）](https://veliq-academy.com/music/history/baroque-music/)
+ラモーは1722年に『和声論』を出した。和音を、根本の和声の「転回」として捉える考えを示した。クヴァンツの『フルート奏法試論』は1752年、C. P. E. バッハの『正しいクラヴィーア奏法試論』は1753年（第2部は1762年）に出た。[（Veliq Academy）](https://veliq-academy.com/music/history/baroque-music/)
 
 ### 声楽と大編成の宗教曲
 
@@ -82,12 +82,12 @@ EBSCO は区分を1600〜1750年とする。「バロック」の語は18世紀�
 
 前の[ルネサンス](/music/eras/renaissance/)から続くのは、ヴェネツィアのサン・マルコ大聖堂で生まれたコンチェルタート様式である。シュッツは1609年から1612年までヴェネツィアでジョヴァンニ・ガブリエーリに学んだ。独唱と通奏低音の書き方は、16世紀の多声の書き方に代わって17世紀の中心になった。
 
-EBSCO は、1720年代までにバロックの芸術と音楽は支持を失い、18世紀後半にはロココの動きが広まったとする。[（EBSCO）](https://www.ebsco.com/research-starters/music/baroque-period/)主旋律と和音の伴奏による書き方、ソナタ形式の交響曲や弦楽四重奏曲が中心になる[古典派](/music/eras/classical/)へ続く。
+1720年代までに、バロックの芸術と音楽は支持を失った。18世紀後半にはロココの動きが広まった。[（EBSCO）](https://www.ebsco.com/research-starters/music/baroque-period/)次の[古典派](/music/eras/classical/)では、主旋律と和音の伴奏による書き方が中心になり、ソナタ形式の交響曲や弦楽四重奏曲が書かれた。
 
 ## もっと深く
 
-- **カメラータの始まり**：通史は、バルディ伯が1573年頃にカメラータを作ったとする。EBSCO（Birth of Opera）は1580年頃とする。
-- **《ダフネ》の年**：EBSCO の2つの項は、初演を1597年とするものと、1598年に完成して上演したとするものに分かれる。本サイトのデータは1598年頃とする。
+- **カメラータの始まり**：バルディ伯がカメラータを作った年は、1573年頃とする説と、1580年頃とする説がある。
+- **《ダフネ》の年**：初演を1597年とする説と、1598年に完成して上演されたとする説がある。
 - **区分の終わり**：1750年はバッハの没年による便宜上の区切りで、ヘンデル（1759年没）やラモー（1764年没）は区分の後も活動した。
 - **ヘンデルの生地と没地**：ハレに生まれ、ロンドンで没した。ロンドンへの移住は1710年代で、1727年にイギリスの市民権を得た。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)
 

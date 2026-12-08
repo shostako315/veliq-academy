@@ -2,7 +2,7 @@
 title: 近代の音楽（1900〜1945年）
 slug: modern
 section: eras
-summary: 1900年から1945年までを、ドビュッシーとラヴェルの和声、バレエ・リュスと《春の祭典》、シェーンベルクの無調と十二音技法、バルトークの民謡研究、新古典主義、録音の普及の順にまとめた通史。作品の年代は EBSCO と本サイトの記事の年表による。
+summary: 1900年から1945年までの音楽。ドビュッシーの和声、ストラヴィンスキーの《春の祭典》、シェーンベルクの十二音技法が現れ、第一次世界大戦後には新古典主義が広まった。
 updated: 2026-12-08
 sources:
   - "EBSCO Research Starters「Claude Debussy」（1862年生、1918年3月25日没、1883年・1884年のローマ賞、1887年頃のガムラン、1893年頃の《牧神の午後への前奏曲》、1902年《ペレアスとメリザンド》、1905年《海》）. https://www.ebsco.com/research-starters/history/claude-debussy/（閲覧日 2026-12-08）"
@@ -32,32 +32,32 @@ sources:
 パリではバレエ・リュスが公演を続け、ウィーンでは1919年に私的演奏協会が活動を始めた。1930年代から、ナチス政権の下で多くの作曲家がドイツやオーストリアを離れ、アメリカなどへ移った。ソ連では、作曲家の作品が共産党によって批判された。録音と放送は、聴き手の数と演奏の記録の仕方を変えた。
 
 - **バレエ・リュス**：ディアギレフ（Sergei Diaghilev）が1909年に組織した。1910年に《火の鳥》、1911年に《ペトルーシュカ》、1913年に《春の祭典》が初演された。[（EBSCO）](https://www.ebsco.com/research-starters/drama-and-theater-arts/rite-spring-stuns-audiences/)
-- **演奏協会と演奏会**：1913年3月31日、ウィーン楽友協会の大ホールでシェーンベルクが自作の《室内交響曲》を指揮した演奏会は、続くベルクの《アルテンベルク歌曲集》で騒ぎになり、中断した。シェーンベルクは1919年2月から1921年12月5日まで私的音楽演奏協会を設け、117回の演奏会で新しい作品を繰り返し演奏した。[（Veliq Academy）](https://veliq-academy.com/music/history/twentieth-century-music/)
-- **録音**：エジソンが1877年に蓄音機を開発し、ベルリナーが1887年に円盤式の録音法の特許を取った。1902年にミラノでカルーソーが録音され、1925年4月にコロンビアで電気録音が常時行われるようになり、1936年にはルートヴィヒスハーフェンで磁気テープへの録音が行われた。[（Veliq Academy）](https://veliq-academy.com/music/history/twentieth-century-music/)
+- **演奏協会と演奏会**：1913年3月31日、ウィーン楽友協会の大ホールで、シェーンベルクが自作の《室内交響曲》を指揮した。続くベルクの《アルテンベルク歌曲集》で騒ぎになり、演奏会は中断した。シェーンベルクは1919年2月から1921年12月5日まで、私的音楽演奏協会を設けた。117回の演奏会で、新しい作品を繰り返し演奏した。[（Veliq Academy）](https://veliq-academy.com/music/history/twentieth-century-music/)
+- **録音**：エジソンが1877年に蓄音機を開発し、ベルリナーが1887年に円盤式の録音法の特許を取った。1902年には、ミラノでカルーソーが録音された。1925年4月にコロンビアで電気録音が常時行われるようになり、1936年にはルートヴィヒスハーフェンで磁気テープへの録音が行われた。[（Veliq Academy）](https://veliq-academy.com/music/history/twentieth-century-music/)
 
 ## 様式・形式の変化
 
 ### 調性の拡張
 
-シュトラウスの《サロメ》は1905年12月9日にドレスデンで、《エレクトラ》は1909年1月25日に初演された。スクリャービンの《プロメテウス》は1911年3月にモスクワで初演され、同年にシェーンベルクの『和声学』が出た。[（Veliq Academy）](https://veliq-academy.com/music/history/twentieth-century-music/)
+シュトラウスの《サロメ》は1905年12月9日にドレスデンで、《エレクトラ》は1909年1月25日に初演された。スクリャービンの《プロメテウス》は、1911年3月にモスクワで初演された。同年、シェーンベルクの『和声学』が出た。[（Veliq Academy）](https://veliq-academy.com/music/history/twentieth-century-music/)
 
 ### ドビュッシーとラヴェル
 
-ドビュッシー（1862〜1918年）は1884年にローマ賞を得た。1887年頃にインドネシアのガムランに強く惹かれ、印象派の画家の理論にも関心を持った。《牧神の午後への前奏曲》は1893年頃に書き始められ、1894年12月22日にパリの国民音楽協会の演奏会で初演された。《ペレアスとメリザンド》は1902年に上演され、《海》は1905年に初演された。[（EBSCO）](https://www.ebsco.com/research-starters/history/claude-debussy/)[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)全音音階や教会旋法を用いた和声は、ドビュッシーとラヴェルが書いた。[《牧神の午後への前奏曲》](/music/works/debussy-prelude-afternoon/)、[《海》](/music/works/debussy-la-mer/)、[《ダフニスとクロエ》](/music/works/ravel-daphnis/)などの記事がある。
+ドビュッシー（1862〜1918年）は1884年にローマ賞を得た。1887年頃にインドネシアのガムランに強く惹かれ、印象派の画家の理論にも関心を持った。《牧神の午後への前奏曲》は1893年頃に書き始められ、1894年12月22日にパリの国民音楽協会の演奏会で初演された。《ペレアスとメリザンド》は1902年に上演され、《海》は1905年に初演された。[（EBSCO）](https://www.ebsco.com/research-starters/history/claude-debussy/)[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)ドビュッシーとラヴェルは、全音音階や教会旋法を用いた和声で書いた。[《牧神の午後への前奏曲》](/music/works/debussy-prelude-afternoon/)、[《海》](/music/works/debussy-la-mer/)、[《ダフニスとクロエ》](/music/works/ravel-daphnis/)などの記事がある。
 
 ### バレエ・リュスと《春の祭典》
 
-《春の祭典》の総譜は1912年に完成し、1913年5月29日に、ニジンスキーの振付、モントゥーの指揮で初演された。EBSCO は、この初演で観客の間に殴り合いが起き、暴動に近い騒ぎになったと記す。1914年4月5日の演奏会形式は好評だった。[（EBSCO）](https://www.ebsco.com/research-starters/drama-and-theater-arts/rite-spring-stuns-audiences/)[《春の祭典》](/music/works/stravinsky-rite-of-spring/)の記事に詳しい。
+《春の祭典》の総譜は1912年に完成した。1913年5月29日に、ニジンスキーの振付、モントゥーの指揮で初演された。初演では観客の間に殴り合いが起き、暴動に近い騒ぎになった。1914年4月5日の演奏会形式での演奏は好評だった。[（EBSCO）](https://www.ebsco.com/research-starters/drama-and-theater-arts/rite-spring-stuns-audiences/)[《春の祭典》](/music/works/stravinsky-rite-of-spring/)の記事に詳しい。
 
 ### 無調と十二音技法
 
-EBSCO によれば、1907年までに作曲家たちが無調を試し始め、シェーンベルクの1908年の歌曲が最初の完全な無調の作品とされる。[（EBSCO）](https://www.ebsco.com/research-starters/music/atonality/)弦楽四重奏曲第2番作品10（1907〜08年）、《月に憑かれたピエロ》作品21（1912年10月16日初演）が続いた。十二音技法は1921年から1923年にかけて整えられ、1923年に発表され、《ピアノ組曲》作品25（1924年）が、この方法を曲全体の組み立てに使った最初の作品とされる。[（EBSCO）](https://www.ebsco.com/research-starters/history/schoenberg-develops-his-twelve-tone-system/)
+1907年までに、作曲家たちは無調を試し始めた。最初の完全な無調の作品とされるのは、シェーンベルクの1908年の歌曲である。[（EBSCO）](https://www.ebsco.com/research-starters/music/atonality/)弦楽四重奏曲第2番作品10（1907〜08年）、《月に憑かれたピエロ》作品21（1912年10月16日初演）が続いた。十二音技法は1921年から1923年にかけて整えられ、1923年に発表された。《ピアノ組曲》作品25（1924年）は、この方法を曲全体の組み立てに使った最初の作品とされる。[（EBSCO）](https://www.ebsco.com/research-starters/history/schoenberg-develops-his-twelve-tone-system/)
 
-ベルクとウェーベルンは1904年にシェーンベルクに師事した。ベルクのオペラ《ヴォツェック》は1925年12月14日にベルリンで初演され、ウェーベルンの《交響曲》作品21は1927〜28年に書かれた。1933年にシェーンベルクはベルリンを追われ、アメリカへ移った。[（Veliq Academy）](https://veliq-academy.com/music/history/twentieth-century-music/)[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)
+ベルクとウェーベルンは1904年にシェーンベルクに師事した。ベルクのオペラ《ヴォツェック》は、1925年12月14日にベルリンで初演された。ウェーベルンの《交響曲》作品21は、1927〜28年に書かれた。1933年、シェーンベルクはベルリンを追われ、アメリカへ移った。[（Veliq Academy）](https://veliq-academy.com/music/history/twentieth-century-music/)[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)
 
 ### 民謡の研究と新古典主義
 
-ハンガリーのバルトークとコダーイは民謡を録音・採譜して研究した。第一次世界大戦後には、18世紀以前の形式や書き方を取り入れる新古典主義が広まった。プロコフィエフの交響曲第1番《古典》は1916〜17年、ストラヴィンスキーのバレエ《プルチネッラ》は1920年、《八重奏曲》は1923年である。1920年1月16日にコレが「六人組」の記事を書き、シェーンベルクは1925〜26年に《3つの風刺》作品28で新古典主義を風刺した。[（Veliq Academy）](https://veliq-academy.com/music/history/twentieth-century-music/)[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)
+ハンガリーのバルトークとコダーイは民謡を録音・採譜して研究した。第一次世界大戦後には、18世紀以前の形式や書き方を取り入れる新古典主義が広まった。プロコフィエフの交響曲第1番《古典》は1916〜17年、ストラヴィンスキーのバレエ《プルチネッラ》は1920年、《八重奏曲》は1923年である。1920年1月16日に、コレが「六人組」の記事を書いた。シェーンベルクは1925〜26年の《3つの風刺》作品28で、新古典主義を風刺した。[（Veliq Academy）](https://veliq-academy.com/music/history/twentieth-century-music/)[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)
 
 ## 主な作曲家と作品
 
@@ -77,14 +77,21 @@ EBSCO によれば、1907年までに作曲家たちが無調を試し始め、�
 
 ## 前後の時代とのつながり
 
-前の[ロマン派](/music/eras/romantic/)の終わりには、R. シュトラウスの交響詩（1888〜1897年）とマーラーの交響曲があり、本サイトのデータはこの2人を近代に分類している。近代の和声は、全音音階や旋法（ドビュッシー、ラヴェル）、調性の放棄（シェーンベルク）、民謡（バルトーク、コダーイ）、過去の形式（新古典主義）という複数の方向に分かれた。
+前の[ロマン派](/music/eras/romantic/)の終わりには、R. シュトラウスの交響詩（1888〜1897年）とマーラーの交響曲がある。2人は活動の中心が1900年以降にあるため、近代の作曲家に数える。
+
+近代の和声は、いくつかの方向に分かれた。
+
+- 全音音階や旋法：ドビュッシー、ラヴェル
+- 調性の放棄：シェーンベルク
+- 民謡：バルトーク、コダーイ
+- 過去の形式：新古典主義
 
 次の[現代](/music/eras/contemporary/)では、シェーンベルクの十二音技法の音列の考えが、戦後のセリー音楽で音高以外の要素へ広げられた。
 
 ## もっと深く
 
-- **無調の始まり**：EBSCO の「十二音」の項は1907年までに作曲家が無調を試し始めたとし、「無調」の項は1908年の歌曲を最初の完全な無調の作品とする。通史は、弦楽四重奏曲第2番作品10（1907〜08年）の終楽章を調性からの離脱が明らかな例とする。
-- **ドビュッシーの「印象主義」**：EBSCO はドビュッシーを印象派の画家の理論に関心をもった作曲家とするが、「印象主義」の語がいつ作曲家に当てられたかは示していない。[ドビュッシーとラヴェル——「印象主義」と呼ばれた響き](/music/history/debussy-and-ravel/)の記事に詳しい。
+- **無調の始まり**：1907年までに作曲家が無調を試し始めたとする見方と、1908年の歌曲を最初の完全な無調の作品とする見方がある。弦楽四重奏曲第2番作品10（1907〜08年）の終楽章を、調性からの離脱が明らかな例とする見方もある。
+- **ドビュッシーの「印象主義」**：ドビュッシーは、印象派の画家の理論に関心をもった。「印象主義」という呼び名については、[ドビュッシーとラヴェル——「印象主義」と呼ばれた響き](/music/history/debussy-and-ravel/)の記事に詳しい。
 - **区分の終わり**：1945年は第二次世界大戦の終結の年で、ウェーベルンの没年（9月15日）でもある。バルトーク（1881〜1945）もこの年に没した。
 
 ## 関連記事

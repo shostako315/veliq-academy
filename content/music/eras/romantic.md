@@ -2,7 +2,7 @@
 title: ロマン派の音楽（1820〜1900年）
 slug: romantic
 section: eras
-summary: 1820年頃から1900年頃までを、歌曲とピアノの小品、標題音楽と交響詩、ワーグナーとブラームスをめぐる論争、各国の民族的な素材、演奏会と楽譜出版の制度の順にまとめた通史。年代は EBSCO と本サイトの記事の年表による。
+summary: 1820年頃から1900年頃までの音楽。歌曲、ピアノの小品、標題音楽が多く書かれ、各国で民謡や歴史を素材とする作品が生まれた。
 updated: 2026-12-08
 sources:
   - "EBSCO Research Starters「Romanticism」（ショパン、メンデルスゾーン、シューベルト、シューマン、リストの生没年、形式の実験、民俗的な伝統への関心、民族的な主題、ドイツ音楽への影響）. https://www.ebsco.com/research-starters/arts-and-entertainment/romanticism/（閲覧日 2026-12-08）"
@@ -32,35 +32,39 @@ sources:
 
 ウィーン会議（1814〜1815年）、1848年の各地の革命、イタリア統一（1861年）、ドイツ統一（1871年）があった。ヘーゲル、ショーペンハウアー、ニーチェが著作を出し、ワーグナーは1854年にショーペンハウアーの『意志と表象としての世界』を読んだことを自ら記している。ゲーテ、バイロン、ユゴーの文学が音楽の題材になった。写真術は1839年に公表され、1870年代のパリでは印象派の画家が展覧会を開いた。
 
-- **サロンと演奏会場**：ショパンは主にパリのサロンで弾き、リストは1840年代にヨーロッパ各地で演奏会を開いた。リストは1840年のロンドンでの独奏会で「リサイタル」の語を使ったとされ、6月9日にはロンドンで独奏会を開いている。[（EBSCO）](https://www.ebsco.com/research-starters/history/franz-liszt/)[（Veliq Academy）](https://veliq-academy.com/music/history/romantic-era-music/)
-- **批評と出版**：1834年4月3日に『新ライプツィヒ音楽時報』が創刊され、1867年にはエディション・ペータースの刊行が始まった。1886年9月9日にはベルヌ条約が採択された。[（Veliq Academy）](https://veliq-academy.com/music/history/romantic-era-music/)
-- **舞踏場**：ウィーンでは1800年代の最初の10年に大きな舞踏場が開き、アポロザールは最大6000人の踊り手を収容した。ランナー（1801〜1843年）とヨハン・シュトラウス1世（1804〜1849年）は1825年まで同じ楽団で演奏し、ヨハン・シュトラウス2世（1825〜1899年）が《美しく青きドナウ》（1867年）と《こうもり》（1874年）を書いた。[（EBSCO）](https://www.ebsco.com/research-starters/history/spread-waltz/)[ランナー](/music/composers/lanner/)、[ヨハン・シュトラウス1世](/music/composers/strauss-j1/)、[ヨハン・シュトラウス2世](/music/composers/strauss-j2/)、[ヨーゼフ・シュトラウス](/music/composers/strauss-josef/)の記事がある。
+- **サロンと演奏会場**：ショパンは主にパリのサロンで弾き、リストは1840年代にヨーロッパ各地で演奏会を開いた。リストは1840年6月9日にロンドンで独奏会を開いた。この年のロンドンの独奏会で、「リサイタル」の語を使ったとされる。[（EBSCO）](https://www.ebsco.com/research-starters/history/franz-liszt/)[（Veliq Academy）](https://veliq-academy.com/music/history/romantic-era-music/)
+- **批評と出版**：1834年4月3日に『新ライプツィヒ音楽時報』が創刊された。1867年にはエディション・ペータースの刊行が始まった。1886年9月9日にはベルヌ条約が採択された。[（Veliq Academy）](https://veliq-academy.com/music/history/romantic-era-music/)
+- **舞踏場**：ウィーンでは1800年代の最初の10年に大きな舞踏場が開き、アポロザールは最大6000人の踊り手を収容した。ランナー（1801〜1843年）とヨハン・シュトラウス1世（1804〜1849年）は、1825年まで同じ楽団で演奏した。ヨハン・シュトラウス2世（1825〜1899年）は、《美しく青きドナウ》（1867年）と《こうもり》（1874年）を書いた。[（EBSCO）](https://www.ebsco.com/research-starters/history/spread-waltz/)[ランナー](/music/composers/lanner/)、[ヨハン・シュトラウス1世](/music/composers/strauss-j1/)、[ヨハン・シュトラウス2世](/music/composers/strauss-j2/)、[ヨーゼフ・シュトラウス](/music/composers/strauss-josef/)の記事がある。
 
 ## 様式・形式・楽器の変化
 
 ### 歌曲とピアノの小品
 
-シューベルトは600曲を超える歌曲と、歌曲集《美しき水車小屋の娘》《冬の旅》を書き、1828年11月19日に没した。シューマンは1840年に歌曲を集中して書き（「歌の年」と呼ばれる）、《詩人の恋》を5〜6月に書いた。メンデルスゾーンの《無言歌》第1集は1832年8月に出版され、ショパンの《バラード第1番》は1836年に独・仏・英で出版された。[（Veliq Academy）](https://veliq-academy.com/music/history/romantic-era-music/)記事は[《冬の旅》](/music/works/schubert-winterreise/)、[《詩人の恋》](/music/works/schumann-dichterliebe/)、[《バラード第1番》](/music/works/chopin-ballade-1/)などにある。
+シューベルトは600曲を超える歌曲と、歌曲集《美しき水車小屋の娘》《冬の旅》を書いた。1828年11月19日に没した。シューマンは1840年に歌曲を集中して書き、この年は「歌の年」と呼ばれる。《詩人の恋》は、この年の5〜6月に書かれた。メンデルスゾーンの《無言歌》第1集は1832年8月に出版された。ショパンの《バラード第1番》は、1836年に独・仏・英で出版された。[（Veliq Academy）](https://veliq-academy.com/music/history/romantic-era-music/)記事は[《冬の旅》](/music/works/schubert-winterreise/)、[《詩人の恋》](/music/works/schumann-dichterliebe/)、[《バラード第1番》](/music/works/chopin-ballade-1/)などにある。
 
 ### 交響曲の問題
 
-ベートーヴェン以後の交響曲について、シューベルトの《グレート》は1839年3月21日にメンデルスゾーンの指揮で初演され、シューマンの交響曲第1番は1841年3月31日に初演された。[（Veliq Academy）](https://veliq-academy.com/music/history/romantic-era-music/)ブラームスの交響曲第1番は1876年11月4日にカールスルーエで初演された。ブルックナーの交響曲には、版の問題がある。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)
+シューベルトの《グレート》は、1839年3月21日にメンデルスゾーンの指揮で初演された。シューマンの交響曲第1番は、1841年3月31日に初演された。[（Veliq Academy）](https://veliq-academy.com/music/history/romantic-era-music/)ブラームスの交響曲第1番は1876年11月4日にカールスルーエで初演された。ブルックナーの交響曲には、版の問題がある。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)
 
 ### 標題音楽と交響詩
 
-ベルリオーズの《幻想交響曲》作品14は1830年12月5日にパリで初演され、5つの楽章を恋人を表す固定楽想がつなぐ。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)EBSCO によれば、リストは最初の12曲の交響詩を1848年から1858年の間に書き、第13曲は1882年である。交響詩は1840年代から1920年まで盛んで、1920年代以降は支持を失った。[（EBSCO）](https://www.ebsco.com/research-starters/music/symphonic-poem-tone-poem/)《前奏曲》は1854年2月23日にヴァイマルで初演された。[（Veliq Academy）](https://veliq-academy.com/music/history/romantic-era-music/)
+ベルリオーズの《幻想交響曲》作品14は、1830年12月5日にパリで初演された。5つの楽章を、恋人を表す固定楽想がつなぐ。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)リストは、最初の12曲の交響詩を1848年から1858年の間に書いた。第13曲は1882年である。交響詩は1840年代から1920年まで盛んで、1920年代以降は支持を失った。[（EBSCO）](https://www.ebsco.com/research-starters/music/symphonic-poem-tone-poem/)《前奏曲》は1854年2月23日にヴァイマルで初演された。[（Veliq Academy）](https://veliq-academy.com/music/history/romantic-era-music/)
 
 ### 管弦楽の拡大と楽劇
 
-ベルリオーズ、ワーグナー、マーラーの作品では、管楽器と打楽器の数が増え、イングリッシュ・ホルン、テューバ、ワーグナー・テューバなどが加わった。ワーグナーの《トリスタンとイゾルデ》は1865年にミュンヘンで初演された。バイロイトの祝祭劇場は1876年8月に《ニーベルングの指環》の全曲初演で開かれ、1882年に《パルジファル》が初演された。1883年にワーグナーは没した。[（EBSCO）](https://www.ebsco.com/research-starters/history/richard-wagner/)記事は[《トリスタンとイゾルデ》](/music/works/wagner-tristan/)、[《パルジファル》](/music/works/wagner-parsifal/)などにある。
+ベルリオーズ、ワーグナー、マーラーの作品では、管楽器と打楽器の数が増えた。イングリッシュ・ホルン、テューバ、ワーグナー・テューバなども加わった。ワーグナーの《トリスタンとイゾルデ》は1865年にミュンヘンで初演された。バイロイトの祝祭劇場は、1876年8月の《ニーベルングの指環》の全曲初演で開場した。1882年には《パルジファル》が初演された。ワーグナーは1883年に没した。[（EBSCO）](https://www.ebsco.com/research-starters/history/richard-wagner/)記事は[《トリスタンとイゾルデ》](/music/works/wagner-tristan/)、[《パルジファル》](/music/works/wagner-parsifal/)などにある。
 
 ### 論争
 
-1846年にワーグナーは、ベートーヴェンの交響曲第9番の解説で「絶対音楽」の語を用いた。1854年にハンスリックが『音楽美論』を出した。1853年10月28日にシューマンは論文「新しい道」でブラームスを紹介し、1859年に評論家ブレンデルがリストやワーグナーを支持する一派を「新ドイツ派」と呼んだ。1860年にブラームスとヨアヒムらがこの一派に反対する声明を書き、1861年8月には全ドイツ音楽協会がヴァイマルで設立された。[（Veliq Academy）](https://veliq-academy.com/music/history/romantic-era-music/)
+1846年にワーグナーは、ベートーヴェンの交響曲第9番の解説で「絶対音楽」の語を用いた。1854年にハンスリックが『音楽美論』を出した。1853年10月28日、シューマンは論文「新しい道」でブラームスを紹介した。1859年には、評論家ブレンデルがリストやワーグナーを支持する一派を「新ドイツ派」と呼んだ。1860年に、ブラームスとヨアヒムらがこの一派に反対する声明を書いた。1861年8月には、全ドイツ音楽協会がヴァイマルで設立された。[（Veliq Academy）](https://veliq-academy.com/music/history/romantic-era-music/)
 
 ## 国民楽派
 
-ロシアでは、グリンカのオペラ《皇帝に捧げた命》が1836年に初演され、1859年にロシア音楽協会が、1862年にサンクトペテルブルク音楽院が創設された。批評家スターソフは1867年に出演した作曲家たちを「力強い一団」と呼び、これが5人の呼び名になった。ボヘミアでは、スメタナの《売られた花嫁》が1866年5月30日に初演され（第1稿）、連作交響詩《わが祖国》（1874〜79年）の全曲は1882年11月5日にプラハで初演された。ドヴォルザークの《スラヴ舞曲集》第1集は1878年に出て、交響曲第9番《新世界より》は1893年12月16日にニューヨークのカーネギー・ホールで初演された。フィンランドでは、シベリウスの《フィンランディア》が1900年に初演された。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)[（Veliq Academy）](https://veliq-academy.com/music/history/romantic-era-music/)詳しくは[国民楽派](/music/history/national-schools/)の記事にある。
+ロシアでは、グリンカのオペラ《皇帝に捧げた命》が1836年に初演された。1859年にロシア音楽協会が、1862年にサンクトペテルブルク音楽院が創設された。批評家スターソフは1867年、演奏会に出た作曲家たちを「力強い一団」と呼び、これが5人の呼び名になった。
+
+ボヘミアでは、スメタナの《売られた花嫁》が1866年5月30日に初演された（第1稿）。連作交響詩《わが祖国》（1874〜79年）の全曲は、1882年11月5日にプラハで初演された。ドヴォルザークの《スラヴ舞曲集》第1集は1878年に出た。交響曲第9番《新世界より》は、1893年12月16日にニューヨークのカーネギー・ホールで初演された。
+
+フィンランドでは、シベリウスの《フィンランディア》が1900年に初演された。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)[（Veliq Academy）](https://veliq-academy.com/music/history/romantic-era-music/)詳しくは[国民楽派](/music/history/national-schools/)の記事にある。
 
 ## 主な作曲家と作品
 
@@ -82,15 +86,15 @@ sources:
 
 ## 前後の時代とのつながり
 
-前の[古典派](/music/eras/classical/)からは、ソナタ形式の交響曲と弦楽四重奏曲、ピアノの発展が引き継がれた。EBSCO は、ベートーヴェンの《英雄》の長い構成と感情のまとまりが、ロマン派の個人の感情の表現、長く劇的な旋律、標題音楽への道を開いたとする。[（EBSCO）](https://www.ebsco.com/research-starters/music/beethoven-introduces-romantic-age/)
+前の[古典派](/music/eras/classical/)からは、ソナタ形式の交響曲と弦楽四重奏曲、ピアノの発展が引き継がれた。ベートーヴェンの《英雄》の長い構成と感情のまとまりは、ロマン派の個人の感情の表現、長く劇的な旋律、標題音楽への道を開いた。[（EBSCO）](https://www.ebsco.com/research-starters/music/beethoven-introduces-romantic-age/)
 
-次の[近代](/music/eras/modern/)では、R. シュトラウスやマーラーが大編成の管弦楽のための作品を書いた。EBSCO は交響詩の最盛期を1840年代から1920年までとしており、R. シュトラウスの《ドン・ファン》（1888年）から《ドン・キホーテ》（1897年）までは本区分の終わりに当たる。[（EBSCO）](https://www.ebsco.com/research-starters/music/symphonic-poem-tone-poem/)
+次の[近代](/music/eras/modern/)では、R. シュトラウスやマーラーが大編成の管弦楽のための作品を書いた。交響詩が盛んだったのは1840年代から1920年までである。R. シュトラウスの《ドン・ファン》（1888年）から《ドン・キホーテ》（1897年）までの交響詩は、ロマン派の終わりの時期に書かれた。[（EBSCO）](https://www.ebsco.com/research-starters/music/symphonic-poem-tone-poem/)
 
 ## もっと深く
 
-- **ロマン派の区分**：本サイトは1820年頃〜1900年頃とする。EBSCO のロマン主義の項は、ロマン主義全体を18世紀後半から19世紀中頃の運動とし、音楽の区分を1804〜1949年とする別の項もある。区分は資料によって20年から100年以上の幅がある。
-- **「リサイタル」の語**：EBSCO は、リストが1840年にロンドンで自分の独奏会をこの語で呼んだとする。本サイトの[ロマン派の音楽](/music/history/romantic-era-music/)の記事は、1840年6月9日の演奏会の広告を、劇の朗読を指していた語が音楽に使われた最初の例とする資料を紹介している。
-- **作曲家の分類**：本サイトのデータは、マーラー（1860〜1911）、R. シュトラウス（1864〜1949）、シベリウス（1865〜1957）を近代に入れている。活動の中心が1900年以降にあるためで、作品の様式によって分けたものではない。
+- **ロマン派の区分**：区分は資料によって20年から100年以上の幅がある。ロマン主義全体を18世紀後半から19世紀中頃の運動とする見方があり、音楽のロマン派を1804〜1949年とする見方もある。
+- **「リサイタル」の語**：リストは1840年にロンドンで、自分の独奏会をこの語で呼んだとされる。1840年6月9日の演奏会の広告を、劇の朗読を指していた語が音楽に使われた最初の例とする資料もある。[ロマン派の音楽](/music/history/romantic-era-music/)の記事に詳しい。
+- **マーラー、R. シュトラウス、シベリウス**：マーラー（1860〜1911）、R. シュトラウス（1864〜1949）、シベリウス（1865〜1957）は、活動の中心が1900年以降にあるため[近代](/music/eras/modern/)の作曲家に数える。作品の様式による分け方ではない。
 
 ## 関連記事
 

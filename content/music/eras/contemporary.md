@@ -2,7 +2,7 @@
 title: 現代の音楽（1945年〜）
 slug: contemporary
 section: eras
-summary: 1945年以降を、ダルムシュタットのセリー音楽、具体音楽と電子音楽、ケージの偶然性、音群と音色の作品、ミニマル・ミュージック、スペクトル楽派とティンティナブリの順にまとめた通史。初演の日付と場所は出典のあるものだけを書く。
+summary: 1945年以降の音楽。セリー音楽、電子音楽、偶然性の音楽が生まれ、1960年代からはミニマル・ミュージックが現れた。
 updated: 2026-12-08
 sources:
   - "EBSCO Research Starters「Karlheinz Stockhausen」（1951年のダルムシュタットでのメシアンの音楽との出会いとシェフェールの講義、1952〜53年のパリ、1953年からのケルンの西ドイツ放送の電子音楽スタジオ、《電子音楽の習作》1953・54年、1956年《少年の歌》、1957年《グルッペン》、1960年《コンタクテ》、1977〜2003年の《光》、2007年12月5日没）. https://www.ebsco.com/research-starters/biography/karlheinz-stockhausen/（閲覧日 2026-12-08）"
@@ -17,9 +17,9 @@ sources:
 
 > 要点
 > - 年代は**1945年以降**。ドイツのダルムシュタットでは1946年から新しい音楽のための夏期講習が開かれている。
-> - 戦後の作曲家は、十二音技法の音列の考えを音高以外の要素にも広げた（**セリー音楽**）。パリでは録音した音を素材にする具体音楽、ケルンでは電子音楽が始まった。
+> - 戦後の作曲家は、十二音技法の音列の考えを音高以外の要素にも広げた（**セリー音楽**）。パリでは録音した音を素材にする具体音楽が、ケルンでは電子音楽が始まった。
 > - アメリカのケージは、演奏の結果を偶然にゆだねる作品を書いた。
-> - 1960年代から、短い型の反復を軸にする**ミニマル・ミュージック**が現れ、1970年代にはスペクトル楽派、1976年にはペルトのティンティナブリが現れた。
+> - 1960年代から、短い型の反復を軸にする**ミニマル・ミュージック**が現れた。1970年代にはスペクトル楽派が、1976年にはペルトのティンティナブリが現れた。
 
 ## 年代と区分
 
@@ -34,8 +34,8 @@ sources:
 ## 社会と音楽の場
 
 - **夏期講習と音楽祭**：ダルムシュタットの夏期講習は1946年に始まった。シュトックハウゼンは1951年にここでメシアンの音楽を聴いた。1955年6月18日、ブーレーズの《主なき槌》はバーデン＝バーデンの国際現代音楽協会音楽祭で初演された。[（EBSCO）](https://www.ebsco.com/research-starters/biography/karlheinz-stockhausen/)[（EBSCO）](https://www.ebsco.com/research-starters/music/boulezs-le-marteau-sans-maitre-premieres/)ケージは1958年9月にダルムシュタットで講演した。[（Veliq Academy）](https://veliq-academy.com/music/history/twentieth-century-music/)
-- **放送局とスタジオ**：パリの放送局ではシェフェールが録音した音を素材にする具体音楽を作り、ケルンの西ドイツ放送（WDR）には1951年末に電子音楽のスタジオができた。[（Veliq Academy）](https://veliq-academy.com/music/history/twentieth-century-music/)1955年にはベリオがマデルナとフォノロジア・スタジオを共同で設立した。[（EBSCO）](https://www.ebsco.com/research-starters/music/luciano-berio/)
-- **委嘱と録音**：武満徹の《ノヴェンバー・ステップス》は、ニューヨーク・フィルハーモニックの創立125周年の委嘱で書かれた。ベリオの《シンフォニア》も同楽団の125周年の委嘱で、1968年10月10日に初演された。[（EBSCO）](https://www.ebsco.com/research-starters/music/luciano-berio/)1964年4月10日は、グールドの最後の公開演奏会の日である。[（Veliq Academy）](https://veliq-academy.com/music/history/twentieth-century-music/)
+- **放送局とスタジオ**：パリの放送局では、シェフェールが録音した音を素材にする具体音楽を作った。ケルンの西ドイツ放送（WDR）には、1951年末に電子音楽のスタジオができた。[（Veliq Academy）](https://veliq-academy.com/music/history/twentieth-century-music/)1955年にはベリオがマデルナとフォノロジア・スタジオを共同で設立した。[（EBSCO）](https://www.ebsco.com/research-starters/music/luciano-berio/)
+- **委嘱と録音**：武満徹の《ノヴェンバー・ステップス》は、ニューヨーク・フィルハーモニックの創立125周年の委嘱で書かれた。ベリオの《シンフォニア》も同楽団の125周年の委嘱で、1968年10月10日に初演された。[（EBSCO）](https://www.ebsco.com/research-starters/music/luciano-berio/)グールドの最後の公開演奏会は、1964年4月10日である。[（Veliq Academy）](https://veliq-academy.com/music/history/twentieth-century-music/)
 
 ## 様式・形式・手法の変化
 
@@ -45,23 +45,23 @@ sources:
 
 ### 具体音楽と電子音楽
 
-シェフェールは1948年に《5つの騒音のエチュード》を作り、1950年3月18日にアンリと《ひとりの男のための交響曲》を初演した。1951年末にはケルンの WDR に電子音楽のスタジオができた。シュトックハウゼンは1953年からそこで働き、《電子音楽の習作》（1953年・1954年）、《少年の歌》（1956年）、《コンタクテ》（1960年）を作った。[（Veliq Academy）](https://veliq-academy.com/music/history/twentieth-century-music/)[（EBSCO）](https://www.ebsco.com/research-starters/biography/karlheinz-stockhausen/)ヴァレーズの《デゼール》は、1954年12月2日にパリのシャンゼリゼ劇場で、管弦楽団とテープのために初演され、放送された。1958年のブリュッセル万博のために《電子の詩》が作られた。[（EBSCO）](https://www.ebsco.com/research-starters/history/varese-premieres-deserts/)
+シェフェールは1948年に《5つの騒音のエチュード》を作った。1950年3月18日には、アンリと《ひとりの男のための交響曲》を初演した。1951年末には、ケルンの WDR に電子音楽のスタジオができた。シュトックハウゼンは1953年からそこで働いた。《電子音楽の習作》（1953年・1954年）、《少年の歌》（1956年）、《コンタクテ》（1960年）を作った。[（Veliq Academy）](https://veliq-academy.com/music/history/twentieth-century-music/)[（EBSCO）](https://www.ebsco.com/research-starters/biography/karlheinz-stockhausen/)ヴァレーズの《デゼール》は、管弦楽団とテープのための作品である。1954年12月2日にパリのシャンゼリゼ劇場で初演され、放送された。1958年のブリュッセル万博のために、《電子の詩》が作られた。[（EBSCO）](https://www.ebsco.com/research-starters/history/varese-premieres-deserts/)
 
 ### 偶然性と沈黙
 
-ケージの《4分33秒》は、1952年8月29日にピアニストのデヴィッド・テューダーによって初演された。EBSCO は、ケージが易経に関心をもち、それが不確定性と偶然への考えを強めたとする。[（EBSCO）](https://www.ebsco.com/research-starters/music/cages-4-33-premieres/)本サイトの通史は、場所をニューヨーク州ウッドストック近郊のマーヴェリック・コンサート・ホールとし、各楽章の長さを33秒、2分40秒、1分20秒とする。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)[《4分33秒》](/music/works/cage-433/)の記事に詳しい。
+ケージの《4分33秒》は、1952年8月29日にピアニストのデヴィッド・テューダーによって初演された。ケージは易経に関心をもち、それが不確定性と偶然への考えを強めた。[（EBSCO）](https://www.ebsco.com/research-starters/music/cages-4-33-premieres/)初演の場所は、ニューヨーク州ウッドストック近郊のマーヴェリック・コンサート・ホールである。各楽章の長さは、33秒、2分40秒、1分20秒だった。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)[《4分33秒》](/music/works/cage-433/)の記事に詳しい。
 
 ### 音群と音色
 
-リゲティの《アトモスフェール》は1961年10月22日にドナウエッシンゲン音楽祭で初演された。ペンデレツキの《広島の犠牲者に捧げる哀歌》は1961年9月にワルシャワの秋音楽祭で公開初演された。武満徹の《ノヴェンバー・ステップス》は、1967年11月に小澤征爾の指揮で初演された。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)[《アトモスフェール》](/music/works/ligeti-atmospheres/)、[《広島の犠牲者に捧げる哀歌》](/music/works/penderecki-threnody/)、[《ノヴェンバー・ステップス》](/music/works/takemitsu-november/)の記事がある。
+リゲティの《アトモスフェール》は1961年10月22日にドナウエッシンゲン音楽祭で初演された。ペンデレツキの《広島の犠牲者に捧げる哀歌》は、1961年9月にワルシャワの秋音楽祭で公開初演された。武満徹の《ノヴェンバー・ステップス》は、1967年11月に小澤征爾の指揮で初演された。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)[《アトモスフェール》](/music/works/ligeti-atmospheres/)、[《広島の犠牲者に捧げる哀歌》](/music/works/penderecki-threnody/)、[《ノヴェンバー・ステップス》](/music/works/takemitsu-november/)の記事がある。
 
 ### ミニマル・ミュージック
 
-ライリーの《イン・C》は1964年の秋にサンフランシスコ・テープ・ミュージック・センターで初演され、1968年の録音で一般に受け入れられた。[（EBSCO）](https://www.ebsco.com/research-starters/music/riley-completes-c/)ライヒは1968年に論文「漸進的過程としての音楽」を書き、《18人の音楽家のための音楽》（1974〜76年）は1976年4月24日にニューヨークのタウン・ホールで初演された。グラスとロバート・ウィルソンの《浜辺のアインシュタイン》は1976年7月25日にアヴィニョンで初演され、アダムズの《中国のニクソン》は1987年10月22日にヒューストンで初演された。[（Veliq Academy）](https://veliq-academy.com/music/history/twentieth-century-music/)[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)
+ライリーの《イン・C》は1964年の秋にサンフランシスコ・テープ・ミュージック・センターで初演され、1968年の録音で一般に受け入れられた。[（EBSCO）](https://www.ebsco.com/research-starters/music/riley-completes-c/)ライヒは1968年に論文「漸進的過程としての音楽」を書いた。《18人の音楽家のための音楽》（1974〜76年）は、1976年4月24日にニューヨークのタウン・ホールで初演された。グラスとロバート・ウィルソンの《浜辺のアインシュタイン》は、1976年7月25日にアヴィニョンで初演された。アダムズの《中国のニクソン》は、1987年10月22日にヒューストンで初演された。[（Veliq Academy）](https://veliq-academy.com/music/history/twentieth-century-music/)[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)
 
 ### スペクトル楽派とティンティナブリ
 
-音の倍音の構成を作曲の土台にするスペクトル楽派では、グリゼーの《パルシエル》が1975年である。エストニアのペルトは、1976年のピアノ曲《アリーナのために》で、ティンティナブリと呼ぶ様式を始めた。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)[《鏡の中の鏡》](/music/works/part-spiegel/)の記事がある。
+スペクトル楽派は、音の倍音の構成を作曲の土台にする。グリゼーの《パルシエル》は1975年の作品である。エストニアのペルトは、1976年のピアノ曲《アリーナのために》で、ティンティナブリと呼ぶ様式を始めた。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)[《鏡の中の鏡》](/music/works/part-spiegel/)の記事がある。
 
 ## 主な作曲家と作品
 
@@ -81,16 +81,15 @@ sources:
 
 ## 前後の時代とのつながり
 
-前の[近代](/music/eras/modern/)から続くのは、シェーンベルクが1920年代に確立した十二音技法である。戦後の作曲家は、この音列の考えを音高以外の要素にも広げた。通史は、ダルムシュタットの夏期講習が1946年から開かれていると書く。
+前の[近代](/music/eras/modern/)から続くのは、シェーンベルクが1920年代に確立した十二音技法である。戦後の作曲家は、この音列の考えを音高以外の要素にも広げた。ダルムシュタットでは、1946年から新しい音楽のための夏期講習が開かれている。
 
-この時代の作品は、評価がまだ定まっていない。本記事は、初演の日付と場所が資料で確認できる作品だけを挙げた。
+この時代の作品は、評価がまだ定まっていない。
 
 ## もっと深く
 
-- **ケージ《4分33秒》の初演地**：EBSCO は1952年8月29日、ニューヨークでのテューダーの演奏とし、場所の詳細を示さない。本サイトの通史は、ニューヨーク州ウッドストック近郊のマーヴェリック・コンサート・ホールとする。
 - **スペクトル楽派**：この名は、作曲家自身ではなく、ほかの人々が付けた。
 - **ミニマル・ミュージック**：名は批評家が付けた呼び名の一つで、作曲家たちはこの名を嫌ったが、定着した。創始者とされるのはラ・モンテ・ヤング、ライリー、ライヒ、グラスの4人である。
-- **ダルムシュタットの講習の年**：EBSCO（十二音の項）は講習を1946〜1953年と書く。通史は、1946年から新しい音楽のための夏期講習が開かれていると書く。
+- **ダルムシュタットの講習の年**：講習の期間を1946〜1953年とする資料と、1946年から続いているとする資料がある。
 
 ## 関連記事
 
