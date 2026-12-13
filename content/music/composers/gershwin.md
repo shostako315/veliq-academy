@@ -29,7 +29,7 @@ sources:
 |---|---|
 | 1898 | 9月26日、ニューヨークのブルックリンに生まれる |
 | 1912 | チャールズ・ハンビッツァーにピアノを習い始める |
-| 1913 | 学校を離れ、リミック社でソング・プラガーとして働く |
+| 1914 | 学校を離れ、リミック社でソング・プラガーとして働く |
 | 1916 | 最初の出版曲《When You Want 'Em, You Can't Get 'Em》 |
 | 1919 | 《スワニー》をアル・ジョルソンが《シンバッド》で歌う。ミュージカル《ラ・ラ・ルシール》 |
 | 1920 | 《ジョージ・ホワイト・スキャンダルズ》の音楽を書く（1924年まで毎年） |
@@ -50,7 +50,7 @@ sources:
 
 1912年からチャールズ・ハンビッツァー（Charles Hambitzer）にピアノを習った。[（Encyclopedia.com）](https://www.encyclopedia.com/arts/culture-magazines/gershwin-george)ハンビッツァーは「私には、だれかが名を上げるとすればこの子だという新しい弟子がいる。この少年は天才だ」と書き、ガーシュウィンに古典派の作曲家の作品を教えた。[（Britannica）](https://www.britannica.com/biography/George-Gershwin)
 
-ブリタニカによれば、ガーシュウィンは15歳で学校を離れ、楽譜出版社ジェローム・リミック社（Jerome Remick）でソング・プラガーとして3年間働いた。[（Britannica）](https://www.britannica.com/biography/George-Gershwin)ゲイル社の事典は、これを1913年、16歳のときとしている。1916年に最初の出版曲《When You Want 'Em, You Can't Get 'Em》が出た。[（Encyclopedia.com）](https://www.encyclopedia.com/arts/culture-magazines/gershwin-george)
+ブリタニカによれば、ガーシュウィンは15歳で学校を離れ、楽譜出版社ジェローム・リミック社（Jerome Remick）でソング・プラガーとして3年間働いた。[（Britannica）](https://www.britannica.com/biography/George-Gershwin)1916年に最初の出版曲《When You Want 'Em, You Can't Get 'Em》が出た。[（Encyclopedia.com）](https://www.encyclopedia.com/arts/culture-magazines/gershwin-george)
 
 ### ブロードウェイと《ラプソディ・イン・ブルー》（1919〜1927年）
 
@@ -142,8 +142,7 @@ sources:
 
 ## もっと深く
 
-- **没した場所**：ブリタニカはハリウッド[（Britannica）](https://www.britannica.com/biography/George-Gershwin)、ゲイル社の事典はビヴァリーヒルズとしている。[（Encyclopedia.com）](https://www.encyclopedia.com/arts/culture-magazines/gershwin-george)本稿は「カリフォルニア」と書いた。
-- **学校を離れた年齢**：ブリタニカは15歳、ゲイル社の事典は1913年の16歳とする。
+- **没した場所**：没したのはロサンゼルス（ハリウッド）のシーダーズ・オブ・レバノン病院である。自宅はビヴァリーヒルズにあった。
 - **前奏曲の数**：カール・ヴァン・ヴェクテン（Carl Van Vechten）は1925年3月の『ヴァニティ・フェア』で24の前奏曲の計画を紹介した。1926年の初演では6曲が予告され、5曲が弾かれ、1927年に出版されたのは3曲である。[（Henle 序文）](https://www.henle.de/media/57/a4/1a/1690886046/0858-1690886046-sync.pdf)ゲイル社の事典は本文で前奏曲を1926年、作品一覧で1936年としていて一致しない。
 - **ラヴェルの返答**：師事を断ったラヴェルの言葉は広く引かれるが、出典の放送局自身が作り話かもしれないとしている。[（CapRadio）](https://www.capradio.org/46166)
 - **《ポーギーとベス》の自筆譜**：手書きのショート・スコアと管弦楽総譜の両方が議会図書館にあり、作曲の過程を追うことができる。[（Library of Congress）](https://blogs.loc.gov/music/2025/04/catfish-row-comes-to-new-york-the-genesis-of-porgy-and-bess/)

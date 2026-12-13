@@ -139,7 +139,7 @@ sources:
 
 ### 作品の初演後
 
-《カディッシュ》の米国初演は1964年1月10日、シャルル・ミュンシュ（Charles Munch）指揮のボストン交響楽団で、ボストンの批評は厳しかった。[（American Symphony Orchestra）](https://americansymphony.org/?p=7922)《チチェスター詩篇》は1970年7月3日にタングルウッドで、小澤征爾指揮のボストン交響楽団が初めて演奏した。[（Boston Symphony Orchestra）](https://www.bso.org/works/chichester-psalms)《ウエスト・サイド・ストーリー》は開幕時の評が分かれ、トニー賞は振付と装置の2部門にとどまった。1961年の映画はアカデミー賞10部門を受けた。[（HISTORY.com）](https://www.history.com/this-day-in-history/september-26/bernsteins-west-side-story-opens)
+《カディッシュ》の米国初演は1964年1月31日、シャルル・ミュンシュ（Charles Munch）指揮のボストン交響楽団で、ボストンの批評は厳しかった。[（American Symphony Orchestra）](https://americansymphony.org/?p=7922)《チチェスター詩篇》は1970年7月3日にタングルウッドで、小澤征爾指揮のボストン交響楽団が初めて演奏した。[（Boston Symphony Orchestra）](https://www.bso.org/works/chichester-psalms)《ウエスト・サイド・ストーリー》は開幕時の評が分かれ、トニー賞は振付と装置の2部門にとどまった。1961年の映画はアカデミー賞10部門を受けた。[（HISTORY.com）](https://www.history.com/this-day-in-history/september-26/bernsteins-west-side-story-opens)
 
 ### デビュー45年の演奏会
 
@@ -151,8 +151,6 @@ sources:
 
 ## もっと深く
 
-- **《ウエスト・サイド・ストーリー》の開幕日と上演回数**：HISTORY.com は1957年9月26日・732回[（HISTORY.com）](https://www.history.com/this-day-in-history/september-26/bernsteins-west-side-story-opens)、uDiscover Music は9月16日・734回とし、映画化を1962年とする。[（uDiscover Music）](https://www.udiscovermusic.com/stories/leonard-bernstein-broadway-productions/)本稿は前者に従った。
-- **《カディッシュ》の初演地**：American Symphony Orchestra の解説はテルアビブでのイスラエル・フィルによる初演と、ボストン交響楽団による米国初演を分けて記す。[（American Symphony Orchestra）](https://americansymphony.org/?p=7922)Interlude の記事は、1963年にボストン交響楽団で初演されたとする。[（Interlude）](https://interlude.hk/harmony-in-diversity-the-symphonies-of-leonard-bernstein/)
 - **《カディッシュ》の独唱者の声種**：同じ解説の中で、編成はソプラノ独唱、初演者トゥーレルはメゾソプラノと記されている。
 - **《エレミア》の成立年**：Leonard Bernstein Office は歌の部分のスケッチを1939年夏、完成を1942年末とする。[（Leonard Bernstein Office）](https://leonardbernstein.com/works/view/4/symphony-no-1-jeremiah)Jewish Virtual Library の記事は1944年作曲とする。[（Jewish Virtual Library）](https://www.jewishvirtuallibrary.org/leonard-bernstein-judaic-treasures)
 - **休暇の時期**：Leonard Bernstein Office は1965年とし、BSO の解説はハッシーの手紙を1963年12月とする。[（Boston Symphony Orchestra）](https://www.bso.org/works/chichester-psalms)

@@ -52,7 +52,7 @@ sources:
 | 1948 | 4月21日、交響曲第6番をロンドンで初演 |
 | 1951 | アデラインが没する。4月26日、オペラ《天路歴程》をロンドンで初演 |
 | 1953 | 1月14日、《南極交響曲》をマンチェスターで初演。ウルスラ・ウッドと結婚。エリザベス2世の戴冠式で作品が用いられる |
-| 1956 | 5月14日、交響曲第8番をマンチェスターで初演 |
+| 1956 | 5月2日、交響曲第8番をマンチェスターで初演 |
 | 1958 | 4月2日、交響曲第9番をロンドンで初演。8月26日、ロンドンで没する。9月19日、ウェストミンスター寺院で葬儀 |
 
 ### 生い立ちと修業（1872〜1897年）
@@ -87,7 +87,7 @@ sources:
 
 アデラインは1951年に没した。[（International Folk Music Journal）](https://cambridge.org/core/services/aop-cambridge-core/content/view/E98F0C087D2638CD183F925E3025B524/S0950792200013752a.pdf/ralph-vaughan-williams-om.pdf)同年4月26日、オペラ《天路歴程》がロンドンで初演された。1953年、詩人で台本作家のウルスラ・ウッド（Ursula Wood、1911〜2007年）と結婚し[（Westminster Abbey）](https://www.westminster-abbey.org/abbey-commemorations/commemorations/ralph-vaughan-williams)、サリーのドーキング近郊のホワイト・ゲイツからロンドンのリージェンツ・パークへ移った。[（Gramophone）](https://gramophone.co.uk/composers/ralph-vaughan-williams-40657)同年のエリザベス2世の戴冠式では、編曲した讃美歌〈All people that on earth do dwell〉が、戴冠式で会衆が歌った最初の讃美歌として用いられた。[（Westminster Abbey）](https://www.westminster-abbey.org/abbey-commemorations/commemorations/ralph-vaughan-williams)
 
-《南極交響曲》（1953年1月14日）、交響曲第8番（1956年5月14日）、第9番（1958年4月2日）が初演された。[（Polska Biblioteka Muzyczna）](https://polskabibliotekamuzyczna.pl/encyklopedia/vaughan-williams-ralph/?lang=en)1958年8月26日、ロンドンで没した。9月19日にウェストミンスター寺院で葬儀が行われ、本人の指示によりアンセム《O taste and see》と〈All people that on earth do dwell〉が歌われた。[（YourClassical）](https://yourclassical.org/episode/2020/09/19/vaughan-williams-at-westminster)遺灰は寺院の北聖歌隊側廊に、ハーバート・ハウエルズ（Herbert Howells）やスタンフォードの墓の近くに納められた。[（Westminster Abbey）](https://www.westminster-abbey.org/abbey-commemorations/commemorations/ralph-vaughan-williams)
+《南極交響曲》（1953年1月14日）、交響曲第8番（1956年5月2日）、第9番（1958年4月2日）が初演された。[（Polska Biblioteka Muzyczna）](https://polskabibliotekamuzyczna.pl/encyklopedia/vaughan-williams-ralph/?lang=en)1958年8月26日、ロンドンで没した。9月19日にウェストミンスター寺院で葬儀が行われ、本人の指示によりアンセム《O taste and see》と〈All people that on earth do dwell〉が歌われた。[（YourClassical）](https://yourclassical.org/episode/2020/09/19/vaughan-williams-at-westminster)遺灰は寺院の北聖歌隊側廊に、ハーバート・ハウエルズ（Herbert Howells）やスタンフォードの墓の近くに納められた。[（Westminster Abbey）](https://www.westminster-abbey.org/abbey-commemorations/commemorations/ralph-vaughan-williams)
 
 ## 作風
 
@@ -110,10 +110,10 @@ sources:
 | 5 | ニ長調 | 1938–1943 | 1943年6月24日 |
 | 6 | ホ短調 | 1944–1947 | 1948年4月21日 ロンドン |
 | 7 | 《南極交響曲》 | 1949–1952 | 1953年1月14日 マンチェスター |
-| 8 | ニ短調 | 1953–1955 | 1956年5月14日 マンチェスター |
+| 8 | ニ短調 | 1953–1955 | 1956年5月2日 マンチェスター |
 | 9 | ホ短調 | 1956–1957 | 1958年4月2日 ロンドン |
 
-作曲年と初演はポーランド音楽図書館の事典による。[（Polska Biblioteka Muzyczna）](https://polskabibliotekamuzyczna.pl/encyklopedia/vaughan-williams-ralph/?lang=en)第7番は映画《南極のスコット》（1949年）の音楽をもとにしている。[（Britannica）](https://www.britannica.com/print/article/624150)
+作曲年と初演はポーランド音楽図書館の事典による。[（Polska Biblioteka Muzyczna）](https://polskabibliotekamuzyczna.pl/encyklopedia/vaughan-williams-ralph/?lang=en)第7番は映画《南極のスコット》（1948年）の音楽をもとにしている。[（Britannica）](https://www.britannica.com/print/article/624150)
 
 ### 管弦楽曲・協奏的作品
 
@@ -141,7 +141,6 @@ sources:
 ## もっと深く
 
 - **民謡採集の始まり**：ヴォーン・ウィリアムズ記念図書館の目録は、最初の採集を1903年12月のイングレイヴとする。[（Vaughan Williams Memorial Library）](https://update.vwml.org/archives-catalogue/RVW1)1958年の追悼記事は、生きた民謡に初めて触れたのを1904年のイースト・アングリアの村としている。[（International Folk Music Journal）](https://cambridge.org/core/services/aop-cambridge-core/content/view/E98F0C087D2638CD183F925E3025B524/S0950792200013752a.pdf/ralph-vaughan-williams-om.pdf)
-- **ラヴェルに学んだ年**：Larousse は1907年12月〜1908年2月[（Larousse）](https://www.larousse.fr/encyclopedie/musdico/Ralph_Vaughan_Williams/170513)、Gramophone とポーランド音楽図書館は1908年とする。Britannica は1909年としている。[（Britannica）](https://www.britannica.com/print/article/624150)
 - **資料の所在**：採集した民謡と手稿の大部分は大英図書館（RVW2）に、民謡のスクラップブックとブロードサイド84点はヴォーン・ウィリアムズ記念図書館（RVW1）にある。[（Vaughan Williams Memorial Library）](https://update.vwml.org/archives-catalogue/RVW1)
 - **EFDSS の会長職**：1958年の追悼記事は会長就任を1946年としている。[（International Folk Music Journal）](https://cambridge.org/core/services/aop-cambridge-core/content/view/E98F0C087D2638CD183F925E3025B524/S0950792200013752a.pdf/ralph-vaughan-williams-om.pdf)ポーランド音楽図書館は1932年からイングリッシュ・フォーク・ダンス協会の会長とする。没したときに会長であったことは各資料で一致する。
 - **交響曲の改訂**：第1番は1923年、第2番は1920年と1933年、第6番は1950年に改訂された。《ロンドン交響曲》について Britannica は1915年の書き直しと1918・1920・1934年の改訂を挙げており、改訂の年は資料によって異なる。

@@ -17,7 +17,7 @@ sources:
 ---
 
 > 要点
-> - **1752年1月23日ローマ生まれ、1832年イングランドのイヴシャム没**。1766年にイギリス人ベックフォードに伴われてイングランドへ渡り、以後ロンドンを拠点とした。
+> - **1752年1月23日ローマ生まれ、1832年3月10日イングランドのイヴシャム没**。1766年にイギリス人ベックフォードに伴われてイングランドへ渡り、以後ロンドンを拠点とした。
 > - **1781年12月24日、ウィーンで皇帝ヨーゼフ2世の前でモーツァルトと競演**した。モーツァルトは手紙でクレメンティを「機械屋」と評した。
 > - 1798年から**楽譜出版とピアノ製造の会社**を営み、1807年にウィーンでベートーヴェンと契約してそのイギリスでの出版者となった。
 > - 鍵盤ソナタは100曲を超え、教本《ピアノ奏法入門》作品42（1801年）と練習曲集**《グラドゥス・アド・パルナッスム》作品44（1817〜26年）**を出した。ウェストミンスター寺院に葬られた。
@@ -48,7 +48,7 @@ sources:
 | 1816〜22 | パリ、フランクフルト、ミュンヘン、ライプツィヒで自作の交響曲を指揮 |
 | 1817 | 《グラドゥス・アド・パルナッスム》第1巻（第2巻1819年、第3巻1826年） |
 | 1830 | 事業から退く |
-| 1832 | イヴシャムで没する。ウェストミンスター寺院の南回廊に葬られる |
+| 1832 | 3月10日、イヴシャムで没する。3月29日、ウェストミンスター寺院の南回廊に葬られる |
 
 ### ローマ（1752〜1766年）
 
@@ -74,7 +74,7 @@ sources:
 
 ### 再婚と晩年（1810〜1832年）
 
-1810年にイングランドへ戻り[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/clementi-muzio-baptized-mutius-philip-pus-vincentius-franciscus-xaverius)、1811年にエマ・ギズボーンと結婚して4人の子をもうけた。1813年、ロンドンのフィルハーモニック協会から理事に招かれた。[（Westminster Abbey）](https://www.westminster-abbey.org/abbey-commemorations/commemorations/muzio-clementi)自作の交響曲をパリ（1816〜17年、1821年）、フランクフルト・アム・マイン（1817〜18年）、ミュンヘン（1821〜22年）、ライプツィヒのゲヴァントハウス管弦楽団（1822年1月）で指揮し、フィルハーモニック協会では1824年まで指揮した。1830年に事業から退き、イヴシャムに住んだ。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/clementi-muzio-baptized-mutius-philip-pus-vincentius-franciscus-xaverius)1832年にイヴシャムで没し、フィルハーモニック協会の理事たちの求めでウェストミンスター寺院の南回廊に、シールド（William Shield）、ザロモン（Johann Peter Salomon）の墓と並んで葬られた。[（Westminster Abbey）](https://www.westminster-abbey.org/abbey-commemorations/commemorations/muzio-clementi)
+1810年にイングランドへ戻り[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/clementi-muzio-baptized-mutius-philip-pus-vincentius-franciscus-xaverius)、1811年にエマ・ギズボーンと結婚して4人の子をもうけた。1813年、ロンドンのフィルハーモニック協会から理事に招かれた。[（Westminster Abbey）](https://www.westminster-abbey.org/abbey-commemorations/commemorations/muzio-clementi)自作の交響曲をパリ（1816〜17年、1821年）、フランクフルト・アム・マイン（1817〜18年）、ミュンヘン（1821〜22年）、ライプツィヒのゲヴァントハウス管弦楽団（1822年1月）で指揮し、フィルハーモニック協会では1824年まで指揮した。1830年に事業から退き、イヴシャムに住んだ。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/clementi-muzio-baptized-mutius-philip-pus-vincentius-franciscus-xaverius)1832年3月10日にイヴシャムで没し、フィルハーモニック協会の理事たちの求めでウェストミンスター寺院の南回廊に、シールド（William Shield）、ザロモン（Johann Peter Salomon）の墓と並んで葬られた。[（Westminster Abbey）](https://www.westminster-abbey.org/abbey-commemorations/commemorations/muzio-clementi)
 
 ## 作風
 
@@ -113,7 +113,7 @@ sources:
 
 | 作品 | 年 |
 |---|---|
-| 6つのソナチネ 作品36 | — |
+| 6つのソナチネ 作品36 | 1797年 |
 | 《ピアノ奏法入門》作品42 | 1801年、ロンドン |
 | 《グラドゥス・アド・パルナッスム》作品44（全3巻、100曲） | 1817、1819、1826年 |
 
@@ -151,7 +151,7 @@ sources:
 
 ## もっと深く
 
-- **没日**：Baker's 人名事典、ブリタニカ、PTNA は1832年3月10日とする。ウェストミンスター寺院は3月29日とする。本記事は日付を本文に書かなかった。
+- **没日と埋葬の日**：没したのは1832年3月10日で、ウェストミンスター寺院に葬られたのが3月29日である。
 - **イングランドでの滞在地**：Baker's 人名事典、ラルース、PTNA はドーセット（ステプルトン・アイワーン）とし、ブリタニカはウィルトシャーとする。渡英の時期をラルースは1766年末か1767年初めとする。
 - **ロンドンへ移った年・帰国の年**：ブリタニカは1773年、Baker's 人名事典は1774〜75年の冬、ラルースは1773年か1774年とする。大陸旅行からの帰国をブリタニカは1782年、ラルースと PTNA は1783年とする。
 - **オルガン奏者になった年齢**：ブリタニカは9歳、PTNA は13歳とし、Baker's 人名事典は1766年1月にはその職にあったとする。

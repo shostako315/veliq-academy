@@ -17,7 +17,7 @@ sources:
 ---
 
 > 要点
-> - **1786年11月18日、ホルシュタインのオイティン生まれ（新ドイツ人名事典は11月20日とする）、1826年6月5日ロンドン没**。父フランツ・アントンは旅回りの劇団を率い、母ゲノフェーファは歌手であった。
+> - **1786年11月18日ごろ、ホルシュタインのオイティン生まれ（洗礼は11月20日）、1826年6月5日ロンドン没**。父フランツ・アントンは旅回りの劇団を率い、母ゲノフェーファは歌手であった。
 > - ブレスラウ（1804年）、プラハ（1813〜16年）、ドレスデン（1817年から）で歌劇場を率いた。
 > - **《魔弾の射手》**を1821年6月18日にベルリンで初演し、続いて《オイリアンテ》（1823年ウィーン）、《オベロン》（1826年ロンドン）を書いた。
 > - クラリネット奏者ハインリヒ・ベールマンのためにクラリネット協奏曲2曲などを書き、ピアノ曲《舞踏への勧誘》（1819年）を残した。1809〜18年には評論も書いた。
@@ -26,7 +26,7 @@ sources:
 
 | 年 | 出来事 |
 |---|---|
-| 1786 | 11月18日、オイティンに生まれる（NDB は11月20日、ADB は12月18日とする） |
+| 1786 | 11月18日ごろ、オイティンに生まれる（11月20日に洗礼） |
 | 1798 | 作品1《6つの小フーガ》を出版 |
 | 1798〜1800 | ミュンヘンでカルヒャーに作曲を学ぶ |
 | 1800 | オペラ《森の娘》をフライベルクで上演 |
@@ -51,7 +51,7 @@ sources:
 
 ### 生い立ちと修業（1786〜1803年）
 
-ウェーバー（Carl Maria von Weber）は1786年11月18日、ホルシュタインのオイティンで生まれた。父フランツ・アントン（Franz Anton von Weber）は音楽家・軍人で、小さな旅回りの劇団を率いていた。母ゲノフェーファ（Genovefa）は歌手であった。[（Britannica）](https://www.britannica.com/print/article/638531)新ドイツ人名事典（NDB）は生年月日を1786年11月20日とし、母の旧姓をブレンナー（Brenner）と記す。[（NDB）](https://www.deutsche-biographie.de/sfz69115.html)母はウェーバーが11歳のときに没した。[（Baker's）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/carl-maria-friedrich)
+ウェーバー（Carl Maria von Weber）は1786年11月18日、ホルシュタインのオイティンで生まれた。父フランツ・アントン（Franz Anton von Weber）は音楽家・軍人で、小さな旅回りの劇団を率いていた。母ゲノフェーファ（Genovefa）は歌手であった。[（Britannica）](https://www.britannica.com/print/article/638531)洗礼は11月20日である。新ドイツ人名事典（NDB）は母の旧姓をブレンナー（Brenner）と記す。[（NDB）](https://www.deutsche-biographie.de/sfz69115.html)母はウェーバーが11歳のときに没した。[（Baker's）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/carl-maria-friedrich)
 
 生まれつき股関節に病があり、生涯足を引きずった。[（Britannica）](https://www.britannica.com/print/article/638531)ヒルトブルクハウゼンでホイシュケル（Johann Peter Heuschkel）にピアノを、ザルツブルクでミヒャエル・ハイドン（Michael Haydn）に対位法を、ミュンヘンでカルヒャー（Johann Nepomuk Kalcher）に作曲を（1798〜1800年）学んだ。[（Baker's）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/carl-maria-friedrich)1798年に作品1《6つの小フーガ》を出版し、ミュンヘンでは石版印刷を発明者ゼネフェルダー（Aloys Senefelder）から学んだ。初期のオペラ《森の娘》（1800年、フライベルク）と《ペーター・シュモルとその隣人たち》（1803年、アウクスブルク）はいずれも成功しなかった。[（Britannica）](https://www.britannica.com/print/article/638531)その後ウィーンでフォーグラー（Georg Joseph Vogler）に学んだ。
 
@@ -153,7 +153,7 @@ sources:
 
 ### 《魔弾の射手》の初演と上演
 
-1821年6月18日の初演はウェーバー自身がベルリンの宮廷楽団を指揮した。ウェーバーは日記に、作品が「信じられないほどの熱狂で」迎えられたと書いている。全17曲のうち14曲が大きな拍手を受け、序曲と〈乙女の花冠〉の歌が繰り返された。[（Staatskapelle Berlin）](https://www.staatskapelle-berlin.de/downloads-b/de/produktion/10376/programmbuch/ebfcc4293a94e553648ae1970330020a/200-Jahre-Freischuetz_konzertant+.pdf)ロンドンでは1824年10月14日にチャールズ・ケンブル（Charles Kemble）の歌劇団がコヴェント・ガーデンで初めて上演した。[（ROH Collections）](https://www.rohcollections.org.uk/Work.aspx?work=600)
+1821年6月18日の初演はウェーバー自身がベルリンの宮廷楽団を指揮した。ウェーバーは日記に、作品が「信じられないほどの熱狂で」迎えられたと書いている。全17曲のうち14曲が大きな拍手を受け、序曲と〈乙女の花冠〉の歌が繰り返された。[（Staatskapelle Berlin）](https://www.staatskapelle-berlin.de/downloads-b/de/produktion/10376/programmbuch/ebfcc4293a94e553648ae1970330020a/200-Jahre-Freischuetz_konzertant+.pdf)ロンドンのコヴェント・ガーデンでは、1824年10月14日にチャールズ・ケンブル（Charles Kemble）の歌劇団が初めて上演した。[（ROH Collections）](https://www.rohcollections.org.uk/Work.aspx?work=600)
 
 ベルリン国立歌劇場は、1893年（ワインガルトナー）、1921年（シュティードリー）、1934年（フルトヴェングラー）、1959年（コンヴィチュニー）、1997年（メータ）、2015年（ヴァイグレ）などの指揮でこの作品を上演してきた。[（Staatskapelle Berlin）](https://www.staatskapelle-berlin.de/downloads-b/de/produktion/10376/programmbuch/ebfcc4293a94e553648ae1970330020a/200-Jahre-Freischuetz_konzertant+.pdf)
 
@@ -167,7 +167,7 @@ sources:
 
 ## もっと深く
 
-- **生年月日**：ブリタニカと Baker's は1786年11月18日、NDB（2020年）は11月20日、ADB（1896年）は12月18日とする。
+- **生年月日**：生まれた日の記録はなく、1786年11月20日の洗礼の記録が残る。11月18日は伝統的に挙げられてきた日である。
 - **シュトゥットガルトでの職**：NDB と Baker's はルートヴィヒ公の秘書とし、ブリタニカはヴュルテンベルク王フリードリヒ1世の宮廷の秘書と記す。追放を命じたのは国王フリードリヒである。
 - **ブレスラウ着任の月**：NDB は1804年7月、ADB は11月とする。
 - **改葬の日**：Baker's は、遺骸が1844年12月14日にカトリック墓地へ運ばれ、翌日に埋葬されたとする記述と、埋葬を12月15日とする記述を併記している。
