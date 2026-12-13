@@ -45,7 +45,7 @@ QUIZ_BANK = (Path(os.environ["VELIQ_CLUB_DIR"]) / "quiz-bank.js" if os.environ.g
 APP = "https://veliqclub.com/app.html"
 CLUB = "https://veliqclub.com/"
 VO = "https://variorchestra.com/"
-CSS_V = "26"
+CSS_V = "27"
 
 SUPERVISOR = "佐藤瑛吾"
 SUPERVISOR_ROLE = "指揮者・VariOrchestra 音楽監督"
@@ -422,12 +422,18 @@ def toc_html(toc):
     return f'<details class="va-toc" open><summary>目次</summary><nav aria-label="目次"><ol>{li}</ol></nav></details>'
 
 
-def tagline(fac, cat, updated):
-    """題名の上：分野のタグと更新日（13px）"""
-    h = f'<p class="va-tag"><a class="va-chip" href="/{fac}/{cat[0]}/">{esc(cat[1])}</a>' if cat else '<p class="va-tag">'
-    if updated:
-        h += f'<time datetime="{esc(updated)}">更新 {esc(updated)}</time>'
-    return h + "</p>"
+def tagline(fac, cat, updated=None):
+    """題名の上：分野のタグ（13px）。更新日は題の下の byline に出す"""
+    return f'<p class="va-tag"><a class="va-chip" href="/{fac}/{cat[0]}/">{esc(cat[1])}</a></p>' if cat else ""
+
+
+def byline(S, updated):
+    """題・リードの下の1行（13px）：更新日 → 監修。監修は出典つきで書いた記事だけ（tail が S.sup に入れる）
+    並びは docs/article-design-spec-2026-12-13.md の「題から本文まで」"""
+    h = f'<time datetime="{esc(updated)}">更新 {esc(updated)}</time>' if updated else ""
+    if getattr(S, "sup", False):
+        h += f'<span class="va-by-s">監修：{SUPERVISOR}（{SUPERVISOR_ROLE}）</span>'
+    return f'<p class="va-by">{h}</p>' if h else ""
 
 
 def hero_alt(fm):
@@ -1125,17 +1131,43 @@ def src_html(s):
     return out + esc(str(s)[i:])
 
 
-# ---- 記事末尾（出典 → 監修 → 関連 → 演奏会 → 4択 → 入会）
-def tail(S, path, sources, related, events, quiz, supervised=True, cites=None, extra=""):
+def next_read(related, first=None, n=3):
+    """「次に読む」の行を、既にある関連の組から選ぶ：first（指定があれば）→ 各組の先頭を1件ずつ、合わせて n 件まで。
+    選んだ行は元の組から外す（同じ行を二度出さない）。戻り値は（選んだ行, 残りの組）"""
+    picked, seen = [], set()
+    for it in first or []:
+        if len(picked) < n and it[0] not in seen:
+            picked.append(it)
+            seen.add(it[0])
+    groups = [(t, [it for it in items if it[0] not in seen]) for t, items in related]
+    took = True
+    while len(picked) < n and took:
+        took = False
+        for _, items in groups:
+            while items and len(picked) < n:
+                it = items.pop(0)
+                if it[0] not in seen:
+                    picked.append(it)
+                    seen.add(it[0])
+                    took = True
+                    break
+    groups = [(t, [it for it in items if it[0] not in seen]) for t, items in groups]
+    return picked, [(t, items) for t, items in groups if items]
+
+
+# ---- 記事末尾（出典 → 次に読む → 演奏会 → 4択 → 入会 → 関連）。監修は題の下（byline）
+def tail(S, path, sources, related, events, quiz, supervised=True, cites=None, extra="", nxt=3, first=None):
+    """nxt：「次に読む」に出す件数（0 で出さない。原稿に「次に読む」の節がある記事・前後の案内を持つ頁）"""
     h = ""
     sources = references(sources or [], cites or [], S.linkcheck)
+    # 監修の表示は、出典つきで書いた記事だけ（データだけのページは未検証の文を含むため）
+    S.sup = bool(sources and supervised)
     if sources:
         h += sec("参考文献", '<ol class="va-src">' + "".join(f"<li>{src_html(s)}</li>" for s in sources) + "</ol>")
-        # 監修の表示は、出典つきで書いた記事だけ（データだけのページは未検証の文を含むため）
-        if supervised:
-            h += f'<p class="va-sup">監修：{SUPERVISOR}（{SUPERVISOR_ROLE}）</p>'
-    for t, items in related:
-        h += sec(t, rows(items))
+    if nxt:
+        picked, related = next_read(related, first, nxt)
+        h += sec("次に読む", rows(picked), "va-next")
+    rel_html = "".join(sec(t, rows(items)) for t, items in related)
     if events:
         inner = ""
         for e in events:
@@ -1147,8 +1179,8 @@ def tail(S, path, sources, related, events, quiz, supervised=True, cites=None, e
         q = f"{APP}?quiz={quote(quiz['key'])}&from=academy&ret={quote(url_of(path), safe='')}"
         h += sec("アプリで学ぶ", f'<div class="va-box"><p class="va-boxp">{esc(quiz["title"])}（{esc(quiz.get("label", ""))}・{len(quiz.get("qs", []))}問）</p><div class="va-acts"><a class="va-btn" href="{esc(q)}">この章を解く（アプリ）</a></div></div>')
     h += extra
-    h += sec("Veliq Club", f'<div class="va-acts"><a class="va-btn ln" href="{CLUB}">Veliq Club に入会する</a></div>')
-    return h
+    h += sec("Veliq Club", f'<div class="va-acts"><a class="va-btn" href="{CLUB}">Veliq Club に入会する</a></div>', "va-club")
+    return h + rel_html
 
 
 _CATALOG = {}
@@ -1246,9 +1278,9 @@ def build_work(S, wid):
                                      for x in se[:6]]))
     t = tail(S, v["path"], (a or {}).get("sources") or [DATA_SRC], rel, v["events"], None, supervised=bool(a), cites=(a or {}).get("cites"))
     sub = (w or {}).get("titleEn") if w else ""
-    hd = f'<header class="va-hd">' + tagline("music", ("works", SEC_NAME["works"]), v["updated"]) + \
+    hd = f'<header class="va-hd">' + tagline("music", ("works", SEC_NAME["works"])) + \
         f'<h1>{esc(v["title"])}</h1>' + (f'<p class="va-en" lang="en">{esc(sub)}</p>' if sub else "") + \
-        (f'<p class="va-lede">{esc(v["desc"])}</p>' if v["desc"] else "") + '</header>'
+        (f'<p class="va-lede">{esc(v["desc"])}</p>' if v["desc"] else "") + byline(S, v["updated"]) + '</header>'
     comp = {"@context": "https://schema.org", "@type": "MusicComposition", "name": v["title"], "url": url_of(v["path"]),
             "inLanguage": "ja"}
     if c:
@@ -1324,11 +1356,14 @@ def build_composer(S, c):
     evs = [e for e in S.events if any(it.get("composerId") == c["id"] for it in e.get("program", []))]
     evs = [S.EV[x] for x in (a or {}).get("concert", []) if x in S.EV and S.EV[x] not in evs] + evs
     srcs = (a or {}).get("sources") or [DATA_SRC]
-    t = tail(S, path, srcs, rel, evs, None, supervised=bool(a), cites=(a or {}).get("cites"))
+    # 次に読む：代表作（data の keyWorks）の先頭2曲 → 関連の組の先頭
+    kw = [x for x in (work_view(S, i) for i in c.get("keyWorks") or []) if x]
+    first = [(x["path"], x["title"], f'{x["year_str"]}年' if x["year_str"] else "") for x in kw[:2]]
+    t = tail(S, path, srcs, rel, evs, None, supervised=bool(a), cites=(a or {}).get("cites"), first=first)
     desc = (a or {}).get("summary") or c.get("shortBio") or c["name"]
-    hd = f'<header class="va-hd">' + tagline("music", ("composers", SEC_NAME["composers"]), (a or {}).get("updated")) + \
+    hd = f'<header class="va-hd">' + tagline("music", ("composers", SEC_NAME["composers"])) + \
         f'<h1>{esc((a or {}).get("title") or c["name"])}</h1><p class="va-en" lang="en">{esc(c.get("nameEn"))}（{S.life(c)}）</p>' + \
-        f'<p class="va-lede">{esc(desc)}</p></header>'
+        f'<p class="va-lede">{esc(desc)}</p>' + byline(S, (a or {}).get("updated")) + '</header>'
     person = {"@context": "https://schema.org", "@type": "Person", "@id": url_of(path) + "#person", "name": c["name"],
               "alternateName": c.get("nameEn"), "url": url_of(path)}
     if c.get("born"):
@@ -1379,10 +1414,10 @@ def build_era(S, e, i):
     if any(t.get("era") == e["id"] for t in S.timeline):
         rel.append(("年表", [("/music/timeline/#" + e["id"], f'年表（{e["name"]}）', "")]))
     t = tail(S, path, (a or {}).get("sources"), rel, [S.EV[x] for x in (a or {}).get("concert", []) if x in S.EV],
-             S.quiz_for(None, e["id"]))
+             S.quiz_for(None, e["id"]), nxt=0)
     desc = (a or {}).get("summary") or e.get("shortDescription") or e["name"]
-    hd = f'<header class="va-hd">' + tagline("music", ("eras", SEC_NAME["eras"]), (a or {}).get("updated")) + \
-        f'<h1>{esc((a or {}).get("title") or e["name"])}</h1><p class="va-lede">{esc(desc)}</p></header>'
+    hd = f'<header class="va-hd">' + tagline("music", ("eras", SEC_NAME["eras"])) + \
+        f'<h1>{esc((a or {}).get("title") or e["name"])}</h1><p class="va-lede">{esc(desc)}</p>' + byline(S, (a or {}).get("updated")) + '</header>'
     ld = [article_ld(e["name"], desc, path, (a or {}).get("updated")), bld]
     page(S, path, f'{e["name"]}（{e.get("period", "")}）', desc, bc + f'<article class="va-art">{hd}{meta}{body}{t}</article>', ld, "eras",
          (a or {}).get("updated"))
@@ -1427,11 +1462,12 @@ def build_concept(S, k):
     ra = related_items(S, (a or {}).get("related"))
     if ra:
         rel.append(("関連する記事", ra))
-    t = tail(S, path, (a or {}).get("sources"), rel, [S.EV[x] for x in (a or {}).get("concert", []) if x in S.EV], None)
+    t = tail(S, path, (a or {}).get("sources"), rel, [S.EV[x] for x in (a or {}).get("concert", []) if x in S.EV], None, first=ra[:2])
     desc = (a or {}).get("summary") or k.get("shortDescription") or k["title"]
-    hd = f'<header class="va-hd">' + tagline("music", ("concepts", SEC_NAME["concepts"]), (a or {}).get("updated")) + \
+    hd = f'<header class="va-hd">' + tagline("music", ("concepts", SEC_NAME["concepts"])) + \
         f'<h1>{esc((a or {}).get("title") or k["title"])}</h1>' + \
-        (f'<p class="va-en" lang="en">{esc(k["titleEn"])}</p>' if k.get("titleEn") else "") + f'<p class="va-lede">{esc(desc)}</p></header>'
+        (f'<p class="va-en" lang="en">{esc(k["titleEn"])}</p>' if k.get("titleEn") else "") + f'<p class="va-lede">{esc(desc)}</p>' + \
+        byline(S, (a or {}).get("updated")) + '</header>'
     ld = [article_ld(k["title"], desc, path, (a or {}).get("updated")), bld]
     page(S, path, k["title"], desc, bc + f'<article class="va-art">{hd}{meta}{body}{t}</article>', ld, "concepts",
          (a or {}).get("updated"))
@@ -1465,9 +1501,12 @@ def build_article(S, a):
     rel = []
     if c:
         rel.append(("作曲家", [(f'/music/composers/{c["id"]}/', c["name"], S.life(c))]))
-    others = [x for x in S.arts_in(sec_) if x["slug"] != a["slug"]]
-    if any(x.get("order") for x in others):
-        others = sorted(others, key=lambda x: (int(x.get("order") or 999),))
+    # 同じ分野のほかの記事は、この記事の次から順に並べる（どの記事にも同じ先頭8本が並ぶのを避け、「次に読む」が読む順の次になる）
+    allsec = list(S.arts_in(sec_))
+    if any(x.get("order") for x in allsec):
+        allsec = sorted(allsec, key=lambda x: (int(x.get("order") or 999),))
+    i_me = next((k for k, x in enumerate(allsec) if x["slug"] == a["slug"]), 0)
+    others = [x for x in allsec[i_me + 1:] + allsec[:i_me] if x["slug"] != a["slug"]]
     if fac == "art" and sec_ == "artists":
         mine = artworks_of(S, a["slug"])
         if mine:
@@ -1483,11 +1522,15 @@ def build_article(S, a):
     quiz = S.quiz_for(a.get("composer"), a.get("era") or (c or {}).get("era"), a.get("quiz"))
     if a.get("quiz") and not quiz:
         warn(f'{a["file"]}: quiz「{a["quiz"]}」は quiz-bank.js にありません')
-    t = tail(S, path, a.get("sources"), rel, [S.EV[x] for x in a.get("concert", []) if x in S.EV], quiz, cites=a.get("cites"))
+    # 原稿に「次に読む」の節がある記事（入門）は、ビルドの「次に読む」を出さない
+    own_next = bool(re.search(r"<h2[^>]*>(?:\s*<span[^>]*>[^<]*</span>)?\s*次に読む\s*</h2>", a["html"]))
+    t = tail(S, path, a.get("sources"), rel, [S.EV[x] for x in a.get("concert", []) if x in S.EV], quiz, cites=a.get("cites"),
+             nxt=0 if own_next or a.get("glossary") else 3)
     desc = a.get("summary") or a["title"]
     h1 = kana_nobr(a["title"]) if fac == "art" else esc(a["title"])
-    hd = (a.get("hero") or "") + f'<header class="va-hd">' + tagline(fac, (sec_, sn), a.get("updated")) + f'<h1>{h1}</h1>' + \
-        (f'<p class="va-lede">{esc(a["summary"])}</p>' if a.get("summary") else "") + '</header>'
+    # 図は題・リード・更新日の下（題の上には置かない）
+    hd = f'<header class="va-hd">' + tagline(fac, (sec_, sn)) + f'<h1>{h1}</h1>' + \
+        (f'<p class="va-lede">{esc(a["summary"])}</p>' if a.get("summary") else "") + byline(S, a.get("updated")) + '</header>' + (a.get("hero") or "")
     ld = [article_ld(a["title"], desc, path, a.get("updated")), bld]
     page(S, path, a["title"], desc, bc + f'<article class="va-art">{hd}{meta}{body}{t}</article>', ld, sec_, a.get("updated"))
 
@@ -1543,10 +1586,10 @@ def build_lingua_unit(S, a, bc, bld):
     rel = [("続けて読む", nav)] if nav else []
     app = sec("アプリで練習する", '<div class="va-box"><p class="va-boxp">このノートのフレーズで10問（並び替え・穴埋め・聞き取りなど）と、場面の会話。</p>'
               f'<div class="va-acts"><a class="va-btn" href="{APP}?from=academy">アプリで練習する</a></div></div>')
-    t = tail(S, path, a.get("sources"), rel, [], None, cites=a.get("cites"), extra=app)
+    t = tail(S, path, a.get("sources"), rel, [], None, cites=a.get("cites"), extra=app, nxt=0)
     desc = a.get("summary") or a["title"]
-    hd = f'<header class="va-hd">' + tagline("lingua", (s, sn), a.get("updated")) + f'<h1>{esc(a["title"])}</h1>' + \
-        (f'<p class="va-lede">{esc(a["summary"])}</p>' if a.get("summary") else "") + '</header>'
+    hd = f'<header class="va-hd">' + tagline("lingua", (s, sn)) + f'<h1>{esc(a["title"])}</h1>' + \
+        (f'<p class="va-lede">{esc(a["summary"])}</p>' if a.get("summary") else "") + byline(S, a.get("updated")) + '</header>'
     ld = [article_ld(a["title"], desc, path, a.get("updated"), about={"@type": "Language", "name": sn, "alternateName": s}), bld]
     page(S, path, a["title"], desc, bc + f'<article class="va-art">{hd}<div class="va-body">{a["html"]}</div>{t}</article>', ld, s, a.get("updated"))
 
