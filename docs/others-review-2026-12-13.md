@@ -88,3 +88,20 @@
 ### theory（15本：chords／harmonic-function-and-cadences／intervals／keys-and-key-signatures／modulation／musical-forms／non-chord-tones／note-names／note-values-and-meter／scales／score-reading-and-transposing-instruments／staff-and-clefs／tempo-dynamics-expression／theory-guide／music-theory-basics）
 - 直した点なし。表（音程の半音数、調号、旋法の半音の位置、移調楽器の実音とパート譜の調、和音の構成音）は1行ずつ検算した
 - 残した：music-theory-basics「再現部をもつ二部形式は D. スカルラッティのソナタに多い」（スカルラッティのソナタは後半の終わりだけが対応する型が普通で、言い切りは強い。直す文案は監修の判断に）
+
+## 美術・名品（47本すべて読んだ）
+
+所蔵館の公式頁の記載（年・寸法・材質・来歴）を土台にした記事で、地の文の誤りはほとんど無かった。寸法で記憶と合わなかった3点は所蔵館の頁を開いて確かめ、いずれも原稿が正しかった（直していない）。
+- 確かめた【出所】：マティス《ダンス（I）》260.4×390.4cm（MoMA）、ベラスケス《ラス・メニーナス》318×276cm・012室（プラド美術館）、抱一《夏秋草図屏風》各167.0×184.0cm・2曲1双（東京国立博物館）
+
+### caravaggio-musicians
+- 直した：制作年を「メトロポリタン美術館は1597年、ブリタニカは1595〜96年」と並べた2か所を、所蔵館の1597年だけにした（決まり：美術は所蔵館の公式頁を土台に）
+
+### そのほか46本（durer-melencolia／durer-self-portrait-1500／eitoku-hinoki／eitoku-karajishi／goya-third-of-may／hiroshige-asakusa-tanbo-torinomachi／hoitsu-natsuaki-kusa／hokusai-great-wave／jakuchu-doshoku-saie／kandinsky-composition-8／klimt-kiss／korin-kakitsubata／kuroda-dokusho／kuroda-kohan／leonardo-belle-ferronniere／leonardo-ginevra／leonardo-mona-lisa／manet-dejeuner／matisse-dance／michelangelo-sistine-ceiling／millet-gleaners／mondrian-broadway／monet-impression-sunrise／monet-water-lilies-nmwa／munch-scream／okyo-sekisho／picasso-guernica／raphael-school-of-athens／rembrandt-night-watch／rubens-two-sleeping-children／schiele-self-portrait-lantern／sesshu-amanohashidate／sesshu-shuto-sansuizu／seurat-grande-jatte／sharaku-edobee／sotatsu-fujin-raijin／taikan-seisei-ruten／turner-avalanche-grisons／turner-rain-steam-speed／utamaro-poppin／vangogh-roses-nmwa／vangogh-starry-night-rhone／vangogh-sunflowers-sompo／vangogh-undergrowth-two-figures／velazquez-las-meninas／vermeer-milkmaid）
+- 直した点なし
+- 残した：
+  - raphael-school-of-athens：前付けの年「1508〜1511年の署名の間の装飾（ブリタニカは1510〜11年）」（部屋全体と1面の壁画の年で、並記のまま）
+  - munch-scream：「よくある質問」でノルウェー国立美術館（彩色2点）とブリタニカ（1893年2点・1895年・1910年ごろ）の数え方を並べている（数える対象が違うので矛盾ではないが、並記の形）
+  - schiele-self-portrait-lantern：美術アカデミー在学「1907年から1909年」（入学を1906年とする資料が多い。ブリタニカの記述のまま）
+  - vangogh-starry-night-rhone：MoMA の《星月夜》を「数か月後」とする（1888年9月→1889年6月で約9か月）
+  - 展覧会の案内（会期・料金・休館日：hiroshige／leonardo-belle-ferronniere／millet／turner-avalanche／vangogh-starry-night-rhone／vangogh-undergrowth）は主催者の頁と照合していない
