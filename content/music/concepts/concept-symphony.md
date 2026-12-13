@@ -3,7 +3,7 @@ title: 交響曲
 slug: concept-symphony
 section: concepts
 summary: オーケストラのための長い曲で、ふつういくつかの楽章からなる。名はギリシャ語の「ともに響く」に由来し、初期のイタリア・オペラの器楽部分、とくに序曲の名だった。18世紀前半にサンマルティーニの作品で序曲と合奏協奏曲が合流し、1750年ごろからメヌエットの楽章が加わって4楽章の形が定まった。ハイドンは1755〜1795年に100曲を超える交響曲を書き、ベートーヴェンの9曲がこのジャンルに大きな重みを与えた。
-related: [/music/history/classical-era-music/, /music/works/haydn-symphony-104/, /music/works/mozart-symphony-41/, /music/works/beethoven-symphony-3/, /music/works/beethoven-symphony-9/]
+related: [/music/intro/how-to-listen-to-a-symphony/, /music/intro/beethoven-symphonies-where-to-start/, /music/intro/brahms-symphonies-where-to-start/, /music/history/classical-era-music/, /music/works/haydn-symphony-104/, /music/works/mozart-symphony-41/, /music/works/beethoven-symphony-3/, /music/works/beethoven-symphony-9/]
 updated: 2026-11-10
 sources:
   - "Encyclopædia Britannica「Symphony summary」（定義、名の由来、ナポリ序曲、サンマルティーニ、1750年ごろのメヌエット、ハイドン・モーツァルト・ベートーヴェンの曲数、19・20世紀の作曲家）. https://www.britannica.com/summary/symphony-music（閲覧日 2026-11-10）"
