@@ -102,14 +102,12 @@ IRCAM の目録とモルガン図書館の書誌は、演奏時間を28分とし
 
 ### 代表的な録音
 
-- **ジョルジュ・プレートル（Georges Prêtre）指揮フランス国立放送管弦楽団・合唱団（合唱指揮イヴォンヌ・グヴェルネ）、ソプラノ：ロザンナ・カルテリ（EMI）**。EMI のブックレットは、1961年2月14日のパリでの初演の翌日に、作曲者の監修のもとで録音されたとしている。[（EMI ブックレット）](https://cdn.shopify.com/s/files/1/0778/3319/files/Poulenc_Gloria_-_Concerto_For_Organ_Strings_And_Timpani_-_Pretre_Booklet.pdf)グラモフォン誌の評は、この作曲者立ち会いの録音を1962年のものとし、この曲がレコード目録に載った最初の録音としている。[（Gramophone）](https://gramophone.co.uk/review/poulenc-sacred-choral-works-2)
+- **ジョルジュ・プレートル（Georges Prêtre）指揮フランス国立放送管弦楽団・合唱団（合唱指揮イヴォンヌ・グヴェルネ）、ソプラノ：ロザンナ・カルテリ（EMI）**。EMI のブックレットは、1961年2月14日のパリでの初演の翌日に、作曲者の監修のもとで録音されたとしている。[（EMI ブックレット）](https://cdn.shopify.com/s/files/1/0778/3319/files/Poulenc_Gloria_-_Concerto_For_Organ_Strings_And_Timpani_-_Pretre_Booklet.pdf)グラモフォン誌の評は、この作曲者立ち会いの録音を、この曲がレコード目録に載った最初の録音としている。[（Gramophone）](https://gramophone.co.uk/review/poulenc-sacred-choral-works-2)
 - **ジョルジュ・プレートル指揮フランス国立管弦楽団、フランス放送合唱団、ソプラノ：バーバラ・ヘンドリクス（Barbara Hendricks）（EMI 749851-2）**。《スターバト・マーテル》と組み合わせた再録音。ソルターは1989年12月号の評で、旧録音より第1曲を速く、〈ドミネ・デウス〉をかなり遅くとっていると書いた。[（Gramophone）](https://gramophone.co.uk/review/poulenc-sacred-choral-works-2)
 - **小澤征爾（Seiji Ozawa）指揮ボストン交響楽団、タングルウッド祝祭合唱団（DG 427304）**。初演の楽団による録音。[（YourClassical）](https://www.yourclassical.org/episode/2017/01/20/poulencs-gloria)
 
 ## もっと深く
 
 - **委嘱の経緯**：クーセヴィツキー音楽財団は、プーランクにまず交響曲を、次にオルガン協奏曲を求めた。[（Pacific Chorale）](https://www.pacificchorale.org/program-notes-poulenc-gloria)プーランクはすでに1938年にオルガン協奏曲を書いていた。[（Britannica）](https://www.britannica.com/print/article/472967)
-- **作曲年の幅**：1959年（IRCAM）、1959年5〜12月（コーゲル）、1959〜60年（ボストン交響楽団、EMI ブックレット）と資料によって異なる。ヴォーカル・スコアの初版は著作権表示が1960年、刊行が1961年である。[（The Morgan Library & Museum）](https://www.themorgan.org/music-manuscripts-and-printed-music/113908)
-- **最初の録音の年**：EMI のブックレットは1961年2月15日（パリ初演の翌日）、グラモフォン誌のソルターの評は1962年とする。
 - **ヴィヴァルディとの関係**：ヘンケンは、同じ典礼文によるヴィヴァルディの《グローリア》と〈ドミネ・フィリ〉の書き方を比べている。[（Hollywood Bowl）](https://www.hollywoodbowl.com/musicdb/pieces/1870/gloria)
 - **ゴッツォリとベネディクト会士**：第2曲についての作曲者の説明は、ボストン交響楽団とパシフィック・コラールの解説がともに伝えている。[（Boston Symphony Orchestra）](https://www.bso.org/works/poulenc-gloria)

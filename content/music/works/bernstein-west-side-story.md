@@ -117,7 +117,5 @@ sources:
 ## もっと深く
 
 - **発案の年**：BSO の解説は1947年[（Boston Symphony Orchestra）](https://bso.org/works/bernstein-symphonic-dances-from-west-side-story)、BBC ミュージック・マガジンは1949年とする。[（BBC Music Magazine）](https://www.classical-music.com/articles/west-side-story-2)議会図書館の資料で年代がわかるのは「1949年頃」の場面割りからである。
-- **トニー賞の数**：IBDB と HISTORY.com は受賞を2部門とする。BSO の解説には「トニー賞6部門を受けた」という記述がある。[（Boston Symphony Orchestra）](https://bso.org/works/bernstein-symphonic-dances-from-west-side-story)本稿は前者に従った。
-- **《シンフォニック・ダンス》の年**：ブージー・アンド・ホークスは1960年、Winston-Salem Symphony の解説は1961年にラミンとコスタルが編曲したとする。BSO は1960年の「シンフォニック組曲」として記す。
 - **マリアの最後の台詞**：グラモフォン誌の座談では、バーンスタインがマリアの最後の台詞を歌にしたいと考え、ローレンツとロビンズが反対したと紹介されている。[（Gramophone）](https://gramophone.co.uk/features/article/classics-reconsidered-leonard-bernstein-s-1984-dg-recording-of-west-side-story)
 - **議会図書館の資料**：上に挙げた成立期の資料と、初日に届いた約140通の電報（コール・ポーター（Cole Porter）からのものを含む）は、議会図書館音楽部のレナード・バーンスタイン・コレクションにある。[（Library of Congress）](https://webarchive.library.unt.edu/eot2008/20090109150245/http://www.loc.gov/exhibits/westsidestory/introduction/)

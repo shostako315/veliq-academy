@@ -107,8 +107,6 @@ sources:
 
 ## もっと深く
 
-- **詩篇歌集の年**：タリスの旋律を収めたパーカー大主教の詩篇歌集は、ファーバー社とロサンゼルス・フィルハーモニックの解説では1567年である。WRTI の記事は1557年としている。[（WRTI）](https://www.wrti.org/arts-desk/2018-01-23/the-story-behind-the-beloved-fantasia-on-a-theme-by-thomas-tallis)
 - **初版の出版社**：IMSLP はグッドウィン・アンド・タブ、ファーバー社は J・W・カーウェンとしている。いずれも1921年である。IMSLP は、グッドウィン・アンド・タブの作曲者の出版物が1924年にカーウェンへ移ったと記している。
-- **改訂の年**：アスペン音楽祭のノートとポーランド音楽図書館の事典は1913年と1919年の2回を挙げる。[（Polska Biblioteka Muzyczna）](https://polskabibliotekamuzyczna.pl/encyklopedia/vaughan-williams-ralph/?lang=en)IMSLP とロサンゼルス・フィルハーモニックは1919年だけを記している。
 - **作曲者の速度表示**：作曲者のメトロノーム表示では演奏時間が12分を切るが、多くの録音は約15分である。[（HiFi News）](https://hifinews.com/content/vaughan-williams-tallis-fantasia)
 - **《天路歴程》との関係**：ヴォーン・ウィリアムズはタリスの旋律を《天路歴程》の付随音楽でも用いた。大英図書館にあるその手稿の欠落は、この曲の作曲と結びつけて説明されている。[（Faber Music）](https://www.fabermusic.com/shop/fantasia-on-a-theme-by-thomas-tallis-p1142)

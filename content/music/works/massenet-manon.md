@@ -158,6 +158,5 @@ IMSLPに載るパート譜には、木管、金管、ティンパニ、打楽器
 
 - **《マノンの肖像》**：マスネは1894年、《マノン》の後日談にあたる一幕の《マノンの肖像》をオペラ＝コミック座で上演した。[（Opéra-Comique）](https://www.opera-comique.com/sites/default/files/2021-07/2019_Manon_Document_pr%C3%A9sentation.pdf)
 - **改訂**：オペラ＝コミック座の解説は、マスネが初演後もこの作品に手を入れ続けたとする。[（Opéra-Comique）](https://www.opera-comique.com/sites/default/files/2021-07/2019_Manon_Document_pr%C3%A9sentation.pdf)1895年のウージェルの声楽譜には付録とバレエのない劇場のための異稿が含まれる。[（The Morgan Library & Museum）](https://www.themorgan.org/music-manuscripts-and-printed-music/70452)
-- **1912年の上演回数**：オペラ＝コミック座の解説は1912年に900回目に近づいていたとし、モントゥー盤の解説書（マルコム・ウォーカー〔Malcolm Walker〕）は1912年までに約700回、1950年までに約2000回とする。[（MusicWeb International）](https://www.musicweb-international.com/classrev/2009/Mar09/Massenet_Manon_8111268.htm)
 - **同じ原作の3つのオペラ**：プッチーニは自作を《マノン》の2番目のオペラ化と見なしたが、メトロポリタン歌劇場の教材は、1856年のオーベールの作品を含めると3番目にあたるとしている。[（Metropolitan Opera）](https://metopera.org/globalassets/discover/education/educator-guides/manon/manon.11-12.guide.pdf)
 - **初演者の綴り**：マノンの初演者の姓は、資料によって Heilbron と Heilbronn の両方の綴りがある。

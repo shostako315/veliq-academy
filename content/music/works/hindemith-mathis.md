@@ -119,7 +119,5 @@ BBCミュージック・マガジンのレヴィの録音案内（2023年）は�
 ## もっと深く
 
 - **作品と時代**：ショットの作品頁は、画家が芸術の自律のために闘う物語が、ナチス・ドイツにおけるヒンデミット自身の立場を映すものとしてしばしば読まれるとしている。[（Schott）](https://www.schott-music.com/en/symphonie-mathis-der-maler-no152686.html?p=58)
-- **交響曲とオペラの順序**：交響曲はオペラより先に完成し、先に初演された。[（LA Phil / The Ford）](https://www.theford.com/musicdb/pieces/2314/mathis-der-maler-symphony)オペラの完成は、アイディンタンは1935年夏、ベルリン・フィルのノートは1937年としている。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/paul-hindemith-symphony-mathis-der-maler/)
-- **ドイツ国外での最初の演奏**：キッチナー＝ウォータールー交響楽団のノートは1934年10月のニューヨークでの演奏をドイツ国外の最初としているが、ショットはそれより前の1934年7月11日にサンパウロでの演奏を記録している。
-- **ベルリンでのオペラ上演の予定**：YourClassical はフルトヴェングラーが1934年にベルリンの歌劇場で予定したとし、ロサンゼルス・フィルのノートはベルリン国立歌劇場の1935年の予定としている。
+- **交響曲とオペラの順序**：交響曲はオペラより先に完成し、先に初演された。[（LA Phil / The Ford）](https://www.theford.com/musicdb/pieces/2314/mathis-der-maler-symphony)
 - **楽章と祭壇画の対応**：第1楽章が対応する場面を、ベルリン・フィルのノートは中央の降誕図の左半分、アイディンタンは神殿を背景に聖母の前で天使が奏でる場面としている。

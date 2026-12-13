@@ -15,7 +15,7 @@ sources:
   - "Knoxville Symphony Orchestra, digital program book「The Three-Cornered Hat, Suites 1 and 2」（初演、登場人物と題の由来、第1組曲・第2組曲の曲目と編成、約23分）. https://audienceaccess.co/bio/KSO-113457（閲覧日 2026-11-07）"
   - "YourClassical, Composers Datebook（2025年7月22日。1919年7月22日アルハンブラ劇場、バレエ・リュス、マシーンの振付と出演、アンセルメ、ピカソの舞台・衣装・幕）. https://www.yourclassical.org/episode/2025/07/22/composers-datebook-manuel-de-falla-roberto-sierra（閲覧日 2026-11-07）"
   - "Compañía Nacional de Danza「El sombrero de tres picos」（1919年の初演と主役、台本マリア・レハラガとグレゴリオ・マルティネス・シエラ、2019年7月6日グラナダでの同団の初演）. https://cndanza.inaem.gob.es/en/repertoire/el-sombrero-de-tres-picos/（閲覧日 2026-11-07）"
-  - "David Daniels, Daniels' Orchestral Music Online「El sombrero de tres picos」（作曲1916〜17年・改訂1919年、第1部12分・第2部21分、曲の区分、メゾソプラノ独唱、ヤン・ノミック校訂のチェスター批判校訂版1999年）. https://daniels-orchestral.com/manuel-de-falla/el-sombrero-de-tres-picos-three-cornered-hat（閲覧日 2026-11-07）"
+  - "David Daniels, Daniels' Orchestral Music Online「El sombrero de tres picos」（作曲1916〜17年・改訂1919年、第1部12分・第2部21分、曲の区分、メゾソプラノ独唱、イヴァン・ノミック校訂のチェスター批判校訂版1999年）. https://daniels-orchestral.com/manuel-de-falla/el-sombrero-de-tres-picos-three-cornered-hat（閲覧日 2026-11-07）"
   - "RNZ Concert, Music Alive「De Falla: The Three-Cornered Hat」（2019年2月21日オークランド・フィルハーモニアの放送。冒頭のカンテ・ホンドと楽員の掛け声・カスタネット、各場面の内容、ファルーカでのベートーヴェン第5番の引用、〈代官の胴上げ〉）. https://www.rnz.co.nz/concert/programmes/musicalive/audio/2018691635/de-falla-the-three-cornered-hat（閲覧日 2026-11-07）"
   - "Luis Herrera Albertazzi「Manuel de Falla's The Three-Cornered Hat」, The Orchestra Now（Bard College）Concert Notes, 2021（ファルーカの4分の4拍子、ホタの4分の3拍子と8分の6拍子、2つの組曲、約40分）. https://ton.bard.edu/manuel-de-fallas-the-three-cornered-hat/（閲覧日 2026-11-07）"
   - "IMSLP「El sombrero de tres picos, ballet (Falla, Manuel de)」（J. & W. Chester 1921年の総譜〔J.W.C. 43 C.〕と作曲者編のピアノ譜〔J. & W.C. 9710〕の書誌。スキャン譜の表紙で確認）. https://imslp.org/wiki/El_sombrero_de_tres_picos,_ballet_(Falla,_Manuel_de)（閲覧日 2026-11-07）"
@@ -37,7 +37,7 @@ sources:
 
 ### パントマイム《代官と粉屋の女房》（1917年）
 
-最初の形は、パントマイム《代官と粉屋の女房》（El corregidor y la molinera）である。1917年4月7日、マルティネス・シエラ夫妻がマドリードのエスラバ劇場で主宰していた「芸術劇場」（Teatro de Arte）で初演された。管弦楽はマドリード・フィルハーモニー（Filarmónica de Madrid）の団員による小編成で、ホアキン・トゥリーナ（Joaquín Turina）が指揮した。当初3景の予定だった構成は2景に縮められた。[（Orquesta Sinfónica de Castilla y León）](https://www.oscyl.com/assets/oscyl-programa-9-16-17-impresion.pdf)初演日を1917年4月6日とする解説もある。[（South Dakota Symphony Orchestra）](https://audienceaccess.co/bio/SDSO-114822)リチャード・E・ロッダ（Richard E. Rodda）の解説は、パントマイムの編成を17人の室内合奏としている。[（Richard E. Rodda）](https://audienceaccess.co/bio/HNCR-89207)
+最初の形は、パントマイム《代官と粉屋の女房》（El corregidor y la molinera）である。1917年4月7日、マルティネス・シエラ夫妻がマドリードのエスラバ劇場で主宰していた「芸術劇場」（Teatro de Arte）で初演された。管弦楽はマドリード・フィルハーモニー（Filarmónica de Madrid）の団員による小編成で、ホアキン・トゥリーナ（Joaquín Turina）が指揮した。当初3景の予定だった構成は2景に縮められた。[（Orquesta Sinfónica de Castilla y León）](https://www.oscyl.com/assets/oscyl-programa-9-16-17-impresion.pdf)リチャード・E・ロッダ（Richard E. Rodda）の解説は、パントマイムの編成を17人の室内合奏としている。[（Richard E. Rodda）](https://audienceaccess.co/bio/HNCR-89207)
 
 ### ディアギレフとバレエ版
 
@@ -51,7 +51,7 @@ sources:
 
 ### 出版
 
-総譜と作曲者自身によるピアノ譜は、1921年にロンドンの J・アンド・W・チェスター社（J. & W. Chester）から出版された。[（IMSLP）](https://imslp.org/wiki/El_sombrero_de_tres_picos,_ballet_(Falla,_Manuel_de))1999年にはヤン・ノミック（Yvan Nommick）の校訂によるチェスターの批判校訂版が出ている。[（Daniels' Orchestral Music Online）](https://daniels-orchestral.com/manuel-de-falla/el-sombrero-de-tres-picos-three-cornered-hat)
+総譜と作曲者自身によるピアノ譜は、1921年にロンドンの J・アンド・W・チェスター社（J. & W. Chester）から出版された。[（IMSLP）](https://imslp.org/wiki/El_sombrero_de_tres_picos,_ballet_(Falla,_Manuel_de))1999年にはイヴァン・ノミック（Yvan Nommick）の校訂によるチェスターの批判校訂版が出ている。[（Daniels' Orchestral Music Online）](https://daniels-orchestral.com/manuel-de-falla/el-sombrero-de-tres-picos-three-cornered-hat)
 
 ## 編成と演奏時間
 
@@ -115,7 +115,5 @@ sources:
 ## もっと深く
 
 - **2つの版**：1917年のパントマイム《代官と粉屋の女房》（室内合奏、2景）と、1919年のバレエ《三角帽子》（全管弦楽、2部）は別の版である。ファリャは両方の存続を望んだ。[（Orquesta Sinfónica de Castilla y León）](https://www.oscyl.com/assets/oscyl-programa-9-16-17-impresion.pdf)
-- **パントマイムの初演日**：カスティーリャ・イ・レオン交響楽団の解説は1917年4月7日、サウスダコタ交響楽団の解説は4月6日とする。
-- **作曲年**：ダニエルズは1916〜17年作曲・1919年改訂、IMSLP の書誌は1917〜19年とする。カスティーリャ・イ・レオン交響楽団の解説によれば、着手は1916年である。
 - **台本の作者**：ロッダの解説は台本をグレゴリオ・マルティネス・シエラの作とし、スペイン国立ダンス・カンパニーの資料はマリア・レハラガとグレゴリオ・マルティネス・シエラの2人を台本作者として記している。[（Richard E. Rodda）](https://audienceaccess.co/bio/HNCR-89207)[（Compañía Nacional de Danza）](https://cndanza.inaem.gob.es/en/repertoire/el-sombrero-de-tres-picos/)
 - **民謡の扱い**：総譜にはスペイン各地で集めた旋律の断片が用いられている。[（Richard E. Rodda）](https://audienceaccess.co/bio/HNCR-89207)
