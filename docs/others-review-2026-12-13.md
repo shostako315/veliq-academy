@@ -59,3 +59,32 @@
 
 ### western-music-history-guide
 - 直した点なし
+
+## オーケストラ史・オペラ・楽器・入門・用語集・楽典（今回読んだ25本）
+
+### orchestra/history-of-the-orchestra
+- 直した：ヘンリー・ウッドを「プロムスを創始した」→「プロムスの指揮者」（創始は支配人ニューマン。同じ記事の別の段落とも合う）【知識】
+- 残した：リュリが1653年に「24のヴァイオリン」の指揮を任されたとする文（1653年は宮廷の器楽作曲家の任命で、リュリは別に「小ヴァイオリン隊」を率いた。出所の CMBV の記述のまま）。ベルリン・フィル創設時の人数50人（54人とする資料もある。楽団公式の記述のまま）
+
+### orchestra/oshikatsu-classical
+- 直した点なし（「スポーツの推し活を対象にした2025年の調査」の数字は出所が本文に無く、確かめていない）
+
+### opera/history-of-opera
+- 直した：伊庭孝の歌舞劇協会の結成年「1916年（1917年とする辞典もある）」を外し、確かな「1917年2月、常盤座で『女軍出征』」だけにした（決まりに従い並記をやめる）
+
+### instruments/orchestral-instruments
+- 直した：ティポフォンを作ったのはチェレスタの発明者オーギュスト・ミュステル本人ではなく父ヴィクトール。年（1866年）は資料で割れるので外した【知識】
+- 残した：オーボエの考案者を「ジャック・オトテール」とする（近年はジャン・オトテールとされる。ブリタニカの記述のまま）。ペダル・ティンパニの発明「1870年代」（ピットリヒの特許は1881年。VSL の記述のまま）
+
+### intro/concert-basics・eras-basics・orchestra-basics
+- 直した点なし
+
+### intro/genres-basics
+- 直した：交響曲の名の由来「イタリア語」→「ギリシャ語」（概念「交響曲」の頁と一致）【整合】
+
+### glossary/music-glossary
+- 直した：交響詩の項《前奏曲》「1848年」→「1854年初演」（ほかの頁はすべて1854年2月23日初演）【整合】
+
+### theory（15本：chords／harmonic-function-and-cadences／intervals／keys-and-key-signatures／modulation／musical-forms／non-chord-tones／note-names／note-values-and-meter／scales／score-reading-and-transposing-instruments／staff-and-clefs／tempo-dynamics-expression／theory-guide／music-theory-basics）
+- 直した点なし。表（音程の半音数、調号、旋法の半音の位置、移調楽器の実音とパート譜の調、和音の構成音）は1行ずつ検算した
+- 残した：music-theory-basics「再現部をもつ二部形式は D. スカルラッティのソナタに多い」（スカルラッティのソナタは後半の終わりだけが対応する型が普通で、言い切りは強い。直す文案は監修の判断に）

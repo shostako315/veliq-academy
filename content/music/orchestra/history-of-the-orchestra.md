@@ -120,7 +120,7 @@ sources:
 
 18世紀から19世紀には、第1ヴァイオリンを指揮者の左、第2ヴァイオリンを右に向かい合わせて置くのが一般的だった。管楽器などの位置はさまざまに変わったが、ヴァイオリンを左右に分ける配置は保たれた。19世紀のゲヴァントハウス管弦楽団、ベルリン・フィル、ニューヨーク・フィル、マンチェスターのハレ管弦楽団、フィラデルフィア管弦楽団の舞台配置図は、いずれもヴァイオリンを向かい合わせにしている。今日「ドイツ式配置」あるいは「対向配置」と呼ばれる配置で、左から第1ヴァイオリン、チェロ、ヴィオラ、第2ヴァイオリンと並び、コントラバスはチェロの後ろに置かれた。ベートーヴェンの交響曲の譜面や、チャイコフスキー（Pyotr Tchaikovsky）の交響曲第6番（1893）には、この配置を前提にした書き方がある。[（Singapore Symphony Orchestra）](https://www.sso.org.sg/bravissimo/seats-and-sounds-orchestral-seating-and-the-symphony-of-sounds)[（Jacksonville Symphony）](https://www.jaxsymphony.org/musical-chairs-why-orchestras-sit-the-way-they-do/)
 
-1920年代、フィラデルフィア管弦楽団のストコフスキー（Leopold Stokowski）は、弦楽器を左から右へ音域の高い順に並べ、第1・第2ヴァイオリンを左側にまとめた。この配置は「ストコフスキー・シフト」と呼ばれてアメリカに広まり、イギリスではプロムスを創始したウッドが同じ配置を好んで広めた。アメリカで広まったことから「アメリカ式配置」とも呼ばれる。[（Jacksonville Symphony）](https://www.jaxsymphony.org/musical-chairs-why-orchestras-sit-the-way-they-do/)20世紀には、第1ヴァイオリンを指揮者の左端、チェロを右に置く配置が多くの指揮者の標準となった。[（Britannica Students）](https://kids.britannica.com/students/article/orchestra/276204)
+1920年代、フィラデルフィア管弦楽団のストコフスキー（Leopold Stokowski）は、弦楽器を左から右へ音域の高い順に並べ、第1・第2ヴァイオリンを左側にまとめた。この配置は「ストコフスキー・シフト」と呼ばれてアメリカに広まり、イギリスではプロムスの指揮者ウッドが同じ配置を好んで広めた。アメリカで広まったことから「アメリカ式配置」とも呼ばれる。[（Jacksonville Symphony）](https://www.jaxsymphony.org/musical-chairs-why-orchestras-sit-the-way-they-do/)20世紀には、第1ヴァイオリンを指揮者の左端、チェロを右に置く配置が多くの指揮者の標準となった。[（Britannica Students）](https://kids.britannica.com/students/article/orchestra/276204)
 
 ドイツとオーストリアではこの変更はすぐには受け入れられず、ヴァイオリンを左にまとめてヴィオラを右に置く折衷の配置がとられた。フルトヴェングラーの時代のベルリン・フィルは、左から第1ヴァイオリン、第2ヴァイオリン、チェロ、ヴィオラと並べ、コントラバスをヴィオラの後ろに置いた。ベルリン・フィルとクリーヴランド管弦楽団がこの型の例として挙げられる。[（Singapore Symphony Orchestra）](https://www.sso.org.sg/bravissimo/seats-and-sounds-orchestral-seating-and-the-symphony-of-sounds)
 
