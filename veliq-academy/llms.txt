@@ -4,6 +4,7 @@
 
 ## 音楽
 - [音楽学科のトップ](https://veliq-academy.com/music/)
+- [入門](https://veliq-academy.com/music/intro/)
 - [作品](https://veliq-academy.com/music/works/)
 - [作曲家](https://veliq-academy.com/music/composers/)
 - [時代](https://veliq-academy.com/music/eras/)
@@ -183,6 +184,10 @@
 - [西洋音楽史の通史——古代ギリシャの音律論から20世紀後半まで](https://veliq-academy.com/music/history/western-music-history/): 古代ギリシャの音程比とテトラコルド、ボエティウス、グレゴリオ聖歌、ネウマとグイード、ノートルダム楽派、アルス・ノーヴァ、ルネサンスのポリフォニー、カメラータとオペラの誕生、バッハとヘンデル、古典派、標題音楽と国民楽派、十二音技法と新古典主義、戦後の偶然性と音群、ミニマル・ミュージック、スペクトル楽派までを時代順にたどり、各時代の代表作を挙げる。
 - [音楽史の目次](https://veliq-academy.com/music/history/western-music-history-guide/): 中世から現代までと、日本の洋楽受容を、時代順にたどる入口。
 - [オーケストラの楽器——起源・構造・音域・移調・ピッチ](https://veliq-academy.com/music/instruments/orchestral-instruments/): 弦・木管・金管・打楽器の各楽器について、起源、構造上の改良、移調楽器の仕組み、ナチュラル・ホルン／トランペットからバルブへの移行、A=415／430／440 などピッチの違いを含むピリオド楽器と現代楽器の差、オーケストラでの役割の変化を記す。
+- [演奏会の楽しみ方](https://veliq-academy.com/music/intro/concert-basics/): 演奏会は約2時間で途中に休憩があり、拍手は曲全体が終わって指揮者が腕を下ろしてからが今の習慣で、服装の決まりはない。
+- [時代ごとの聴きどころ](https://veliq-academy.com/music/intro/eras-basics/): 演奏会でよく聴く曲は、バロック・古典派・ロマン派・近代の4つの時代に分けると特徴がつかみやすい。
+- [交響曲・協奏曲・ソナタの違い](https://veliq-academy.com/music/intro/genres-basics/): 交響曲はオーケストラだけの多楽章の曲、協奏曲は独奏者とオーケストラの曲、ソナタは1〜2人で弾く器楽曲で、曲名には番号・調・作品番号が並ぶ。
+- [オーケストラの楽器と並び](https://veliq-academy.com/music/intro/orchestra-basics/): オーケストラは弦・木管・金管・打楽器の4つのグループからなり、音の小さい弦楽器が前、音の大きい金管と打楽器が後ろに座る。
 - [オペラの歴史——フィレンツェのカメラータから20世紀まで](https://veliq-academy.com/music/opera/history-of-opera/): 1600年前後のフィレンツェでの最初のオペラから、ヴェネツィアの公開劇場、リュリの音楽悲劇、オペラ・セリアとインテルメッゾ、ブフォン論争、グルックの改革、モーツァルト、ベルカント、ヴェルディ、ワーグナーとバイロイト、ヴェリズモとプッチーニ、ロシア、R. シュトラウス、20世紀の作品、歌劇場の制度、日本での受容までを、初演年と初演劇場を添えて時代順にたどる。
 - [オーケストラの歴史——宮廷の弦楽合奏から放送・録音の時代まで](https://veliq-academy.com/music/orchestra/history-of-the-orchestra/): 1607年《オルフェオ》の楽器、フランス宮廷の「24のヴァイオリン」、古典派の管楽器の二管、19世紀の演奏会団体（ライプツィヒ、ロンドン、パリ、ウィーン、ニューヨーク、ベルリン）と編成の拡大、自主運営の楽団、放送・録音とオーケストラ、明治以降の日本のオーケストラ、弦楽器の配置の変遷を時代順に記す。
 - [クラシックの推し活ガイド](https://veliq-academy.com/music/orchestra/oshikatsu-classical/): クラシックの演奏会を「推し活」として楽しむための手引き。推しの見つけ方（演奏家・オーケストラ・作曲家・楽器の4つの入口）、同じ楽団に通う楽しみ、カーテンコールの撮影ルール、ホールの鑑賞マナー、推しとの距離の取り方を、ホールと楽団の公式の案内に基づいて記す。
@@ -473,6 +478,7 @@
 
 ## 美術
 - [美術学科のトップ](https://veliq-academy.com/art/)
+- [入門](https://veliq-academy.com/art/basics/)
 - [西洋美術](https://veliq-academy.com/art/western/)
 - [日本美術](https://veliq-academy.com/art/japan/)
 - [画家](https://veliq-academy.com/art/artists/)
@@ -481,6 +487,8 @@
 - [美術館](https://veliq-academy.com/art/museums/)
 
 ## 美術の記事
+- [絵の見方の基本](https://veliq-academy.com/art/basics/how-to-look-at-paintings/): 絵は、説明札を読み、何が描かれているか（主題）、何で描かれているか（技法）、どう組み立てられているか（構図と光）の順に見ると、手がかりが増える。
+- [西洋美術の流れ](https://veliq-academy.com/art/basics/western-art-history-basics/): 西洋の絵画は、ルネサンス・バロック・新古典主義・ロマン主義・写実主義・印象派・20世紀の美術の順に、何をどう描くかが変わってきた。
 - [光と影のバロック——カラヴァッジョ・ベラスケス・レンブラント](https://veliq-academy.com/art/western/baroque-light-and-shadow/): 17世紀のローマ、マドリード、アムステルダムで描かれた3点を通して、テネブリズムの定義と起源、カラヴァッジョの礼拝堂画が今も教会にある事情、ベラスケスが宮廷に入った経緯と《ラス・メニーナス》の人物、《夜警》の正式な題名・切断・呼び名の由来が分かる。
 - [印象派の誕生——1874年、パリで](https://veliq-academy.com/art/western/birth-of-impressionism/): 1874年4月15日にナダールの元スタジオで開かれた第1回展から1886年の第8回展までを通して、「印象派」の名の由来、《印象・日の出》の所蔵記録、マネが出品しなかった理由、モリゾとカサット、8回すべてに出品した画家が分かる。
 - [ポスト印象派——ゴッホ・セザンヌ・ゴーギャン・スーラ](https://veliq-academy.com/art/western/post-impressionism/): 印象派展が終わった1886年前後から別の道へ進んだ4人を通して、《ひまわり》が何点あり東京の1点がどの版か、スーラの点描とは何か、ゴッホとゴーギャンがアルルで過ごした期間、セザンヌが同じ山を何点描いたか、ゴーギャンがどこで最期を迎えたかが分かる。

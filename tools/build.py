@@ -51,6 +51,7 @@ PUBLISHER = "一般社団法人VariOrchestra"
 
 # 分野（URL の section → 表示名）。並びは音楽学科トップの並び
 SECTIONS = [
+    ("intro", "入門"),
     ("works", "作品"),
     ("composers", "作曲家"),
     ("eras", "時代"),
@@ -72,6 +73,7 @@ ARTICLE_SECTIONS = [s for s, _ in SECTIONS if s not in ("timeline",)]
 # 美術学科（記事だけ）。content/art/<section>/<slug>.md → /art/<section>/<slug>/（artists は画家ひとりにつき1本、artworks は作品ひとつにつき1本）
 # artworks の前付け：artist（画家の slug）・original（原題）・year・medium・size・collection・collection_url・designation・held_in（japan／abroad）
 ART_SECTIONS = [
+    ("basics", "入門"),  # 音楽の intro と section 名が重ならないよう別名にする（記事の辞書と cur が section 名で引くため）
     ("western", "西洋美術"),
     ("japan", "日本美術"),
     ("artists", "画家"),
@@ -363,7 +365,7 @@ def number_headings(body):
         return t
     for m in _HTAG.finditer(body):
         lv, inner = m.group(1), m.group(2)
-        inner = re.sub(r"^\s*\d+(?:[.\-－‐]\d+)*[.．]?\s*", "", inner)  # 手書きの「1.」「2-1」は外す（番号はここで付ける）
+        inner = re.sub(r"^\s*\d+(?:[.\-－‐]\d+)*(?:[.．]\s*|\s+)", "", inner)  # 「1600年前後」「3つの機能」の数字は残す  # 手書きの「1.」「2-1」は外す（番号はここで付ける）
         text = _plain(inner)
         if lv == "2" and text == FAQ_TITLE:
             faq_start = len("".join(out)) + (m.start() - pos)
@@ -830,7 +832,8 @@ def fac_of(cur):
     return ""
 
 
-MENU_GROUPS = [("探す", ["/music/works/", "/music/catalog/", "/music/composers/", "/music/glossary/"]),
+MENU_GROUPS = [("はじめる", ["/music/intro/"]),
+               ("探す", ["/music/works/", "/music/catalog/", "/music/composers/", "/music/glossary/"]),
                ("歴史をたどる", ["/music/eras/", "/music/timeline/", "/music/history/", "/music/orchestra/", "/music/conductors/", "/music/early/"]),
                ("仕組みを知る", ["/music/instruments/", "/music/opera/", "/music/theory/", "/music/concepts/"])]
 
@@ -1461,6 +1464,8 @@ def build_article(S, a):
     if c:
         rel.append(("作曲家", [(f'/music/composers/{c["id"]}/', c["name"], S.life(c))]))
     others = [x for x in S.arts_in(sec_) if x["slug"] != a["slug"]]
+    if any(x.get("order") for x in others):
+        others = sorted(others, key=lambda x: (int(x.get("order") or 999),))
     if fac == "art" and sec_ == "artists":
         mine = artworks_of(S, a["slug"])
         if mine:
@@ -1657,12 +1662,16 @@ def build_art(S):
         if s == "artworks":
             build_artworks_index(S, path, n, arts, bc, bld)
             continue
-        page(S, path, n, f"{n}の記事{len(arts)}本。", bc + f'<header class="va-hd"><h1>{esc(n)}</h1><p class="va-lede">記事 {len(arts)}本。新しい順。</p></header>' +
+        ordered = any(x.get("order") for x in arts)
+        if ordered:
+            arts = sorted(arts, key=lambda x: (int(x.get("order") or 999),))
+        page(S, path, n, f"{n}の記事{len(arts)}本。", bc + f'<header class="va-hd"><h1>{esc(n)}</h1><p class="va-lede">記事 {len(arts)}本。{"読む順。" if ordered else "新しい順。"}</p></header>' +
              rows([(a["path"], a["title"], a.get("summary")) for a in arts]), [bld], s,
              max(str(a.get("updated", "")) for a in arts) or None)
     path = "/art/"
     bc, bld = crumbs([("トップ", "/"), ("美術", path)])
-    h = sec("分野", count_rows([(f"/art/{s}/", n, f"{len(S.arts_in(s))}") for s, n in ART_SECTIONS if S.arts_in(s)]
+    h = intro_block(S, "basics", "/art/basics/")
+    h += sec("分野", count_rows([(f"/art/{s}/", n, f"{len(S.arts_in(s))}") for s, n in ART_SECTIONS if S.arts_in(s)]
                              + ([("/art/catalog/", "画家の目録", f"{CATALOG_N}")] if CATALOG_N else [])))
     jp = [a for a in S.arts_in("artworks") if a.get("held_in") == "japan"]
     if jp:
@@ -1808,6 +1817,15 @@ def section_preview(S, s):
     return items
 
 
+def intro_block(S, s, href):
+    """学科のトップの最初に置く「はじめての方へ」：入門の記事を読む順に"""
+    arts = sorted(S.arts_in(s), key=lambda x: (int(x.get("order") or 999),))
+    if not arts:
+        return ""
+    return sec("はじめての方へ", rows([(a["path"], f'{i}　{a["title"]}', a.get("summary")) for i, a in enumerate(arts, 1)]) +
+               f'<p><a class="va-more" href="{href}">入門の記事をすべて見る（{len(arts)}本）</a></p>')
+
+
 def build_music(S):
     """音楽学科のトップ：短いリード＋分野の行（件数つき）＋新着"""
     path = "/music/"
@@ -1820,7 +1838,8 @@ def build_music(S):
             items.append((f"/music/{s}/", n, f"{counts[s]}"))
         elif S.arts_in(s):
             items.append((f"/music/{s}/", n, f"{len(S.arts_in(s))}"))
-    h = sec("分野", count_rows(items))
+    h = intro_block(S, "intro", "/music/intro/")
+    h += sec("分野", count_rows(items))
     news = sorted(S.arts_of("music"), key=lambda a: (str(a.get("updated", "")), a["title"]), reverse=True)[:6]
     if news:
         h += sec("新着", rows([(a["path"], a["title"], SEC_NAME[a["section"]]) for a in news]))
