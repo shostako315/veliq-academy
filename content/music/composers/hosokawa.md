@@ -160,7 +160,6 @@ IRCAM の伝記は、遅さを重んじる書法と、「Sen」「Ferne Landscha
 
 ## もっと深く
 
-- **《海、静かな海》の初演年**：IRCAM、ショット・ミュージック（日本）、Münchner Philharmoniker は2016年とし、国際交流基金の講演報告は2015年とする。[（国際交流基金）](https://www.wochikochi.jp/english/foreign/2019/06/award2018-hosokawa-repo-en.php)
 - **《松風》の年**：国際交流基金の報告は作曲を2010年、初演予定を2011年5月とし、他の資料は初演年の2011年で示す。
 - **《班女》の初演地**：ショット・ミュージック（日本）はエクサンプロヴァンス音楽祭の委嘱とし、Münchner Philharmoniker はモネ劇場とエクサンプロヴァンスを並べる。
 - **《Genesis》の初演**：Münchner Philharmoniker はグラーフェネック、ゲーテ・インスティトゥートは2021年5月にハンブルクのエルプフィルハーモニーでケント・ナガノ指揮ハンブルク・フィルハーモニーが初演したとする。[（Goethe-Institut）](https://www.goethe.de/de/kul/pre/gme/prt/tos.html)

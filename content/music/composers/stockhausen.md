@@ -25,7 +25,7 @@ sources:
 | 年 | 出来事 |
 |---|---|
 | 1928 | 8月22日、ケルン近郊のメードラートに生まれる |
-| 1932〜33 | 母が施設に収容される（1941年または1942年に没） |
+| 1932〜33 | 母が施設に収容される（1941年に没） |
 | 1945 | 父が東部戦線で没する |
 | 1947 | ケルン音楽大学とケルン大学で学び始める（1951年まで） |
 | 1950〜51 | ダルムシュタット夏季講習に通い始める |
@@ -53,7 +53,7 @@ sources:
 
 ### 少年期と戦争（1928〜1947年）
 
-シュトックハウゼン（Karlheinz Stockhausen）は1928年8月22日、ケルン近郊のメードラートに生まれた[（Stockhausen-Stiftung）](https://www.karlheinzstockhausen.org/pdf/Karlheinz_Stockhausen_Short_Biography_English.pdf)。父シモン（Simon）は教師で音楽もした[（IRCAM）](https://brahms.ircam.fr/karlheinz-stockhausen)。ドイツ・グラモフォンの伝記によれば、父は村の学校の教師で、ナチスの思想を支持し、1945年に東部戦線で没した。母は1933年、シュトックハウゼンが5歳のときに施設に入れられ、1942年にそこで没した。ナチスの「安楽死」政策の犠牲者とみられている[（Deutsche Grammophon）](https://www.deutschegrammophon.com/de/komponist-innen/karlheinz-stockhausen/biografie)。IRCAM の伝記は、母の収容を1932年から、死を1941年としている[（IRCAM）](https://brahms.ircam.fr/karlheinz-stockhausen)。
+シュトックハウゼン（Karlheinz Stockhausen）は1928年8月22日、ケルン近郊のメードラートに生まれた[（Stockhausen-Stiftung）](https://www.karlheinzstockhausen.org/pdf/Karlheinz_Stockhausen_Short_Biography_English.pdf)。父シモン（Simon）は教師で音楽もした[（IRCAM）](https://brahms.ircam.fr/karlheinz-stockhausen)。ドイツ・グラモフォンの伝記によれば、父は村の学校の教師で、ナチスの思想を支持し、1945年に東部戦線で没した。母は1933年、シュトックハウゼンが5歳のときに施設に入れられ、そこで没した。ナチスの「安楽死」政策の犠牲者とみられている[（Deutsche Grammophon）](https://www.deutschegrammophon.com/de/komponist-innen/karlheinz-stockhausen/biografie)。IRCAM の伝記は、母の収容を1932年から、死を1941年としている[（IRCAM）](https://brahms.ircam.fr/karlheinz-stockhausen)。
 
 ### ケルンとパリでの修学（1947〜1953年）
 
@@ -75,7 +75,7 @@ sources:
 
 ### 《クラング》と死（2004〜2007年）
 
-2004年、1日の24時間にあたる連作《クラング（KLANG）》に着手し、2005年に第1時間《昇天（Himmelfahrt）》がミラノ大聖堂で初演された[（Stockhausen-Stiftung）](https://www.karlheinzstockhausen.org/pdf/Karlheinz_Stockhausen_Short_Biography_English.pdf)。24曲の計画のうち18曲を書いたところで、心不全で急死した[（Deutsche Grammophon）](https://www.deutschegrammophon.com/de/komponist-innen/karlheinz-stockhausen/biografie)。没日は2007年12月5日、場所はキュルテンである[（IRCAM）](https://brahms.ircam.fr/karlheinz-stockhausen)[（Britannica）](https://www.britannica.com/print/article/566782)。死は、30年以上共に仕事をしたクラリネット奏者スザンヌ・スティーヴンス（Suzanne Stephens）とフルート奏者カティンカ・パスフェーア（Kathinka Pasveer）によって発表された[（Mail & Guardian）](https://mg.co.za/2007-12-08-prolific-music-modernist-dies-aged-79/)。
+2004年、1日の24時間にあたる連作《クラング（KLANG）》に着手し、2005年に第1時間《昇天（Himmelfahrt）》がミラノ大聖堂で初演された[（Stockhausen-Stiftung）](https://www.karlheinzstockhausen.org/pdf/Karlheinz_Stockhausen_Short_Biography_English.pdf)。24曲の計画のうち21曲を書いたところで、心不全で急死した[（Deutsche Grammophon）](https://www.deutschegrammophon.com/de/komponist-innen/karlheinz-stockhausen/biografie)。没日は2007年12月5日、場所はキュルテンである[（IRCAM）](https://brahms.ircam.fr/karlheinz-stockhausen)[（Britannica）](https://www.britannica.com/print/article/566782)。死は、30年以上共に仕事をしたクラリネット奏者スザンヌ・スティーヴンス（Suzanne Stephens）とフルート奏者カティンカ・パスフェーア（Kathinka Pasveer）によって発表された[（Mail & Guardian）](https://mg.co.za/2007-12-08-prolific-music-modernist-dies-aged-79/)。
 
 ## 作風
 
@@ -138,7 +138,7 @@ sources:
 | 《火曜日》 | 1993年、ライプツィヒ | 156分 |
 | 《金曜日》 | 1996年、ライプツィヒ | 290分 |
 | 《水曜日》 | 2012年、バーミンガム | 267分 |
-| 《日曜日》 | 2003〜04年に完成 | 298分 |
+| 《日曜日》 | 2011年、ケルン（作曲は2003年に完成） | 298分 |
 
 作曲年と初演地は主にシュトックハウゼン財団の略伝[（Stockhausen-Stiftung）](https://www.karlheinzstockhausen.org/pdf/Karlheinz_Stockhausen_Short_Biography_English.pdf)とブリタニカ[（Britannica）](https://www.britannica.com/print/article/566782)による。
 
@@ -154,7 +154,6 @@ sources:
 
 ## もっと深く
 
-- **母と父の死**：ドイツ・グラモフォンの伝記は、母が1933年に施設に入れられ1942年に没したとし[（Deutsche Grammophon）](https://www.deutschegrammophon.com/de/komponist-innen/karlheinz-stockhausen/biografie)、IRCAM の伝記は1932年から収容され1941年に殺されたとしている[（IRCAM）](https://brahms.ircam.fr/karlheinz-stockhausen)。父については、IRCAM は1945年に東部戦線で「消息を絶った」とし、ドイツ・グラモフォンは同地で没したとしている。
 - **作品の数**：シュトックハウゼン財団の略伝は、個別に演奏できる作品を376としている[（Stockhausen-Stiftung）](https://www.karlheinzstockhausen.org/pdf/Karlheinz_Stockhausen_Short_Biography_English.pdf)。没時の訃報は362作品と伝えた[（Mail & Guardian）](https://mg.co.za/2007-12-08-prolific-music-modernist-dies-aged-79/)。
 - **《光》の完成年**：ドイツ・グラモフォンは2003年完成、IRCAM は1977〜2002年、ブリタニカは1977〜2003年とする。財団の略伝は《日曜日》を2003〜04年に完成したとしている。
 - **パリでの師**：ブリタニカはメシアンとミヨーに学んだとし、財団の略伝はメシアンの講座だけを挙げる。IRCAM はメシアンのクラスに1952年と1953年に通ったとしている。

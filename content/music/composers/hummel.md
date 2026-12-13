@@ -25,7 +25,7 @@ sources:
 |---|---|
 | 1778 | 11月14日、プレスブルクに生まれる |
 | 1786 | 一家でウィーンに移る。父がヴィーデン劇場の音楽監督となる |
-| 1786〜88頃 | モーツァルトの家に住み、2年間教えを受ける（年は資料により1785〜87年） |
+| 1786〜88頃 | モーツァルトの家に住み、2年間教えを受ける |
 | 1787 | ウィーンで公の場に初めて出る |
 | 1788 | 父と演奏旅行に出る（4年余り。ドイツ、デンマーク、オランダ、スコットランド、イングランド） |
 | 1792 | 5月5日、ロンドンのハノーヴァー・スクエア・ルームズで演奏会 |
@@ -34,7 +34,7 @@ sources:
 | 1804 | 4月1日、エステルハージ侯のコンツェルトマイスターとなる |
 | 1808 | 年末に解雇を言い渡されるが、1811年5月まで職務を続ける |
 | 1810 | 3月26日、オペラ《マティルデ・フォン・ギーズ》をウィーンで初演 |
-| 1813／1815 | 歌手エリーザベト・レッケルと結婚（年は資料により異なる） |
+| 1813 | 歌手エリーザベト・レッケルと結婚 |
 | 1814 | ベートーヴェン《ウェリントンの勝利》の演奏で打楽器を受け持つ |
 | 1816 | シュトゥットガルトの宮廷歌劇場の楽長となる（1818年まで） |
 | 1819 | 1月5日、ヴァイマルの宮廷楽長の契約に署名 |
@@ -63,7 +63,7 @@ sources:
 
 アイゼンシュタットを離れた後はウィーンで個人教授をし、1815年にウィーンでピアニストとして公の場に出た。[（NDB）](https://www.deutsche-biographie.de/sfz35978.html)ウィーン会議（1814〜15年）の期間に演奏で評判を得た。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/johann-nepomuk-hummel)1814年には、ベートーヴェン（Ludwig van Beethoven）《ウェリントンの勝利》の演奏で打楽器を受け持った。[（Polska Biblioteka Muzyczna）](https://polskabibliotekamuzyczna.pl/encyklopedia/hummel/?lang=en)
 
-妻は歌手エリーザベト・レッケル（Elisabeth Röckel、1793〜1883年）で、新ドイツ人名事典は結婚を1815年（ウィーン）、ポニャトフスカは1813年とする。息子のエドゥアルトはピアニスト、カールは画家になった。[（Polska Biblioteka Muzyczna）](https://polskabibliotekamuzyczna.pl/encyklopedia/hummel/?lang=en)
+妻は歌手エリーザベト・レッケル（Elisabeth Röckel、1793〜1883年）で、1813年にウィーンで結婚した。息子のエドゥアルトはピアニスト、カールは画家になった。[（Polska Biblioteka Muzyczna）](https://polskabibliotekamuzyczna.pl/encyklopedia/hummel/?lang=en)
 
 ### シュトゥットガルトとヴァイマル（1816〜1837年）
 
@@ -148,7 +148,7 @@ sources:
 
 ## もっと深く
 
-- **年の食い違い**：モーツァルトへの師事（1785〜87年／1786〜88年）、結婚（1813年／1815年）、ヴァイマル着任（1818年／1819年）は資料によって年が異なる。ヴァイマルについては、ポニャトフスカが契約署名の日付を1819年1月5日と記している。[（Polska Biblioteka Muzyczna）](https://polskabibliotekamuzyczna.pl/encyklopedia/hummel/?lang=en)
+- **年の食い違い**：モーツァルトへの師事（1785〜87年／1786〜88年）とヴァイマル着任（1818年／1819年）は資料によって年が異なる。ヴァイマルについては、ポニャトフスカが契約署名の日付を1819年1月5日と記している。[（Polska Biblioteka Muzyczna）](https://polskabibliotekamuzyczna.pl/encyklopedia/hummel/?lang=en)
 - **エステルハージ家での肩書き**：新ドイツ人名事典はコンツェルトマイスターとし、ハイドンの職務が減るにつれて楽長の仕事を引き継いだとする記述もある。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/johann-nepomuk-hummel)ブリタニカは1804〜11年の「楽長」とする。
 - **シューベルトの献呈**：シューベルト（Franz Schubert）は最後の3つのピアノ・ソナタをフンメルに献呈するつもりであったが、没後の出版の際に献呈先が変えられた。[（Polska Biblioteka Muzyczna）](https://polskabibliotekamuzyczna.pl/encyklopedia/hummel/?lang=en)
 - **著作権**：ハロルド・ショーンバーグ（Harold C. Schonberg）は、フンメルがドイツとオーストリアで著作権法を求める動きを先導したと書いている。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/johann-nepomuk-hummel)

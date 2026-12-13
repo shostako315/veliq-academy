@@ -145,8 +145,7 @@ sources:
 ## もっと深く
 
 - **「フォン」の名**：ボストン交響楽団の解説は、ホルストが若い頃グスターヴ・フォン・ホルストと名乗ったが、父や祖父と同じくイギリスで育ったと記す。[（Boston Symphony Orchestra）](https://www.bso.org/works/the-planets)生家の記念館は、一家にはそもそもこの称号を名乗る資格がなかったとしている。[（Holst Victorian House）](https://holstvictorianhouse.org.uk/?p=21803)
-- **《惑星》の作曲年**：オックスフォードの事典は1914〜16年、ゲイル社の事典は1914〜17年とし[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/gustav-holst)、ブリタニカは1918年の作とする。[（Britannica）](https://www.britannica.com/biography/Gustav-Theodore-Holst)ボストン交響楽団の解説の各曲の年代では、最後の〈水星〉が1916年である。
 - **《惑星》の最初の公開演奏**：オックスフォードの事典は最初の公開演奏を1919年とし、ボストン交響楽団の解説は1919年11月22日の3曲の演奏と、1920年11月15日の全曲の公開初演を分けて記している。
 - **サックステッドの所在**：ボストン交響楽団の解説はサックステッドをサフォークとしているが[（Boston Symphony Orchestra）](https://www.bso.org/works/the-planets)、人名事典はエセックスとする。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/gustav-holst)本稿はエセックスをとった。
 - **教職の期間**：ブリタニカはセント・ポール女学校とモーリー・カレッジの両方を没するまで続けたと書くが[（Britannica）](https://www.britannica.com/biography/Gustav-Theodore-Holst)、オックスフォードの事典はモーリー・カレッジを1907〜24年としている。
-- **《死への頌歌》の年**：オックスフォードの事典は作品38を1919年、ゲイル社の事典は1922年としている。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/gustav-holst)
+- **《死への頌歌》の年**：作品38は1919年に作曲され、1922年に初演された。
