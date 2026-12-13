@@ -71,7 +71,7 @@ sources:
 
 1891年春に渡米し、カーネギー・ホールの開場記念の演奏会に出演した。[（Britannica）](https://britannica.com/biography/Pyotr-Ilyich-Tchaikovsky/Years-of-fame)開場は1891年5月5日で、チャイコフスキーはこの夜に《戴冠式祝典行進曲》（Marche solennelle）を指揮し、5日間の開場記念音楽祭に出演した。[（Carnegie Hall）](https://carnegiehall.org/Explore/Articles/2020/09/30/Five-Facts-About-Opening-Night)ニューヨークで4回、ボルティモアとフィラデルフィアで各1回指揮した。1892年初めにはロシア国内を指揮者として回り、ワルシャワとドイツにも出た。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/tchaikovsky-piotr-ilyich)
 
-1892年5月から、クリンでサハロフ（V. S. Sakharov）の家を借りて住んだ。ここで《くるみ割り人形》と《イオランタ》の校正を行い、変ホ長調の交響曲に着手して放棄した。1893年2月15日（旧暦3日）に交響曲第6番に着手し、4月に草稿を終え、8月24日（旧暦12日）に管弦楽化を終えた。最後の滞在では、放棄した変ホ長調交響曲の3つの楽章をもとにピアノ協奏曲第3番を書いていた。[（Tchaikovsky Research）](https://en.tchaikovsky-research.net/pages/Klin)1893年6月にケンブリッジ大学の名誉博士号を受けた。10月16日（新暦28日）にサンクトペテルブルクで《悲愴》を初演し、10月21日にコレラを発病して4日後に没した。当時のサンクトペテルブルクではコレラが流行していた。[（Britannica）](https://britannica.com/biography/Pyotr-Ilyich-Tchaikovsky/Years-of-fame)
+1892年5月から、クリンでサハロフ（V. S. Sakharov）の家を借りて住んだ。ここで《くるみ割り人形》と《イオランタ》の校正を行い、変ホ長調の交響曲に着手して放棄した。1893年2月16日（旧暦4日）に交響曲第6番に着手し、4月に草稿を終え、8月24日（旧暦12日）に管弦楽化を終えた。最後の滞在では、放棄した変ホ長調交響曲の3つの楽章をもとにピアノ協奏曲第3番を書いていた。[（Tchaikovsky Research）](https://en.tchaikovsky-research.net/pages/Klin)1893年6月にケンブリッジ大学の名誉博士号を受けた。10月16日（新暦28日）にサンクトペテルブルクで《悲愴》を初演し、10月21日にコレラを発病して4日後に没した。当時のサンクトペテルブルクではコレラが流行していた。[（Britannica）](https://britannica.com/biography/Pyotr-Ilyich-Tchaikovsky/Years-of-fame)
 
 ## 作風
 
