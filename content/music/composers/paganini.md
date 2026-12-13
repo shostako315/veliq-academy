@@ -142,7 +142,7 @@ sources:
 | 作曲家 | 作品 |
 |---|---|
 | リスト | 《パガニーニによる大練習曲》（6曲。第24番を含む） |
-| ブラームス | 《ピアノのための練習曲：パガニーニの主題による変奏曲》第1・2巻（1865年完成） |
+| ブラームス | 《ピアノのための練習曲：パガニーニの主題による変奏曲》第1・2巻（1863年作曲） |
 | ラフマニノフ | 《パガニーニの主題による狂詩曲》作品43（1934年夏作曲、11月7日ボルティモア初演、作曲者独奏、ストコフスキー指揮フィラデルフィア管弦楽団） |
 
 リスト、ブラームス、ラフマニノフの3作は、いずれもカプリース第24番の主題を用いる。ラフマニノフはこれに《怒りの日》の旋律を組み合わせた。[（Boston Symphony Orchestra）](https://bso.org/works/rhapsody-on-a-theme-of-paganini)ルトスワフスキ、ダンクワース、アンドルー・ロイド・ウェバーも第24番に基づく作品を書いた。[（Boston Symphony Orchestra）](https://bso.org/works/rhapsody-on-a-theme-of-paganini)ヴァイオリン奏者では、サラサーテ（Pablo de Sarasate）とイザイ（Eugène Ysaÿe）がパガニーニに倣った。[（Britannica）](https://www.britannica.com/print/article/438172)

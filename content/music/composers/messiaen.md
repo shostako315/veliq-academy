@@ -10,6 +10,7 @@ sources:
   - "IRCAM, B.R.A.H.M.S.「Olivier Messiaen」（1919年の入学と学科、デュカス・エマニュエル・デュプレ、1931年サント・トリニテ、1934〜39年エコール・ノルマルとスコラ・カントルム、1941年5月の理論の教授、1947年分析、1966年作曲、1978年退職、1950年代の鳥の歌、1962年のロリオとの結婚、1983年《アッシジの聖フランチェスコ》、1992年4月27日クリシー没、リズム・旋法・共感覚）. https://brahms.ircam.fr/en/olivier-messiaen（閲覧日 2026-11-07）"
   - "IRCAM Resources「Olivier Messiaen」（母セシル・ソヴァージュと《芽生える魂》、英文学者で翻訳家の父、カヴァイエ＝コル・オルガン、1941年5月の和声の教授、弟子の名、「音‐色」、1950年代の《リズムの4つの練習曲》と《オルガンの書》）. https://resources.ircam.fr/olivier-messiaen（閲覧日 2026-11-07）"
   - "Encyclopedia.com「Messiaen, Olivier (1908–1992)」（1919〜30年の在学と一等賞、1932年のクレール・デルボスとの結婚と1959年の死、1936年のラ・ジュヌ・フランスの顔ぶれと目的、1936年からの教職、1939年の動員、1940年の捕虜、スタラグ VIII A、四重奏曲の奏者3人、1942年の和声の教授、1943年のドラピエール邸での講座、1947年の分析クラス、1966年作曲、1962年のロリオとの結婚、作品と年、1948〜49年のセリー技法、《4人の奏者のための協奏曲》、2004年の『リズム・色・鳥類学論』第1巻、栄誉）. https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/messiaen-olivier-1908-1992（閲覧日 2026-11-07）"
+  - "Recording Academy, GRAMMY.com「Olivier Messiaen」（第38回・1996年、最優秀現代作品《Concert à quatre》）. https://www.grammy.com/artists/olivier-messiaen/9424（閲覧日 2026-12-13）"
 ---
 
 > 要点
@@ -135,7 +136,7 @@ sources:
 
 ロリオは1940年代半ばからメシアンのピアノ作品の主な演奏者であった。[（IRCAM）](https://brahms.ircam.fr/en/olivier-messiaen)パリ音楽院の分析・作曲のクラスからは、ブーレーズ、シュトックハウゼン、クセナキスをはじめ、グリゼー、ミュライユらが出た。[（IRCAM Resources）](https://resources.ircam.fr/olivier-messiaen)
 
-フランス学士院、ベルリン芸術アカデミー、ローマのサンタ・チェチーリア音楽院、アメリカ芸術文学アカデミーの会員となった。[（Encyclopedia.com）](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/messiaen-olivier-1908-1992)没後の1995年にグラミー賞を受けた。[（Britannica）](https://www.britannica.com/biography/Olivier-Messiaen)
+フランス学士院、ベルリン芸術アカデミー、ローマのサンタ・チェチーリア音楽院、アメリカ芸術文学アカデミーの会員となった。[（Encyclopedia.com）](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/messiaen-olivier-1908-1992)没後の1996年（第38回）に《4人の奏者のための協奏曲》の録音でグラミー賞（最優秀現代作品）を受けた。[（GRAMMY.com）](https://www.grammy.com/artists/olivier-messiaen/9424)[（Britannica）](https://www.britannica.com/biography/Olivier-Messiaen)
 
 没後、リズム・色・鳥類学についての大部の論文が刊行され、1994年に第1巻が出た。[（Encyclopedia.com）](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/messiaen-olivier-1908-1992)
 

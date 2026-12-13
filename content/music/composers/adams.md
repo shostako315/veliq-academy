@@ -14,6 +14,7 @@ sources:
   - "San Francisco Symphony, Press release「Adams: Harmonielehre, Short Ride in a Fast Machine」（SFS0053、2012年3月13日発売、録音日と会場、《ハルモニーレーレ》の委嘱と1985年3月の初演、アダムズの言葉、1979年の現代音楽顧問と1982〜85年の座付き作曲家、1981年以後の演奏作品数）. https://www.sfsymphony.org/SanFranciscoSymphony/media/Press-Releases/Press%20Release%20PDFs/SFSMedia_Adams_HarmonielehreShortRide_RecordingRelease.pdf（閲覧日 2026-11-07）"
   - "Martin Demmler「John Adams: Harmonielehre」, Berliner Philharmoniker 作品解説（1984〜85年作曲、1985年3月21日初演、3つの楽章の題、石油タンカーの夢と「クワッキー」、シェーンベルクの理論書、マーラー・シベリウス・ドビュッシー・若いシェーンベルクについての言葉、2016年9月15日のベルリン・フィル初演奏、約40分）. https://www.berliner-philharmoniker.de/en/programme-notes/john-adams-harmonielehre/（閲覧日 2026-11-07）"
   - "Berliner Festspiele「John Adams」（2024年5月時点。10歳で作曲を始めたこと、カーシュナーがシェーンベルクの弟子であること、2009年からロサンゼルス・フィルのクリエイティブ・チェア、ニューヨーク・フィルの委嘱による《魂の転生について》、名誉博士号、セラーズとの舞台作品と《アントニーとクレオパトラ》2022年、2024/25年のベルリン・ドイツ・オペラ）. https://www.berlinerfestspiele.de/en/artist/2ddf831f-34fb-4674-a022-fd37394727a1/john-adams（閲覧日 2026-11-07）"
+  - "Recording Academy, GRAMMY.com「John Adams」（第31回・1989年《中国のニクソン》、第40回・1998年《エル・ドラード》、第47回・2005年《魂の転生について》の3部門）. https://grammy.com/artists/john-adams/52（閲覧日 2026-12-13）"
 ---
 
 > 要点
@@ -159,7 +160,7 @@ sources:
 
 ### 受賞
 
-ブリタニカ百科事典によれば、《中国のニクソン》で1988年に、《エル・ドラード》で1997年にグラミー賞を受け、2003年に《魂の転生について》でピュリツァー賞、2004年にその録音で3つのグラミー賞を受けた。1997年に米国芸術文学アカデミーの会員に選ばれ、同年『ミュージカル・アメリカ』誌の年間最優秀作曲家とされた。[（Britannica）](https://britannica.com/EBchecked/topic/5154)IRCAM は、2000年のカリフォルニア州芸術賞、2004年のマイケル・ルートヴィヒ・ネマーズ作曲賞、2007年のハーヴァード芸術メダルを挙げ、ケンブリッジ大学（2003年）、ハーヴァード大学（2012年）、イェール大学（2013年）、ロンドンの王立音楽アカデミー（2015年）から名誉博士号を受けたとしている。[（IRCAM）](https://brahms.ircam.fr/john-adams)
+《中国のニクソン》で1989年（第31回）に、《エル・ドラード》で1998年（第40回）にグラミー賞を受け、2003年に《魂の転生について》でピュリツァー賞、2005年（第47回）にその録音で3つのグラミー賞を受けた（グラミー賞の年はレコーディング・アカデミーの表記による）。[（GRAMMY.com）](https://grammy.com/artists/john-adams/52)1997年に米国芸術文学アカデミーの会員に選ばれ、同年『ミュージカル・アメリカ』誌の年間最優秀作曲家とされた。[（Britannica）](https://britannica.com/EBchecked/topic/5154)IRCAM は、2000年のカリフォルニア州芸術賞、2004年のマイケル・ルートヴィヒ・ネマーズ作曲賞、2007年のハーヴァード芸術メダルを挙げ、ケンブリッジ大学（2003年）、ハーヴァード大学（2012年）、イェール大学（2013年）、ロンドンの王立音楽アカデミー（2015年）から名誉博士号を受けたとしている。[（IRCAM）](https://brahms.ircam.fr/john-adams)
 
 ### サンフランシスコ交響楽団
 
@@ -179,6 +180,6 @@ sources:
 
 - **サンフランシスコ音楽院とサンフランシスコ交響楽団の年**：音楽院での教職を、ブリタニカ百科事典は1972〜82年、IRCAM は「10年間」とする。交響楽団との関わりを、IRCAM は1978〜85年、楽団の発表は1979年の現代音楽顧問から1982〜85年の座付き作曲家までとする。ブリタニカ百科事典は1978年に「ニュー・アンド・アンユージュアル・ミュージック」を創設したとしている。[（Britannica）](https://britannica.com/EBchecked/topic/5154)[（IRCAM）](https://brahms.ircam.fr/john-adams)[（San Francisco Symphony）](https://www.sfsymphony.org/SanFranciscoSymphony/media/Press-Releases/Press%20Release%20PDFs/SFSMedia_Adams_HarmonielehreShortRide_RecordingRelease.pdf)
 - **《中国のニクソン》の年**：IRCAM は作品の年を1984〜85年と書くが、初演は1987年10月22日である。メトロポリタン歌劇場の記事は初演を1987年10月とし、日を書いていない。[（IRCAM）](https://brahms.ircam.fr/john-adams)[（Universalis）](https://www.universalis.fr/encyclopedie/john-adams-1947/3-la-tentation-du-theatre-lyrique/)[（Met Opera）](https://www.metopera.org/user-information/nightly-met-opera-streams/articles/history-in-the-making/)
-- **グラミー賞の年と対象**：ブリタニカ百科事典は2004年に《魂の転生について》の録音で3つのグラミー賞を受けたとし、IRCAM は2003年に『ジョン・アダムズ・イアボックス』（Nonesuch）で3つのグラミー賞を受けたとしている。[（Britannica）](https://britannica.com/EBchecked/topic/5154)[（IRCAM）](https://brahms.ircam.fr/john-adams)
+- **グラミー賞の年と対象**：3つのグラミー賞は2005年（第47回）、《魂の転生について》の録音に対するものである。[（GRAMMY.com）](https://grammy.com/artists/john-adams/52)
 - **《ハルモニーレーレ》の題**：シェーンベルクの理論書（1911年）を指す。ブリタニカ百科事典は、この曲をシェーンベルクへのオマージュとしている。第2楽章「アンフォルタスの傷」はワーグナー《パルジファル》に目配せしつつ、主に12世紀フランスの聖杯伝説に拠る。[（Britannica）](https://britannica.com/EBchecked/topic/5154)[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/john-adams-harmonielehre/)
 - **師弟の系譜**：師カーシュナーはシェーンベルクの弟子であり、アダムズは《ハルモニーレーレ》でシェーンベルクの理論書の題を用いた。[（Berliner Festspiele）](https://www.berlinerfestspiele.de/en/artist/2ddf831f-34fb-4674-a022-fd37394727a1/john-adams)

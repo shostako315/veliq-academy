@@ -58,7 +58,7 @@ sources:
 
 ### ロンドン、旅の歌劇団、ウィーン定住（1745〜1761年）
 
-1745年、ミドルセックス卿の招きでロンドンへ渡った。[（Britannica）](https://www.britannica.com/biography/Christoph-Willibald-Gluck)ヘイマーケットの劇場のために書いた《巨人の没落》は1746年1月7日に初演されたが、上演は5回にとどまった。[（Deutsche Biographie）](https://www.deutsche-biographie.de/sfz21241.html)同年3月14日には《アルタメーネ》が上演された。その後はハンブルクを経てミンゴッティ兄弟（Pietro and Angelo Mingotti）の旅の歌劇団と働き、1747年6月29日にドレスデン近郊のピルニッツ城で《ヘラクレスとヘベの婚礼》を、1748年5月14日にウィーンのブルク劇場で《見出されたセミラーミデ》を初演した。同年、一座の指揮者としてコペンハーゲンへ行き、1748〜52年にはプラハのためにオペラを書いた。[（Britannica）](https://www.britannica.com/biography/Christoph-Willibald-Gluck)
+1745年、ミドルセックス卿の招きでロンドンへ渡った。[（Britannica）](https://www.britannica.com/biography/Christoph-Willibald-Gluck)ヘイマーケットの劇場のために書いた《巨人の没落》は1746年1月7日に初演されたが、上演は5回にとどまった。[（Deutsche Biographie）](https://www.deutsche-biographie.de/sfz21241.html)同年3月4日には《アルタメーネ》が上演された。その後はハンブルクを経てミンゴッティ兄弟（Pietro and Angelo Mingotti）の旅の歌劇団と働き、1747年6月29日にドレスデン近郊のピルニッツ城で《ヘラクレスとヘベの婚礼》を、1748年5月14日にウィーンのブルク劇場で《見出されたセミラーミデ》を初演した。同年、一座の指揮者としてコペンハーゲンへ行き、1748〜52年にはプラハのためにオペラを書いた。[（Britannica）](https://www.britannica.com/biography/Christoph-Willibald-Gluck)
 
 1750年9月15日、ウィーンの聖ウルリヒ教会で裕福な商人の娘マリアンネ・ペルギン（Marianne Pergin）と結婚した。二人に子はなく、のちに姪のマリアンネを養女とした。1752〜53年の冬にウィーンに定住し、ザクセン＝ヒルトブルクハウゼン公ヨーゼフ・フリードリヒのもとで初めはコンサートマスター、のちに楽長を務めた。[（Britannica）](https://www.britannica.com/biography/Christoph-Willibald-Gluck)NDB によれば、1754年からドゥラッツォ伯（Giacomo Durazzo）が運営する宮廷劇場の楽長となり、年俸2,000グルデンで約10年その職にあった。[（Deutsche Biographie）](https://www.deutsche-biographie.de/sfz21241.html)1756年にローマで黄金拍車勲章を受けた。[（Britannica）](https://www.britannica.com/biography/Christoph-Willibald-Gluck)1750年代後半からは、ウィーン宮廷のためにパリのオペラ・コミックの台本によるフランス語の喜劇《魔法の木》（1759年）、《矯正された酔漢》（1760年）、《だまされたカーディ》（1761年）などを書き、1764年1月7日の《思いがけない出会い》に至った。[（Britannica）](https://www.britannica.com/biography/Christoph-Willibald-Gluck)
 
@@ -105,7 +105,7 @@ NDB は、グルックがバロックの正歌劇の定型を離れ、レチタ�
 | 作品 | 初演 |
 |---|---|
 | 《アルタセルセ》 | 1741年12月26日、ミラノ |
-| 《デモフォーンテ》 | 1742年、ミラノ |
+| 《デモフォーンテ》 | 1743年1月6日、ミラノ |
 | 《巨人の没落》 | 1746年1月7日、ロンドン |
 | 《ヘラクレスとヘベの婚礼》 | 1747年6月29日、ピルニッツ |
 | 《見出されたセミラーミデ》 | 1748年5月14日、ウィーン |
