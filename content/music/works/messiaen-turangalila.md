@@ -172,6 +172,5 @@ sources:
 
 - **1990年の改訂**：メシアンは1990年に管弦楽法を改訂した。[（Boston Symphony Orchestra）](https://www.bso.org/works/messiaen-turangalila-symphonie)改訂の範囲について、MusicWeb International の評者は細部の修正だろうと推測するにとどめている。ナガノの2000年の録音は改訂版によると表示されている。[（MusicWeb International, 2012）](https://musicweb-international.com/classrev/2012/Aug12/Messiaen_Turangalila_CDA67816p.htm)
 - **初演の録音**：バーンスタインが指揮したリハーサルの約30分の録音が見つかっている。[（Boston Symphony Orchestra）](https://www.bso.org/works/messiaen-turangalila-symphonie)その一部はボストン交響楽団のシンフォニー・ホール100周年記念CDに収められている。[（MusicWeb International, 2005）](https://musicweb-international.com/classRev/2005/Jan05/Turangalila.htm)
-- **演奏時間の資料差**：ボストン交響楽団の作品解説は約80分、同楽団のアーカイブ展示は約90分、エディンバラ国際フェスティバルは約75分とする。録音ではおおむね75〜80分である。
 - **《3つのターラ》**：全曲の初演より前の1948年2月に、3つの楽章がパリで演奏された。「ターラ」はインドのリズム型を指す語で、メシアンは1944年に『わが音楽語法』を出版している。[（Ondine ブックレット）](https://eclassical.textalk.se/shop/17115/art62/4873362-0cece7-761195125151.pdf)
 - **トリスタン三部作**：《ハラウィ》（1945年）、本作（1946〜48年）、《5つのルシャン》（1948年）は、愛を圧倒的で最終的に死に至るものとして扱うトリスタンとイゾルデの伝説を共有している。[（Ondine ブックレット）](https://eclassical.textalk.se/shop/17115/art62/4873362-0cece7-761195125151.pdf)

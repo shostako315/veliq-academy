@@ -58,7 +58,7 @@ IRCAM が示す編成は次のとおりである。[（IRCAM）](https://brahms-
 | 独奏 | トランペット | オーボエ、コーラングレ、クラリネット |
 | 弦楽器 | 弦楽合奏 | 弦楽五部の各1人でもよい |
 
-ニューヨーク・シティ・バレエの解説は、弦楽器を2つのヴァイオリン、ヴィオラ、チェロの四重奏としている。[（New York City Ballet）](https://www.nycballet.com/discover/stories/spotlight-on-the-unanswered-question)木管の代替を「オーボエ3、クラリネット1」とする解説もある。[（Timbre and Orchestration Resource）](https://timbreandorchestration.org/writings/amazing-moments-in-timbre/2019/4/28/the-unanswered-question)
+ニューヨーク・シティ・バレエの解説は、弦楽器を2つのヴァイオリン、ヴィオラ、チェロの四重奏としている。[（New York City Ballet）](https://www.nycballet.com/discover/stories/spotlight-on-the-unanswered-question)
 
 演奏時間は約6分である。[（IRCAM）](https://brahms-old.ircam.fr/en/works/work/9439)[（Boston Symphony Orchestra）](https://bso.org/works/the-unanswered-question)ベルリン・フィルハーモニーの解説は「約5分」と書いている。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/charles-ives-the-unanswered-question-revised-version-from-1935)
 
@@ -115,4 +115,3 @@ IRCAM が示す編成は次のとおりである。[（IRCAM）](https://brahms-
 - **2つの稿**：最初の室内合奏の稿（1908年ごろ）と、1930年代の改訂稿がある。1946年の初演は改訂稿による。[（Boston Symphony Orchestra）](https://bso.org/works/the-unanswered-question)作曲年を1906年、1906〜07年、1908年とする資料が並存するのは、スケッチ、最初の稿、改訂のどれを基準にするかによる。
 - **序文が加えられた時期**：バークホルダーは、曲の内容を説明する文章が1930年代の改訂の際に加えられたとしている。[（Charles Ives at 150）](https://charlesivesat150.iu.edu/items/show/20)
 - **エマソンとの関係**：ニューヨーク・シティ・バレエの解説は、ラルフ・ウォルドー・エマソン（Ralph Waldo Emerson）の詩《スフィンクス》（1841年）とこの曲を結びつける説を紹介している。アイヴズ自身はこの関係を明言していない。アイヴズはイェールでエマソンについての卒業論文を書いている。[（New York City Ballet）](https://www.nycballet.com/discover/stories/spotlight-on-the-unanswered-question)
-- **代替編成**：印刷譜は木管とトランペットに代替楽器を認めている。解説によって代替の組み合わせの記述が異なる（「フルート2、オーボエ1、クラリネット1」とする IRCAM と、「オーボエ3、クラリネット1」とするノーブル）。

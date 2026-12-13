@@ -32,7 +32,7 @@ sources:
 
 ### 作曲とコンクール
 
-ペンデレツキ（Krzysztof Penderecki）がこの曲を書いたのは1960年、26歳のときで、Culture.pl はこれを彼の4作目の作品と数えている。[（Culture.pl）](https://culture.pl/pl/dzielo/krzysztof-penderecki-tren-ofiarom-hiroszimy)作曲年を1959〜61年とする資料もある。[（Culture.pl 中国語版）](https://culture.pl/zht/article/%E5%85%8B%E6%97%A5%E4%BB%80%E6%89%98%E5%A4%AB%E6%BD%98%E5%BE%B7%E5%88%97%E8%8C%A8%E5%9F%BA%E5%A4%9A%E9%9D%A2%E4%BA%BA%E7%94%9F)
+ペンデレツキ（Krzysztof Penderecki）がこの曲を書いたのは1960年、26歳のときで、Culture.pl はこれを彼の4作目の作品と数えている。[（Culture.pl）](https://culture.pl/pl/dzielo/krzysztof-penderecki-tren-ofiarom-hiroszimy)
 
 最初の題は《8分37秒》で、総譜に書かれた演奏時間をそのまま題にしたものである。アダム・ミツキェヴィチ・インスティテュート（IAM）は、これをケージ（John Cage）の《4分33秒》になぞらえた題としている。[（IAM）](https://iam.pl/en/node/10419)
 
@@ -130,7 +130,6 @@ Culture.pl は、スタンリー・キューブリック（Stanley Kubrick）の
 ## もっと深く
 
 - **題と献呈の後付け**：曲は抽象的な題《8分37秒》で書かれ、題と献呈は作曲の後に決まった。IAM はポーランド放送の音楽部長の反応を、Culture.pl は国外へ送る前の改題と、形式主義批判を避けるためとみる見方を記しており、改題の動機の説明は資料によって異なる。[（IAM）](https://iam.pl/en/node/10419)[（Culture.pl 中国語版）](https://culture.pl/zht/article/%E5%85%8B%E6%97%A5%E4%BB%80%E6%89%98%E5%A4%AB%E6%BD%98%E5%BE%B7%E5%88%97%E8%8C%A8%E5%9F%BA%E5%A4%9A%E9%9D%A2%E4%BA%BA%E7%94%9F)
-- **作曲年**：多くの資料は1960年とするが、1959〜61年とする資料、1961年とする楽譜の目録もある。[（Culture.pl 中国語版）](https://culture.pl/zht/article/%E5%85%8B%E6%97%A5%E4%BB%80%E6%89%98%E5%A4%AB%E6%BD%98%E5%BE%B7%E5%88%97%E8%8C%A8%E5%9F%BA%E5%A4%9A%E9%9D%A2%E4%BA%BA%E7%94%9F)[（Kalmus）](https://content.alfred.com/catpages/36-A701001.pdf)
 - **初演の数え方**：1961年5月の放送初演と、9月22日のワルシャワの秋での公開初演の2つがある。[（IAM）](https://iam.pl/en/node/10419)[（POLMIC）](https://archiwumcyfrowe.polmic.pl/pub/material?id=785)
 - **題の訳**：英語では「Threnody to the Victims of Hiroshima」と「Threnody for the Victims of Hiroshima」の両方が使われる。ポーランド語の原題は《Tren – Ofiarom Hiroszimy》。[（Culture.pl）](https://culture.pl/pl/dzielo/krzysztof-penderecki-tren-ofiarom-hiroszimy)
 - **記譜の影響**：ペンデレツキが考案した奏法の記号は、後の図形楽譜で一般に使われるようになった。[（IAM）](https://iam.pl/en/node/10419)

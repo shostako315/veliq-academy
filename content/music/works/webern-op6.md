@@ -132,8 +132,5 @@ sources:
 
 ## もっと深く
 
-- **作曲年**：ユニヴァーサル・エディションとギッタルトは1909年、ロンドン交響楽団のノートは1909〜10年、ロサンゼルス・フィルのノートは1910年とする。
-- **献呈**：ロサンゼルス・フィルとロンドン交響楽団のノートはシェーンベルクへの献呈とするが、バード大学のオーケストラ・ナウ（The Orchestra Now）のノートは父への献呈としている。[（The Orchestra Now）](https://ton.bard.edu/weberns-six-pieces-for-orchestra)どの版にどの献辞が付くかは、今回確かめた資料では確かめられなかった。
 - **母の追悼と葬送行進曲**：母の追悼という成立の事情はロンドン交響楽団のノートによる。第4曲の「Marcia funebre」の表示は後に外された。[（Universal Edition）](https://universaledition.com/en/Works/6-Pieces/P0004764)
-- **改訂版の編成の記載の違い**：IRCAM のデータベースは改訂版の打楽器を5人、フルートをピッコロ1とフルート1としており、ギッタルトの記述（フルート2、2番がピッコロ持ち替え）と書き方が異なる。[（IRCAM）](https://brahms-old.ircam.fr/en/works/work/12650)
 - **私家版の作品番号**：1913年の私家版では「作品4」とされていた。[（Henk Guittart）](https://www.henkguittart.com/wp-content/uploads/2023/12/Anton-Webern-Essay-about-Op-6-and-its-three-versions-by-Henk-Guittart.pdf)

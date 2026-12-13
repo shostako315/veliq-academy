@@ -126,6 +126,4 @@ Wise Music の解説によれば、ソナタ形式に近い楽章は1つもな�
 ## もっと深く
 
 - **民謡の数**：作曲当時のリッサと1981年のスタッキーは8つの民謡を特定した。トマスが2002年に見つけたフォルダーからは、ルトスワフスキがコルベルクの写譜69曲から11曲を選んだことがわかる。[（Adrian Thomas）](https://onpolishmusic.com/prog-notes/%e2%80%a2-2009-lutoslawski-concerto-for-orchestra/)
-- **第1楽章の形**：Wise Music は A-B-A、PWM はアーチ形（A-B-C-B1-C1-B2-A1）としている。
-- **パッサカリアの変奏の数**：ウィンストン・セーラム交響楽団の解説は18の変奏とし、PWM の解説は12通りほどの楽器の組み合わせとしている。総譜による照合はしていない。
 - **バルトークとの関係**：題名と大枠はバルトークの同名曲にならうが、ルトスワフスキはその後、民俗音楽を作風の中心に置き続けなかった。[（Winston-Salem Symphony）](https://www.wssymphony.org/program-notes/lutoslawski-concerto-for-orchestra/)次の作品群では12音技法、続いて管理された偶然性へ進んだ。

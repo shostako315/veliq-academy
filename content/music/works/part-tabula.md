@@ -55,8 +55,6 @@ sources:
 
 出典：[（Arvo Pärt Centre）](https://www.arvopart.ee/en/arvo-part/work/537/)[（Boston Symphony Orchestra）](https://www.bso.org/works/part-tabula-rasa)
 
-初演のピアノをシュニトケとする資料もある。[（IRCAM）](https://brahms.ircam.fr/works/work/30231)[（Estonian Music Information Centre）](https://www.emic.ee/concert--tabula-rasa---33-years-later-)
-
 この演奏会はクレーメルの30歳の誕生日を記念するもので、シュニトケの合奏協奏曲第1番も演奏された。エストニアの作曲家トイヴォ・トゥレヴ（Toivo Tulev）はこの演奏会を聴いている。[（Holland Festival）](https://hollandfestival.nl/en/tabula-rasa-tallinn-30-9-77)ペルトの妻ノラ・ペルト（Nora Pärt）は、「初演の後に講堂を満たしたあの静けさを、二度と経験したことがない」と述べている。[（Arvo Pärt Centre）](https://www.arvopart.ee/en/arvo-part/work/537/)
 
 ### 出版
@@ -125,7 +123,5 @@ Apple Music Classical が挙げる録音から、演奏者と年（同サイト�
 
 ## もっと深く
 
-- **委嘱者**：アルヴォ・ペルト・センターとロサンゼルス・フィルハーモニックはクレーメルの依頼・提案とし、ボストン交響楽団はクラスの委嘱とする。[（Arvo Pärt Centre）](https://www.arvopart.ee/en/arvo-part/work/537/)[（Boston Symphony Orchestra）](https://www.bso.org/works/part-tabula-rasa)
-- **初演のピアニスト**：アルヴォ・ペルト・センターとボストン交響楽団はヘリュ・タウク、IRCAM とエストニア音楽情報センターはシュニトケとしている。初演の管弦楽はいずれの資料もエストニアの室内管弦楽団、指揮はクラスとしている。ECM の録音のリトアニア室内管弦楽団とソンデツキスは初演の演奏者ではない。[（Arvo Pärt Centre）](https://www.arvopart.ee/en/arvo-part/work/537/)[（IRCAM）](https://brahms.ircam.fr/works/work/30231)
 - **シュニトケとの組み合わせ**：この曲はシュニトケの合奏協奏曲第1番と同じ演奏会のために書かれ、同じ編成をとる。オランダ音楽祭は、この2曲を組んだ1977年の演奏会を再現する企画を行った。[（Holland Festival）](https://hollandfestival.nl/en/tabula-rasa-tallinn-30-9-77)
 - **研究**：ケヴィン・C・カーンズ（Kevin C. Karnes）の『Arvo Pärt's Tabula Rasa』（オックスフォード大学出版局、2017年）は、この曲だけを扱った最初の研究書で、未整理の資料を用い、ティンティナブリの発見の経緯、正教の修道的実践、戦後の電子音楽、1970年代ソ連の多様式主義との関係、西側への紹介と1980年のペルトの出国を論じている。[（Arvo Pärt Centre）](https://www.arvopart.ee/en/?p=10372)[（Politics and Prose）](https://politics-prose.com/book/9780190468989)
