@@ -53,3 +53,7 @@ cd veliq-academy && python3 -m http.server 8080
 - 美術の記事の題名（h1）は、カタカナの語を `.kn` で包んで語の途中で折り返さない
 - 確認記録：`docs/factlog/art-expansion-2026-11-18.md`
 
+
+## 2026-12-13 の変更（入門）
+- 入門の分野：音楽 `content/music/intro/<slug>.md` → `/music/intro/<slug>/`、美術 `content/art/basics/<slug>.md` → `/art/basics/<slug>/`（美術は section 名が音楽と重ならないよう `basics`）。前付けの `order` で読む順に並び、音楽・美術の学科トップの最初に「はじめての方へ」として出る
+- 見出しの手書き番号を外す処理が「1600年前後」「3種類の」のような数字で始まる見出しの数字まで消していたのを直した（番号は「1.」「2-1」のように区切りか空白が続くときだけ外す）

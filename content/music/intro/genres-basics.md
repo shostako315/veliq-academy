@@ -4,7 +4,7 @@ slug: genres-basics
 section: intro
 order: 2
 summary: 交響曲はオーケストラだけの多楽章の曲、協奏曲は独奏者とオーケストラの曲、ソナタは1〜2人で弾く器楽曲で、曲名には番号・調・作品番号が並ぶ。
-aliases: ["曲の種類", "ジャンル", "楽章", "作品番号", "ケッヘル番号", "BWV"]
+aliases: ["曲の種類", "楽章", "ケッヘル番号"]
 updated: 2026-12-13
 sources:
   - "Encyclopædia Britannica「Symphony summary」（定義、名の由来、1750年ごろのメヌエットの楽章、ハイドン・モーツァルト・ベートーヴェンの曲数）. https://www.britannica.com/summary/symphony-music（閲覧日 2026-11-10）"
