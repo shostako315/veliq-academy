@@ -78,7 +78,7 @@ sources:
 
 ### 弦楽四重奏曲
 
-弦楽四重奏曲は、作品3を除いて78曲とされる。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/franz-joseph-haydn)1781年の作品33はモーツァルトの6曲の四重奏曲（1785年にハイドンに献呈）のきっかけになった。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/wolfgang-amadeus-mozart-symphony-no-41-in-c-major-k-551-jupiter)
+弦楽四重奏曲は68曲とされる。かつては83曲と数えられたが、編曲と偽作（作品3など）が含まれていた。[（Wikipedia 英語版「List of string quartets by Joseph Haydn」）](https://en.wikipedia.org/wiki/List_of_string_quartets_by_Joseph_Haydn)1781年の作品33はモーツァルトの6曲の四重奏曲（1785年にハイドンに献呈）のきっかけになった。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/wolfgang-amadeus-mozart-symphony-no-41-in-c-major-k-551-jupiter)
 
 ### 調の配置——パリ交響曲とモーツァルト
 

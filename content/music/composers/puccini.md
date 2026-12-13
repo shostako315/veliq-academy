@@ -74,7 +74,7 @@ sources:
 
 1907年2月11日、プッチーニはメトロポリタン歌劇場の《蝶々夫人》に立ち会った。同劇場で1910年12月10日に《西部の娘》が初演された。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/puccini)指揮はアルトゥーロ・トスカニーニ（Arturo Toscanini）であった。[（Britannica）](https://www.britannica.com/EBchecked/topic/482661)《つばめ》はウィーンの出版社の委嘱で書かれ[（Comitato Puccini）](https://www.comitatopuccini.it/en/the-maestro/)、1917年3月27日にモンテカルロで初演された。《外套》《修道女アンジェリカ》《ジャンニ・スキッキ》の3つの一幕オペラは、1918年12月14日にメトロポリタン歌劇場で一晩に初演された。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/puccini)
 
-トッレ・デル・ラーゴには没する3年ほど前まで住み、その後ヴィアレッジョに移った。[（Britannica）](https://www.britannica.com/EBchecked/topic/482661)1924年2月に喉の痛みが始まり、9か月後に喉の腫瘍と診断された。プッチーニは息子アントーニオとブリュッセルに行き、放射性の針を用いるラジウム治療と気管切開を受けた。[（Opera Australia）](https://features.opera.org.au/turandot-finale/)11月28日の午後6時ごろに心臓発作を起こして意識を失い、29日の朝に没した。[（Comitato Puccini）](https://www.comitatopuccini.it/en/the-maestro/)葬儀はスカラ座で行われ、遺体はトッレ・デル・ラーゴの家に移された。のちにエルヴィーラとアントーニオもそこに葬られた。[（Britannica）](https://www.britannica.com/EBchecked/topic/482661)
+トッレ・デル・ラーゴには没する3年ほど前まで住み、その後ヴィアレッジョに移った。[（Britannica）](https://www.britannica.com/EBchecked/topic/482661)1924年2月に喉の痛みが始まり、9か月後に喉の腫瘍と診断された。プッチーニは息子アントーニオとブリュッセルに行き、放射性の針を用いるラジウム治療と気管切開を受けた。[（Opera Australia）](https://features.opera.org.au/turandot-finale/)11月28日の午後6時ごろに心臓発作を起こして意識を失い、29日の朝に没した。[（Comitato Puccini）](https://www.comitatopuccini.it/en/the-maestro/)ミラノでの葬儀は1924年12月3日に大聖堂（ドゥオーモ）で行われ、トスカニーニがスカラ座の管弦楽団を指揮して《エドガール》の葬送の音楽を演奏した。[（il Post）](https://www.ilpost.it/flashes/giacomo-puccini-funerali-video/)遺体はトッレ・デル・ラーゴの家に移された。のちにエルヴィーラとアントーニオもそこに葬られた。[（Britannica）](https://www.britannica.com/EBchecked/topic/482661)
 
 ## 作風
 
