@@ -143,4 +143,3 @@ IRCAM の概説によれば、声部はシュプレッヒシュティンメの�
 - **スケッチと先行作品からの転用**：モルデンハウアー・アーカイヴのスケッチには、第54〜102小節の草稿と第103〜114小節のスケッチを含む紙があり、そこに書かれた7つの音の配列には「Oubli, signal lapidé（忘却、石打たれた信号）」と記されている。アーカイヴの解説は、これを構造上の要素が転用された先行作品としている[（Library of Congress）](https://www.loc.gov/collections/moldenhauer-archives/articles-and-essays/guide-to-archives/pierre-boulez/)。
 - **「変奏」という語を避けた**：同じ解説によれば、ブーレーズは注釈や前奏・後奏がもとの曲と結びつくこの構造を「変奏」と呼ぶことを避けた[（Library of Congress）](https://www.loc.gov/collections/moldenhauer-archives/articles-and-essays/guide-to-archives/pierre-boulez/)。
 - **作曲年の表記**：作曲期間は資料により1952〜55年、1953〜55年と書かれる。初演予定だった1954年以後も改訂が続き、第9曲が加えられた。
-- **アメリカでの指揮デビューの年**：ロサンゼルス・フィルの解説は1957年の《ル・マルトー》アメリカ初演をブーレーズのアメリカでの指揮デビューとし、オックスフォードの音楽事典は1964年のクリーヴランド管弦楽団への客演をアメリカでの指揮デビューとしている[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/pierre-boulez)。
