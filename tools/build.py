@@ -103,6 +103,26 @@ LINGUA_GROUPS = ["はじめの一歩", "場面"]
 FACULTIES = [("music", "音楽"), ("art", "美術"), ("lingua", "語学")]
 FAC_NAME = dict(FACULTIES)
 FAQ_TITLE = "よくある質問"
+# 一覧の頁の題（検索結果に出る <title>。h1 とパンくずは分野名のまま）。題の重複（「オペラ」「入門」）を避ける
+INDEX_TITLE = {
+    ("music", "intro"): "クラシック音楽入門｜はじめての方へ",
+    ("music", "history"): "西洋音楽史の記事一覧",
+    ("music", "orchestra"): "オーケストラの歴史｜記事一覧",
+    ("music", "conductors"): "指揮者の歴史と役割｜記事一覧",
+    ("music", "instruments"): "オーケストラの楽器｜記事一覧",
+    ("music", "opera"): "オペラの歴史｜記事一覧",
+    ("music", "early"): "古楽｜記事一覧",
+    ("music", "theory"): "楽典と音楽理論｜読む順の記事一覧",
+    ("art", "basics"): "美術入門｜はじめての方へ",
+    ("art", "western"): "西洋美術史の記事一覧",
+    ("art", "japan"): "日本美術史の記事一覧",
+    ("art", "artists"): "画家の一覧｜生涯と代表作",
+    ("art", "sculpture-architecture"): "彫刻と建築の記事一覧",
+    ("art", "museums"): "美術館の記事一覧",
+}
+# 記事の公開日（Article の datePublished）。tools/published.py が git の履歴から作る。無い頁は updated を使う
+_PUB_FILE = Path(__file__).resolve().parent / "published.json"
+PUBLISHED = json.loads(_PUB_FILE.read_text(encoding="utf-8")) if _PUB_FILE.exists() else {}
 
 
 VQ_ORG = '<script type="application/ld+json" id="vq-org">{"@context":"https://schema.org","@type":"Organization","@id":"https://veliq-academy.com/#org","name":"Veliq Academy","url":"https://veliq-academy.com/","brand":{"@type":"Brand","name":"VELIQ"},"parentOrganization":{"@type":"Organization","@id":"https://veliq.jp/#org","name":"VELIQ","alternateName":"ヴェリーク","url":"https://veliq.jp/"},"sameAs":["https://veliq.jp/"]}</script>\n'
@@ -823,6 +843,19 @@ def head(title, desc, path, ld, og_type="article", noindex=False):
 """
 
 
+def seo_of(a, title, desc):
+    """検索結果に出る題と説明。前付けの seo_title・description があればそれを使う。
+    h1・一覧・用語リンクは title、頁の冒頭の要約は summary のままにする（題を検索の言葉に寄せても頁の中の表記は変えない）"""
+    a = a or {}
+    return str(a.get("seo_title") or title), str(a.get("description") or desc)
+
+
+def app_href(cur=""):
+    """「Veliq アプリで学ぶ」の行き先。音楽の頁は field=music、美術の頁は field=art を付ける（語学とトップは付けない）"""
+    f = "music" if cur == "concerts" else fac_of(cur)
+    return f"{APP}?from=academy" + (f"&amp;field={f}" if f in ("music", "art") else "")
+
+
 def fac_of(cur):
     """cur（分野の id）→ 学科"""
     if cur in ("art",) or cur in ART_SEC_NAME:
@@ -891,20 +924,20 @@ def header(S, cur):
 </header>
 <div class="menu" id="navMenu">
   {music_menu(music, cur)}
-  {ag}<div class="mg"><div class="mh">公演・Club</div><div class="ml"><a href="/concerts/">演奏会</a>{cl}<a href="{APP}?from=academy">Veliq アプリで学ぶ</a><a href="{CLUB}">Veliq Club に入会する</a></div></div>
+  {ag}<div class="mg"><div class="mh">公演・Club</div><div class="ml"><a href="/concerts/">演奏会</a>{cl}<a href="{app_href(cur)}">Veliq アプリで学ぶ</a><a href="{CLUB}">Veliq Club に入会する</a></div></div>
   <div class="mfoot">運営：{PUBLISHER}・監修：{SUPERVISOR}</div>
 </div>
 """
 
 
-def footer(S, extra_js=""):
+def footer(S, extra_js="", cur=""):
     """1列のフッター：4つの区分を折りたたみ（学科／公演・Club／運営／法的）。行は44px・15px"""
     def grp(title, links, open_=False):
         a = "".join(f'<a href="{h}">{esc(t)}</a>' for h, t in links)
         return f'<details class="gf-s"{" open" if open_ else ""}><summary>{esc(title)}</summary><div class="gf-l">{a}</div></details>'
     fac = [("/music/", "音楽")] + ([("/art/", "美術")] if S.arts_of("art") else []) + ([("/lingua/", "語学")] if S.arts_of("lingua") else [])
     conc = [("/concerts/", "演奏会")] + [(f'/concerts/{e["id"]}/', e["title"]) for e in S.events] + \
-        [(f"{APP}?from=academy", "Veliq アプリで学ぶ"), (CLUB, "Veliq Club")]
+        [(app_href(cur), "Veliq アプリで学ぶ"), (CLUB, "Veliq Club")]
     ops = [(VO, "VariOrchestra"), ("https://veliq.jp/", "VELIQ"), ("mailto:info@variorchestra.com", "お問い合わせ")]
     legal = [("/privacy", "プライバシーポリシー")]
     return f"""<footer class="gf">
@@ -941,10 +974,16 @@ def crumbs(items):
 def article_ld(title, desc, path, modified=None, about=None):
     d = {"@context": "https://schema.org", "@type": "Article", "headline": title[:110], "description": desc,
          "inLanguage": "ja", "mainEntityOfPage": url_of(path), "url": url_of(path),
+         "author": {"@type": "Person", "name": SUPERVISOR, "jobTitle": SUPERVISOR_ROLE, "description": "監修"},
          "reviewedBy": {"@type": "Person", "name": SUPERVISOR, "jobTitle": SUPERVISOR_ROLE},
          "publisher": {"@type": "Organization", "name": PUBLISHER, "url": VO}}
-    if modified:
-        d["dateModified"] = modified
+    # 公開日は git の履歴（tools/published.json）。無い頁（新しい記事・データだけの頁）は更新日を公開日にする
+    pub = PUBLISHED.get(path) or modified
+    if pub and modified and str(pub) > str(modified):
+        pub = modified
+    if pub:
+        d["datePublished"] = str(pub)
+        d["dateModified"] = str(modified or pub)
     if about:
         d["about"] = about
     return d
@@ -1028,7 +1067,7 @@ def page(S, path, title, desc, body, ld, cur="", lastmod=None, og="article", ext
     if fq:
         ld = list(ld) + [fq]
     write(S, path, head(title, desc, path, ld, og) + header(S, cur) +
-          f'<main id="main" class="va-main"><div class="wrap">{body}</div></main>\n' + footer(S, extra_js),
+          f'<main id="main" class="va-main"><div class="wrap">{body}</div></main>\n' + footer(S, extra_js, cur),
           lastmod, title)
 
 
@@ -1260,11 +1299,14 @@ def build_work(S, wid):
         comp["musicalKey"] = v["key"]
     if v["catalog"]:
         comp["identifier"] = v["catalog"]
-    if sub:
-        comp["alternateName"] = sub
-    ld = [article_ld(v["title"], v["desc"], v["path"], v["updated"], {"@id": url_of(v["path"]) + "#work"}), bld,
+    # 通称（前付けの aka。例：第九・合唱付き）は MusicComposition の別名に入れる
+    alt = ([sub] if sub else []) + [str(x) for x in ((a or {}).get("aka") or [])]
+    if alt:
+        comp["alternateName"] = alt[0] if len(alt) == 1 else alt
+    st, sd = seo_of(a, f'{S.short(c)} {v["title"]}' if c and S.short(c) not in v["title"] else v["title"], v["desc"] or v["title"])
+    ld = [article_ld(v["title"], sd, v["path"], v["updated"], {"@id": url_of(v["path"]) + "#work"}), bld,
           dict(comp, **{"@id": url_of(v["path"]) + "#work"})]
-    page(S, v["path"], f'{S.short(c)} {v["title"]}' if c and S.short(c) not in v["title"] else v["title"], v["desc"] or v["title"],
+    page(S, v["path"], st, sd,
          bc + f'<article class="va-art">{hd}{meta}{body}{t}</article>', ld, "works", v["updated"])
 
 
@@ -1337,8 +1379,9 @@ def build_composer(S, c):
         person["deathDate"] = str(c["died"])
     if c.get("portrait"):
         person["image"] = c["portrait"]
-    ld = [article_ld(c["name"], desc, path, (a or {}).get("updated"), {"@id": url_of(path) + "#person"}), bld, person]
-    page(S, path, c["name"], desc, bc + f'<article class="va-art">{hd}{body}{t}</article>', ld, "composers",
+    st, sd = seo_of(a, f'{c["name"]}（{S.life(c)}）', desc)
+    ld = [article_ld(c["name"], sd, path, (a or {}).get("updated"), {"@id": url_of(path) + "#person"}), bld, person]
+    page(S, path, st, sd, bc + f'<article class="va-art">{hd}{body}{t}</article>', ld, "composers",
          (a or {}).get("updated"))
 
 
@@ -1383,8 +1426,9 @@ def build_era(S, e, i):
     desc = (a or {}).get("summary") or e.get("shortDescription") or e["name"]
     hd = f'<header class="va-hd">' + tagline("music", ("eras", SEC_NAME["eras"]), (a or {}).get("updated")) + \
         f'<h1>{esc((a or {}).get("title") or e["name"])}</h1><p class="va-lede">{esc(desc)}</p></header>'
-    ld = [article_ld(e["name"], desc, path, (a or {}).get("updated")), bld]
-    page(S, path, f'{e["name"]}（{e.get("period", "")}）', desc, bc + f'<article class="va-art">{hd}{meta}{body}{t}</article>', ld, "eras",
+    st, sd = seo_of(a, f'{e["name"]}（{e.get("period", "")}）', desc)
+    ld = [article_ld(e["name"], sd, path, (a or {}).get("updated")), bld]
+    page(S, path, st, sd, bc + f'<article class="va-art">{hd}{meta}{body}{t}</article>', ld, "eras",
          (a or {}).get("updated"))
 
 
@@ -1432,8 +1476,9 @@ def build_concept(S, k):
     hd = f'<header class="va-hd">' + tagline("music", ("concepts", SEC_NAME["concepts"]), (a or {}).get("updated")) + \
         f'<h1>{esc((a or {}).get("title") or k["title"])}</h1>' + \
         (f'<p class="va-en" lang="en">{esc(k["titleEn"])}</p>' if k.get("titleEn") else "") + f'<p class="va-lede">{esc(desc)}</p></header>'
-    ld = [article_ld(k["title"], desc, path, (a or {}).get("updated")), bld]
-    page(S, path, k["title"], desc, bc + f'<article class="va-art">{hd}{meta}{body}{t}</article>', ld, "concepts",
+    st, sd = seo_of(a, k["title"], desc)
+    ld = [article_ld(k["title"], sd, path, (a or {}).get("updated")), bld]
+    page(S, path, st, sd, bc + f'<article class="va-art">{hd}{meta}{body}{t}</article>', ld, "concepts",
          (a or {}).get("updated"))
 
 
@@ -1488,8 +1533,9 @@ def build_article(S, a):
     h1 = kana_nobr(a["title"]) if fac == "art" else esc(a["title"])
     hd = (a.get("hero") or "") + f'<header class="va-hd">' + tagline(fac, (sec_, sn), a.get("updated")) + f'<h1>{h1}</h1>' + \
         (f'<p class="va-lede">{esc(a["summary"])}</p>' if a.get("summary") else "") + '</header>'
-    ld = [article_ld(a["title"], desc, path, a.get("updated")), bld]
-    page(S, path, a["title"], desc, bc + f'<article class="va-art">{hd}{meta}{body}{t}</article>', ld, sec_, a.get("updated"))
+    st, sd = seo_of(a, a["title"], desc)
+    ld = [article_ld(a["title"], sd, path, a.get("updated")), bld]
+    page(S, path, st, sd, bc + f'<article class="va-art">{hd}{meta}{body}{t}</article>', ld, sec_, a.get("updated"))
 
 
 def kana_nobr(t):
@@ -1547,8 +1593,9 @@ def build_lingua_unit(S, a, bc, bld):
     desc = a.get("summary") or a["title"]
     hd = f'<header class="va-hd">' + tagline("lingua", (s, sn), a.get("updated")) + f'<h1>{esc(a["title"])}</h1>' + \
         (f'<p class="va-lede">{esc(a["summary"])}</p>' if a.get("summary") else "") + '</header>'
-    ld = [article_ld(a["title"], desc, path, a.get("updated"), about={"@type": "Language", "name": sn, "alternateName": s}), bld]
-    page(S, path, a["title"], desc, bc + f'<article class="va-art">{hd}<div class="va-body">{a["html"]}</div>{t}</article>', ld, s, a.get("updated"))
+    st, sd = seo_of(a, a["title"], desc)
+    ld = [article_ld(a["title"], sd, path, a.get("updated"), about={"@type": "Language", "name": sn, "alternateName": s}), bld]
+    page(S, path, st, sd, bc + f'<article class="va-art">{hd}<div class="va-body">{a["html"]}</div>{t}</article>', ld, s, a.get("updated"))
 
 
 def build_lingua(S):
@@ -1634,7 +1681,7 @@ def build_indexes(S):
         ordered = any(x.get("order") for x in arts)
         if ordered:
             arts = sorted(arts, key=lambda x: (int(x.get("order") or 999),))
-        page(S, path, n, f"{n}の記事{len(arts)}本。", bc + f'<header class="va-hd"><h1>{esc(n)}</h1><p class="va-lede">記事 {len(arts)}本。{"読む順。" if ordered else "新しい順。"}</p></header>' +
+        page(S, path, INDEX_TITLE.get(("music", s), n), f"{n}の記事{len(arts)}本。", bc + f'<header class="va-hd"><h1>{esc(n)}</h1><p class="va-lede">記事 {len(arts)}本。{"読む順。" if ordered else "新しい順。"}</p></header>' +
              rows([(a["path"], a["title"], a.get("summary")) for a in arts]), [bld], s,
              max(str(a.get("updated", "")) for a in arts) or None)
 
@@ -1667,7 +1714,7 @@ def build_art(S):
         ordered = any(x.get("order") for x in arts)
         if ordered:
             arts = sorted(arts, key=lambda x: (int(x.get("order") or 999),))
-        page(S, path, n, f"{n}の記事{len(arts)}本。", bc + f'<header class="va-hd"><h1>{esc(n)}</h1><p class="va-lede">記事 {len(arts)}本。{"読む順。" if ordered else "新しい順。"}</p></header>' +
+        page(S, path, INDEX_TITLE.get(("art", s), n), f"{n}の記事{len(arts)}本。", bc + f'<header class="va-hd"><h1>{esc(n)}</h1><p class="va-lede">記事 {len(arts)}本。{"読む順。" if ordered else "新しい順。"}</p></header>' +
              rows([(a["path"], a["title"], a.get("summary")) for a in arts]), [bld], s,
              max(str(a.get("updated", "")) for a in arts) or None)
     path = "/art/"
@@ -1923,7 +1970,7 @@ def wrap_static(S, name, title, cur=""):
         ld = []
         inner_wrapped = inner.strip()
     out = head(title, desc, url, ld, "article", noindex=noindex) + header(S, cur) + \
-        f'<main id="main" class="va-main va-doc"><div class="wrap"><div class="va-art va-body">\n{inner_wrapped}\n</div></div></main>\n' + footer(S)
+        f'<main id="main" class="va-main va-doc"><div class="wrap"><div class="va-art va-body">\n{inner_wrapped}\n</div></div></main>\n' + footer(S, cur=cur)
     p.write_text(out, encoding="utf-8")
     if not noindex:
         S.pages.append((url, S.data_mtime, title))
