@@ -69,7 +69,7 @@ sources:
 | ドイツ語 | 読み | 日本語訳 |
 |---|---|---|
 | Wem der große Wurf gelungen, | ヴェーム デル グローセ ヴルフ ゲルンゲン | 大きな賭けに勝った者、 |
-| Eines Freundes Freund zu sein, | アイネス フロインデス フロイント ツー ザイン | ひとりの友の友になれた者、 |
+| Eines Freundes Freund zu sein, | アイネス フロインデス フロイント ツー ザイン | すなわち、ひとりの友の友になれた者、 |
 | Wer ein holdes Weib errungen, | ヴェール アイン ホルデス ヴァイプ エルルンゲン | やさしい妻を得た者は、 |
 | Mische seinen Jubel ein! | ミッシェ ザイネン ユーベル アイン | 喜びの声を合わせよ。 |
 | Ja, wer auch nur eine Seele | ヤー ヴェール アウホ ヌール アイネ ゼーレ | そうだ、ただひとつの魂でも |
