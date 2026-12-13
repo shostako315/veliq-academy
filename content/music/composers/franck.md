@@ -1,5 +1,7 @@
 ---
 title: セザール・フランク
+seo_title: "フランク（1822–1890）｜交響曲とヴァイオリン・ソナタ"
+description: "交響曲 ニ短調、ヴァイオリン・ソナタ イ長調、ピアノ五重奏曲、オルガン曲を書いた作曲家・オルガン奏者。リエージュで生まれ、パリのサント＝クロティルド教会のオルガン奏者と音楽院の教授を務めた。"
 slug: franck
 section: composers
 summary: 1822年12月10日にリエージュで生まれ、1890年11月8日にパリで没した作曲家・オルガン奏者。1858年ごろからパリのサント＝クロティルド教会のオルガン奏者を務め、1872年にパリ音楽院のオルガン教授となった。交響曲 ニ短調、ヴァイオリン・ソナタ イ長調、ピアノ五重奏曲 ヘ短調、オラトリオ《至福》、オルガンのための《6つの小品》《3つのコラール》を書いた。
@@ -17,7 +19,6 @@ sources:
   - "David Allen「What happened to one of classical music's most popular pieces?」The New York Times 2022年3月18日（artdaily 2022年3月21日転載。交響曲の米英での演奏頻度、第一次世界大戦期の受容）. https://artdaily.com/news/144707/What-happened-to-one-of-classical-music-s-most-popular-pieces-（閲覧日 2026-11-07）"
   - "Gramophone「César Franck: Top 10 Recordings」2024年6月20日（推薦盤の演奏者とレーベル）. https://gramophone.co.uk/articles/cesar-franck-top-10-recordings（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - **1822年12月10日リエージュ生まれ、1890年11月8日パリ没**。父はワロン系、母はドイツ系で、1835年に一家でパリへ移り、1837年にパリ音楽院に入った。
 > - 1858年ごろからパリのサント＝クロティルド教会のオルガン奏者を没年まで務めた。同教会のカヴァイエ＝コルのオルガンは1859年12月19日に落成した。

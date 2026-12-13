@@ -1,5 +1,7 @@
 ---
 title: ニコライ・リムスキー＝コルサコフ
+seo_title: "リムスキー＝コルサコフ（1844–1908）｜《シェエラザード》"
+description: "《シェエラザード》《スペイン奇想曲》とオペラ15作を書いた「五人組」の一人。サンクトペテルブルク音楽院で作曲と管弦楽法を教え、ムソルグスキーとボロディンの遺作を校訂・管弦楽化した。"
 slug: rimsky-korsakov
 section: composers
 summary: 1844年にロシアのチフヴィンで生まれ、1908年にリュベンスクで没した作曲家。海軍兵学校を出て士官となり、1871年からサンクトペテルブルク音楽院で作曲と管弦楽法を教えた。「五人組」の一人で、オペラ15作のほか、《スペイン奇想曲》《シェエラザード》《ロシアの復活祭》序曲を書き、ムソルグスキーとボロディンの遺作を校訂・管弦楽化した。
@@ -13,7 +15,6 @@ sources:
   - "Gramophone, review「Rimsky-Korsakov The Legend of the Invisible City of Kitezh」（アルブレヒト指揮ネーデルラント・フィル、チェルニャコフ演出、Opus Arte OA1089D）. https://gramophone.co.uk/review/rimsky-korsakov-the-legend-of-the-invisible-city-of-kitezh（閲覧日 2026-11-07）"
   - "Paul Serotsky, review: Rimsky-Korsakov Scheherazade, Beecham / RPO, MusicWeb International, 2003（1957年3月のキングズウェイ・ホールでの録音、独奏スタリク、他の録音）. https://musicweb-international.com/classrev/2003/Aug03/Rimsky_Beecham.htm（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1844年3月18日（旧暦3月6日）チフヴィン生まれ、1908年6月21日（旧暦6月8日）リュベンスク没**。海軍兵学校を出て、1862〜65年に快速帆船アルマーズ号で世界を回った。
 > - 1861年にバラキレフと出会い、バラキレフ、ボロディン、キュイ、ムソルグスキーとともに「五人組」（スターソフの言う「力強い一団」）と呼ばれた。

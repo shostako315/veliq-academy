@@ -1,5 +1,7 @@
 ---
 title: エドワード・エルガー
+seo_title: "エルガー（1857–1934）｜《エニグマ変奏曲》の作曲家"
+description: "《エニグマ変奏曲》、オラトリオ《ゲロンティアスの夢》、交響曲2曲、ヴァイオリン協奏曲、チェロ協奏曲を書いたイギリスの作曲家。作曲を独学で身につけ、1904年にナイトとなった。"
 slug: elgar
 section: composers
 summary: 1857年6月2日にウスター近郊のブロードヒースで生まれ、1934年2月23日にウスターで没したイギリスの作曲家。作曲を独学で身につけ、《エニグマ変奏曲》（1899年）、オラトリオ《ゲロンティアスの夢》（1900年）、交響曲2曲、ヴァイオリン協奏曲（1910年）、チェロ協奏曲（1919年）を書いた。1904年にナイト、1924年に国王の音楽師範、1931年に准男爵となった。
@@ -17,7 +19,6 @@ sources:
   - "YourClassical, Composers Datebook「A Belated Elgar Premiere」（ショーの1932年の手紙、BBCの委嘱、NMC 053）. https://yourclassical.org/episode/2011/02/15/a-belated-elgar-premiere（閲覧日 2026-11-07）"
   - "Gramophone「Abbey Road: 10 of the most famous classical recordings from the iconic studios」（1932年、メニューインとロンドン交響楽団、エルガー指揮のヴァイオリン協奏曲）. https://gramophone.co.uk/articles/abbey-road-10-of-the-most-famous-classical-recordings-from-the-iconic-studios（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1857年6月2日ブロードヒース生まれ、1934年2月23日ウスター没**。父はウスターで楽器店を営み、カトリックの聖ジョージ教会のオルガニストを務めた。
 > - 作曲の正規の教育を受けず、ウスターで楽隊の指揮、ヴァイオリンの教授、オルガニストを務めた。1889年にキャロライン・アリス・ロバーツと結婚した。

@@ -1,5 +1,7 @@
 ---
 title: ピエール・ブーレーズ
+seo_title: "ブーレーズ（1925–2016）｜作曲家・指揮者、IRCAM の創設者"
+description: "《ル・マルトー・サン・メートル》《プリ・スロン・プリ》《レポン》を書いた作曲家・指揮者。BBC交響楽団とニューヨーク・フィルハーモニックの首席指揮者を務め、IRCAM を創設した。"
 slug: boulez
 section: composers
 summary: 1925年にフランスのモンブリゾンで生まれ、2016年にドイツのバーデン＝バーデンで没した作曲家・指揮者。メシアンとレボヴィッツに学び、《ストリュクチュール第1巻》《ル・マルトー・サン・メートル》《プリ・スロン・プリ》《レポン》を書いた。BBC交響楽団とニューヨーク・フィルハーモニックの首席指揮者を務め、IRCAM とアンサンブル・アンテルコンタンポランを創設した。
@@ -15,7 +17,6 @@ sources:
   - "John Henken, Los Angeles Philharmonic「Le marteau sans maître」作品解説（1957年3月のアメリカ初演とアメリカでの指揮デビュー）. https://www.laphil.com/works/le-marteau-sans-maitre（閲覧日 2026-11-07）"
   - "MIT Media Lab「Boulez's shocker from midcentury and the waves it made」（1952年の論文「シェーンベルクは死んだ」）. https://media.mit.edu/articles/boulez-s-shocker-from-midcentury-and-the-waves-it-made（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1925年3月26日フランスのモンブリゾン生まれ、2016年1月5日ドイツのバーデン＝バーデン没**。パリ音楽院でメシアンに和声と作曲を、ルネ・レボヴィッツに十二音技法を学んだ。
 > - 1951〜52年に音の高さだけでなく強弱・音価・アタックにも音列を適用する書法を試み、《ストリュクチュール第1巻》（1952年）を書いた。《ル・マルトー・サン・メートル》は1955年にバーデン＝バーデンで初演された。

@@ -1,5 +1,7 @@
 ---
 title: ジョアキーノ・ロッシーニ
+seo_title: "ロッシーニ（1792–1868）｜《セビリャの理髪師》"
+description: "《セビリャの理髪師》《チェネレントラ》から《ギヨーム・テル》まで、1829年までに約40のオペラを書いたオペラ作曲家。その後は《スターバト・マーテル》《小荘厳ミサ曲》を書き、1868年に没した。"
 slug: rossini
 section: composers
 summary: 1792年に教皇領ペーザロで生まれ、1868年にパリ近郊パッシーで没したオペラ作曲家。1810年から1829年の《ギヨーム・テル》までに約40のオペラを書き、《セビリャの理髪師》（1816年）、《チェネレントラ》（1817年）を初演した。オペラから退いたのちは《スターバト・マーテル》（1842年初演）、《小荘厳ミサ曲》（1864年初演）、《老いの過ち》を書いた。
@@ -14,7 +16,6 @@ sources:
   - "Bärenreiter「Overture to Il barbiere di Siviglia, full score」（《パルミラのアウレリアーノ》の序曲の転用、『Works of Gioachino Rossini』BA 10506）. https://barenreiter.co.uk/overture-to-il-barbiere-di-siviglia-the-barber-of-seville-full-score.html（閲覧日 2026-11-07）"
   - "Richard Osborne, Review: Rossini Il barbiere di Siviglia（DG 435 763-2GH2、アバド）, Gramophone, 1992年12月（ゼッダの批判校訂版を最初に用いたアバドの旧録音）. https://gramophone.co.uk/review/rossini-il-barbiere-di-siviglia-5（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1792年2月29日、教皇領ペーザロ生まれ、1868年11月13日、パリ近郊パッシー没**。父はトランペット奏者、母は脇役の歌手であった。
 > - 1806年からボローニャのリチェオ・ムジカーレで学び、1810年から1829年までに約40のオペラを初演した。**《セビリャの理髪師》は1816年2月20日、ローマのアルジェンティーナ劇場**で初演された。

@@ -1,5 +1,7 @@
 ---
 title: グスタフ・マーラー
+seo_title: "マーラー（1860–1911）｜交響曲第1〜9番と《大地の歌》"
+description: "交響曲第1〜9番と《大地の歌》を完成し、第10番を未完のまま残した作曲家・指揮者。1897年から1907年までウィーン宮廷歌劇場を率い、晩年はニューヨークで指揮した。1911年にウィーンで没した。"
 slug: mahler
 section: composers
 summary: 1860年7月7日にボヘミアのカリシュテで生まれ、1911年5月18日にウィーンで没した作曲家・指揮者。1897年から1907年までウィーン宮廷歌劇場を率い、晩年はニューヨークで指揮した。交響曲第1〜9番と《大地の歌》を完成し、第10番は未完に終わった。
@@ -15,7 +17,6 @@ sources:
   - "Gramophone「Gilbert Kaplan, Mahler expert, has died」（キャプランの生没年、第2番の録音と新校訂版）. https://gramophone.co.uk/classical%20music%20news/article/gilbert-kaplan-mahler-expert-has-died（閲覧日 2026-11-07）"
   - "Gramophone「Top 10 Gustav Mahler symphony recordings」（各交響曲の推薦盤）. https://gramophone.co.uk/articles/top-10-gustav-mahler-symphony-recordings（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1860年7月7日、ボヘミアのカリシュテ（Kalischt）に生まれ、1911年5月18日にウィーンで没した**。イグラウ（イフラヴァ）で学校に通い、1875年にウィーン音楽院に入った。
 > - 各地の劇場の指揮者を経て、1897年にウィーン宮廷歌劇場に迎えられ、1907年まで率いた。任命に先立ってユダヤ教からカトリックに改宗した。

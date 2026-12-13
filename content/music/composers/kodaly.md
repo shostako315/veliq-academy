@@ -1,5 +1,7 @@
 ---
 title: ゾルターン・コダーイ
+seo_title: "コダーイ（1882–1967）｜民謡研究と音楽教育"
+description: "《ハンガリー詩篇》、ジングシュピール《ハーリ・ヤーノシュ》、《ガランタ舞曲》を書いたハンガリーの作曲家・民俗音楽学者・音楽教育家。バルトークとともにハンガリー民謡を収集した。"
 slug: kodaly
 section: composers
 summary: 1882年12月16日にケチケメートで生まれ、1967年3月6日にブダペストで没したハンガリーの作曲家・民俗音楽学者・音楽教育家。1907年からブダペスト音楽院で理論と作曲を教え、バルトークとともにハンガリー民謡を収集した。《ハンガリー詩篇》（1923年）、ジングシュピール《ハーリ・ヤーノシュ》（1926年）、《ガランタ舞曲》（1933年）などを書いた。
@@ -16,7 +18,6 @@ sources:
   - "Ferenc Bónis「Zoltán Kodály's Háry János Suite: Introduction to the New Score by Universal Edition」, Hungarian Review（《ハーリ・ヤーノシュ》の初演と組曲の初演・各地の演奏）. https://hungarianreview.com/?p=1680（閲覧日 2026-11-07）"
   - "Malcolm Hayes「Kodály's Háry János: the story of the folk opera and its best recordings」, BBC Music Magazine（classical-music.com）, 2024年2月23日（ケルテス、ドラティの録音）. https://www.classical-music.com/features/recordings/a-guide-to-kodalys-hary-janos-and-its-best-recordings/（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - **1882年12月16日ケチケメート生まれ、1967年3月6日ブダペスト没**。父は鉄道の駅長で、幼少期をガランタ（1884〜91年）、次いでナジソンバト（現トルナヴァ）で過ごした。
 > - 1905年にバルトークと知り合い、同じ年に民謡の収集を始めた。1906年にハンガリー民謡の詩節構造についての論文で学位を得て、同年バルトークとの共編『ハンガリー民謡』を出した。

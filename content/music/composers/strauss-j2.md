@@ -1,5 +1,7 @@
 ---
 title: ヨハン・シュトラウス2世
+seo_title: "ヨハン・シュトラウス2世（1825–1899）｜《美しく青きドナウ》"
+description: "ワルツ《美しく青きドナウ》などの舞曲と、オペレッタ《こうもり》《ジプシー男爵》を書いたオーストリアの作曲家・指揮者。父ヨハン・シュトラウス1世の楽団を引き継いだ。1899年にウィーンで没した。"
 slug: strauss-j2
 section: composers
 summary: 1825年にウィーンで生まれ、1899年に同地で没したオーストリアの作曲家・指揮者。父ヨハン・シュトラウス1世の楽団を引き継ぎ、ワルツ《美しく青きドナウ》作品314（1867年）などの舞曲と、オペレッタ《こうもり》（1874年）、《ジプシー男爵》（1885年）を書いた。
@@ -17,7 +19,6 @@ sources:
   - "Wiener Institut für Strauss-Forschung（WISF）「An der schönen blauen Donau」（1865年のパヴロフスクとの契約、合唱版と管弦楽版の初演）. https://www.johann-strauss.at/en/forschung/forschungssplitter/an-der-schoenen-blauen-donau/（閲覧日 2026-11-07）"
   - "Wiener Philharmoniker, Konzertarchiv「Neujahrskonzert, 1. Januar 1971」（ボスコフスキー指揮、曲目）. https://www.wienerphilharmoniker.at/en/konzerte/neujahrskonzert/7039/（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1825年10月25日ウィーン生まれ、1899年6月3日ウィーン没**。父は作曲家・楽長のヨハン・シュトラウス1世、弟にヨーゼフとエドゥアルトがいる。
 > - 1844年10月15日、ヒーツィングのドンマイヤーのカジノで自分の楽団を率いてデビューした。1849年に父が没すると、2つの楽団を合わせた。

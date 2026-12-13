@@ -1,5 +1,7 @@
 ---
 title: ヴォルフガング・アマデウス・モーツァルト
+seo_title: "モーツァルト（1756–1791）｜《フィガロの結婚》《魔笛》"
+description: "《フィガロの結婚》《ドン・ジョヴァンニ》《魔笛》などのオペラ、交響曲、ピアノ協奏曲、未完の《レクイエム》を書いた作曲家。1756年にザルツブルクで生まれ、1781年からウィーンで活動し、1791年に没した。"
 slug: mozart-wa
 section: composers
 summary: 1756年1月27日にザルツブルクで生まれ、1791年12月5日にウィーンで没した作曲家。ザルツブルク大司教の宮廷に仕えたのち1781年からウィーンで活動し、《フィガロの結婚》《ドン・ジョヴァンニ》《魔笛》などのオペラ、交響曲、ピアノ協奏曲、弦楽四重奏曲、未完の《レクイエム》を書いた。
@@ -21,7 +23,6 @@ sources:
   - "Harald Hodeige, Programme notes「Mozart: Symphony No. 41 ‘Jupiter’」, Berliner Philharmoniker（ハイドンの作品33とハイドン・セット、1788年夏のアルザーグルント）. https://www.berliner-philharmoniker.de/en/programme-notes/wolfgang-amadeus-mozart-symphony-no-41-in-c-major-k-551-jupiter（閲覧日 2026-11-07）"
   - "H. C. Robbins Landon, Preface. In: Mozart, Symphony in G minor KV 550, Bärenreiter TP 40（1790年10月15日フランクフルトの演奏会、1791年4月の音楽家協会の演奏会）. https://www.barenreiter.co.uk/prefaces/9790006200375_Innenansicht.pdf（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1756年1月27日ザルツブルク生まれ、1791年12月5日ウィーン没**。父レオポルトはザルツブルク大司教の宮廷の副楽長であった。
 > - 6歳前から父と姉に連れられてミュンヘン、ウィーン、パリ、ロンドンを回り、1769〜73年に3度イタリアを旅して、ミラノでオペラを初演した。

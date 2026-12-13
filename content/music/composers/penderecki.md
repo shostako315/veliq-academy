@@ -1,5 +1,7 @@
 ---
 title: クシシュトフ・ペンデレツキ
+seo_title: "ペンデレツキ（1933–2020）｜《広島の犠牲者に捧げる哀歌》"
+description: "《広島の犠牲者に捧げる哀歌》（1960年）、《ルカ受難曲》、オペラ《ルダンの悪魔》、8曲の交響曲、《ポーランド・レクイエム》を書いたポーランドの作曲家・指揮者。2020年にクラクフで没した。"
 slug: penderecki
 section: composers
 summary: 1933年11月23日にポーランドのデンビツァに生まれ、2020年3月29日にクラクフで没した作曲家・指揮者。52の弦楽器のための《広島の犠牲者に捧げる哀歌》（1960年）で1961年にユネスコの賞を受け、《ルカ受難曲》（1966年ミュンスター大聖堂で初演）、オペラ《ルダンの悪魔》（1969年ハンブルク初演）、8曲の交響曲、《ポーランド・レクイエム》を書いた。
@@ -17,7 +19,6 @@ sources:
   - "Jonathan Woolf, review「Penderecki St Luke Passion」, MusicWeb International, 2004年1月（ヴィト指揮ワルシャワ・フィル、2002年8〜9月録音、Naxos 8.557149）. https://musicweb-international.com/classrev/2004/Jan04/Penderecki_Luke.htm（閲覧日 2026-11-07）"
   - "Gramophone, review「PENDERECKI St Luke Passion (Nagano)」（ナガノ指揮モントリオール交響楽団、BIS2287）. https://gramophone.co.uk/review/penderecki-st-luke-passion-nagano（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1933年11月23日にポーランドのデンビツァに生まれ、2020年3月29日にクラクフの自宅で没した**。クラクフの国立高等音楽学校で学び、同校で教え、1972年に学長となった。
 > - 52の弦楽器のための《広島の犠牲者に捧げる哀歌》（1960年）は、原題を《8分37秒》といい、1961年にユネスコの賞を受けた。

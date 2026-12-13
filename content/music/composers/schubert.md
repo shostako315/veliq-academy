@@ -1,5 +1,7 @@
 ---
 title: フランツ・シューベルト
+seo_title: "シューベルト（1797–1828）｜600曲を超える歌曲と交響曲"
+description: "600曲を超える歌曲、交響曲、室内楽、ピアノ曲、オペラ、ミサ曲を書いた作曲家。少年聖歌隊員としてサリエリに学んだ。1797年にウィーン郊外で生まれ、1828年にウィーンで31歳で没した。"
 slug: schubert
 section: composers
 summary: 1797年にウィーン郊外のヒンメルプフォルトグルントで生まれ、1828年にウィーンで31歳で没した作曲家。宮廷礼拝堂の少年聖歌隊員としてサリエリに学び、600曲を超える歌曲、交響曲、室内楽、ピアノ曲、オペラ、ミサ曲を書いた。生前に公開の自作演奏会を開いたのは1828年3月26日の1度だけである。
@@ -18,7 +20,6 @@ sources:
   - "Nalini Ghuman, programme notes for Ian Bostridge and Julius Drake, Cal Performances, 2009（600曲を超える歌曲）. https://calperformances.org/learn/program_notes/2009/pn_bostridge.pdf（閲覧日 2026-11-07）"
   - "James Jolly, „Dietrich Fischer-Dieskau and Schubert's Winterreise“, Gramophone, 21 May 2012. https://gramophone.co.uk/articles/dietrich-fischer-dieskau-and-schubert-s-winterreise（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1797年1月31日ウィーン郊外ヒンメルプフォルトグルント生まれ、1828年11月19日ウィーン没**。父は学校教師であった。
 > - 1808年に宮廷礼拝堂の少年聖歌隊員となって寄宿神学校（シュタットコンヴィクト）に入り、サリエリに学んだ。父の学校の助教員を経て、1818年以降は定職に就かなかった。

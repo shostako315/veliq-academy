@@ -1,5 +1,7 @@
 ---
 title: カミーユ・サン＝サーンス
+seo_title: "サン＝サーンス（1835–1921）｜《動物の謝肉祭》"
+description: "オペラ《サムソンとデリラ》、交響曲第3番《オルガン付き》、5曲のピアノ協奏曲、交響詩《死の舞踏》、組曲《動物の謝肉祭》を書いたフランスの作曲家・ピアニスト・オルガン奏者。1921年にアルジェで没した。"
 slug: saint-saens
 section: composers
 summary: 1835年10月9日にパリで生まれ、1921年12月16日にアルジェで没したフランスの作曲家・ピアニスト・オルガン奏者。1857年からパリのマドレーヌ教会のオルガン奏者を務め、1871年に国民音楽協会の設立を主導した。オペラ《サムソンとデリラ》、交響曲第3番《オルガン付き》、5曲のピアノ協奏曲、交響詩《死の舞踏》、組曲《動物の謝肉祭》を書いた。
@@ -17,7 +19,6 @@ sources:
   - "MusicWeb International, Review: Saint-Saëns Symphony No. 3, Jansons, BR Klassik 900178, March 2020（2019年3月11〜15日の録音、比較盤のミュンシュ1959年とネゼ＝セガン2014年）. https://www.musicweb-international.com/classrev/2020/Mar/Saint-Saens_sy3_900178.htm（閲覧日 2026-11-07）"
   - "Hi-Fi News「Saint-Saëns: Symphony No 3 'Organ' Essential Recordings」（推薦盤の演奏者とレーベル）. https://hifinews.com/content/saint-sa%C3%ABns-symphony-no-3-organ-essential-recordings-0（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - **1835年10月9日パリ生まれ、1921年12月16日アルジェ没**。1846年5月6日、サル・プレイエルでピアニストとしてデビューし、パリ音楽院でオルガンと作曲を学んだ。
 > - 1857年から約20年間、パリのマドレーヌ教会のオルガン奏者を務めた。1861〜65年にはニデルメイエール校でピアノを教え、フォーレとメサジェを生徒にもった。

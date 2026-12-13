@@ -1,5 +1,7 @@
 ---
 title: エドヴァルド・グリーグ
+seo_title: "グリーグ（1843–1907）｜《ペール・ギュント》の作曲家"
+description: "ピアノ協奏曲イ短調、劇《ペール・ギュント》の音楽、全10集66曲の《抒情小曲集》を書いたノルウェーの作曲家・ピアニスト・指揮者。ベルゲンで生まれ、ライプツィヒ音楽院で学んだ。"
 slug: grieg
 section: composers
 summary: 1843年にベルゲンで生まれ、1907年に同地で没したノルウェーの作曲家・ピアニスト・指揮者。1858〜62年にライプツィヒ音楽院で学び、ピアノ協奏曲イ短調作品16（1868年）、イプセンの劇《ペール・ギュント》の音楽作品23（1874〜75年）、全10集66曲の《抒情小曲集》（1867〜1901年）を書いた。
@@ -20,7 +22,6 @@ sources:
   - "Ken Meltzer, Fort Worth Symphony Orchestra program note「Piano Concerto in A minor, Opus 16」（終楽章のハリングからスプリングダンスへの変化）. https://fwsymphony.org/program-notes/grieg-edvard-piano-concerto-in-a-minor-opus-16（閲覧日 2026-11-07）"
   - "Jeremy Nicholas「Grieg's Piano Concerto: a deep dive into the best recordings」Gramophone, 2022年2月10日（ロ短調協奏曲のスケッチ1883年、アンスネス／ヤンソンス盤の2004年グラモフォン賞）. https://gramophone.co.uk/articles/grieg-s-piano-concerto-a-deep-dive-into-the-best-recordings（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1843年6月15日ベルゲン生まれ、1907年9月4日ベルゲン没**。1858〜62年にライプツィヒ音楽院で学んだ。
 > - 1867年に従妹の歌手ニーナ・ハーゲルップと結婚し、クリスチャニア（現オスロ）で指揮者・ピアニストとして活動した。1874年からノルウェー国会の作曲家給与を受けた。

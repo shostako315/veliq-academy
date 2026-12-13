@@ -1,5 +1,7 @@
 ---
 title: アルバン・ベルク
+seo_title: "ベルク（1885–1935）｜《ヴォツェック》の作曲家"
+description: "オペラ《ヴォツェック》、《抒情組曲》、未完のオペラ《ルル》、ヴァイオリン協奏曲《ある天使の思い出に》を書いたオーストリアの作曲家。1904年からシェーンベルクに学んだ。ウィーンで生まれ、同地で没した。"
 slug: berg
 section: composers
 summary: 1885年2月9日にウィーンで生まれ、1935年12月24日に同地で没したオーストリアの作曲家。1904年からシェーンベルクに学び、オペラ《ヴォツェック》（1925年ベルリン初演）、弦楽四重奏のための《抒情組曲》、未完のオペラ《ルル》、ヴァイオリン協奏曲《ある天使の思い出に》（1935年）を書いた。
@@ -12,7 +14,6 @@ sources:
   - "Clemens Matuschek, Programme note「Alban Berg: Concerto for Violin and Orchestra „To the Memory of an Angel“」, Berliner Philharmoniker（クラスナーの委嘱、三和音を重ねた音列、マノン・グロピウスの1935年4月22日の死、1935年8月31日の総譜の完成、2楽章各2部と速度表示、約25分、バッハのコラール《Es ist genug》と全音の関係、1936年4月19日バルセロナ、シェルヘンとパウ・カザルス管弦楽団、ベルリン・フィルの1951年3月25日初演、ナチスによる禁止）. https://www.berliner-philharmoniker.de/en/programme-notes/alban-berg-concerto-for-violin-and-orchestra-to-the-memory-of-an-angel（閲覧日 2026-11-07）"
   - "Arnold Schönberg Center「Gershwin and the Viennese School」（1928年ウィーンでコーリッシュ四重奏団が《抒情組曲》を演奏した演奏会でガーシュウィンがベルクと知り合ったこと、ガーシュウィンの発言）. https://schoenberg.at/en/events/pastevents/3412/gershwin-and-the-viennese-school（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1885年2月9日ウィーン生まれ、1935年12月24日ウィーン没**。1904年10月から1911年までシェーンベルクに学んだ。
 > - 1914年5月にビューヒナーの劇《ヴォイツェック》を観て、オペラ《ヴォツェック》作品7を書いた。1925年12月14日、エーリヒ・クライバーの指揮でベルリン国立歌劇場で初演された。
