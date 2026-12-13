@@ -68,7 +68,7 @@ A hanging salmon painted in oil on paper. Dated to between Meiji 8 and 12, it is
 
 ### Lakeside
 
-According to the Tokyo National Research Institute for Cultural Properties, it was painted in summer 1897 while Kuroda and Teruko were staying in Hakone to escape the heat. Teruko recalled that he asked her to sit on a stone by the lake, and that with rainy and foggy days in between it took about a month. It renders the muted landscape and damp air of a Japanese highland summer in pale tones and smooth brushwork. It was shown at the second Hakuba-kai exhibition in 1897 under the title "Escaping the Heat" and at the 1900 Paris Exposition, where only Wisdom, Impression, Sentiment won a prize. ==The model, Kaneko Tane (later Teruko), formally married Kuroda in 1922.== In 1967 it was used as the design of a 15-yen stamp.
+According to the Tokyo National Research Institute for Cultural Properties, it was painted in summer 1897 while Kuroda and Teruko were staying in Hakone to escape the heat. Teruko recalled that he asked her to sit on a stone by the lake, and that with rainy and foggy days in between it took about a month. It renders the muted landscape and damp air of a Japanese highland summer in pale tones and smooth brushwork. It was shown at the second Hakuba-kai exhibition in 1897 under the title "Escaping the Heat" and at the 1900 Paris Exposition, where only Wisdom, Impression, Sentiment won a prize. ==The model, Kaneko Taneko (later Teruko), formally married Kuroda in 1922.== In 1967 it was used as the design of a 15-yen stamp.
 
 ### Bounty of the Sea
 

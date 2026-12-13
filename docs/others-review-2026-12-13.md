@@ -136,3 +136,13 @@
   - ogata-korin：東京国立博物館の《風神雷神図屏風》の寸法「各164.5×182.4cm」（所蔵館の頁を開けず、確かめていない）
   - hokusai：「東京国立博物館が《冨嶽三十六景》12枚を所蔵」（確かめていない）
   - 英語版 toshusai-sharaku：「In the first month, the fifth, he issued …」は読みにくい英文（意味は合っている）
+
+## 英語版（content-en）の名品19本・日本美術6本
+
+名品19本（eitoku-hinoki／eitoku-karajishi／hoitsu-natsuaki-kusa／hokusai-great-wave／jakuchu-doshoku-saie／korin-kakitsubata／kuroda-dokusho／kuroda-kohan／monet-water-lilies-nmwa／okyo-sekisho／rubens-two-sleeping-children／sesshu-amanohashidate／sesshu-shuto-sansuizu／sharaku-edobee／sotatsu-fujin-raijin／taikan-seisei-ruten／utamaro-poppin／vangogh-roses-nmwa／vangogh-sunflowers-sompo）
+- 直した点なし。年・寸法・指定日・来歴は日本語版と一致している
+
+日本美術6本（how-to-look-at-buddhist-statues／modern-yoga／rinpa-and-kano／sesshu-and-ink-painting／tea-ceramics／ukiyoe-artists-and-publishers）
+- 直した（rinpa-and-kano、日本語・英語）：永徳の「大坂城（1583年とも1585年ともいう）、聚楽第（1586年とも1587年ともいう）」の並記を外し「1580年代には大坂城と聚楽第の障壁画」に（画家の頁と同じ扱い）
+- 直した（modern-yoga、日本語・英語）：《湖畔》のモデルの名「金子たね」→「金子種子」（名品・画家の頁と同じ表記に）【整合】
+- 残した：sesshu-and-ink-painting の没年「1502年または1506年ごろ」、没地「山口または石見」の並記（どちらも決め手がなく、画家の頁は「1506年とするのが一般的」としている。年表の行をどちらかに寄せるかは監修の判断に）
