@@ -43,7 +43,7 @@ sources:
 | 1956 | 《異国の鳥たち》 |
 | 1959 | 《鳥のカタログ》。クレール・デルボスが没する |
 | 1960 | 《クロノクロミー》 |
-| 1961または1962 | ピアニストのイヴォンヌ・ロリオと結婚 |
+| 1961 | ピアニストのイヴォンヌ・ロリオと結婚 |
 | 1966 | パリ音楽院の作曲の教授となる |
 | 1969 | 《われらの主イエス・キリストの変容》 |
 | 1975〜83 | オペラ《アッシジの聖フランチェスコ》。1983年パリ・オペラ座で初演 |
@@ -72,7 +72,7 @@ sources:
 
 1944年に理論書『わが音楽語法』を出し、同年《幼子イエスに注ぐ20のまなざし》と《神の現存の3つの小典礼》を書いた。[（Britannica）](https://www.britannica.com/print/article/377143)1946〜48年に10楽章からなる《トゥーランガリラ交響曲》を書いた。1948〜49年に音高以外の要素もセリーで組織する技法を作り、1949年の《音価と強度のモード》に用いた。[（Encyclopedia.com）](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/messiaen-olivier-1908-1992)
 
-1950年代には簡潔な書法の時期に入り、《リズムの4つの練習曲》と《オルガンの書》を書いた。[（IRCAM Resources）](https://resources.ircam.fr/olivier-messiaen)同じ時期から鳥の歌を大きく用い、《鳥たちの目覚め》（1953年）、《異国の鳥たち》（1956年）、《鳥のカタログ》（1959年）、18の独奏弦楽器と管楽器、打楽器のための《クロノクロミー》（1960年）を書いた。[（Britannica）](https://www.britannica.com/print/article/377143)1959年にクレール・デルボスが没した。[（Encyclopedia.com）](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/messiaen-olivier-1908-1992)その後、1940年代半ばからメシアンの作品を弾いていたピアニストのロリオと結婚した。[（IRCAM）](https://brahms.ircam.fr/en/olivier-messiaen)
+1950年代には簡潔な書法の時期に入り、《リズムの4つの練習曲》と《オルガンの書》を書いた。[（IRCAM Resources）](https://resources.ircam.fr/olivier-messiaen)同じ時期から鳥の歌を大きく用い、《鳥たちの目覚め》（1953年）、《異国の鳥たち》（1956年）、《鳥のカタログ》（1959年）、管弦楽のための《クロノクロミー》（1960年）を書いた。[（Britannica）](https://www.britannica.com/print/article/377143)1959年にクレール・デルボスが没した。[（Encyclopedia.com）](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/messiaen-olivier-1908-1992)その後、1940年代半ばからメシアンの作品を弾いていたピアニストのロリオと結婚した。[（IRCAM）](https://brahms.ircam.fr/en/olivier-messiaen)
 
 ### 晩年（1966〜1992年）
 
@@ -106,7 +106,7 @@ sources:
 | 《トゥーランガリラ交響曲》 | 1946〜48年 | 10楽章。[作品記事](/music/works/messiaen-turangalila/) |
 | 《鳥たちの目覚め》 | 1953年 | |
 | 《異国の鳥たち》 | 1956年 | |
-| 《クロノクロミー》 | 1960年 | 18の独奏弦楽器、管楽器、打楽器 |
+| 《クロノクロミー》 | 1960年 | |
 | 《われらの主イエス・キリストの変容》 | 1969年 | |
 | 《彼方の閃光》 | 1988〜92年 | |
 | 《4人の奏者のための協奏曲》 | 1990〜91年 | 未完で残された |
@@ -117,7 +117,7 @@ sources:
 
 ### オルガン曲
 
-《天上の宴》（1928年）、《永遠の教会の出現》（1932年）、《主の降誕》（9曲。Encyclopedia.com は1935年、ブリタニカは1938年とする）、《聖霊降臨祭のミサ》（1950年）、《オルガンの書》（1950年代）、《聖体秘蹟の書》（1984年、18曲）。
+《天上の宴》（1928年）、《永遠の教会の出現》（1932年）、《主の降誕》（1935年、9曲）、《聖霊降臨祭のミサ》（1950年）、《オルガンの書》（1950年代）、《聖体秘蹟の書》（1984年、18曲）。
 
 ### ピアノ曲
 
@@ -129,7 +129,7 @@ sources:
 
 ### 著作
 
-『わが音楽語法』（1944年）、『リズム・色・鳥類学論』（没後刊行、第1巻2004年）。
+『わが音楽語法』（1944年）、『リズム・色・鳥類学論』（没後刊行、第1巻1994年）。
 
 ## 受容と演奏史
 
@@ -137,12 +137,11 @@ sources:
 
 フランス学士院、ベルリン芸術アカデミー、ローマのサンタ・チェチーリア音楽院、アメリカ芸術文学アカデミーの会員となった。[（Encyclopedia.com）](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/messiaen-olivier-1908-1992)没後の1995年にグラミー賞を受けた。[（Britannica）](https://www.britannica.com/biography/Olivier-Messiaen)
 
-没後、リズム・色・鳥類学についての大部の論文が刊行され、2004年に第1巻が出た。[（Encyclopedia.com）](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/messiaen-olivier-1908-1992)
+没後、リズム・色・鳥類学についての大部の論文が刊行され、1994年に第1巻が出た。[（Encyclopedia.com）](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/messiaen-olivier-1908-1992)
 
 ## もっと深く
 
 - **《世の終わりのための四重奏曲》の初演**：収容所内で書かれ、作曲者と3人の捕虜のための編成であることは資料が一致する。初演の日付と状況は、本稿で用いた資料には書かれていないため扱わない。
 - **音楽院での任用の年**：IRCAM は1941年5月に和声（IRCAM Resources では和声、B.R.A.H.M.S. では理論）の教授となったとし、ブリタニカと Encyclopedia.com は1942年とする。
 - **教職の開始**：エコール・ノルマル音楽院とスコラ・カントルムでの教職の開始を、IRCAM は1934年、ブリタニカと Encyclopedia.com は1936年とする。
-- **ロリオとの結婚の年**：ブリタニカは1961年、IRCAM と Encyclopedia.com は1962年とする。
 - **未完の作品**：《4人の奏者のための協奏曲》は没後に未完であることが確かめられた。『リズム・色・鳥類学論』も没後の刊行である。

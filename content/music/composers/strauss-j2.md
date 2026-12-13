@@ -95,10 +95,10 @@ sources:
 | 《芸術家の生活》 | Op.316 | 1867 |
 | 《ウィーンの森の物語》 | Op.325 | 1868 |
 | 《酒・女・歌》 | — | 1869 |
-| 《ウィーン気質》 | Op.354 | 1871（AEIOU は1872年頃） |
+| 《ウィーン気質》 | Op.354 | 1873 |
 | 《南国のばら》 | — | 1880 |
 | 《春の声》 | — | 1883 |
-| 《皇帝円舞曲》 | Op.437 | 1889（ブリタニカは1888年） |
+| 《皇帝円舞曲》 | Op.437 | 1889 |
 | 《抱き合え、もろびとよ》 | Op.443 | — |
 
 作品番号は NDB、年はブリタニカと AEIOU による。[（Britannica）](https://www.britannica.com/biography/Johann-Strauss-II)[（AEIOU）](https://austria-forum.org/af/AEIOU/Strauß,_Johann,_Sohn)
@@ -145,7 +145,7 @@ NDB は、ブラームス、ワーグナー、リスト、ビューローがシ�
 
 ウィーン市立図書館（Wienbibliothek im Rathaus）のシュトラウス・コレクションは、自筆譜、筆写譜、初版、一家の書簡、洗礼証明書や契約書などの生活資料、舞踏会のプログラムなどを所蔵する。元になったのは、シュトラウスの継娘アリス・マイスナー（Alice Meyszner）の名を冠したシュトラウス＝マイスナー・コレクションと、義兄の銀行家ヨーゼフ・ジモン（Josef Simon）の名を冠したシュトラウス＝ジモン・コレクションで、どちらもナチス時代に「アーリア化」として収奪され、のちに返還されて図書館が購入した。図書館は、一家の楽譜で現存するものの9割以上を所蔵していると推定している。[（Wienbibliothek / UNESCO）](https://www.unesco.at/fileadmin/Redaktion/Kommunikation/MoW_Austria/MoW-DB/files/2018_Nominierungsformular.pdf)
 
-全集版には、F・ラツェク（F. Ratzek）編の全集（1967年から、約60巻）と、M・ロート（M. Rot）編の『新ヨハン・シュトラウス全集』（1993年から）がある。[（Neue Deutsche Biographie）](https://www.deutsche-biographie.de/11861908X.html)
+全集版には、F・ラツェク（F. Racek）編の全集（1967年から、約60巻）と、M・ロート（M. Rot）編の『新ヨハン・シュトラウス全集』（1993年から）がある。[（Neue Deutsche Biographie）](https://www.deutsche-biographie.de/11861908X.html)
 
 ## もっと深く
 
