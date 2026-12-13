@@ -35,20 +35,20 @@ IMSLP の作品情報によれば、モーツァルトの作品目録には1786�
 | 楽章 | 速度 | 調 |
 |---|---|---|
 | 第1楽章 | Allegro | イ長調 |
-| 第2楽章 | Andante（装飾を加えた版では Adagio） | 嬰ヘ短調 |
-| 第3楽章 | Presto | イ長調 |
+| 第2楽章 | Adagio（古い版では Andante） | 嬰ヘ短調 |
+| 第3楽章 | Allegro assai（古い版では Presto） | イ長調 |
 
-速度は IMSLP、調はロサンゼルス・フィルの解説による。[（IMSLP）](https://imslp.org/wiki/Piano_Concerto_No.23_in_A_major,_K.488_(Mozart,_Wolfgang_Amadeus))[（LA Phil）](https://www.hollywoodbowl.com/musicdb/pieces/2762/piano-concerto-no-23-in-a-k-488)
+速度は自筆譜の表示（IMSLP は第2楽章を Andante、第3楽章を Presto と記す）、調はロサンゼルス・フィルの解説による。[（IMSLP）](https://imslp.org/wiki/Piano_Concerto_No.23_in_A_major,_K.488_(Mozart,_Wolfgang_Amadeus))[（LA Phil）](https://www.hollywoodbowl.com/musicdb/pieces/2762/piano-concerto-no-23-in-a-k-488)
 
 ### 第1楽章 Allegro（イ長調）
 
 ロサンゼルス・フィルの解説は、全体をしなやかで優雅な曲とし、第1・第2楽章に室内楽のような感触があるとしている。[（LA Phil）](https://www.hollywoodbowl.com/musicdb/pieces/2762/piano-concerto-no-23-in-a-k-488)
 
-### 第2楽章（嬰ヘ短調）
+### 第2楽章 Adagio（嬰ヘ短調）
 
 モーツァルトがほとんど使わない嬰ヘ短調で書かれ、情熱的で半音階の多い楽章である。[（LA Phil）](https://www.hollywoodbowl.com/musicdb/pieces/2762/piano-concerto-no-23-in-a-k-488) IMSLP には、独奏の旋律に装飾を加えた版も載っている。[（IMSLP）](https://imslp.org/wiki/Piano_Concerto_No.23_in_A_major,_K.488_(Mozart,_Wolfgang_Amadeus))
 
-### 第3楽章 Presto（イ長調）
+### 第3楽章 Allegro assai（イ長調）
 
 ロンド。ところどころに悲しみの色がよぎる。[（LA Phil）](https://www.hollywoodbowl.com/musicdb/pieces/2762/piano-concerto-no-23-in-a-k-488)
 

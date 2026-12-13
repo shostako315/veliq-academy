@@ -17,14 +17,14 @@ sources:
 ---
 
 > 要点
-> - 1906年の初めに家族とドレスデンに移ってから書き始め、3か月足らずで草稿を書き、さらに2か月かけて管弦楽化して、1907年秋に完成した。
+> - 1906年の秋に家族とドレスデンに移ってから書き始め、3か月足らずで草稿を書き、さらに2か月かけて管弦楽化して、1907年秋に完成した。
 > - **1908年2月8日（旧暦1月26日）、サンクトペテルブルク**で作曲者の指揮により初演され、大きな成功をおさめた。
 > - セルゲイ・タネーエフ（Sergei Taneyev）に献呈された。
 > - 冒頭でチェロとコントラバスが出す7音の動機が、第1楽章の主題のもとになる。第3楽章では、ヴァイオリンの旋律とクラリネット独奏の旋律が絡み合う。
 
 ## 成立
 
-ラフマニノフは1906年の初めに妻と娘とともにドレスデンに移り、着いてすぐに作曲を始めた。交響曲の草稿は3か月足らずで書き、管弦楽化にさらに2か月をかけ、1907年秋に完成させた。冒頭のスケッチは、学生時代にすぐ放棄した作品の断片からとられている。[（LA Phil）](https://www.hollywoodbowl.com/musicdb/pieces/3935/symphony-no-2-in-e-minor-op-27)IMSLP は作曲年を1906〜08年としている。[（IMSLP）](https://imslp.org/wiki/Symphony_No.2,_Op.27_(Rachmaninoff,_Sergei))
+ラフマニノフは1906年の秋に妻と娘とともにドレスデンに移り、着いてすぐに作曲を始めた。交響曲の草稿は3か月足らずで書き、管弦楽化にさらに2か月をかけ、1907年秋に完成させた。冒頭のスケッチは、学生時代にすぐ放棄した作品の断片からとられている。[（LA Phil）](https://www.hollywoodbowl.com/musicdb/pieces/3935/symphony-no-2-in-e-minor-op-27)IMSLP は作曲年を1906〜08年としている。[（IMSLP）](https://imslp.org/wiki/Symphony_No.2,_Op.27_(Rachmaninoff,_Sergei))
 
 初演は1908年2月8日（旧暦1月26日）、サンクトペテルブルクで作曲者が指揮した。[（IMSLP）](https://imslp.org/wiki/Symphony_No.2,_Op.27_(Rachmaninoff,_Sergei))ロサンゼルス・フィルの解説は「大成功」だったとしている。[（LA Phil）](https://www.hollywoodbowl.com/musicdb/pieces/3935/symphony-no-2-in-e-minor-op-27)曲はタネーエフに献呈され、モスクワのグートヘイリから出版された。[（IMSLP）](https://imslp.org/wiki/Symphony_No.2,_Op.27_(Rachmaninoff,_Sergei))
 
