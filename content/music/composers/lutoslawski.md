@@ -37,8 +37,7 @@ sources:
 | 1932 | ワルシャワ音楽院に入学（作曲：マリシェフスキ、ピアノ：イェジ・レフェルト） |
 | 1936 | ピアノの課程を修了 |
 | 1937 | 作曲の課程を修了（修了作品は《レクイエム》） |
-| 1938 | 《交響的変奏曲》初演（1939年とする資料もある） |
-| 1939 | ドイツ軍の捕虜となり、脱走する |
+| 1939 | 《交響的変奏曲》初演。ドイツ軍の捕虜となり、脱走する |
 | 1941 | 2台ピアノのための《パガニーニの主題による変奏曲》 |
 | 1944 | ワルシャワ蜂起で初期の作品の大半を失う |
 | 1946 | マリア・ダヌタ・ボグスワフスカ（旧姓ディガト）と結婚 |
@@ -64,7 +63,7 @@ sources:
 
 1932年にワルシャワ音楽院に入学し、マリシェフスキに作曲を、イェジ・レフェルト（Jerzy Lefeld）にピアノを学んだ。1931年から1933年まではワルシャワ大学で数学も学んでいる。1936年にピアノ、1937年に作曲の課程を修了した。作曲の修了作品は、ソプラノ、混声合唱と管弦楽のための《レクイエム》である。[（POLMIC）](https://polmic.pl/en/encyclopedia/subject-entries/l/lutoslawski-witold-en)南カリフォルニア大学ポーランド音楽センターは、音楽院入学を1927年（聴講生として）としている。[（Polish Music Center）](https://polishmusic.usc.edu/?p=258)
 
-1936年から1938年にかけて書いた《交響的変奏曲》を、ルトスワフスキは作曲家としての出発点とした。[（POLMIC）](https://polmic.pl/en/encyclopedia/subject-entries/l/lutoslawski-witold-en)初演はグジェゴシュ・フィテルベルク（Grzegorz Fitelberg）の指揮による。ルトスワフスキ協会の資料は初演を1939年とし[（ルトスワフスキ協会）](https://lutoslawski.org.pl/images/old/pdf/biography_en.pdf)、POLMIC と culture.pl は1938年としている。[（culture.pl）](https://culture.pl/tr/artist/witold-lutoslawski)
+1936年から1938年にかけて書いた《交響的変奏曲》を、ルトスワフスキは作曲家としての出発点とした。[（POLMIC）](https://polmic.pl/en/encyclopedia/subject-entries/l/lutoslawski-witold-en)初演は1939年、グジェゴシュ・フィテルベルク（Grzegorz Fitelberg）の指揮による。[（ルトスワフスキ協会）](https://lutoslawski.org.pl/images/old/pdf/biography_en.pdf)
 
 ### 戦争（1939〜1945年）
 
@@ -175,8 +174,6 @@ POLMIC の事典は、ルトスワフスキの作品をおおよそ次のよう�
 
 ## もっと深く
 
-- **没日**：ポーランド音楽センター、POLMIC、IRCAM、ルトスワフスキ協会は1994年2月7日とする。ボストン交響楽団の解説は2月8日、ウィンストン・セーラム交響楽団の解説は2月9日としている。[（Boston Symphony Orchestra）](https://www.bso.org/works/concerto-for-orchestra-lutoslawski)
-- **《交響的変奏曲》の初演年**：1938年（POLMIC、culture.pl）と1939年（ルトスワフスキ協会）の2説がある。
 - **音楽院入学の年**：POLMIC は1932年、ポーランド音楽センターは聴講生としての入学を1927年とし、IRCAM はマリシェフスキへの師事を1927年からとする。
 - **失われた作品**：1944年のワルシャワ蜂起で初期作品の大半が失われ、戦時中の作品で出版されたのは《パガニーニの主題による変奏曲》だけである。
 - **《管弦楽のための協奏曲》への自己評価**：ルトスワフスキはこの曲を、自作の中で最も重要なものには数えられないと述べている。[（culture.pl）](https://culture.pl/en/work/concerto-for-orchestra-witold-lutoslawski)

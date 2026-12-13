@@ -156,8 +156,8 @@ sources:
 
 - **《抒情組曲》の隠された声部**：第6楽章に声楽のパートが隠されているという噂から、ダグラス・グリーン（Douglas Greene）が元の楽譜を探し、1976年に見つけた。歌詞はジョージ・パール（George Perle）とともに解読され、1979年11月1日にニューヨークのエイブラハム・グッドマン・ハウスで初演された。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/alban-berg)
 - **《ヴォツェック》の作曲年**：オックスフォードの事典は1914〜22年、ベイカーの事典は1917〜22年とする[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/alban-berg)。ウニヴェルザール出版社の頁は、年譜で1915〜21年、作品解説で1917〜22年としていて一致しない。[（Universal Edition）](https://www.universaledition.com/alban-berg-51/works)
-- **ヴァイオリン協奏曲の完成日**：ベイカーの事典は1935年8月11日[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/alban-berg)、ベルリン・フィルの解説はアルマの誕生日の1935年8月31日としている。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/alban-berg-concerto-for-violin-and-orchestra-to-the-memory-of-an-angel)
-- **マノン・グロピウスの年齢**：ベイカーの事典は19歳、オックスフォードの事典は18歳とする。
+- **ヴァイオリン協奏曲の完成日**：総譜の完成は1935年8月11日である。
+- **マノン・グロピウスの年齢**：1916年10月生まれで、1935年4月22日に18歳で没した。
 - **没した日**：ボストン交響楽団の解説は12月23日とするが[（Boston Symphony Orchestra）](https://www.bso.org/works/wozzeck)、ウニヴェルザール出版社、ベイカーの事典、マーラー財団は12月24日とする。死因について、マーラー財団の頁は虫刺されによる背中の癰（よう）とし、別の欄では蜂に刺されたとしている。[（Mahler Foundation）](https://mahlerfoundation.org/?p=8924)
 - **題名の綴り**：ビューヒナーの劇は1836年に書かれた未完の作品で、オペラの題《Wozzeck》の綴りは初期の刊本の誤りに由来する。[（Boston Symphony Orchestra）](https://www.bso.org/works/wozzeck)
 - **ヘレーネの出自**：ヘレーネが皇帝フランツ・ヨーゼフ1世の庶子だったとする説があるが、確かめられていない。[（Mahler Foundation）](https://mahlerfoundation.org/?p=8924)

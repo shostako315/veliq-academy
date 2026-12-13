@@ -68,7 +68,7 @@ sources:
 
 ### 演奏団体と非西洋の音楽の研究（1966〜1977年）
 
-1966年にニューヨークに戻り、自らの演奏団体スティーヴ・ライヒ・アンド・ミュージシャンズを作った。1966年と1967年にはパーク・プレイス・ギャラリーで演奏し、1968年には画家ウィリアム・ワイリー（William Wylie）と《振り子の音楽》を作った[（IRCAM）](https://brahms.ircam.fr/steve-reich)。団体の結成年を、『現代作家事典』は1965年としている[（Encyclopedia.com）](https://www.encyclopedia.com/arts/educational-magazines/reich-steve-1936)。
+1966年にニューヨークに戻り、自らの演奏団体スティーヴ・ライヒ・アンド・ミュージシャンズを作った。1966年と1967年にはパーク・プレイス・ギャラリーで演奏し、1968年には画家ウィリアム・ワイリー（William T. Wiley）と《振り子の音楽》を作った[（IRCAM）](https://brahms.ircam.fr/steve-reich)。団体の結成年を、『現代作家事典』は1965年としている[（Encyclopedia.com）](https://www.encyclopedia.com/arts/educational-magazines/reich-steve-1936)。
 
 1970年夏、ガーナ大学（アクラ）のアフリカ研究所でアフリカの打楽器を学んだ[（IRCAM）](https://brahms.ircam.fr/steve-reich)。『現代作家事典』は、ガーナでエウェ人の打楽器の名手に学んだとしている[（Encyclopedia.com）](https://www.encyclopedia.com/arts/educational-magazines/reich-steve-1936)。1973〜74年にはシアトルとバークリーのアメリカ東洋芸術協会でバリのガムラン（スマル・プグリンガンとガンバン）を学んだ。1974年にビデオ作家ベリル・コロト（Beryl Korot）と出会ってユダヤ教に立ち返り、ヘブライ語を学んで、1976〜77年にニューヨークとエルサレムでヘブライ語の聖典の伝統的な朗誦を学んだ[（IRCAM）](https://brahms.ircam.fr/steve-reich)。コロトとは1976年に結婚した[（Encyclopedia.com）](https://www.encyclopedia.com/arts/educational-magazines/reich-steve-1936)。
 

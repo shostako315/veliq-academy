@@ -23,7 +23,7 @@ sources:
 
 | 年 | 出来事 |
 |---|---|
-| 1585 | 10月8日または9日、ケストリッツに生まれる |
+| 1585 | 10月8日、ケストリッツに生まれる（洗礼は9日） |
 | 1590 | 一家でヴァイセンフェルスに移る。父が宿屋「金の指輪亭」を引き継ぐ |
 | 1598 | ヘッセン＝カッセル方伯モーリッツが宿でシュッツの歌を聴く |
 | 1599 | 8月、カッセルの宮廷に入り、コレギウム・マウリティアヌムの生徒となる |
@@ -143,8 +143,7 @@ Gramophone の2024年7月号は、《音楽による葬送》の録音を比較�
 
 ## もっと深く
 
-- **生年月日**：NDB は10月9日とし、ADB が引く履歴（Lebenslauf）は8日を実際の誕生日とする。[（NDB）](https://www.deutsche-biographie.de/sfz3160.html)BBC Music Magazine と Baker's 音楽家人名事典は8日、別の事典は9日を洗礼日とし、New Catholic Encyclopedia は4日とする。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/heinrich-schutz)
-- **没日**：NDB と Baker's は11月6日、『近世ヨーロッパ百科事典』（Europe, 1450 to 1789）は11月5日とし、葬儀を11月17日とする。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/heinrich-schutz)
+- **生年月日**：生まれたのは1585年10月8日で、9日は洗礼の日である。
 - **マールブルク大学入学**：NDB は1607年9月27日、Baker's は1608年9月27日とする。
 - **ヴェネツィア滞在の終わり**：NDB は1613年までとする。ADB は履歴ではガブリエーリの死を1612年とする一方、自伝的な記述からは1613年と読めると指摘する。[（NDB）](https://www.deutsche-biographie.de/sfz3160.html)
 - **楽長就任の年**：BBC Music Magazine は1619年、NDB は1621年（プレトリウスの死後）とする。『近世ヨーロッパ百科事典』は1619年に楽長、1621年に正式の称号とする。
