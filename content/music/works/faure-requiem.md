@@ -131,6 +131,6 @@ sources:
 ## もっと深く
 
 - **曲が加わった年**：〈リベラ・メ〉の編入を、カールス版の序文は1889年（推定）、ハルモニア・ムンディ盤の解説は1891年とする。BBC ミュージック・マガジンは〈ホスティアス〉と〈リベラ・メ〉の追加を1893年とする。[（Carus）](https://www.musikhug.ch/OERP_media/373/880/2880373/2880373_L_0001.pdf)[（harmonia mundi）](https://www.harmoniamundi.com/wp-content/uploads/2022/12/931292_booklet.pdf)[（BBC Music Magazine）](https://www.classical-music.com/articles/best-recordings-faures-requiem)
-- **両親の死との関係**：1885年の父の死、1887年の母の死との関係を指摘する解説がある。[（Interlude）](https://interlude.hk/?p=152926)MusicWeb International の評は、1888年の初演を母の追悼のためとしているが、他の資料は建築家ルスファシェの葬儀としている。[（MusicWeb International）](https://musicweb-international.com/classrev/2007/feb07/Faure_Poulenc_CFP3759062.htm)
+- **両親の死との関係**：1885年の父の死、1887年の母の死との関係を指摘する解説がある。[（Interlude）](https://interlude.hk/?p=152926)
 - **1900年の版の管弦楽法**：自筆譜が残っていないため、誰が管弦楽法を手がけたかは確定していない。ロジェ＝デュカスとする見方と、ハルモニア・ムンディの解説のように「可能性がある」にとどめる見方がある。[（Interlude）](https://interlude.hk/?p=152926)[（harmonia mundi）](https://www.harmoniamundi.com/wp-content/uploads/2022/12/931292_booklet.pdf)
 - **「死の子守歌」**：この呼び名はコープランド（Aaron Copland）のものとされることがあるが、フォーレの言葉ではない。[（BBC Music Magazine）](https://www.classical-music.com/articles/best-recordings-faures-requiem)フォーレ自身は、作品に「永遠の安息を信じる、きわめて人間的な感情」を込めたと述べている。[（Interlude）](https://interlude.hk/?p=152926)

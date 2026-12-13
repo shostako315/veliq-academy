@@ -46,7 +46,7 @@ sources:
 
 ### 初演
 
-決定稿の初演は1868年1月7日、ブレーメンで、ヨアヒムの独奏により行われた。ヘンレ版の序文は指揮をブルッフとし、[（Henle 序文）](https://www.henle.de/media/68/55/65/1690886066/0708-1690886066-sync.pdf)アスペン音楽祭の解説はカール・ラインターラー（Karl Reinthaler）としている。[（Aspen Music Festival）](https://www.aspenmusicfestival.com/program_notes/view/bruch-violin-concerto-no.-1-in-g-minor-op.-26)香港フィルの解説は初演日を1月5日とする。[（Hong Kong Philharmonic）](https://hkphil.org/watch-and-listen/concertos/bruch-or-violin-concerto-no-1)
+決定稿の初演は1868年1月7日、ブレーメンで、ヨアヒムの独奏により行われた。ヘンレ版の序文は指揮をブルッフとし、[（Henle 序文）](https://www.henle.de/media/68/55/65/1690886066/0708-1690886066-sync.pdf)アスペン音楽祭の解説はカール・ラインターラー（Karl Reinthaler）としている。[（Aspen Music Festival）](https://www.aspenmusicfestival.com/program_notes/view/bruch-violin-concerto-no.-1-in-g-minor-op.-26)
 
 ### 出版
 
@@ -98,7 +98,7 @@ sources:
 ## もっと深く
 
 - **作曲時期の異説**：ヘンレ版はブルッフ自身の書簡から1864年夏の着手とし、アスペン音楽祭の解説は1864〜67年、西オーストラリア交響楽団の解説は1857〜66年、香港フィルの解説は1864年の完成とする。総譜の日付は1867年10月22日である。
-- **ブレーメン初演の日付と指揮者**：日付はヘンレ版とアスペン音楽祭の解説が1868年1月7日、香港フィルの解説が1月5日とする。指揮はヘンレ版がブルッフ、アスペン音楽祭の解説がラインターラーとする。
+- **ブレーメン初演の指揮者**：指揮はヘンレ版がブルッフ、アスペン音楽祭の解説がラインターラーとする。
 - **終楽章の形式**：アスペン音楽祭の解説はロンドとし、デモイン交響楽団の解説は2つの主題、展開部、再現部、コーダからなる形で説明している。
 - **自筆譜の行方**：1914年ごろ、ブルッフのかつての生徒ローズとオティリーのストゥロ姉妹（Rose and Ottilie Sutro）は、自筆譜をアメリカで売って代金をドルで送ると申し出たが、代金は届かなかった。ブルッフは1920年に没し、自筆譜は1949年にニューヨークの楽譜商に売られていたことがのちに分かった。[（WASO）](https://www.waso.com.au/sounds-stories/composer-of-a-classic-victim-of-a-scam)現在はピアポント・モーガン図書館にある。[（Henle 序文）](https://www.henle.de/media/68/55/65/1690886066/0708-1690886066-sync.pdf)
 - **アクセントの読み**：ヘンレ版の序文は、第1楽章第86小節以下、第2楽章第9〜10小節、第3楽章第80〜81小節・第146小節以下・第253小節以下の記号を、デクレッシェンドではなく音のまとまりにかかるアクセントと読んでいる。[（Henle 序文）](https://www.henle.de/media/68/55/65/1690886066/0708-1690886066-sync.pdf)

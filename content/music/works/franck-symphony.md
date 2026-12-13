@@ -102,7 +102,7 @@ sources:
 
 録音は70回以上ある。[（Birmingham Hospitals Symphony Orchestra）](https://www.bhso.org.uk/work/franck-symphony-in-d-minor/)
 
-- ピエール・モントゥー（Pierre Monteux）指揮シカゴ交響楽団。1961年1月7日、シカゴのオーケストラ・ホールで録音、RCA。[（MusicWeb International）](https://www.musicweb-international.com/classrev/2006/may06/Franck_Stravinsky_82876678972.htm)モントゥーの最後の録音で、グラモフォン誌は推薦盤の筆頭に挙げている。[（Gramophone）](https://gramophone.co.uk/articles/cesar-franck-top-10-recordings)
+- ピエール・モントゥー（Pierre Monteux）指揮シカゴ交響楽団。1961年1月7日、シカゴのオーケストラ・ホールで録音、RCA。[（MusicWeb International）](https://www.musicweb-international.com/classrev/2006/may06/Franck_Stravinsky_82876678972.htm)グラモフォン誌は推薦盤の筆頭に挙げている。[（Gramophone）](https://gramophone.co.uk/articles/cesar-franck-top-10-recordings)
 - リッカルド・ムーティ指揮フィラデルフィア管弦楽団（1981年）。[（The New York Times / artdaily）](https://artdaily.com/news/144707/What-happened-to-one-of-classical-music-s-most-popular-pieces-)
 - 比較の対象として、シャルル・ミュンシュ指揮ボストン交響楽団（RCA）、ロリン・マゼール（Lorin Maazel）指揮クリーヴランド管弦楽団（デッカ）がある。[（MusicWeb International）](https://www.musicweb-international.com/classrev/2006/may06/Franck_Stravinsky_82876678972.htm)
 

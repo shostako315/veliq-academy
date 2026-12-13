@@ -51,6 +51,7 @@ sources:
 ### 初演
 
 公開初演は、1857年1月22日、ベルリンでハンス・フォン・ビューロー（Hans von Bülow）が弾いたものとみられている。[（Henle 序文）](https://www.henle.de/media/2b/bc/b3/1697725922/9559-1697725922-sync.pdf)
+
 ## 編成と演奏時間
 
 ピアノ独奏。自筆譜の題は「Grande Sonate」である。

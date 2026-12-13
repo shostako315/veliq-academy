@@ -105,5 +105,4 @@ sources:
 - **最後の大きな管弦楽曲**：デル・マーは序文の冒頭で、この協奏曲をエルガーが書いた最後の重要な管弦楽曲としている。[（Bärenreiter 序文）](https://www.barenreiter.co.uk/prefaces/9790006204762_Innenansicht.pdf)1920年4月7日、妻アリスが没した。[（Encyclopedia.com）](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/elgar-alice-1848-1920)
 - **作曲時期の見方**：主題の着想は1918年3月だが、デル・マーはアリスの日記などから、作品がほぼすべて1919年に書かれたとする。ボストン響の解説は1918年7月に集中した作業が始まったとする。
 - **作曲地**：デル・マーはブリンクウェルズとし、エルガー協会の住居案内はセヴァーン・ハウスの項に「チェロ協奏曲の大部分」を挙げている。[（Elgar Society）](https://elgarsociety.org/wp-content/uploads/2014/04/The-Elgar-Trail.-A-Short-Illustrated-Tour-of-Elgars-Houses..pdf)
-- **初演日の異同**：ボストン響の解説は初演日を10月27日とする箇所と10月26日とする箇所がある。デル・マーは10月27日とする。
 - **アリスの日記の「哀歌」**：1918年9月26日の日記の「戦争交響曲にあるべき別の哀歌」が、どの作品のどの楽想を指すかは解説に書かれていない。

@@ -120,8 +120,6 @@ sources:
 ## もっと深く
 
 - **《ヴィシェフラド》の初演日**：スメタナ博物館の目録は表で1875年3月14日とし、同じ頁に引く当時の記録では1月14日としている。ベイカーの人名事典とボストン響の解説は3月14日とする。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/smetana-bedrich-0)
-- **《ヴルタヴァ》の完成日**：スメタナ博物館の目録は1874年12月8日、ボストン響の解説は12月10日とする。
 - **リストとの関係**：マクドナルドとラジオ・プラハは、連作の形式がリストの交響詩に基づくとしている。[（Radio Prague International）](https://english.radio.cz/node/8823034)
 - **《ヴルタヴァ》の主題の由来**：ロサンゼルス・フィルの解説は、主要主題がスウェーデンの民謡に基づくとしている。[（Los Angeles Philharmonic）](https://www.hollywoodbowl.com/musicdb/pieces/6249/selections-from-ma-vlast)
-- **編成の異同**：ロサンゼルス・フィルの解説はトランペット3、トロンボーン2とし、ボストン響の解説（トランペット2、トロンボーン3）と異なる。本記事はボストン響の解説に従った。
 - **6曲の構想**：スメタナが最初から6曲の連作を計画していたかについて、ラジオ・プラハは別々の作品として構想されたとする。題名が「Vlast」から「Má vlast」に変わった時期は、本記事の出典では確かめられなかった。

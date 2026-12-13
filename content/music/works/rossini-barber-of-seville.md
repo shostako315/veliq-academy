@@ -93,7 +93,7 @@ sources:
 
 第1場はセビリャの小さな広場、夜明け前である。第2場はバルトロの家の中で、ロジーナはバルトロの目を盗んでアルマヴィーヴァに手紙を渡し、バルトロはロジーナを見張りながら自分が彼女と結婚しようとする。[（Opera Today）](https://www.operatoday.com/content/004279print.html)伯爵は学生リンドーロと名乗り、次いで酔った兵士に変装してバルトロの家に入る。[（Rossini Opera Festival）](https://www.rossinioperafestival.it/en/?p=5321)
 
-ロジーナのカヴァティーナ〈今の歌声は〉（Una voce poco fa）は、原調のホ長調で歌われる場合と、ソプラノが高く移調する場合がある。1959年のラインスドルフ指揮の録音で、ロバータ・ピータース（Roberta Peters）は全音高いヘ長調で歌った。マリア・カラス（Maria Callas）は1957年の録音でこの曲をメゾの調で歌った。[（Gramophone）](https://gramophone.co.uk/review/rossini-il-barbiere-di-siviglia-5)[（MusicWeb International）](https://www.musicweb-international.com/classrev/2009/may09/Rossini_Barber_3920462.htm)バジーリオの〈中傷のアリア〉（La calunnia）は、アバドの1992年の録音ではニ長調で歌われている。[（Gramophone）](https://gramophone.co.uk/review/rossini-il-barbiere-di-siviglia-5)
+ロジーナのカヴァティーナ〈今の歌声は〉（Una voce poco fa）は、原調のホ長調で歌われる場合と、ソプラノが高く移調する場合がある。1959年のラインスドルフ指揮の録音で、ロバータ・ピータース（Roberta Peters）は半音高いヘ長調で歌った。マリア・カラス（Maria Callas）は1957年の録音でこの曲をメゾの調で歌った。[（Gramophone）](https://gramophone.co.uk/review/rossini-il-barbiere-di-siviglia-5)[（MusicWeb International）](https://www.musicweb-international.com/classrev/2009/may09/Rossini_Barber_3920462.htm)バジーリオの〈中傷のアリア〉（La calunnia）は、アバドの1992年の録音ではニ長調で歌われている。[（Gramophone）](https://gramophone.co.uk/review/rossini-il-barbiere-di-siviglia-5)
 
 ### 第2幕
 
@@ -126,5 +126,5 @@ sources:
 
 - **ゼッダ版と録音**：グラモフォン誌によれば、アバドの最初の録音（ドイツ・グラモフォン、LP。ヘルマン・プライ〔Hermann Prey〕のフィガロ）は、ゼッダの批判校訂版を用いた最初の録音であった。1992年の評はこの旧録音を21年前のものとしている。[（Gramophone）](https://gramophone.co.uk/review/rossini-il-barbiere-di-siviglia-5)
 - **序曲の経路**：ベーレンライター版は《アウレリアーノ》から《理髪師》への転用として説明し、EBSCO の項目とプリンストン交響楽団の解説は《エリザベッタ》を間に置く。
-- **題名の変更の時期**：EBSCO の項目は、パイジエッロが1年後に没した後に《セビリャの理髪師》と改めたとする。[（EBSCO）](https://ebsco.com/research-starters/history/rossinis-barber-seville-debuts)
+- **題名の変更の時期**：EBSCO の項目は、パイジエッロが没した後に《セビリャの理髪師》と改めたとする。[（EBSCO）](https://ebsco.com/research-starters/history/rossinis-barber-seville-debuts)
 - **1956年のスカラ座**：カラスはガリエーラとの録音の前年、1956年にスカラ座でジュリーニ（Carlo Maria Giulini）の指揮でロジーナを歌い、その記録はCDで出ている。[（MusicWeb International）](https://www.musicweb-international.com/classrev/2009/may09/Rossini_Barber_3920462.htm)

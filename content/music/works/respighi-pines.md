@@ -123,8 +123,6 @@ sources:
 
 ## もっと深く
 
-- **初演の楽団名**：楽団のプログラムノートはアウグステオ管弦楽団、グラモフォン誌はサンタ・チェチーリアの管弦楽団とする。[（Nashville Symphony）](https://nashvillesymphony.org/classical-program-notes/ottorino-respighi-pini-di-roma-pines-of-rome)[（Gramophone）](https://gramophone.co.uk/articles/respighi-s-fountains-and-pines-of-rome-a-deep-dive-into-the-greatest-recordings)
-- **作曲年**：楽団のプログラムノートとブリタニカは1923〜24年、IMSLP は1924年とする。[（Nashville Symphony）](https://nashvillesymphony.org/classical-program-notes/ottorino-respighi-pini-di-roma-pines-of-rome)[（Britannica）](https://www.britannica.com/biography/Ottorino-Respighi)[（IMSLP）](https://imslp.org/wiki/Pini_di_Roma_(Respighi,_Ottorino))
 - **編成の数え方**：楽団のプログラムノートはホルン4・トランペット3とし、初版のパート譜一覧にはホルン1〜6、トランペット1〜4（舞台外を含む）が並ぶ。舞台外の楽器をどう数えるかで表記が変わる。[（Nashville Symphony）](https://nashvillesymphony.org/classical-program-notes/ottorino-respighi-pini-di-roma-pines-of-rome)[（IMSLP）](https://imslp.org/wiki/Pini_di_Roma_(Respighi,_Ottorino))
 - **初版総譜への書き込み**：モーガン図書館の初版総譜は指揮者ロベルト・ヘーガー（Robert Heger、1886〜1978年）の旧蔵で、第2部と第3部の第1クラリネットのいくつかの小節について、ヘーガーの手で改めた形を記した紙片が挟まれている。[（The Morgan Library & Museum）](https://www.themorgan.org/music-manuscripts-and-printed-music/114023)
 - **3部作のほかの2曲**：《ローマの祭》は1928年に作曲され、1929年2月21日にニューヨークで初演された。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/ottorino-respighi)作曲家の生涯は人物記事「オットリーノ・レスピーギ」で扱う。

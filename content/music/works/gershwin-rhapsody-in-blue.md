@@ -115,9 +115,7 @@ sources:
 
 ## もっと深く
 
-- **演奏会の曲数**：バーレンライター版の序文は26曲のうち最後から2番目とし[（Bärenreiter 序文）](https://www.barenreiter.co.uk/prefaces/9790006543724.pdf)、ランドは23曲の後に演奏されたとしている。[（EBSCO）](https://ebsco.com/research-starters/music/gershwins-rhapsody-blue-premieres-new-york)
 - **作曲の期間**：ブリタニカは1月7日の着手と5週間という期限を記し、ゲイル社の事典は3週間で書いたとする[（Encyclopedia.com）](https://www.encyclopedia.com/arts/culture-magazines/gershwin-george)。ナッシュヴィル交響楽団は2台ピアノのスケッチを1月7日から2月3日とする。グローフェの総譜の日付は2月4日で、初演の8日前にあたる。
-- **1926年版の性格**：ランドは1926年版と1942年版をともに交響楽団のための版とし、ブリタニカは1926年の総譜を独奏ピアノとフル・オーケストラのためのものとしている。2つの版の編成の違いは、本稿の出典では確かめられなかった。
 - **ジャズ・バンド版の復元**：ミシガン大学の批判校訂版は、ガーシュウィンの独奏とジャズ・バンドによる1924年の初演の形を楽譜として示すことを目的としている。[（University of Michigan SMTD）](https://smtd.umich.edu/gershwin-centennial-100th-anniversary-rhapsody-in-blue-edition-now-available/)
 - **列車の話**：主要な主題をボストン行きの列車で書いたという話は、ガーシュウィン自身が後に語ったものである。[（Nashville Symphony）](https://www.nashvillesymphony.org/classical-program-notes/george-gershwin-rhapsody-in-blue/)
 - **クロフォードの見方**：リチャード・クロフォード（Richard Crawford）は『Summertime』で、ガーシュウィンが分断された音楽界の中で、ポピュラー音楽と演奏会用音楽の両方に関わり続けたと書いている。[（Nashville Symphony）](https://www.nashvillesymphony.org/classical-program-notes/george-gershwin-rhapsody-in-blue/)

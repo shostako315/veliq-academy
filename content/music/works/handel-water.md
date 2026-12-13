@@ -129,7 +129,7 @@ B の通奏低音の数字は、チャールズ・ジェネンズ（Charles Jenn
 
 ## もっと深く
 
-- **日付の異同**：ボストン・バロックの解説は舟遊びの日を7月19日としているが、[（Boston Baroque）](https://baroque.boston/handel-water-music)他の解説はいずれも7月17日（水曜日）としている。
 - **1回か3回か**：1717年の演奏がどの曲で構成されていたかは、ボネの報告と新聞記事からは確定できない。1715年・1716年の舟遊びの音楽が含まれていた可能性もある。[（Hollywood Bowl）](https://www.hollywoodbowl.com/musicdb/pieces/4647/water-music-suite-no-3-in-g)
 - **資料と楽章順**：自筆譜がなく、主資料は王立音楽家協会の筆写総譜（資料A）である。今日の3組曲の区分と楽章順は出版と演奏の慣習によるもので、ベーレンライター版は資料の順序に戻している。[（Bärenreiter 序文）](https://www.barenreiter.co.uk/prefaces/9790006205202_Innenansicht.pdf)
-- **楽章の数**：BBC ミュージック・マガジンは楽章数を22としている。[（BBC Music Magazine）](https://www.classical-music.com/features/works/handel-water-music)- **オックスフォードの室内楽版**：オックスフォードに残る筆写譜による小編成の版があり、ヘンデル自身にさかのぼる可能性が指摘されている。[（Gramophone）](https://gramophone.co.uk/feature/handel-water-music)
+- **楽章の数**：BBC ミュージック・マガジンは楽章数を22としている。[（BBC Music Magazine）](https://www.classical-music.com/features/works/handel-water-music)
+- **オックスフォードの室内楽版**：オックスフォードに残る筆写譜による小編成の版があり、ヘンデル自身にさかのぼる可能性が指摘されている。[（Gramophone）](https://gramophone.co.uk/feature/handel-water-music)

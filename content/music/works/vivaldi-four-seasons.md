@@ -114,7 +114,7 @@ sources:
 
 ### 20世紀の録音
 
-ボストン・バロックの解説は、最初の全曲録音を1942年としている。[（Boston Baroque）](https://baroque.boston/vivaldi-four-seasons)ジョナサン・ウルフ（Jonathan Woolf）によれば、ベルナルディーノ・モリナーリ（Bernardino Molinari）の1942年の録音は、独奏ヴァイオリンを弦の合奏に置き換えた指揮者の版を用いている。ウルフはさらに、ルイス・カウフマン（Louis Kaufman）の1947年の録音、商業的に成功した最初の全曲録音としてイ・ムジチ（I Musici）の1955年の録音、グイド・カンテッリ（Guido Cantelli）指揮ニューヨーク・フィルハーモニック（当時の名称はニューヨーク・フィルハーモニック＝シンフォニー・オーケストラ）とジョン・コリリアーノ（John Corigliano）独奏による1955年3月のカーネギー・ホールでの録音を挙げている。[（MusicWeb International）](https://www.musicweb-international.com/classrev/2009/sept09/Vivaldi_Cantelli_pasc176.htm)ANAMの解説はカウフマンの録音を1948年とし、これが作品への関心を呼び戻したと記す。[（ANAM）](https://anam.com.au/cms_uploads/docs/anam-radio-vivaldi-s-four-seasons.pdf)イ・ムジチは1951年に結成され、フィリップスに130以上のアルバムを録音した。[（Decca Classics）](https://www.deccaclassics.com/en/artists/desian-test-alias/news/a-new-four-seasons-from-the-group-who-made-the-first-stereo-recording-of-vivaldis-iconic-work-265475)
+ボストン・バロックの解説は、最初の全曲録音を1942年としている。[（Boston Baroque）](https://baroque.boston/vivaldi-four-seasons)ジョナサン・ウルフ（Jonathan Woolf）によれば、ベルナルディーノ・モリナーリ（Bernardino Molinari）の1942年の録音は、独奏ヴァイオリンを弦の合奏に置き換えた指揮者の版を用いている。ウルフはさらに、ルイス・カウフマン（Louis Kaufman）の1947年の録音、商業的に成功した最初の全曲録音としてイ・ムジチ（I Musici）の1955年の録音、グイド・カンテッリ（Guido Cantelli）指揮ニューヨーク・フィルハーモニック（当時の名称はニューヨーク・フィルハーモニック＝シンフォニー・オーケストラ）とジョン・コリリアーノ（John Corigliano）独奏による1955年3月のカーネギー・ホールでの録音を挙げている。[（MusicWeb International）](https://www.musicweb-international.com/classrev/2009/sept09/Vivaldi_Cantelli_pasc176.htm)ANAMの解説は、カウフマンの録音が作品への関心を呼び戻したと記す。[（ANAM）](https://anam.com.au/cms_uploads/docs/anam-radio-vivaldi-s-four-seasons.pdf)イ・ムジチは1951年に結成され、フィリップスに130以上のアルバムを録音した。[（Decca Classics）](https://www.deccaclassics.com/en/artists/desian-test-alias/news/a-new-four-seasons-from-the-group-who-made-the-first-stereo-recording-of-vivaldis-iconic-work-265475)
 
 ### 代表的な録音
 
@@ -125,12 +125,11 @@ sources:
 - エイドリアン・チャンドラー（Adrian Chandler）独奏・指揮、ラ・セレニッシマ（2015年、Avie）。チャンドラーは自ら新しい版を作った。[（Classical Music）](https://classical-music.com/features/recordings/the-best-recordings-of-vivaldis-the-four-seasons)
 - レイチェル・ポッジャー（Rachel Podger）独奏、ブレコン・バロック（2018年、チャンネル・クラシックス）。各パート1人の編成。[（Classical Music）](https://classical-music.com/features/recordings/the-best-recordings-of-vivaldis-the-four-seasons)
 
-マックス・リヒター（Max Richter）は原曲を作り直した《リコンポーズド》を書き、ダニエル・ホープ（Daniel Hope）独奏、アンドレ・デ・リッダー（André de Ridder）指揮ベルリン・コンツェルトハウス室内管弦楽団が2014年にドイツ・グラモフォンに録音した。[（Classical Music）](https://classical-music.com/features/recordings/the-best-recordings-of-vivaldis-the-four-seasons)
+マックス・リヒター（Max Richter）は原曲を作り直した《リコンポーズド》を書き、ダニエル・ホープ（Daniel Hope）独奏、アンドレ・デ・リッダー（André de Ridder）指揮ベルリン・コンツェルトハウス室内管弦楽団が2012年にドイツ・グラモフォンに録音した。[（Classical Music）](https://classical-music.com/features/recordings/the-best-recordings-of-vivaldis-the-four-seasons)
 
 ## もっと深く
 
 - **マンチェスターの筆写パート譜**：4曲すべての筆写パート譜がマンチェスター中央図書館にあり、ヴィヴァルディの存命中にイタリアで作られた。[（Boston Baroque）](https://baroque.boston/vivaldi-four-seasons)グラモフォン誌の評は、このパート譜がコレッリのパトロンであったオットボーニ枢機卿（Pietro Ottoboni）の旧蔵品であったらしいこと、出版譜より前のものとみられること、出版譜との違いは主に臨時記号などの細部にあることを記す。[（Gramophone）](https://gramophone.co.uk/review/vivaldi-the-four-seasons-manchester-version)
 - **ソネットの作者**：作者は記されていない。ヴィヴァルディ自身の作とする見方がある。エクスナーは、ミルトン（John Milton）の《快活な人》《沈思の人》を手本にした可能性に触れたうえで、確かではないとしている。[（Chamber Music Society of Lincoln Center）](https://www.chambermusicsociety.org/about-the-music/compositions/vivaldi-four-seasons)
 - **モルツィン伯の楽団**：伯の楽団については、ヴァーツラフ・カプサ（Václav Kapsa）とレンカ・カプソヴァー（Lenka Kapsová）が会計簿をもとに論じている（Early Music 40巻4号、2012年）。[（All Classical Research）](https://research.allclassical.org/composer/vivaldi-antonio/the-four-seasons/)
-- **作曲年代**：出版は1725年であるが、作曲を1710年代半ばとする説（エヴェレット）と1720年頃とする説（ブリタニカ）がある。
 - **標題音楽**：ブリタニカは《四季》を、物語の要素をもつ標題音楽の初期の、かつ詳細な例として挙げている。[（Britannica）](https://www.britannica.com/print/article/215043)
