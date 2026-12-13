@@ -94,6 +94,3 @@ sources:
 ## もっと深く
 
 - **室内楽による標題音楽**：カンザスシティ交響楽団の解説は、この曲を室内楽編成のために書かれた標題音楽の最も早い例の1つとしている。[（Kansas City Symphony）](https://www.kcsymphony.org/wp-content/uploads/2021/06/PROGRAM-NOTES-June-20-Final.pdf)
-- **演奏を断った団体**：ワイズは「ウィーンの作曲家団体（Vienna Composers' Guild）」、カンザスシティ交響楽団の解説は「ウィーンの音楽協会（Vienna Music Society）」と書いており、資料によって呼び方が異なる。
-- **作曲の時期の表記**：シェーンベルク・センターは1899年9月とし、ワイズは1899年夏、オーストリアの湖畔の保養地としている。[（Colorado Music Festival）](https://coloradomusicfestival.org/july-14-bruckner-bicentennial-symphony-no-4/)
-- **版の年代**：シェーンベルク・センターは六重奏版を「1899/1905」、IRCAM は「1899〜1905」としている。

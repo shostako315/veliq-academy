@@ -41,7 +41,7 @@ sources:
 
 ### 戦争と作曲
 
-第一次世界大戦が始まると、ベルクは1914年に召集されたが、慢性の喘息と健康の不良のため前線勤務には不適格とされた[（EBSCO）](https://www.ebsco.com/research-starters/literature-and-writing/bergs-wozzeck-premieres-berlin)。作曲は戦争によって中断された。ボストン交響楽団の解説は、短期間のオーストリア軍での勤務が、主人公の世界をベルクにとって身近なものにしたと記している[（Boston Symphony Orchestra）](https://www.bso.org/works/wozzeck)。
+第一次世界大戦が始まると、ベルクは1915年に召集されたが、慢性の喘息と健康の不良のため前線勤務には不適格とされた[（EBSCO）](https://www.ebsco.com/research-starters/literature-and-writing/bergs-wozzeck-premieres-berlin)。作曲は戦争によって中断された。ボストン交響楽団の解説は、短期間のオーストリア軍での勤務が、主人公の世界をベルクにとって身近なものにしたと記している[（Boston Symphony Orchestra）](https://www.bso.org/works/wozzeck)。
 
 台本はベルク自身が書いた。ビューヒナーの26の場面を15場に整理し、各幕5場の3幕とした[（EBSCO）](https://www.ebsco.com/research-starters/literature-and-writing/bergs-wozzeck-premieres-berlin)。短縮総譜（パルティチェル）は1921年に、総譜は1922年4月に完成した[（Chandos）](https://www.chandos.net/chanimages/Booklets/CH3094.pdf)。作曲の期間は、IRCAM とウィーン交響楽団が1917〜1922年、ボストン交響楽団が1914〜1922年としている。
 
@@ -154,8 +154,6 @@ UE は約90分、ボストン交響楽団とウィーン交響楽団は約95分�
 
 ## もっと深く
 
-- **作曲の開始年**：ボストン交響楽団は1914年にスケッチを始めたとして作曲期間を1914〜1922年とし、IRCAM とウィーン交響楽団は1917〜1922年とする。
-- **《3つの断章》の初演日**：UE は1924年6月11日とし、EBSCO の記事はフランクフルトの音楽祭での抜粋の演奏を6月15日とする。
 - **題名の綴り**：オペラの「Wozzeck」は、ビューヒナーの手稿の「Woyzeck」の読み誤りに由来する。戯曲は現在『ヴォイツェク』の題で知られる。
 - **器楽形式とオペラ**：各場を器楽の形式で書く設計はベルクの表に示されている。ベルク自身は1930年の文章で、オペラの改革を意図したものではないと述べている[（Universal Edition）](https://universaledition.com/en/Works/Wozzeck/P0041165)。
 - **英訳**：UE の楽譜にはヴィーダ・ハーフォード（Vida Harford）とエリック・ブラッコール（Eric Blackall）の英訳が付いている[（Universal Edition）](https://universaledition.com/en/Works/Wozzeck/P0041165)。

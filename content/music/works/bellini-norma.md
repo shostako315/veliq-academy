@@ -172,7 +172,5 @@ Allegro maestoso e deciso、ト短調。[（Teatro La Fenice）](https://www.tea
 
 - **〈清らかな女神〉の調**：自筆譜はト長調で、慣用のヘ長調は初演の歌手のために下げたものとされる。[（Teatro La Fenice）](https://www.teatrolafenice.it/wp-content/uploads/2019/03/NORMA.pdf)パーカー版による2022年の録音はト長調で歌っている。[（Gramophone）](https://gramophone.co.uk/review/bellini-norma-fiore)
 - **アダルジーザの声種**：初演の配役表ではノルマもアダルジーザもソプラノである。2013年のバルトリ盤は、重い声のメゾソプラノではなく、ベッリーニの配役に従ってソプラノをアダルジーザに充てた。同じ記事は、パスタとバルトリはいずれも今日の基準ではメゾソプラノとみなされうるとしている。[（San Francisco Classical Voice）](https://www.sfcv.org/articles/review/bartolis-ground-breaking-norma)
-- **初演の評価の持ち直し**：2日目からとする資料（フェニーチェ劇場）と第4回からとする資料（ラン国立歌劇場）がある。
-- **作曲期間**：1831年9月初め〜11月末とする資料（フェニーチェ劇場）と、8月〜11月とする資料（ラン国立歌劇場）がある。
 - **後世の作曲家との関係**：フェニーチェ劇場の解説は、ショパンの練習曲作品25第7番が〈清らかな女神〉の主題の冒頭を引用していること、ヴェルディが《オテロ》の寝室の場でオテロが忍び入る場面を書くときにこの作品を思い起こしたとされることを挙げている。[（Teatro La Fenice）](https://www.teatrolafenice.it/wp-content/uploads/2019/03/NORMA.pdf)
 - **旋律の転用**：同じ解説によれば、二重唱の一部の旋律は、ベッリーニが若いころに書いた歌曲〈せめて私にできないのなら（Almen se non poss'io）〉から取られている。[（Teatro La Fenice）](https://www.teatrolafenice.it/wp-content/uploads/2019/03/NORMA.pdf)

@@ -116,8 +116,6 @@ BBC ミュージック・マガジンのマイケル・ホワイト（Michael Wh
 
 ## もっと深く
 
-- **ハーパーの代役の時期**：ホワイトは文化相の不許可を1961年8月とし、MusicWeb International とクリーヴランド管弦楽団はハーパーが10日前に代役を頼まれたとする。不許可の決定からハーパーへの依頼までの経緯は、開いた資料では確かめられなかった。
 - **オーエンの詩の資料**：ブリテンが使った詩集はブランデン編の版である。1963年4月、詩人の弟ハロルド・オーエン（Harold Owen）は「死すべき運命の若者への賛歌」の自筆草稿をブリテンに贈った。この草稿は大英図書館の所蔵する草稿群には含まれず、ジョン・ストールワージー（Jon Stallworthy）の目録にも載っていなかった。[（Britten Pears Arts）](https://brittenpearsarts.org/news/the-anti-war-art-of-war-requiem-sixty-years-on)
 - **3つの音の層**：Gramophone 誌の記事は、録音での配置を、2人の兵士と室内オーケストラを手前の乾いた響き、ミサの演奏者を広い響き、少年合唱と室内オルガンを左奥の遠い響きとして説明する。[（Gramophone）](https://gramophone.co.uk/features/article/britten-and-the-war-requiem)
-- **録音の売上の数字**：20万組（Gramophone、BBC ミュージック・マガジン）と、最初の数か月で約25万組（クリーヴランド管弦楽団）とで資料が分かれる。
-- **出版**：作品はブージー・アンド・ホークスのカタログにあり、Masterworks Library の一冊としてスタディ・スコアが出ている。[（Boosey & Hawkes）](https://boosey.com/shop/prod/Britten-Benjamin-War-Requiem-Op-66-study-score/602212)初版の年は確かめられなかった。
+- **出版**：作品はブージー・アンド・ホークスのカタログにあり、Masterworks Library の一冊としてスタディ・スコアが出ている。[（Boosey & Hawkes）](https://boosey.com/shop/prod/Britten-Benjamin-War-Requiem-Op-66-study-score/602212)

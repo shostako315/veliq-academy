@@ -24,7 +24,7 @@ sources:
 > - 速度表示は第1番 Lent et douloureux（ゆっくりと苦しげに）、第2番 Lent et triste（ゆっくりと悲しげに）、第3番 Lent et grave（ゆっくりと重々しく）。調は第1番ニ長調、第2番ハ長調、第3番イ短調。
 > - ドビュッシー（Claude Debussy）が第1番と第3番を管弦楽に編曲し、1897年2月20日にパリのサル・エラールで初演された。
 
-サティ（Erik Satie）が22歳で書いた3曲のピアノ曲で、いずれもゆっくりとした3拍子をとる。[（Henle 序文）](https://www.henle.de/media/d4/79/64/1697725847/1072-1697725846-sync.pdf)[（ピティナ・ピアノ曲事典）](https://enc.piano.or.jp/en/musics/613)
+サティ（Erik Satie）が21歳で書いた3曲のピアノ曲で、いずれもゆっくりとした3拍子をとる。[（Henle 序文）](https://www.henle.de/media/d4/79/64/1697725847/1072-1697725846-sync.pdf)[（ピティナ・ピアノ曲事典）](https://enc.piano.or.jp/en/musics/613)
 
 ## 成立
 
@@ -102,7 +102,6 @@ Repertoire Explorer の序文によれば、第2番が出版された頃のサ�
 ## もっと深く
 
 - **ドビュッシーとの出会い**：Repertoire Explorer の序文は2人がシャ・ノワールで出会ったとし、[（Repertoire Explorer）](https://repertoire-explorer.musikmph.de/wp-content/uploads/vorworte_prefaces/1899.html)ヘンレ版の序文は2人の交友を1891年からとしている。[（Henle 序文）](https://www.henle.de/media/d4/79/64/1697725847/1072-1697725846-sync.pdf)
-- **管弦楽版の年**：コープ盤の曲目表示は管弦楽版を1896年としている。[（MusicWeb International, 2008）](https://musicweb.expert.services/classrev/2008/Apr08/Satie_corp_CDH55176.htm)ヘンレ版と Repertoire Explorer の序文は、編曲と初演を1897年2月とする。
 - **『サランボー』**：サティは『サランボー』から着想を得たと述べたが、ヘンレ版の序文はこれを額面どおりに受け取らない。[（Henle 序文）](https://www.henle.de/media/d4/79/64/1697725847/1072-1697725846-sync.pdf)
 - **第1番の調**：Repertoire Explorer はニ長調、ピティナ・ピアノ曲事典はニ長調／ニ短調とする。
 - **献呈の変更**：第2番と第3番は、自筆譜と印刷譜で献呈先が異なる。[（Henle 序文）](https://www.henle.de/media/d4/79/64/1697725847/1072-1697725846-sync.pdf)
