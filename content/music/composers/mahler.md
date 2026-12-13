@@ -56,7 +56,7 @@ sources:
 
 マーラー（Gustav Mahler）は、ボヘミアのカリシュテで宿屋を営むベルンハルト・マーラーとマリアの子として生まれた。[（DHM LeMO）](https://www.dhm.de/lemo/biografie/gustav-mahler)イグラウ（イフラヴァ）で学校に通い、1870年にピアニストとして初めて公の場で演奏した。
 
-1875年にウィーン音楽院に入り、ユリウス・エプシュタイン（Julius Epstein）にピアノ、ロベルト・フックス（Robert Fuchs）に和声、フランツ・クレン（Franz Krenn）に作曲を学んだ。1877年から1880年まではウィーン大学で歴史と哲学の講義を聴いた。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/gustav-mahler)IRCAM の伝記は、大学でアントン・ブルックナー（Anton Bruckner）に学んだと記す。[（IRCAM）](https://brahms.ircam.fr/composer/gustav-mahler)ベイカーの辞典は、1878年にブルックナーの交響曲第3番を2台ピアノ用に編曲したと記す。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/gustav-mahler)
+1875年にウィーン音楽院に入り、ユリウス・エプシュタイン（Julius Epstein）にピアノ、ロベルト・フックス（Robert Fuchs）に和声、フランツ・クレン（Franz Krenn）に作曲を学んだ。1877年から1880年まではウィーン大学で歴史と哲学の講義を聴いた。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/gustav-mahler)IRCAM の伝記は、大学でアントン・ブルックナー（Anton Bruckner）に学んだと記す。[（IRCAM）](https://brahms.ircam.fr/composer/gustav-mahler)1878年にはブルックナーの交響曲第3番をピアノ4手連弾用に編曲した。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/gustav-mahler)
 
 この時期にカンタータ《嘆きの歌》（1878〜80年）を書いた。IRCAM は、この作品の不成功が指揮の道へ進むきっかけになったとしている。[（IRCAM）](https://brahms.ircam.fr/composer/gustav-mahler)
 
@@ -74,7 +74,7 @@ sources:
 
 作曲は夏に行った。ヴェルター湖畔のマイアーニクに山荘を建て、離れの作曲小屋で書いた。[（Aspen Music Festival）](https://www.aspenmusicfestival.com/program_notes/view/mahler-symphony-no.-5-in-c-sharp-minor)IRCAM は、交響曲第4〜8番と最後の歌曲群をマイアーニクでの夏の作としている。
 
-1907年、マーラーは宮廷歌劇場を辞任した。ドイツ歴史博物館の伝記は、理由として家族の問題と度重なる反ユダヤ主義の攻撃を挙げる。[（DHM LeMO）](https://www.dhm.de/lemo/biografie/gustav-mahler)同じ年に長女が5歳で死去し、マーラー自身は心臓の疾患と診断された。
+1907年、マーラーは宮廷歌劇場を辞任した。ドイツ歴史博物館の伝記は、理由として家族の問題と度重なる反ユダヤ主義の攻撃を挙げる。[（DHM LeMO）](https://www.dhm.de/lemo/biografie/gustav-mahler)同じ年に長女が4歳で死去し、マーラー自身は心臓の疾患と診断された。
 
 ### ニューヨークと晩年（1907〜1911）
 
@@ -124,7 +124,7 @@ sources:
 
 ### 編曲
 
-ウェーバー《3人のピント》の補筆（1888年1月20日、ライプツィヒ初演）、ウェーバー《オベロン》（1907年頃）、ブルックナー交響曲第3番の2台ピアノ編曲（1878年）。
+ウェーバー《3人のピント》の補筆（1888年1月20日、ライプツィヒ初演）、ウェーバー《オベロン》（1907年頃）、ブルックナー交響曲第3番のピアノ4手連弾用編曲（1878年）。
 
 ## 受容と演奏史
 

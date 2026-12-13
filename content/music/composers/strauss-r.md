@@ -29,7 +29,7 @@ sources:
 | 年 | 出来事 |
 |---|---|
 | 1864 | 6月11日、ミュンヘンに生まれる |
-| 1884 | ビューローが管楽器のためのセレナードを初演 |
+| 1884 | ビューローが管楽器のためのセレナードを取り上げる |
 | 1885 | マイニンゲン宮廷楽団でビューローの助手 |
 | 1886 | ミュンヘン歌劇場の第3指揮者。イタリアを旅する（1887年にも） |
 | 1894 | 5月10日、《グントラム》ヴァイマル初演。9月10日、ソプラノ歌手パウリーネ・デ・アーナと結婚 |
@@ -52,11 +52,11 @@ sources:
 
 ### 生い立ちと修業（1864〜1885年）
 
-シュトラウス（Richard Strauss）は1864年6月11日にミュンヘンで生まれた。父フランツ・ヨーゼフ・シュトラウス（Franz Joseph Strauss、1822〜1905）はミュンヘンの宮廷劇場管弦楽団のホルン奏者、母はビール醸造業のプショル（Pschorr）家の出である[（Teatro alla Scala）](https://www.teatroallascala.org/static/upload/dis/dispensa-rosenkavalier-2024.pdf)。ウィーンのヨハン・シュトラウス父子とは血縁がない。4歳でピアノ、6歳でヴァイオリン、11歳で作曲を始め、12歳で大管弦楽のための《祝典行進曲》を書いた。16歳でミュンヘン大学に入り哲学と美術史を学んだ[（IRCAM）](https://brahms.ircam.fr/composer/richard-strauss/biography)。
+シュトラウス（Richard Strauss）は1864年6月11日にミュンヘンで生まれた。父フランツ・ヨーゼフ・シュトラウス（Franz Joseph Strauss、1822〜1905）はミュンヘンの宮廷劇場管弦楽団のホルン奏者、母はビール醸造業のプショル（Pschorr）家の出である[（Teatro alla Scala）](https://www.teatroallascala.org/static/upload/dis/dispensa-rosenkavalier-2024.pdf)。ウィーンのヨハン・シュトラウス父子とは血縁がない。4歳でピアノ、6歳でヴァイオリン、11歳で作曲を始め、12歳で大管弦楽のための《祝典行進曲》を書いた。1882年にミュンヘン大学に入り哲学と美術史を学んだ[（IRCAM）](https://brahms.ircam.fr/composer/richard-strauss/biography)。
 
 ### 指揮者として（1885〜1898年）
 
-1884年、ビューロー（Hans von Bülow）がシュトラウスの管楽器のためのセレナードを初演し、1885年にマイニンゲン宮廷楽団でビューローの助手となった。のちにマイニンゲンはビューローの後任にシュトラウスを選んだ[（Teatro alla Scala）](https://www.teatroallascala.org/static/upload/dis/dispensa-rosenkavalier-2024.pdf)。1886年にミュンヘン歌劇場の第3指揮者となり、1886年と1887年のイタリア旅行から交響的幻想曲《イタリアより》が生まれた[（IRCAM）](https://brahms.ircam.fr/composer/richard-strauss/biography)。ミュンヘンでは3年契約のもとで《マクベス》《ドン・ファン》《死と変容》を書いた。最初のオペラ《グントラム》は1894年5月10日にヴァイマル大公劇場で初演されたが成功しなかった。同年9月10日にソプラノ歌手パウリーネ・デ・アーナ（Pauline de Ahna）と結婚した。1896年にミュンヘン歌劇場の首席指揮者となり、1898年にベルリン宮廷歌劇場に招かれ、約20年在任した。
+1884年、ビューロー（Hans von Bülow）がシュトラウスの管楽器のためのセレナードを取り上げ、1885年にマイニンゲン宮廷楽団でビューローの助手となった。のちにマイニンゲンはビューローの後任にシュトラウスを選んだ[（Teatro alla Scala）](https://www.teatroallascala.org/static/upload/dis/dispensa-rosenkavalier-2024.pdf)。1886年にミュンヘン歌劇場の第3指揮者となり、1886年と1887年のイタリア旅行から交響的幻想曲《イタリアより》が生まれた[（IRCAM）](https://brahms.ircam.fr/composer/richard-strauss/biography)。ミュンヘンでは3年契約のもとで《マクベス》《ドン・ファン》《死と変容》を書いた。最初のオペラ《グントラム》は1894年5月10日にヴァイマル大公劇場で初演されたが成功しなかった。同年9月10日にソプラノ歌手パウリーネ・デ・アーナ（Pauline de Ahna）と結婚した。1896年にミュンヘン歌劇場の首席指揮者となり、1898年にベルリン宮廷歌劇場に招かれ、約20年在任した。
 
 《ツァラトゥストラはかく語りき》は、1894年に構想をまとめ、1895年夏のイタリアでの休暇中にスケッチし、詩人ヘンケル（Karl Henckell）に「交響詩《ツァラトゥストラはかく語りき》を組み立てている」と書いた[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/richard-strauss-also-sprach-zarathustra-thus-spoke-zarathustra-op-30/)。作曲は1896年2月4日にミュンヘンで始め、8月24日に完成し、11月27日にフランクフルト市立管弦楽団を自ら指揮して初演した[（Santa Rosa Symphony）](https://www.srsymphony.org/?p=24838)。
 

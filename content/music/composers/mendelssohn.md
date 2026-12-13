@@ -37,7 +37,7 @@ sources:
 | 1835 | 9月1日、ゲヴァントハウス管弦楽団の指揮者に就任 |
 | 1836 | 5月22日、《聖パウロ》をデュッセルドルフで初演。ライプツィヒ大学の名誉博士 |
 | 1837 | 3月28日、フランクフルトでセシル・ジャンルノーと結婚 |
-| 1839 | 3月22日、シューベルトの交響曲第9番を初演 |
+| 1839 | 3月21日、シューベルトの交響曲第9番を初演 |
 | 1841 | プロイセン王フリードリヒ・ヴィルヘルム4世の招きでベルリンの音楽総監督となる |
 | 1842 | 3月3日、交響曲《スコットランド》をライプツィヒで初演 |
 | 1843 | 4月3日、ライプツィヒ音楽院が開校。10月、《真夏の夜の夢》劇付随音楽をポツダムで初演 |
@@ -49,7 +49,7 @@ sources:
 
 メンデルスゾーン（Felix Mendelssohn Bartholdy）は1809年2月3日、ハンブルクで銀行家アブラハムとレアの子として生まれた。祖父は哲学者モーゼス・メンデルスゾーン（Moses Mendelssohn）である。1811年、一家はフランス軍の占領を避けてベルリンへ移った。[（Deutsche Biographie）](https://www.deutsche-biographie.de/pnd118580779.html)両親はユダヤ人で、子どもたちは1816年にルター派の洗礼を受け、一家は1822年にバルトルディの姓を加えた。[（Britannica）](https://www.britannica.com/biography/Felix-Mendelssohn)
 
-ピアノを母とベルガー（Ludwig Berger）、ヴァイオリンをヘニング（Carl Wilhelm Henning）とリーツ（Eduard Rietz）に習い、パリではビゴー夫人（Marie Bigot）にピアノを習った。[（Encyclopedia.com／Baker's）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/mendelssohn-bartholdy-jacob-ludwig-felix)一家は1816年にパリを訪れ、フェリックスと姉ファニーはそこでピアノを習った。[（Larousse）](https://www.larousse.fr/encyclopedie/musdico/F%C3%A9lix_Mendelssohn-Bartholdy/169083)1819年からツェルター（Carl Friedrich Zelter）に和声と対位法を学んだ。[（Deutsche Biographie）](https://www.deutsche-biographie.de/pnd118580779.html)1818年10月28日、9歳でベルリンで初めて公開の場に立ち、ヴェルフルのトリオのピアノを弾いた。[（Encyclopedia.com／Baker's）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/mendelssohn-bartholdy-jacob-ludwig-felix)1821年にはツェルターに連れられてヴァイマルのゲーテを訪ねた。[（Larousse）](https://www.larousse.fr/encyclopedie/musdico/F%C3%A9lix_Mendelssohn-Bartholdy/169083)少年期に5つのオペラと11の弦楽のための交響曲を書き、その多くは第二次世界大戦中に失われたとみられている。[（Britannica）](https://www.britannica.com/biography/Felix-Mendelssohn)
+ピアノを母とベルガー（Ludwig Berger）、ヴァイオリンをヘニング（Carl Wilhelm Henning）とリーツ（Eduard Rietz）に習い、パリではビゴー夫人（Marie Bigot）にピアノを習った。[（Encyclopedia.com／Baker's）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/mendelssohn-bartholdy-jacob-ludwig-felix)一家は1816年にパリを訪れ、フェリックスと姉ファニーはそこでピアノを習った。[（Larousse）](https://www.larousse.fr/encyclopedie/musdico/F%C3%A9lix_Mendelssohn-Bartholdy/169083)1819年からツェルター（Carl Friedrich Zelter）に和声と対位法を学んだ。[（Deutsche Biographie）](https://www.deutsche-biographie.de/pnd118580779.html)1818年10月28日、9歳でベルリンで初めて公開の場に立ち、ヴェルフルのトリオのピアノを弾いた。[（Encyclopedia.com／Baker's）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/mendelssohn-bartholdy-jacob-ludwig-felix)1821年にはツェルターに連れられてヴァイマルのゲーテを訪ねた。[（Larousse）](https://www.larousse.fr/encyclopedie/musdico/F%C3%A9lix_Mendelssohn-Bartholdy/169083)少年期に5つのオペラと12の弦楽のための交響曲を書いた。[（Britannica）](https://www.britannica.com/biography/Felix-Mendelssohn)
 
 1824年に書いた交響曲第13番は、のちに交響曲第1番 ハ短調 作品11として出版された。八重奏曲 作品20は1825年10月にヴァイオリン奏者リーツに献呈された。[（Larousse）](https://www.larousse.fr/encyclopedie/musdico/F%C3%A9lix_Mendelssohn-Bartholdy/169083)序曲《真夏の夜の夢》作品21は1826年に完成した。[（Deutsche Biographie）](https://www.deutsche-biographie.de/pnd118580779.html)
 
@@ -61,7 +61,7 @@ sources:
 
 ### デュッセルドルフとライプツィヒ（1833〜1847年）
 
-1833年、下ライン音楽祭を指揮した後、デュッセルドルフ市の音楽監督となった。[（Deutsche Biographie）](https://www.deutsche-biographie.de/pnd118580779.html)1835年9月1日、ライプツィヒ・ゲヴァントハウス管弦楽団の指揮者に就任し、1836年にライプツィヒ大学の名誉博士号を受けた。[（Deutsche Biographie）](https://www.deutsche-biographie.de/pnd118580779.html)ブリタニカは、メンデルスゾーンがゲヴァントハウスの演奏水準を高め、ライプツィヒをドイツの音楽の中心にしたとする。ライプツィヒではショパン、シューマンと交友した。[（Britannica）](https://www.britannica.com/biography/Felix-Mendelssohn)1839年3月22日にはシューベルトの交響曲第9番を初演した。[（Larousse）](https://www.larousse.fr/encyclopedie/musdico/F%C3%A9lix_Mendelssohn-Bartholdy/169083)
+1833年、下ライン音楽祭を指揮した後、デュッセルドルフ市の音楽監督となった。[（Deutsche Biographie）](https://www.deutsche-biographie.de/pnd118580779.html)1835年9月1日、ライプツィヒ・ゲヴァントハウス管弦楽団の指揮者に就任し、1836年にライプツィヒ大学の名誉博士号を受けた。[（Deutsche Biographie）](https://www.deutsche-biographie.de/pnd118580779.html)ブリタニカは、メンデルスゾーンがゲヴァントハウスの演奏水準を高め、ライプツィヒをドイツの音楽の中心にしたとする。ライプツィヒではショパン、シューマンと交友した。[（Britannica）](https://www.britannica.com/biography/Felix-Mendelssohn)1839年3月21日にはシューベルトの交響曲第9番を初演した。[（Larousse）](https://www.larousse.fr/encyclopedie/musdico/F%C3%A9lix_Mendelssohn-Bartholdy/169083)
 
 1837年3月28日、フランクフルト・アム・マインのセシル・ジャンルノー（Cécile Jeanrenaud）と結婚した。[（Encyclopedia.com／Baker's）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/mendelssohn-bartholdy-jacob-ludwig-felix)1841年、プロイセン王フリードリヒ・ヴィルヘルム4世はメンデルスゾーンを音楽総監督とし、芸術アカデミーの音楽部門の長とした。[（Deutsche Biographie）](https://www.deutsche-biographie.de/pnd118580779.html)Baker's 人名事典によれば、職務は宮廷と大聖堂の音楽で、ベルリンに住むことは求められなかった。[（Encyclopedia.com／Baker's）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/mendelssohn-bartholdy-jacob-ludwig-felix)1843年4月3日にライプツィヒ音楽院が開校した。[（Deutsche Biographie）](https://www.deutsche-biographie.de/pnd118580779.html)
 
@@ -137,7 +137,7 @@ sources:
 
 ### ドイツでの受容
 
-NDB によれば、ワーグナーが1851年に匿名で出した論文《音楽におけるユダヤ性》をきっかけに、メンデルスゾーンの音楽は反ユダヤ主義の攻撃を受けた。ナチス期には演奏が禁じられ、20世紀後半に再評価が始まった。[（Deutsche Biographie）](https://www.deutsche-biographie.de/pnd118580779.html)
+NDB によれば、ワーグナーが1850年に筆名で出した論文《音楽におけるユダヤ性》をきっかけに、メンデルスゾーンの音楽は反ユダヤ主義の攻撃を受けた。ナチス期には演奏が禁じられ、20世紀後半に再評価が始まった。[（Deutsche Biographie）](https://www.deutsche-biographie.de/pnd118580779.html)
 
 ### 全集と資料
 
