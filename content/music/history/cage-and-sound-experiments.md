@@ -7,7 +7,7 @@ aliases: ["ケージ", "ジョン・ケージ", "John Cage", "Cage", "4分33秒"
 updated: 2026-12-13
 sources:
   - "BBC Music Magazine（classical-music.com）「'There's no such thing as silence': What is the point of John Cage's 4'33\"?」（tacet、3楽章、1952年8月29日マーヴェリック・コンサート・ホール、チューダーと蓋、各楽章の長さ、ハーヴァードの無響室、ラウシェンバーグの「白い絵画」） https://www.classical-music.com/features/articles/what-is-the-point-of-john-cage-433/ 閲覧日 2026-11-04"
-  - "Encyclopedia.com（Baker's Biographical Dictionary of Musicians）「Cage, John (Milton Jr.)」（出生、カウエルとシェーンベルク、コーニッシュ・スクールとカニンガム、《バッカナール》1938年、《ソナタとインターリュード》、鈴木大拙、易経、《易の音楽》《心象風景第4番》、ブラック・マウンテン、「不確定性」、『サイレンス』、死） https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/cage-john-milton-jr 閲覧日 2026-11-04"
+  - "Encyclopedia.com（Baker's Biographical Dictionary of Musicians）「Cage, John (Milton Jr.)」（出生、カウエルとシェーンベルク、コーニッシュ・スクールとカニンガム、《バッカナール》、《ソナタとインターリュード》、鈴木大拙、易経、《易の音楽》《心象風景第4番》、ブラック・マウンテン、「不確定性」、『サイレンス』、死） https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/cage-john-milton-jr 閲覧日 2026-11-04"
   - "John Cage Trust（johncage.org）, John Cage「How the Piano Came to be Prepared」（コーニッシュ・スクール、フォートの《バッカナール》、カウエルの奏法、ねじとボルト） https://johncage.org/prepared_piano_essay.cfm 閲覧日 2026-11-04"
   - "Indianapolis Symphony Orchestra, Program Notes「Ligeti: Atmosphères」（1961年の委嘱、10月22日の初演、ミクロポリフォニー、冒頭のクラスター、『2001年宇宙の旅』） https://www.indianapolissymphony.org/backstage/program-notes/ligeti-atmospheres/ 閲覧日 2026-11-04"
   - "American Symphony Orchestra, Paul Griffiths「György Ligeti, Atmosphères」（ミクロポリフォニー、クラスター、打楽器なし、ザイバーへの献呈） https://americansymphony.org/concert-notes/atmosphres-1961 閲覧日 2026-11-04"
@@ -25,7 +25,7 @@ sources:
 
 > 要点
 > - ケージの**《4分33秒》**（1952年初演）は3つの楽章とも奏者が音を出さず、その間に会場で聞こえる音が作品になる。
-> - **プリペアド・ピアノ**はピアノの弦の間にねじやボルトを挟んで音色を変えたもので、ケージが1938年にシアトルで始めた。1950年からは**易経**を使った偶然の手続きで音を決めた。
+> - **プリペアド・ピアノ**はピアノの弦の間にねじやボルトを挟んで音色を変えたもので、ケージがシアトルで始めた。1950年からは**易経**を使った偶然の手続きで音を決めた。
 > - リゲティの**《アトモスフェール》**（1961年）は動きのない密な音の塊で書かれ、メシアンの**《トゥーランガリラ交響曲》**（1949年初演）は電子楽器オンド・マルトノを独奏に置く。
 
 ## 5つの方法の一覧
@@ -33,7 +33,7 @@ sources:
 | 方法 | 作曲家 | 代表作 | 初演 |
 |---|---|---|---|
 | **沈黙** | ケージ | 《4分33秒》 | 1952年8月29日、ウッドストック |
-| **楽器の改造** | ケージ | 《バッカナール》、《ソナタとインターリュード》 | 1938年、シアトル（《バッカナール》） |
+| **楽器の改造** | ケージ | 《バッカナール》、《ソナタとインターリュード》 | シアトル（《バッカナール》） |
 | **偶然性** | ケージ | 《易の音楽》、《心象風景第4番》 | 1951〜52年 |
 | **音の塊** | リゲティ | 《アトモスフェール》 | 1961年10月22日、ドナウエッシンゲン |
 | **電子楽器** | メシアン | 《トゥーランガリラ交響曲》 | 1949年12月2日、ボストン |
@@ -50,7 +50,7 @@ sources:
 
 **プリペアド・ピアノ**は、ピアノの弦の間にねじやボルトなどを挟んで、音色を打楽器のように変えたピアノである。ケージは、作曲家カウエル（Henry Cowell）がピアノの弦を直接はじいたり、こすったりするのを聞いたことを着想のもとに挙げている。[（John Cage Trust）](https://johncage.org/prepared_piano_essay.cfm)
 
-最初の作品は、1938年にシアトルのコーニッシュ・スクールで、舞踊家シヴィラ・フォート（Syvilla Fort）のために書いた《バッカナール》である。依頼は上演の3、4日前で、劇場には打楽器を置く場所がなかったため、ピアノ1台で打楽器の合奏のような音を出す必要があった。パイ皿は跳ねて使えず、弦の間の釘を経て、動かないねじとボルトに落ち着いた。[（John Cage Trust）](https://johncage.org/prepared_piano_essay.cfm)代表作は《ソナタとインターリュード》（1946〜48年）である。
+最初の作品は、シアトルのコーニッシュ・スクールで、舞踊家シヴィラ・フォート（Syvilla Fort）のために書いた《バッカナール》である。依頼は上演の3、4日前で、劇場には打楽器を置く場所がなかったため、ピアノ1台で打楽器の合奏のような音を出す必要があった。パイ皿は跳ねて使えず、弦の間の釘を経て、動かないねじとボルトに落ち着いた。[（John Cage Trust）](https://johncage.org/prepared_piano_essay.cfm)代表作は《ソナタとインターリュード》（1946〜48年）である。
 
 **聴くところ**：同じ鍵盤から、金属的な音、こもった音、太鼓のような音が出る。
 
@@ -92,7 +92,6 @@ sources:
 | 1912 | 9月5日、ロサンゼルスに生まれる |
 | 1934 | シェーンベルクに対位法を学ぶ。これより前にニューヨークでカウエルに学んだ |
 | 1937 | 夏ののちシアトルに移る。コーニッシュ・スクールで舞踊の授業の伴奏をし、舞踊家マース・カニンガムと出会う |
-| 1938 | 《バッカナール》でプリペアド・ピアノを始める |
 | 1950 | 易経による作曲を始める |
 | 1952 | 《易の音楽》《4分33秒》初演。ブラック・マウンテン・カレッジでの「ハプニング」 |
 | 1961 | 最初の著書『サイレンス』を出版 |
@@ -108,7 +107,7 @@ sources:
 
 ### プリペアド・ピアノとは何か
 
-ピアノの弦の間にねじやボルトなどを挟んで、音色を変えたピアノである。ケージが1938年に舞踊の伴奏のために始めた。
+ピアノの弦の間にねじやボルトなどを挟んで、音色を変えたピアノである。ケージが舞踊の伴奏のために始めた。
 
 ### 偶然性の音楽とは何か
 

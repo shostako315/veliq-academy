@@ -5,7 +5,7 @@ section: works
 summary: 1955〜57年に書かれた、109人の奏者と3人の指揮者のための管弦楽曲。1958年3月24日にケルンで、ケルン放送交響楽団をブーレーズ、マデルナ、シュトックハウゼンの3人が指揮して初演した。3群の管弦楽は聴衆の前方・左・右に置かれ、多くの部分で異なるテンポを同時に奏する。
 composer: stockhausen
 year: 1955-1957
-catalog: Op.6
+catalog: Nr. 6
 scoring: 3群の管弦楽（計109人）。5fl（alto fl 1を含む）, 3ob, 2E.hr, 4cl（picc cl, bcl を含む）, a.sax, bar.sax, 3fg, 8hr, 6tp, 7tb（cb tb を含む）, tuba, 打楽器12人, pf, e.gt, celesta 2（1は鍵盤グロッケンシュピールでも可）, 2hp, 26vn, 10va, 8vc, 6cb。指揮者3人
 duration: 約24分
 updated: 2026-11-07

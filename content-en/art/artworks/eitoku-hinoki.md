@@ -32,7 +32,7 @@ A cypress whose thick trunk rises while twisting, its branches spreading widely 
 
 ## How it was made
 
-It is said to have decorated the sliding doors of the residence of Prince Hachijō, completed in 1590 (Tenshō 18). The Hachijō-no-miya family later became the Katsura-no-miya family. Eitoku was born in Kyoto in 1543; his father was Kanō Shōei and his grandfather Kanō Motonobu. He painted the wall paintings of Azuchi Castle, Osaka Castle and the Jurakudai palace. He died on 14 September 1590, aged 48, and this screen is regarded as one of his last works. The Nihon Daihyakka Zensho considers Eitoku's authorship highly likely.
+It is said to have decorated the sliding doors of the residence of Prince Hachijō, completed in 1590 (Tenshō 18). The Hachijō-no-miya family later became the Katsura-no-miya family. Eitoku was born in Kyoto in 1543; his father was Kanō Shōei and his grandfather Kanō Motonobu. He painted the wall paintings of Azuchi Castle, Osaka Castle and the Jurakudai palace. He died in 1590 (Tenshō 18, 9th month, 14th day), aged 48, and this screen is regarded as one of his last works. The Nihon Daihyakka Zensho considers Eitoku's authorship highly likely.
 
 ## What to look at in front of it
 

@@ -45,7 +45,7 @@ The generation of the late Edo and early Meiji periods learned Western oil techn
 | Painter | Dates | Teacher | Role |
 |---|---|---|---|
 | Takahashi Yuichi | 1828–1894 | — | Pioneer of Western-style painting in Japan |
-| [Kuroda Seiki](/en/art/artists/kuroda-seiki/) | 29 Jun 1866, Kagoshima – 15 Jul 1924, Tokyo | Raphaël Collin (from 1886) | Outdoor light, the Hakuba-kai, the Tokyo School of Fine Arts |
+| [Kuroda Seiki](/en/art/artists/kuroda-seiki/) | 9 Aug 1866, Kagoshima – 15 Jul 1924, Tokyo | Raphaël Collin (from 1886) | Outdoor light, the Hakuba-kai, the Tokyo School of Fine Arts |
 | Aoki Shigeru | 13 Jul 1882, Kurume – 25 Mar 1911 | Kuroda Seiki (Tokyo School of Fine Arts, from 1900) | Mythological and ancient subjects |
 | Kishida Ryūsei | 1891 – 1929 | — | Detailed realism; portraits of Reiko |
 

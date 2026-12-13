@@ -2,7 +2,7 @@
 title: ブリテン オペラ《ピーター・グライムズ》作品33
 slug: britten-peter-grimes
 section: works
-summary: ジョージ・クラッブの詩《村》（1810年）に基づき、モンタギュー・スレイターが台本を書いたプロローグと3幕のオペラ。クーセヴィツキー音楽財団の委嘱で1944年に作曲が始まり、1945年2月10日に総譜が完成した。1945年6月7日、ロンドンのサドラーズ・ウェルズ劇場でレジナルド・グッドールの指揮により初演された。
+summary: ジョージ・クラッブの詩《町》（1810年）に基づき、モンタギュー・スレイターが台本を書いたプロローグと3幕のオペラ。クーセヴィツキー音楽財団の委嘱で1944年に作曲が始まり、1945年2月10日に総譜が完成した。1945年6月7日、ロンドンのサドラーズ・ウェルズ劇場でレジナルド・グッドールの指揮により初演された。
 composer: britten
 year: 1944-1945
 catalog: Op.33
@@ -12,7 +12,7 @@ updated: 2026-11-08
 sources:
   - "IRCAM, Brahms「Peter Grimes (1945)」（作品33、スレイター台本・クラッブの詩、クーセヴィツキー音楽財団のため、ナタリー・クーセヴィツキーの追悼に献呈、1945年6月7日サドラーズ・ウェルズ劇場、サドラーズ・ウェルズ・オペラ、指揮グッドール、演出クロジア、美術ケネス・グリーン、編成と声種、2時間30分、ブージー・アンド・ホークス）. https://brahms.ircam.fr/works/work/22745/（閲覧日 2026-11-08）"
   - "Teatro alla Scala「Peter Grimes. La genesi dell'opera」（イシャウッドの辞退、スレイターの第一稿1942年末、1944年の作曲開始、1945年2月10日の総譜完成、プロローグと3幕、6つの間奏曲、初演の配役と指揮、1946年タングルウッドでのバーンスタインによる米国初演、1947年スカラ座、1958年デッカ録音）. https://www.teatroallascala.org/static/upload/pet/peter-grimes-la-genesi-dell-opera.pdf（閲覧日 2026-11-08）"
-  - "Metropolitan Opera, program note「Peter Grimes」（クラッブ《村》1810年、1941年のフォースターの記事、スレイター、初演とクロスの回想、メト初演1948年、ヴィッカーズ1967年、6つの間奏曲、審問の持続和音、二重唱の調）. https://metopera.org/user-information/nightly-met-opera-streams/week-35/program-notes/peter-grimes（閲覧日 2026-11-08）"
+  - "Metropolitan Opera, program note「Peter Grimes」（クラッブ《町》1810年、1941年のフォースターの記事、スレイター、初演とクロスの回想、メト初演1948年、ヴィッカーズ1967年、6つの間奏曲、審問の持続和音、二重唱の調）. https://metopera.org/user-information/nightly-met-opera-streams/week-35/program-notes/peter-grimes（閲覧日 2026-11-08）"
   - "Metropolitan Opera「Synopsis: Peter Grimes」（プロローグと各幕・各場のあらすじ）. https://metopera.org/user-information/synopses-archive/peter-grimes（閲覧日 2026-11-08）"
   - "Royal Ballet and Opera「Opera Essentials: Peter Grimes」（タングルウッドでの初演予定とクーセヴィツキーの権利放棄、スレイターの台本、1947年のコヴェント・ガーデン初上演とガスリーの演出、6つの間奏曲、《4つの海の間奏曲》作品33aの順序と1945年6月チェルトナム音楽祭での初演、8月のプロムス、パッサカリア作品33b、役の説明）. https://www.rbo.org.uk/opera-essentials-peter-grimes（閲覧日 2026-11-08）"
   - "Los Angeles Philharmonic（Hollywood Bowl）, program note「Four Sea Interludes and Passacaglia from Peter Grimes」（各間奏曲の位置と書法、パッサカリアの7音のバスと39回の反復、嵐の間奏曲の主題とグライムズの歌、演奏会用の終止、LA フィル初演1949年11月24日ブリテン指揮）. https://www.hollywoodbowl.com/musicdb/pieces/1822/four-sea-interludes-and-passacaglia-from-peter-grimes-with-video（閲覧日 2026-11-08）"
@@ -23,7 +23,7 @@ sources:
 ---
 
 > 要点
-> - 原作はジョージ・クラッブ（George Crabbe）の詩《村》（The Borough、1810年）の一節。台本はモンタギュー・スレイター（Montagu Slater）。プロローグと3幕からなり、場と場を6つの管弦楽の間奏曲がつなぐ。
+> - 原作はジョージ・クラッブ（George Crabbe）の詩《町》（The Borough、1810年）の一節。台本はモンタギュー・スレイター（Montagu Slater）。プロローグと3幕からなり、場と場を6つの管弦楽の間奏曲がつなぐ。
 > - クーセヴィツキー（Serge Koussevitzky）の音楽財団の委嘱。1944年に作曲が始まり、総譜は1945年2月10日に完成した。ナタリー・クーセヴィツキーの追悼に献呈された。
 > - 1945年6月7日、ロンドンのサドラーズ・ウェルズ劇場で、レジナルド・グッドール（Reginald Goodall）指揮サドラーズ・ウェルズ・オペラにより初演された。題名役はピーター・ピアーズ（Peter Pears）、エレン・オーフォードはジョーン・クロス（Joan Cross）。
 > - 間奏曲のうち4曲が《4つの海の間奏曲》作品33a、1曲が《パッサカリア》作品33bとして演奏会用にまとめられた。
@@ -34,7 +34,7 @@ sources:
 
 ### クラッブの詩とフォースターの記事
 
-クラッブの《村》は1810年の書簡体の長詩で、ピーター・グライムズは多くの住人の一人として一つの節にだけ登場する。メトロポリタン歌劇場の解説によれば、クラッブはグライムズを苦悩する人物ではなく、加虐的な人間嫌いとして描いている。[（Met Opera）](https://metopera.org/user-information/nightly-met-opera-streams/week-35/program-notes/peter-grimes)
+クラッブの《町》は1810年の書簡体の長詩で、ピーター・グライムズは多くの住人の一人として一つの節にだけ登場する。メトロポリタン歌劇場の解説によれば、クラッブはグライムズを苦悩する人物ではなく、加虐的な人間嫌いとして描いている。[（Met Opera）](https://metopera.org/user-information/nightly-met-opera-streams/week-35/program-notes/peter-grimes)
 
 1941年、ブリテンはピアーズと米国に住んでいたとき、E・M・フォースター（E. M. Forster）のクラッブについての記事を読んでこの詩を知った。[（Royal Ballet and Opera）](https://www.rbo.org.uk/opera-essentials-peter-grimes)詩の舞台は、ブリテンが生まれ育ったサフォークの海岸である。[（Teatro alla Scala）](https://www.teatroallascala.org/static/upload/pet/peter-grimes-la-genesi-dell-opera.pdf)ブリテンとピアーズは英国に帰る前に、筋書きの下書きを始めていた。
 

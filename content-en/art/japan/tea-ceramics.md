@@ -33,7 +33,7 @@ Tea-ceremony ceramics shifted their centre of gravity from karamono, Chinese imp
 | Momoyama period | Shino ware in Mino; Unohanagaki |
 | Start of the Keichō era | Oribe ware begins in Mino |
 | Around 1605 | Japan's first porcelain at Arita (estimated from excavations; the traditional view was 1616) |
-| 11 Jun 1615 | Furuta Oribe commits suicide in Fushimi |
+| 1615 (Keichō 20, 6th month, 11th day) | Furuta Oribe commits suicide in Fushimi |
 | c. 1640 | Kakiemon develops overglaze enamels |
 | 1659 | The Dutch East India Company begins large purchases of Imari ware |
 | 14 Oct 1977 | "Imari-Arita ware" designated a traditional craft |
@@ -44,7 +44,7 @@ Tea-ceremony ceramics shifted their centre of gravity from karamono, Chinese imp
 |---|---|---|
 | Chōjirō | Momoyama period | First head of the Raku family; tea bowls suited to Rikyū's wabi tea |
 | Sen no Rikyū | — | Wabi tea; had a residence at the Jurakudai and brought Chōjirō's bowls to the world |
-| Furuta Oribe | c. 1544 – 11 Jun 1615 | One of Rikyū's seven great disciples; after Rikyū's death regarded as the foremost tea master; taught tea to Hidetada and daimyo |
+| Furuta Oribe | c. 1544 – 1615 (Keichō 20, 6th month, 11th day) | One of Rikyū's seven great disciples; after Rikyū's death regarded as the foremost tea master; taught tea to Hidetada and daimyo |
 | Hon'ami Kōetsu | — | White Raku tea bowl Fujisan (National Treasure) |
 | Ri Sanpei (Kanagae Sanbei) | — | Traditionally said to have discovered porcelain stone at Izumiyama in Arita |
 

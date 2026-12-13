@@ -115,13 +115,11 @@ sources:
 
 > 要点
 >
-> - ==「<span lang="en">Can I take a picture here?</span>」ではなく「<span lang="en">Can I take photos here?</span>」==
 > - 「<span lang="en">Is it OK to sitting here?</span>」ではなく「<span lang="en">Is it OK to sit here?</span>」
 > - 「<span lang="en">Where is cloakroom?</span>」ではなく「<span lang="en">Where is the cloakroom?</span>」
 
 | 誤 | 正 | 理由 |
 |---|---|---|
-| <span lang="en">Can I take a picture here?</span> | <span lang="en">Can I take photos here?</span> | どちらも通じますが、複数枚撮るなら <span lang="en">photos</span> が自然です。 |
 | <span lang="en">Is it OK to sitting here?</span> | <span lang="en">Is it OK to sit here?</span> | <span lang="en">to</span> のあとは原形です。 |
 | <span lang="en">Where is cloakroom?</span> | <span lang="en">Where is the cloakroom?</span> | 場所を聞くときは <span lang="en">the</span> を付けます。 |
 
@@ -138,7 +136,3 @@ sources:
 ### 「許可を求める <span lang="en">Can I</span> 〜? / <span lang="en">Is it OK to</span> 〜?」では、何を押さえればよいですか
 
 「〜してもいいですか」は <span lang="en">Can I</span> 〜? が基本で、<span lang="en">Is it OK to</span> 〜? も同じ意味で使えます。どちらも後ろは動詞の原形です。
-
-### 「<span lang="en">Can I take a picture here?</span>」はなぜ間違いですか
-
-正しくは「<span lang="en">Can I take photos here?</span>」です。どちらも通じますが、複数枚撮るなら <span lang="en">photos</span> が自然です。

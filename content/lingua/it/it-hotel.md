@@ -34,7 +34,7 @@ sources:
 | <span lang="it">A che ora è la colazione?</span> | ア・ケ・オーラ・エ・ラ・コラツィオーネ | 朝食は何時ですか。 | 朝食の時間を聞くとき |
 | <span lang="it">C'è l'ascensore?</span> | チェ・ラッシェンソーレ | エレベーターはありますか。 | 設備を聞くとき |
 | <span lang="it">Posso lasciare i bagagli qui?</span> | ポッソ・ラッシャーレ・イ・バガッリ・クイ | ここに荷物を預けられますか。 | チェックイン前やチェックアウト後 |
-| <span lang="it">Qual è la password del Wi-Fi?</span> | クアーレ・ラ・パスワード・デル・ワイファイ | Wi-Fi のパスワードは何ですか。 | <span lang="it">Wi-Fi</span> を使うとき |
+| <span lang="it">Qual è la password del Wi-Fi?</span> | クアレ・ラ・パスワード・デル・ワイファイ | Wi-Fi のパスワードは何ですか。 | <span lang="it">Wi-Fi</span> を使うとき |
 | <span lang="it">L'aria condizionata non funziona.</span> | ラーリア・コンディツィオナータ・ノン・フンツィオーナ | エアコンが動きません。 | 不具合を伝えるとき |
 | <span lang="it">La colazione è inclusa?</span> | ラ・コラツィオーネ・エ・インクルーザ | 朝食は含まれていますか。 | 料金を確かめるとき |
 | <span lang="it">Posso pagare la tassa di soggiorno con la carta?</span> | ポッソ・パガーレ・ラ・タッサ・ディ・ソッジョルノ・コン・ラ・カルタ | 滞在税はカードで払えますか。 | 会計のとき |

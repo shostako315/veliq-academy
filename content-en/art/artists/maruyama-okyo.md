@@ -13,9 +13,9 @@ sources:
 
 ## Key points
 
-- Born on 1 May 1733, the second son of a farming family in Anao village, Tanba Province (now Kameoka, Kyoto Prefecture)
+- Born in 1733 (Kyōhō 18, 5th month, 1st day), the second son of a farming family in Anao village, Tanba Province (now Kameoka, Kyoto Prefecture)
 - He studied under Ishida Yūtei in Kyoto and, painting megane-e, encountered Western linear perspective and shading
-- He created a style based on sketching from life and, with his pupils, formed the Maruyama school. He died on 17 July 1795, aged 63
+- He created a style based on sketching from life and, with his pupils, formed the Maruyama school. He died in 1795 (Kansei 7, 7th month, 17th day), aged 63
 
 Maruyama Ōkyo came to Kyoto in his mid-teens to study painting. Not content with decorative styles, he moved towards realism. ==His National Treasure Pine Trees in Snow at the Mitsui Memorial Museum is painted in ink, gold paint and the white of the paper alone.==
 
@@ -23,14 +23,14 @@ Maruyama Ōkyo came to Kyoto in his mid-teens to study painting. Not content wit
 
 | Year | Event |
 |---|---|
-| 1 May 1733 | Born in Anao village, Tanba Province |
+| 1733 (Kyōhō 18, 5th month, 1st day) | Born in Anao village, Tanba Province |
 | Mid-teens | Moves to Kyoto |
 | Training | Studies under Ishida Yūtei of the Tsurusawa school; paints megane-e and encounters Western perspective and shading |
 | His thirties | Supported by Yūjō, abbot of Enman-in |
 | 1766 (Meiwa 3) | Changes his name to Ōkyo |
 | 1772–81 (An'ei era) | Paints many works in his own style |
 | 1787 (Tenmei 7) | Sliding-door paintings for Daijō-ji |
-| 17 Jul 1795 (Kansei 7) | Dies aged 63 |
+| 1795 (Kansei 7, 7th month, 17th day) | Dies aged 63 |
 
 ## Style
 
@@ -54,7 +54,7 @@ The Mitsui Memorial Museum (Nihonbashi, Tokyo) holds Pine Trees in Snow. It is s
 
 ### Where was he born?
 
-In Anao village, Tanba Province (now Kameoka, Kyoto Prefecture), on 1 May 1733.
+In Anao village, Tanba Province (now Kameoka, Kyoto Prefecture), in 1733 (Kyōhō 18, 5th month, 1st day).
 
 ### Who taught him?
 

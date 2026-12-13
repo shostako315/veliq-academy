@@ -14,7 +14,7 @@ sources:
   - "Britten Pears Arts「Work of the Week 10: Sinfonia da Requiem」（1939年9月の日本政府の委嘱、不採用、1941年3月ニューヨーク初演・バルビローリ、両親の追悼）. https://brittenpearsarts.org/news/work-of-the-week-10-sinfonia-da-requiem（閲覧日 2026-11-07）"
   - "LA Phil（Hollywood Bowl）, program note「Sinfonia da Requiem」（1940年作曲、カーネギー・ホールでのバルビローリ／ニューヨーク・フィル初演、クーセヴィツキー、3楽章の題、編成）. https://www.hollywoodbowl.com/musicdb/pieces/3309/sinfonia-da-requiem（閲覧日 2026-11-07）"
   - "Britten Pears Arts Catalogue, programme「Britten, Peter Grimes, Sadler's Wells, London」7 Jun 1945（出演者）. https://www.bpacatalogue.org/view/2283519（閲覧日 2026-11-07）"
-  - "Metropolitan Opera, program note「Peter Grimes」（クラッブ《村》1810年、フォースターの記事による1941年の発見、台本作者スレイター、初演とメト初演1948年、ヴィッカーズ1967年）. https://metopera.org/user-information/nightly-met-opera-streams/week-35/program-notes/peter-grimes（閲覧日 2026-11-07）"
+  - "Metropolitan Opera, program note「Peter Grimes」（クラッブ《町》1810年、フォースターの記事による1941年の発見、台本作者スレイター、初演とメト初演1948年、ヴィッカーズ1967年）. https://metopera.org/user-information/nightly-met-opera-streams/week-35/program-notes/peter-grimes（閲覧日 2026-11-07）"
   - "„The Gramophone Collection: Britten's Peter Grimes“, Gramophone（初演指揮グッドール、1948年の抜粋録音、1958年のブリテン指揮デッカ盤、1969年のテレビ映画、デイヴィス盤）. https://gramophone.co.uk/articles/the-gramophone-collection-britten-s-peter-grimes（閲覧日 2026-11-07）"
   - "Britten Pears Arts「Benjamin Britten, Curlew River and Sumidagawa」（1955〜56年の東方旅行、1956年の日本で能《隅田川》を2回観劇、1958年の日本向け放送、1964年の教会寓話《カーリュー・リヴァー》）. https://www.brittenpearsarts.org/news/benjamin-britten-curlew-river-and-sumidagawa（閲覧日 2026-11-07）"
   - "在英国日本国大使館「Sumidagawa / Curlew River」（1956年の来日と《隅田川》の観劇）. https://www.uk.emb-japan.go.jp/japanuk150/events/theatre/Sumidagawa_CurlewRiver.html（閲覧日 2026-11-07）"
@@ -71,7 +71,7 @@ sources:
 
 《シンフォニア・ダ・レクイエム》は、皇紀2600年の奉祝のために日本政府から委嘱された曲である。Britten Pears Arts は委嘱を1939年9月とし、日本側が「まったくふさわしくない」として受け取らなかったと記している。[（Britten Pears Arts）](https://brittenpearsarts.org/news/work-of-the-week-10-sinfonia-da-requiem)曲は1940年に書かれ、1941年3月、カーネギー・ホールでバルビローリ（John Barbirolli）指揮ニューヨーク・フィルハーモニックにより初演された。献呈は両親の追悼である。直後にクーセヴィツキー（Serge Koussevitzky）がボストン交響楽団でこの曲を指揮し、のちに《ピーター・グライムズ》を委嘱した。[（LA Phil）](https://www.hollywoodbowl.com/musicdb/pieces/3309/sinfonia-da-requiem)
 
-1941年、ブリテンはフォースター（E. M. Forster）の記事をきっかけに、ジョージ・クラッブ（George Crabbe）の長詩《村》（1810年）を知った。[（Met Opera）](https://metopera.org/user-information/nightly-met-opera-streams/week-35/program-notes/peter-grimes)ブリテンは1942年春に英国へ帰った。[（Boston Symphony Orchestra）](https://bso.org/works/war-requiem)
+1941年、ブリテンはフォースター（E. M. Forster）の記事をきっかけに、ジョージ・クラッブ（George Crabbe）の長詩《町》（1810年）を知った。[（Met Opera）](https://metopera.org/user-information/nightly-met-opera-streams/week-35/program-notes/peter-grimes)ブリテンは1942年春に英国へ帰った。[（Boston Symphony Orchestra）](https://bso.org/works/war-requiem)
 
 ### 《ピーター・グライムズ》とオールドバラ（1942〜1957年）
 

@@ -32,7 +32,7 @@ sources:
 | 1908 | アルフォンソ13世から奨学金を受ける |
 | 1913 | 4月1日、《はかなき人生》をニースで初演 |
 | 1914 | 第一次世界大戦の開戦で帰国し、マドリードに住む |
-| 1915 | 4月2日、《恋は魔術師》をマドリードで初演 |
+| 1915 | 4月、《恋は魔術師》をマドリードで初演 |
 | 1916 | 4月9日、《スペインの庭の夜》をマドリードで初演 |
 | 1917 | 4月7日、パントマイム《代官と粉屋の女房》をマドリードで初演 |
 | 1919 | 7月22日、バレエ《三角帽子》をロンドンで初演。この頃からグラナダに住む |
@@ -63,7 +63,7 @@ sources:
 
 ### マドリードとグラナダ（1914〜1939年）
 
-帰国後、《7つのスペイン民謡》（1914〜15年）を書き、《恋は魔術師》を1915年4月2日に、ピアノと管弦楽のための《スペインの庭の夜》を1916年4月9日にマドリードで初演した。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/falla-y-matheu-manuel-maria-de)ディアギレフ（Sergei Diaghilev）は、1917年にマドリードで上演されたパントマイム《代官と粉屋の女房》を、レオニード・マシーン（Léonide Massine）振付のバレエのために書き直すようファリャに勧めた。これが《三角帽子》で、1919年にロンドンで初演された。[（Britannica）](https://www.britannica.com/print/article/200829)初演日は7月22日である。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/falla-y-matheu-manuel-maria-de)
+帰国後、《7つのスペイン民謡》（1914〜15年）を書き、《恋は魔術師》を1915年4月に、ピアノと管弦楽のための《スペインの庭の夜》を1916年4月9日にマドリードで初演した。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/falla-y-matheu-manuel-maria-de)ディアギレフ（Sergei Diaghilev）は、1917年にマドリードで上演されたパントマイム《代官と粉屋の女房》を、レオニード・マシーン（Léonide Massine）振付のバレエのために書き直すようファリャに勧めた。これが《三角帽子》で、1919年にロンドンで初演された。[（Britannica）](https://www.britannica.com/print/article/200829)初演日は7月22日である。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/falla-y-matheu-manuel-maria-de)
 
 その後グラナダに移った。移住の年は資料により1919年、1921年とされ、アンダルシア州観光局は、現在の家博物館の家に1922〜36年に住んだとする。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/falla-y-matheu-manuel-maria-de)[（Oxford Song）](https://oxfordsong.org/composer/manuel-de-falla)[（Andalucía）](https://andalucia.org/en/granada-capital-of-the-memory-of-manuel-de-falla)1922年、詩人フェデリコ・ガルシア・ロルカ（Federico García Lorca）とともに、アルハンブラのアルヒベス広場でカンテ・ホンド・コンクールを開いた。1位はエル・テナサス（El Tenazas）であった。[（Andalucía）](https://andalucia.org/en/granada-capital-of-the-memory-of-manuel-de-falla)
 
@@ -90,7 +90,7 @@ sources:
 | 作品 | 作曲年 | 初演 |
 |---|---|---|
 | オペラ《はかなき人生》 | 1904〜05 | 1913年4月1日、ニース |
-| バレエ《恋は魔術師》 | 1914〜15 | 1915年4月2日、マドリード（演奏会版1916年） |
+| バレエ《恋は魔術師》 | 1914〜15 | 1915年4月、マドリード（演奏会版1916年） |
 | パントマイム《代官と粉屋の女房》 | 1916〜17 | 1917年4月7日、マドリード |
 | バレエ《三角帽子》 | 1918〜19 | 1919年7月22日、ロンドン |
 | 人形劇のためのオペラ《ペドロ親方の人形芝居》 | 1919〜22 | 1923年3月23日、セビーリャ（演奏会形式）／6月25日、パリ（私的上演） |

@@ -12,7 +12,7 @@ sources:
   - "Cybele Gontar「Neoclassicism」, The Metropolitan Museum of Art, Heilbrunn Timeline of Art History（18世紀後半のヨーロッパ、ヴィンケルマンの1755年の著作、ダヴィッドと《ソクラテスの死》1787年）. https://www.metmuseum.org/essays/neoclassicism（閲覧日 2026-12-13）"
   - "Veliq Academy「ロマン主義の画家たち」（ジェリコー《メデューズ号の筏》1818〜19年、ドラクロワ《民衆を導く自由の女神》と1830年の七月革命、ターナー、フリードリヒ）. https://veliq-academy.com/art/western/romantic-painters/（閲覧日 2026-12-13）"
   - "Kathryn Calley Galitz「Gustave Courbet (1819–1877)」, The Metropolitan Museum of Art, Heilbrunn Timeline of Art History, 2009年5月（《オルナンの埋葬》1849〜50年と1850〜51年の官展、歴史画の大きさで日常を描いたこと、1855年の写実主義館）. https://www.metmuseum.org/essays/gustave-courbet-1819-1877（閲覧日 2026-12-13）"
-  - "Veliq Academy「印象派の誕生」（1874年4月15日の第1回展、ルロワの記事と「印象派」の名、《印象・日の出》、1886年の第8回展）. https://veliq-academy.com/art/western/birth-of-impressionism/（閲覧日 2026-12-13）"
+  - "Veliq Academy「印象派の誕生」（1874年4月15日の第1回展、ルロワの記事と「印象派」の名、《印象、日の出》、1886年の第8回展）. https://veliq-academy.com/art/western/birth-of-impressionism/（閲覧日 2026-12-13）"
   - "Veliq Academy「ポスト印象派」（ゴッホ、セザンヌ、ゴーギャン、スーラ）. https://veliq-academy.com/art/western/post-impressionism/（閲覧日 2026-12-13）"
   - "Veliq Academy「20世紀の美術」（キュビスムの名の由来、カンディンスキー『芸術における精神的なもの』1911年、デュシャン《泉》1917年）. https://veliq-academy.com/art/western/twentieth-century-art/（閲覧日 2026-12-13）"
   - "The National Gallery, London, Glossary「The genres」（16世紀以降のジャンルの序列と、歴史画を最上位とするアカデミーの教育）. https://nationalgallery.org.uk/paintings/glossary/the-genres（閲覧日 2026-12-13）"
@@ -90,13 +90,13 @@ sources:
 
 ## 印象派とポスト印象派（1870〜1900年頃）
 
-19世紀のフランスで画家が世に出る道は、国が開く官展（サロン）だった。モネらは官展とは別に自分たちの展覧会を開き、第1回は1874年4月15日にパリで開幕した。「印象派」の名は、モネの《印象・日の出》の題を皮肉った批評家の記事に由来する。展覧会は1886年まで8回開かれた。
+19世紀のフランスで画家が世に出る道は、国が開く官展（サロン）だった。モネらは官展とは別に自分たちの展覧会を開き、第1回は1874年4月15日にパリで開幕した。「印象派」の名は、モネの《印象、日の出》の題を皮肉った批評家の記事に由来する。展覧会は1886年まで8回開かれた。
 
 その後、ゴッホ、セザンヌ、ゴーギャン、スーラは、印象派から出発しながら、それぞれ別の方向へ進んだ。この4人は**ポスト印象派**と呼ばれる。
 
 **見るところ**：近づくと短い筆の跡と絵の具の色の並びが見え、離れると光や水面に見える。屋外の光の中で描かれた明るい画面。
 
-**代表作**：モネ《印象・日の出》（1872年、パリのマルモッタン・モネ美術館）。日本では、モネ《睡蓮》（1916年、国立西洋美術館）やゴッホ《ひまわり》（SOMPO美術館）が見られる。[（国立西洋美術館）](https://www.nmwa.go.jp/jp/collection/1959-0151.html)
+**代表作**：モネ《印象、日の出》（1872年、パリのマルモッタン・モネ美術館）。日本では、モネ《睡蓮》（1916年、国立西洋美術館）やゴッホ《ひまわり》（SOMPO美術館）が見られる。[（国立西洋美術館）](https://www.nmwa.go.jp/jp/collection/1959-0151.html)
 
 → 詳しくは[印象派の誕生](/art/western/birth-of-impressionism/)、[ポスト印象派](/art/western/post-impressionism/)。
 

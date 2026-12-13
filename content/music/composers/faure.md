@@ -125,7 +125,7 @@ sources:
 
 ### 歌曲
 
-100曲を超える。《夢のあとに》（1865年頃）、《イスファハンのばら》（1884年）、歌曲集《優しい歌》（1891〜92年）、《幻想の水平線》（1922年）[（Britannica）](https://www.britannica.com/EBchecked/topic/202792/Gabriel-Faure)、《ヴェルレーヌの5つの歌》（1890年）、《イヴの歌》（1906〜10年）、《閉ざされた庭》（1915〜18年）、《幻影》（1919年）[（MusicWeb International）](https://www.musicweb-international.com/Classpedia/Faure.htm)。
+100曲を超える。《夢のあとに》（1877年）、《イスファハンのばら》（1884年）、歌曲集《優しい歌》（1891〜92年）、《幻想の水平線》（1922年）[（Britannica）](https://www.britannica.com/EBchecked/topic/202792/Gabriel-Faure)、《ヴェルレーヌの5つの歌》（1890年）、《イヴの歌》（1906〜10年）、《閉ざされた庭》（1915〜18年）、《幻影》（1919年）[（MusicWeb International）](https://www.musicweb-international.com/Classpedia/Faure.htm)。
 
 ## 受容と演奏史
 

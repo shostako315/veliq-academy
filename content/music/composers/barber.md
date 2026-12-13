@@ -47,7 +47,7 @@ sources:
 | 1966 | 9月16日、《アントニーとクレオパトラ》でメトロポリタン歌劇場の新劇場が開場する |
 | 1973 | マウント・キスコの家「カプリコーン」を売る |
 | 1975 | 2月6日、《アントニーとクレオパトラ》改訂版をジュリアード音楽院が上演 |
-| 1980 | 《管弦楽のためのエッセイ第3番》をニューヨーク・フィルが初演 |
+| 1978 | 9月14日、《管弦楽のためのエッセイ第3番》をニューヨーク・フィルが初演 |
 | 1981 | 1月23日、ニューヨークで没する |
 
 ### ウェストチェスターとカーティス音楽院（1910〜1934年）
@@ -86,7 +86,7 @@ sources:
 
 1966年9月16日、リンカーン・センターのメトロポリタン歌劇場の新劇場は、バーバーの3幕のオペラ《アントニーとクレオパトラ》で開場した。台本・演出・制作・美術はフランコ・ゼッフィレッリ（Franco Zeffirelli）による。[（Baker's）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/barber-samuel-0)上演の評判は悪かった。[（Wise Music）](https://www.wisemusicclassical.com/composer/72/)メノッティが台本を改め、改訂版は1975年2月6日にジュリアード音楽院のオペラ・シアターが上演した。[（Baker's）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/barber-samuel-0)
 
-「カプリコーン」は1973年に売られた。メノッティとの関係は別離に終わったが、評伝は、それが愛情を失ったためではなかったと記す。[（Wise Music）](https://www.wisemusicclassical.com/composer/72/)1970年代には作曲の少ない時期があり、1980年に《管弦楽のためのエッセイ第3番》がニューヨーク・フィルハーモニックにより初演された。没したときにはオーボエ協奏曲を計画していた。[（Encyclopedia of World Biography）](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/samuel-barber)68歳の誕生日の頃には、治らない癌にかかっていることを知っていた。[（Wise Music）](https://www.wisemusicclassical.com/composer/72/)1981年1月23日、ニューヨークで癌のため没した。[（OperaWire）](https://operawire.com/?p=30738)
+「カプリコーン」は1973年に売られた。メノッティとの関係は別離に終わったが、評伝は、それが愛情を失ったためではなかったと記す。[（Wise Music）](https://www.wisemusicclassical.com/composer/72/)1970年代には作曲の少ない時期があり、1978年に《管弦楽のためのエッセイ第3番》がニューヨーク・フィルハーモニックにより初演された。没したときにはオーボエ協奏曲を計画していた。[（Encyclopedia of World Biography）](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/samuel-barber)68歳の誕生日の頃には、治らない癌にかかっていることを知っていた。[（Wise Music）](https://www.wisemusicclassical.com/composer/72/)1981年1月23日、ニューヨークで癌のため没した。[（OperaWire）](https://operawire.com/?p=30738)
 
 ## 作風
 
@@ -106,7 +106,7 @@ sources:
 | 《シェリーの一場面のための音楽》 | 1935年3月24日、ヤンセン指揮ニューヨーク・フィル |
 | 交響曲第1番 | 1936年（1942年改訂）。1936年12月13日ローマ、モリナーリ |
 | 《弦楽のためのアダージョ》 作品11 | 1936年。1938年11月5日、トスカニーニ指揮NBC交響楽団 |
-| 《管弦楽のためのエッセイ》第1〜3番 | 1937年、1942年、1978年。第1番は1938年11月5日、トスカニーニ。第3番は1980年ニューヨーク・フィル |
+| 《管弦楽のためのエッセイ》第1〜3番 | 1937年、1942年、1978年。第1番は1938年11月5日、トスカニーニ。第3番は1978年9月14日ニューヨーク・フィル |
 | ヴァイオリン協奏曲 | 1939年。1941年2月7日フィラデルフィア、スポルディング独奏、オーマンディ指揮 |
 | 交響曲第2番 | 1944年（改訂あり）。1944年3月3日ボストン、クーセヴィツキー |
 | 《カプリコーン協奏曲》 | 1944年 |

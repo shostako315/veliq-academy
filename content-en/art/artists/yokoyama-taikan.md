@@ -13,7 +13,7 @@ sources:
 
 ## Key points
 
-- Born in Mito on 18 September 1868; his real name was Hidemaro
+- Born in Mito in 1868 (Meiji 1, 9th month, 18th day); his real name was Hidemaro
 - In 1889 he entered the Tokyo School of Fine Arts in its first class, and in 1898 joined Okakura Tenshin and others in founding the Japan Art Institute
 - He revived the Institute in 1914 and received the first Order of Culture in 1937. He died in Tokyo on 26 February 1958
 
@@ -23,7 +23,7 @@ Yokoyama Taikan was a nihonga painter active from the Meiji to the Shōwa period
 
 | Year | Event |
 |---|---|
-| 18 Sep 1868 | Born in Mito |
+| 1868 (Meiji 1, 9th month, 18th day) | Born in Mito |
 | 1889 | Enters the Tokyo School of Fine Arts, in the first class of the Japanese-painting course |
 | 1893 | Graduates from the Tokyo School of Fine Arts |
 | 1898 | Resigns with Okakura Tenshin and others; joins in founding the Japan Art Institute |
@@ -54,7 +54,7 @@ The National Museum of Modern Art, Tokyo (Takebashi) holds Metempsychosis. The w
 
 ### Where was he born?
 
-In Mito, on 18 September 1868. His real name was Hidemaro.
+In Mito, in 1868 (Meiji 1, 9th month, 18th day). His real name was Hidemaro.
 
 ### What is the Japan Art Institute?
 

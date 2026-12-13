@@ -36,7 +36,7 @@ sources:
 | <span lang="it">Dov'è il guardaroba?</span> | ドヴェ・イル・グアルダローバ | クロークはどこですか。 | 荷物を預けるとき |
 | <span lang="it">Dove si trova la Primavera di Botticelli?</span> | ドーヴェ・スィ・トローヴァ・ラ・プリマヴェーラ・ディ・ボッティチェッリ | ボッティチェリの《春》はどこにありますか。 | 作品を探すとき |
 | <span lang="it">C'è un'audioguida in giapponese?</span> | チェ・ウナウディオグイーダ・イン・ジャッポネーゼ | 日本語の音声ガイドはありますか。 | 音声ガイドを聞くとき |
-| <span lang="it">Qual è l'uscita?</span> | クアーレ・ルッシータ | 出口はどこですか。 | 出口を探すとき |
+| <span lang="it">Qual è l'uscita?</span> | クアレ・ルッシータ | 出口はどこですか。 | 出口を探すとき |
 | <span lang="it">A che ora chiude il museo?</span> | ア・ケ・オーラ・キウーデ・イル・ムゼーオ | 美術館は何時に閉まりますか。 | 閉館時間を聞くとき |
 | <span lang="it">Posso lasciare lo zaino qui?</span> | ポッソ・ラッシャーレ・ロ・ザイノ・クイ | ここにリュックを置いてもいいですか。 | 荷物を預けるとき |
 

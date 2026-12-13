@@ -13,7 +13,7 @@ sources:
 
 ## Key points
 
-- Born on 8 February 1716, eldest son of a greengrocer wholesaler in Kyoto. The Nihon Daihyakka Zensho names the shop as Masugen at Takakura Nishiki-kōji
+- Born in 1716 (Shōtoku 6, 2nd month, 8th day), eldest son of a greengrocer wholesaler in Kyoto. The Nihon Daihyakka Zensho names the shop as Masugen at Takakura Nishiki-kōji
 - At 40 he handed the family business to his younger brother and, never marrying, devoted himself to painting
 - From 1757 to 1766 he painted the 30 scrolls of the Colorful Realm of Living Beings and gave them to Shōkoku-ji in Kyoto
 
@@ -23,13 +23,13 @@ Jakuchū was a painter who especially loved to paint roosters. The Sannomaru Sh�
 
 | Year | Event |
 |---|---|
-| 8 Feb 1716 | Born the eldest son of a greengrocer wholesaler in Kyoto |
+| 1716 (Shōtoku 6, 2nd month, 8th day) | Born the eldest son of a greengrocer wholesaler in Kyoto |
 | Around 40 | Hands the business to his younger brother and devotes himself to painting |
 | 1757–66 | Colorful Realm of Living Beings, 30 scrolls; given to Shōkoku-ji |
 | 1759 | Wall paintings (ink) for the Ōshoin of Rokuon-ji |
 | 1788 | Loses his home in the Great Tenmei Fire |
 | Last years | Lives beside Sekihō-ji in Fukakusa; the temple has stone statues said to follow his designs |
-| 10 Sep 1800 (Kansei 12) | Dies in Kyoto |
+| 1800 (Kansei 12, 9th month, 10th day) | Dies in Kyoto |
 
 ## Style
 
@@ -64,4 +64,4 @@ The 30 scrolls of the Colorful Realm of Living Beings, a National Treasure held 
 
 ### When did he die?
 
-On 10 September 1800 (Kansei 12), in Kyoto.
+In 1800 (Kansei 12, 9th month, 10th day), in Kyoto.

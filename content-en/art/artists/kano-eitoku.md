@@ -13,9 +13,9 @@ sources:
 
 ## Key points
 
-- Born in Kyoto on 13 January 1543. His father was Kanō Shōei, his grandfather Kanō Motonobu
+- Born in Kyoto in 1543 (Tenbun 12, 1st month, 13th day). His father was Kanō Shōei, his grandfather Kanō Motonobu
 - He painted the wall paintings of Oda Nobunaga's Azuchi Castle and Toyotomi Hideyoshi's Osaka Castle and Jurakudai palace
-- He died on 14 September 1590, aged 48. Cypress Trees, from the same year, is regarded as one of his last works
+- He died in 1590 (Tenshō 18, 9th month, 14th day), aged 48. Cypress Trees, from the same year, is regarded as one of his last works
 
 Kanō Eitoku's given names were Genshirō and later Kuninobu; Eitoku is his art name. With screens and sliding doors showing great trees and beasts on gold, he decorated the castles and palaces of the Momoyama period. ==The right screen of Chinese Lions at the Sannomaru Shōzōkan is accepted as his work on the strength of a certificate by Kanō Tan'yū, and is one of the few works securely attributed to him.==
 
@@ -23,14 +23,14 @@ Kanō Eitoku's given names were Genshirō and later Kuninobu; Eitoku is his art 
 
 | Year | Event |
 |---|---|
-| 13 Jan 1543 | Born in Kyoto |
+| 1543 (Tenbun 12, 1st month, 13th day) | Born in Kyoto |
 | 1566 (Eiroku 9) | Paints the sliding doors of Jukō-in at Daitoku-ji with his father Shōei |
 | 1574 (Tenshō 2) | Nobunaga gives Uesugi Kenshin the Scenes in and around Kyoto screens |
 | From 1576 (Tenshō 4) | Wall paintings of Azuchi Castle |
 | 1580s | Wall paintings of Osaka Castle (encyclopaedias give 1583 or 1585) |
 | 1587 | Wall paintings of the Jurakudai (the Britannica Kokusai Daihyakka Jiten gives 1586) |
 | 1590 (Tenshō 18) | Cypress Trees, said to be sliding doors for the residence of Prince Hachijō |
-| 14 Sep 1590 | Dies aged 48 |
+| 1590 (Tenshō 18, 9th month, 14th day) | Dies aged 48 |
 
 ## Style
 
@@ -63,7 +63,7 @@ Oda Nobunaga's Azuchi Castle, and Toyotomi Hideyoshi's Osaka Castle and Jurakuda
 
 ### When did he die?
 
-On 14 September 1590 (Tenshō 18), aged 48.
+In 1590 (Tenshō 18, 9th month, 14th day), aged 48.
 
 ### Which of his works can be seen in Tokyo?
 

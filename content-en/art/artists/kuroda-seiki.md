@@ -14,7 +14,7 @@ sources:
 
 ## Key points
 
-- Born in Kagoshima on 29 June 1866; went to France in 1884 to study law
+- Born in Kagoshima on 9 August 1866 (Keiō 2, 6th month, 29th day); went to France in 1884 to study law
 - He studied under the painter Raphaël Collin and, returning in 1893, brought a new bright-coloured style to Japan
 - In 1896 he founded the Hakuba-kai and taught in the new Western-painting department of the Tokyo School of Fine Arts. He died on 15 July 1924
 
@@ -24,7 +24,7 @@ Kuroda Seiki was one of the painters who shaped modern Western-style painting in
 
 | Year | Event |
 |---|---|
-| 29 Jun 1866 | Born in Kagoshima |
+| 9 Aug 1866 (Keiō 2, 6th month, 29th day) | Born in Kagoshima |
 | 1872 (Meiji 5) | Adopted by his uncle Kuroda Kiyotsuna; moves to Tokyo |
 | 1884 | Goes to France to study law |
 | Late 1880s | Gives up law to become a painter; studies under Raphaël Collin |
@@ -67,7 +67,7 @@ Kuroda's works are held by the Tokyo National Museum and shown at certain times 
 
 ### Where was he born?
 
-In Kagoshima, on 29 June 1866.
+In Kagoshima, on 9 August 1866 (Keiō 2, 6th month, 29th day).
 
 ### Why did he go to France?
 

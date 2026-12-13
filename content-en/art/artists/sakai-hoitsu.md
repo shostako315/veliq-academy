@@ -30,7 +30,7 @@ Born the younger brother of a daimyo, Hōitsu passed through haikai poetry, kyō
 | 1761 (Hōreki 11, 7th month, 1st day) | Born in Edo; his elder brother is Sakai Tadazane, lord of Himeji |
 | Youth | Studies the Kanō school, then Utagawa Toyoharu's ukiyo-e and Sō Shiseki's sketching from life in the manner of Shen Nanpin; studies haikai under Baba Zongi |
 | 1797 (Kansei 9) | Citing illness, takes vows under Monnyo of Nishi Honganji, at 37 |
-| 2 Jun 1815 (Bunka 12) | Holds the hundredth-anniversary memorial for Ogata Kōrin; publishes One Hundred Paintings by Kōrin the same year |
+| 1815 (Bunka 12, 6th month, 2nd day) | Holds the hundredth-anniversary memorial for Ogata Kōrin; publishes One Hundred Paintings by Kōrin the same year |
 | 1823 | Publishes Kenzan's Surviving Works, a collection of works by Ogata Kenzan |
 | 4 Jan 1829 (Bunsei 11, 11th month, 29th day) | Dies in Edo |
 
