@@ -102,6 +102,8 @@ NDB は、後期の室内楽で多声的な書法が強まったこと、弦楽�
 | 交響曲第3番 ヘ長調 作品90 | 1883年 | 1883年、ウィーン、リヒター指揮 |
 | 交響曲第4番 ホ短調 作品98 | 1884〜85年 | 1885年、マイニンゲン、作曲者指揮 |
 
+4曲の調、長さ、終わり方の比較は[ブラームスの交響曲4曲、どれから聴くか](/music/intro/brahms-symphonies-where-to-start/)にある。
+
 [（Encyclopedia.com／Oxford）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/brahms-johannes)サイトには[交響曲第1番](/music/works/brahms-sym1/)と[交響曲第4番](/music/works/brahms-symphony-4/)の作品ページがある。
 
 ### 協奏曲
