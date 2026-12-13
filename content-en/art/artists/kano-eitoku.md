@@ -27,8 +27,8 @@ Kanō Eitoku's given names were Genshirō and later Kuninobu; Eitoku is his art 
 | 1566 (Eiroku 9) | Paints the sliding doors of Jukō-in at Daitoku-ji with his father Shōei |
 | 1574 (Tenshō 2) | Nobunaga gives Uesugi Kenshin the Scenes in and around Kyoto screens |
 | From 1576 (Tenshō 4) | Wall paintings of Azuchi Castle |
-| 1580s | Wall paintings of Osaka Castle (encyclopaedias give 1583 or 1585) |
-| 1587 | Wall paintings of the Jurakudai (the Britannica Kokusai Daihyakka Jiten gives 1586) |
+| 1580s | Wall paintings of Osaka Castle |
+| c. 1586–87 | Wall paintings of the Jurakudai |
 | 1590 (Tenshō 18) | Cypress Trees, said to be sliding doors for the residence of Prince Hachijō |
 | 1590 (Tenshō 18, 9th month, 14th day) | Dies aged 48 |
 

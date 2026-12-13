@@ -120,3 +120,19 @@
   - it/it-museo「Si possono fotografare?」を誤りとする行（目的語が複数なら成り立つ形。単独の問いとしては si può が正しいので、そのまま）
   - en/en-train「How long does it take to Oxford?」（to get to Oxford のほうが自然）
   - en/cafe「I like it hot.」を誤答とする行（文としては正しい英語。注文の場面では不適、という趣旨）
+
+## 美術・画家（日本の画家13本）と英語版の画家13本
+
+日本語：hiroshige／hokusai／ito-jakuchu／kano-eitoku／kitagawa-utamaro／kuroda-seiki／maruyama-okyo／ogata-korin／sakai-hoitsu／sesshu／tawaraya-sotatsu／toshusai-sharaku／yokoyama-taikan
+英語版（content-en/art/artists の同じ13本）：日本語版と1行ずつ突き合わせた。年・寸法・所蔵・人名の読みは一致している。
+
+### kano-eitoku（日本語・英語）
+- 直した：年表の「大坂城の障壁画（年は辞書により1583年・1585年と分かれる）」「1587年 聚楽第の障壁画（ブリタニカ国際大百科事典は1586年）」の並記をやめ、「1580年代 大坂城の障壁画」「1586〜87年ごろ 聚楽第の障壁画」にした（決まり：割れるなら確かな所まで）。英語版も同じ
+
+### そのほか12本（日本語・英語とも）
+- 直した点なし。生没の和暦・西暦の換算（北斎 嘉永2年4月18日＝1849年5月10日、抱一 文政11年11月29日＝1829年1月4日、黒田 慶応2年6月29日＝1866年8月9日）は検算して合っている
+- 残した：
+  - hiroshige：1832年に八朔御馬献上の行列に加わって上洛したとする記述（近年は疑う研究もあるが、辞書の記述のまま）。題の表記が概要「木曾海道六拾九次」と年表「木曽街道六十九次」で違う
+  - ogata-korin：東京国立博物館の《風神雷神図屏風》の寸法「各164.5×182.4cm」（所蔵館の頁を開けず、確かめていない）
+  - hokusai：「東京国立博物館が《冨嶽三十六景》12枚を所蔵」（確かめていない）
+  - 英語版 toshusai-sharaku：「In the first month, the fifth, he issued …」は読みにくい英文（意味は合っている）
