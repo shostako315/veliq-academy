@@ -147,7 +147,7 @@ VLEK盤は、形式上の理由で〈裁判〉（〈すべての人は平等で�
 
 ### 50周年
 
-2026年の50周年には、2026年11月19〜21日にBAMでフィリップ・グラス・アンサンブルがリーズマンの指揮で演奏会を開く。[（Playbill）](https://playbill.com/article/philip-glass-einstein-on-the-beach-to-receive-50th-anniversary-concert-at-bam)ワイズ・ミュージック・クラシカルによれば、50周年の催しは故ウィルソンを記念するもので、イングリッシュ・ナショナル・オペラなどによる新しい制作が2027年6月にマンチェスターで初演される予定である。[（Wise Music Classical）](https://www.wisemusicclassical.com/2026/05/philip-glass-at-90/)
+2026年の50周年には、2026年11月19〜21日にBAMでフィリップ・グラス・アンサンブルがリーズマンの指揮で演奏会を開くと、2026年7月に発表された。[（Playbill）](https://playbill.com/article/philip-glass-einstein-on-the-beach-to-receive-50th-anniversary-concert-at-bam)ワイズ・ミュージック・クラシカルによれば、50周年の催しは故ウィルソンを記念するもので、イングリッシュ・ナショナル・オペラなどによる新しい制作が2027年6月にマンチェスターで初演される予定である。[（Wise Music Classical）](https://www.wisemusicclassical.com/2026/05/philip-glass-at-90/)
 
 ## もっと深く
 
