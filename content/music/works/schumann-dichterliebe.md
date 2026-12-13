@@ -149,7 +149,7 @@ sources:
 
 ### 19世紀の演奏
 
-バリトンのユリウス・シュトックハウゼン（Julius Stockhausen）は、1861年にウィーンで、ブラームス（Johannes Brahms）のピアノで《詩人の恋》を歌った。1862年2月22日にはチューリヒで、クララ・シューマンのピアノで初めてこの曲を演奏した。[（Schumann-Portal）](https://www.schumann-portal.de/julius-stockhausen-1365.html)
+バリトンのユリウス・シュトックハウゼン（Julius Stockhausen）は、1861年にハンブルクで、ブラームス（Johannes Brahms）のピアノで《詩人の恋》を歌った。1862年2月22日にはチューリヒで、クララ・シューマンのピアノで初めてこの曲を演奏した。[（Schumann-Portal）](https://www.schumann-portal.de/julius-stockhausen-1365.html)
 
 当時は連作を切れ目なく通して演奏することはまだ考えられず、クララは《詩人の恋》の途中に《クライスレリアーナ》から3曲を挟んで弾いた。[（Schumann-Portal）](https://www.schumann-portal.de/julius-stockhausen-1365.html)
 

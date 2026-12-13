@@ -118,8 +118,8 @@ sources:
 
 ## もっと深く
 
-- **稿の数と楽章数**：sibelius.fi、IMSLP、BIS の解説は、1915年稿を4楽章、1916年稿と1919年稿を3楽章とする。ボストン交響楽団の解説は、1915年稿と1916年稿がともに4楽章だったと書く。
-- **1916年稿の初演日**：sibelius.fi と IMSLP は1916年12月8日トゥルクとする。ボストン交響楽団の解説は1916年12月14日とし、BIS の解説はトゥルクの翌週にヘルシンキで演奏されたとする。
+- **稿の数と楽章数**：sibelius.fi、IMSLP、BIS の解説は、1915年稿を4楽章、1916年稿と1919年稿を3楽章とする。
+- **1916年稿の初演日**：sibelius.fi と IMSLP は1916年12月8日トゥルクとする。BIS の解説はトゥルクの翌週にヘルシンキで演奏されたとする。
 - **1915年稿の速度表示**：sibelius.fi と IMSLP は第1楽章を Tempo moderato assai、終楽章の結尾を Largamente molto とし、BIS の解説は Tempo tranquillo assai、Largamente assai とする。
 - **動機の分析**：タワストシェルナ（Tawaststjerna）は動機を「歩む衝動」から生まれるものと「揺れる衝動」から生まれるものに分けた。ムルトマキ（Murtomäki）は、一つの基本的な楽想が交響曲全体に浸透しているとした。sibelius.fi は、第4番の嬰ヘ音とホ音の振り子と、第5番の揺れる動きを対比させている。[（sibelius.fi）](https://www.sibelius.klubi.fi/english/musiikki/ork_sinf_05.htm)
 - **1915年10月の写譜**：初演の約2か月前の10月13日に写譜者へ送られている。[（BIS）](https://eclassical.textalk.se/shop/art41/BIS-863_booklet_x.pdf-15896d.pdf)

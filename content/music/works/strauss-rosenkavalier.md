@@ -134,7 +134,7 @@ sources:
 - ヘルベルト・フォン・カラヤン（Herbert von Karajan）指揮フィルハーモニア管弦楽団（EMI 5676052）。
 - ゲオルク・ショルティ指揮ウィーン・フィルハーモニー管弦楽団（Decca 4174932）。
 
-スカラ座では1952年、カラヤンによる上演に、エリーザベト・シュヴァルツコップ（Elisabeth Schwarzkopf）、セーナ・ユリナッツ（Sena Jurinac）、オットー・エーデルマン（Otto Edelmann）が出演した上演が行われている。[（Teatro alla Scala）](https://www.teatroallascala.org/static/upload/dis/dispensa-rosenkavalier-2024.pdf)
+スカラ座では1952年、カラヤンの指揮で、エリーザベト・シュヴァルツコップ（Elisabeth Schwarzkopf）、セーナ・ユリナッツ（Sena Jurinac）、オットー・エーデルマン（Otto Edelmann）が出演した上演が行われている。[（Teatro alla Scala）](https://www.teatroallascala.org/static/upload/dis/dispensa-rosenkavalier-2024.pdf)
 
 ## もっと深く
 

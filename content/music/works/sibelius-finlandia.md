@@ -115,7 +115,7 @@ sources:
 
 コスケンニエミの歌詞による《フィンランディア賛歌》は、フィンランドの国民歌の一つとなったが、国歌ではない。[（Winston-Salem Symphony）](https://www.wssymphony.org/program-notes/sibelius-finlandia/)英語圏では、この旋律はシベリウスが書いたものではない歌詞による賛美歌〈Be Still, My Soul〉としても歌われている。[（Britannica）](https://www.britannica.com/topic/Finlandia)
 
-ほかに、1909年の軍楽隊用、1925年の合唱と管弦楽による英語版、1940年代のマリンバ・オーケストラ用の編曲がある。1909年にはロナルド・ランドン（Ronald Landon）の指揮による抜粋の録音が行われた。[（sibelius.fi）](https://www.sibelius.klubi.fi/english/musiikki/ork_finlandia.htm)
+ほかに、1909年の軍楽隊用、1925年の合唱と管弦楽による英語版、1940年代のマリンバ・オーケストラ用の編曲がある。1909年にはランドン・ロナルド（Landon Ronald）の指揮による抜粋の録音が行われた。[（sibelius.fi）](https://www.sibelius.klubi.fi/english/musiikki/ork_finlandia.htm)
 
 ### 代表的な録音
 

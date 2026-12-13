@@ -89,7 +89,7 @@ sources:
 
 1. Allegro
 2. Andante o più tosto allegretto
-3. Menuet. Allegro
+3. Menuet. Allegro ma non troppo
 4. Finale. Vivace assai
 
 6曲のうち短調で書かれたのはこの曲だけである。ヘンレ版は、第1楽章第96〜97小節のハイドン特有の装飾記号を、第95小節で書き出された形に合わせて弾くよう注記し、第44小節の前打音にも触れている。[（Henle 序文）](https://henle.de/media/36/3f/b3/1690886064/0214-1690886064-sync.pdf)

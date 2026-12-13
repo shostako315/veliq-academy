@@ -81,7 +81,7 @@ sources:
 
 ### 第4楽章 Feierlich
 
-変ホ短調（調号は♭6つ）。[（Boston Symphony Orchestra）](https://www.bso.org/works/schumann-symphony-no-3-rhenish)ファゴット、トロンボーン、ホルンが対位法的なコラールを奏し、木管と弦が加わる。[（National Arts Centre Orchestra）](https://nac-cna.ca/en/event/notes/35071)シューマンは当初この楽章に「荘厳な儀式の伴奏の性格で」と表示し、のちに「Feierlich」（荘厳に）だけにした。[（Los Angeles Philharmonic）](https://www.hollywoodbowl.com/musicdb/pieces/3966/symphony-no-3-in-e-flat-major-op-97-rhenish)シューマンの家計簿には、この楽章の速度が Adagio と記されている。[（Breitkopf & Härtel 校訂報告）](https://www.breitkopf.com/assets/pdf/6093_PDF_PB5263_KB.pdf)
+変ホ短調。[（Boston Symphony Orchestra）](https://www.bso.org/works/schumann-symphony-no-3-rhenish)ファゴット、トロンボーン、ホルンが対位法的なコラールを奏し、木管と弦が加わる。[（National Arts Centre Orchestra）](https://nac-cna.ca/en/event/notes/35071)シューマンは当初この楽章に「荘厳な儀式の伴奏の性格で」と表示し、のちに「Feierlich」（荘厳に）だけにした。[（Los Angeles Philharmonic）](https://www.hollywoodbowl.com/musicdb/pieces/3966/symphony-no-3-in-e-flat-major-op-97-rhenish)シューマンの家計簿には、この楽章の速度が Adagio と記されている。[（Breitkopf & Härtel 校訂報告）](https://www.breitkopf.com/assets/pdf/6093_PDF_PB5263_KB.pdf)
 
 ### 第5楽章 Lebhaft
 
