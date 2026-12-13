@@ -66,7 +66,7 @@ Rinpa is the opposite. It began with Hon'ami Kōetsu and Tawaraya Sōtatsu in th
 | [Wind God and Thunder God](/en/art/artworks/sotatsu-fujin-raijin/) | Tawaraya Sōtatsu | 17th century | Colour on gold-leafed paper, pair of two-panel screens, each 154.5 × 169.8 cm | Kennin-ji, National Treasure |
 | Wind God and Thunder God | Ogata Kōrin | Edo period, 18th century | Colour on gold-leafed paper, pair of two-panel screens, each 164.5 × 182.4 cm | Tokyo National Museum, Important Cultural Property |
 | [Irises](/en/art/artworks/korin-kakitsubata/) | Ogata Kōrin | 18th century | Colour on gold-leafed paper, pair of six-panel screens | Nezu Museum, National Treasure |
-| [Chinese Lions](/en/art/artworks/eitoku-karajishi/) | Kanō Eitoku | 16th century | Screen | Imperial collection |
+| [Chinese Lions](/en/art/artworks/eitoku-karajishi/) | Kanō Eitoku | 16th century | Screen | Museum of the Imperial Collections, Sannomaru Shōzōkan; National Treasure |
 | Scenes in and around Kyoto (Uesugi version) | Kanō Eitoku | Given by Nobunaga to Kenshin in 1574 | Screen | Uesugi Museum, National Treasure |
 | Wall paintings of Jukō-in | Kanō Eitoku | 1566 | Wall paintings | Jukō-in, Daitoku-ji |
 

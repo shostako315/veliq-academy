@@ -5,7 +5,7 @@ section: eras
 summary: 1400年頃から1600年頃までの音楽。フランドル楽派が多声のミサとモテットを書き、1501年に楽譜の印刷が始まった。
 updated: 2026-12-08
 sources:
-  - "EBSCO Research Starters「Josquin des Prez」（生没年1450年頃〜1521年、1475年のアーヘンでのアンジュー公ルネの礼拝堂歌手、ミラノのアスカーニオ・スフォルツァ枢機卿、教皇庁聖歌隊、1502年のペトルッチ『ジョスカンのミサ曲集』、1503〜04年のフェラーラ、1505年・1514年の第2・第3ミサ曲集、コンデでの晩年と埋葬、ミサ曲18曲、モテット50曲超、ルターの評、1545年スザートの曲集）. https://www.ebsco.com/research-starters/biography/josquin-des-prez/（閲覧日 2026-12-08）"
+  - "EBSCO Research Starters「Josquin des Prez」（生没年1450年頃〜1521年、1475年のエクス＝アン＝プロヴァンスでのアンジュー公ルネの礼拝堂歌手、ミラノのアスカーニオ・スフォルツァ枢機卿、教皇庁聖歌隊、1502年のペトルッチ『ジョスカンのミサ曲集』、1503〜04年のフェラーラ、1505年・1514年の第2・第3ミサ曲集、コンデでの晩年と埋葬、ミサ曲18曲、モテット50曲超、ルターの評、1545年スザートの曲集）. https://www.ebsco.com/research-starters/biography/josquin-des-prez/（閲覧日 2026-12-08）"
   - "EBSCO Research Starters「Giovanni Pierluigi da Palestrina」（1537年のサンタ・マリア・マッジョーレの少年聖歌隊員、1551年ジュリア礼拝堂の楽長、1555年システィーナ礼拝堂と同年9月の罷免、1567年のミサ曲集第2巻、トリエント公会議1545〜1563年、1571年の復帰、1594年没、《教皇マルチェルスのミサ》の通説への留保）. https://www.ebsco.com/research-starters/history/giovanni-pierluigi-da-palestrina/（閲覧日 2026-12-08）"
   - "EBSCO Research Starters「Emergence of Baroque Music」（16世紀末のサン・マルコ大聖堂のコンチェルタート様式）. https://www.ebsco.com/research-starters/history/emergence-baroque-music（閲覧日 2026-12-08）"
   - "Veliq Academy「ルネサンスの音楽」の年表（1476年頃のティンクトリス、1502年ペトルッチ、1524年ヴァルター、1527年ヴィラールト、1530年アンティコ、1547年グラレアヌス、1559年『ムジカ・ノーヴァ』、1562・1563年のトリエント公会議の総会、1565年の試演、1575年のタリスとバードの印刷特許、1594年ジェズアルド、1597年ガブリエーリ、1604年ラッスス、1605年ビクトリア）. https://veliq-academy.com/music/history/renaissance-music/（閲覧日 2026-12-08）"
@@ -30,7 +30,7 @@ sources:
 
 作曲家は、宮廷、教皇庁、大聖堂の聖歌隊に雇われて働いた。
 
-- **宮廷と教皇庁**：ジョスカンは1475年、アーヘンでアンジュー公ルネの礼拝堂の歌手だった。のちにミラノのアスカーニオ・スフォルツァ枢機卿に仕えた。教皇庁の聖歌隊では、インノケンティウス8世とアレクサンデル6世の下で歌った。1503年から1504年にはフェラーラ公エルコレ1世の礼拝堂楽長を務め、1504年の春にペストを避けて同地を離れた。[（EBSCO）](https://www.ebsco.com/research-starters/biography/josquin-des-prez/)最後の約17年は、コンデで参事会長（provost）として過ごした。1521年頃に没し、コンデのノートルダム教会に葬られた。
+- **宮廷と教皇庁**：ジョスカンは1475年、エクス＝アン＝プロヴァンスでアンジュー公ルネの礼拝堂の歌手だった。のちにミラノのアスカーニオ・スフォルツァ枢機卿に仕えた。教皇庁の聖歌隊では、インノケンティウス8世とアレクサンデル6世の下で歌った。1503年から1504年にはフェラーラ公エルコレ1世の礼拝堂楽長を務め、1504年の春にペストを避けて同地を離れた。[（EBSCO）](https://www.ebsco.com/research-starters/biography/josquin-des-prez/)最後の約17年は、コンデで参事会長（provost）として過ごした。1521年頃に没し、コンデのノートルダム教会に葬られた。
 - **印刷**：1501年5月15日、ヴェネツィアのペトルッチ（Ottaviano Petrucci）が『オデカトン』を出した。主に3声・4声のフランスのシャンソン96曲を収める。可動活字で印刷された最初の多声音楽である。[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)1502年には『ジョスカンのミサ曲集』を刊行し、1505年と1514年に第2・第3の曲集を出した。[（EBSCO）](https://www.ebsco.com/research-starters/biography/josquin-des-prez/)1545年には、アントワープのスザートがジョスカンだけの曲集を印刷した。
 - **宗教改革**：ドイツでは1524年にヴィッテンベルクでヴァルターの『宗教的歌唱小曲集』が出て、ドイツ語の合唱曲集が広まった。イングランドでは1575年1月21日に、タリスとバードが楽譜印刷の独占権を得た。[（Veliq Academy）](https://veliq-academy.com/music/history/renaissance-music/)
 - **カトリック側の改革**：トリエント公会議は、1545年から1563年まで断続的に開かれた。教会音楽には、歌詞が聞き取れることが求められた。[（EBSCO）](https://www.ebsco.com/research-starters/history/giovanni-pierluigi-da-palestrina/)第22総会は1562年9月17日、第24総会は1563年11月11日に開かれた。1565年4月28日には、教皇庁聖歌隊がミサの試演を行った。[（Veliq Academy）](https://veliq-academy.com/music/history/renaissance-music/)

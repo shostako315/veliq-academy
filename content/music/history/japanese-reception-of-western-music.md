@@ -52,7 +52,7 @@ sources:
 
 ## 交響楽団——新交響楽団からNHK交響楽団へ
 
-1926年10月5日、新交響楽団が発足した。発足後まもなくドイツからヨーゼフ・ローゼンシュトックを招き、最初の定期演奏会は1927年2月20日に開かれた。[（日本オーケストラ連盟）](https://yearbook.orchestra.or.jp/en/orchestra/nhk-symphony-orchestra-tokyo/) 新交響楽団は、山田耕筰が設立した日本交響楽協会から大多数の楽団員が離れ、山田の弟子の近衛秀麿を中心に立ち上げた楽団で、最初から日本放送協会が深く関わった。[（文春オンライン）](https://bunshun.jp/articles/-/93231) 楽団は1942年4月に日本交響楽団と改称し、1951年8月にNHK交響楽団となった。[（国立国会図書館）](https://id.ndl.go.jp/auth/ndlna/031530172) [（日本オーケストラ連盟）](https://yearbook.orchestra.or.jp/en/orchestra/nhk-symphony-orchestra-tokyo/)
+1926年10月5日、新交響楽団が発足した。最初の定期演奏会は1927年2月20日に開かれ、1936年にはヨーゼフ・ローゼンシュトックを常任指揮者に迎えた。[（日本オーケストラ連盟）](https://yearbook.orchestra.or.jp/en/orchestra/nhk-symphony-orchestra-tokyo/) 新交響楽団は、山田耕筰が設立した日本交響楽協会から大多数の楽団員が離れ、山田の弟子の近衛秀麿を中心に立ち上げた楽団で、最初から日本放送協会が深く関わった。[（文春オンライン）](https://bunshun.jp/articles/-/93231) 楽団は1942年4月に日本交響楽団と改称し、1951年8月にNHK交響楽団となった。[（国立国会図書館）](https://id.ndl.go.jp/auth/ndlna/031530172) [（日本オーケストラ連盟）](https://yearbook.orchestra.or.jp/en/orchestra/nhk-symphony-orchestra-tokyo/)
 
 ## 年表
 

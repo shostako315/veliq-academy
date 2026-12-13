@@ -43,7 +43,7 @@ sources:
 
 ### ドビュッシーとラヴェル
 
-ドビュッシー（1862〜1918年）は1884年にローマ賞を得た。1887年頃にインドネシアのガムランに強く惹かれ、印象派の画家の理論にも関心を持った。《牧神の午後への前奏曲》は1893年頃に書き始められ、1894年12月22日にパリの国民音楽協会の演奏会で初演された。《ペレアスとメリザンド》は1902年に上演され、《海》は1905年に初演された。[（EBSCO）](https://www.ebsco.com/research-starters/history/claude-debussy/)[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)ドビュッシーとラヴェルは、全音音階や教会旋法を用いた和声で書いた。[《牧神の午後への前奏曲》](/music/works/debussy-prelude-afternoon/)、[《海》](/music/works/debussy-la-mer/)、[《ダフニスとクロエ》](/music/works/ravel-daphnis/)などの記事がある。
+ドビュッシー（1862〜1918年）は1884年にローマ賞を得た。1889年のパリ万国博覧会でインドネシアのガムランに強く惹かれ、印象派の画家の理論にも関心を持った。《牧神の午後への前奏曲》は1893年頃に書き始められ、1894年12月22日にパリの国民音楽協会の演奏会で初演された。《ペレアスとメリザンド》は1902年に上演され、《海》は1905年に初演された。[（EBSCO）](https://www.ebsco.com/research-starters/history/claude-debussy/)[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)ドビュッシーとラヴェルは、全音音階や教会旋法を用いた和声で書いた。[《牧神の午後への前奏曲》](/music/works/debussy-prelude-afternoon/)、[《海》](/music/works/debussy-la-mer/)、[《ダフニスとクロエ》](/music/works/ravel-daphnis/)などの記事がある。
 
 ### バレエ・リュスと《春の祭典》
 
@@ -51,7 +51,7 @@ sources:
 
 ### 無調と十二音技法
 
-1907年までに、作曲家たちは無調を試し始めた。最初の完全な無調の作品とされるのは、シェーンベルクの1908年の歌曲である。[（EBSCO）](https://www.ebsco.com/research-starters/music/atonality/)弦楽四重奏曲第2番作品10（1907〜08年）、《月に憑かれたピエロ》作品21（1912年10月16日初演）が続いた。十二音技法は1921年から1923年にかけて整えられ、1923年に発表された。《ピアノ組曲》作品25（1924年）は、この方法を曲全体の組み立てに使った最初の作品とされる。[（EBSCO）](https://www.ebsco.com/research-starters/history/schoenberg-develops-his-twelve-tone-system/)
+1907年までに、作曲家たちは無調を試し始めた。最初の完全な無調の作品とされるのは、シェーンベルクの1908年の歌曲である。[（EBSCO）](https://www.ebsco.com/research-starters/music/atonality/)弦楽四重奏曲第2番作品10（1907〜08年）、《月に憑かれたピエロ》作品21（1912年10月16日初演）が続いた。十二音技法は1921年から1923年にかけて整えられ、1923年に発表された。《ピアノ組曲》作品25（1921〜23年）は、この方法を曲全体の組み立てに使った最初の作品とされる。[（EBSCO）](https://www.ebsco.com/research-starters/history/schoenberg-develops-his-twelve-tone-system/)
 
 ベルクとウェーベルンは1904年にシェーンベルクに師事した。ベルクのオペラ《ヴォツェック》は、1925年12月14日にベルリンで初演された。ウェーベルンの《交響曲》作品21は、1927〜28年に書かれた。1933年、シェーンベルクはベルリンを追われ、アメリカへ移った。[（Veliq Academy）](https://veliq-academy.com/music/history/twentieth-century-music/)[（Veliq Academy）](https://veliq-academy.com/music/history/western-music-history/)
 

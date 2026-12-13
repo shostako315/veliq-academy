@@ -8,7 +8,7 @@ sources:
   - "EBSCO Research Starters「Classical music」（古典派を1750〜1830年とする区分と、1750〜1827年に限る見方、1730年代からの新しい古典主義、旋律と伴奏による書き方、啓蒙思想と広い聴衆、アマチュアの演奏）. https://www.ebsco.com/research-starters/music/classical-music/（閲覧日 2026-12-08）"
   - "EBSCO Research Starters「Joseph Haydn」（1732年生、1761年エステルハージ家の副楽長、1766年楽長、1781年のモーツァルトとの出会い、1790年のロンドン行き、1792年のベートーヴェンとの出会い、1794〜95年の2度目のロンドン、1798年《天地創造》、1801年《四季》、1809年5月31日没）. https://www.ebsco.com/research-starters/history/joseph-haydn/（閲覧日 2026-12-08）"
   - "EBSCO Research Starters「Beethoven Introduces the Romantic Age」（《英雄》交響曲の1805年4月7日のアン・デア・ウィーン劇場での初演、長大な構成、聴衆の反応）. https://www.ebsco.com/research-starters/music/beethoven-introduces-romantic-age/（閲覧日 2026-12-08）"
-  - "Veliq Academy「古典派の音楽」の年表（1725年コンセール・スピリチュエル、1745年シュターミッツ、1761年ハイドン、1769年ロージュ・オランピック、1772年作品20、1778年《パリ》、1781年作品33とモーツァルトのウィーン定住、1784年の自作目録と予約演奏会、1785年「ハイドン・セット」、1787年作品50、1791年ザロモン演奏会とモーツァルトの最後の記入、1792年ベートーヴェンのウィーン、1795年作品1、1797年作品76、1798〜99年《天地創造》、1798〜1800年作品18）. https://veliq-academy.com/music/history/classical-era-music/（閲覧日 2026-12-08）"
+  - "Veliq Academy「古典派の音楽」の年表（1725年コンセール・スピリチュエル、1745年シュターミッツ、1761年ハイドン、1769年コンセール・デ・ザマトゥール、1772年作品20、1778年《パリ》、1781年作品33とモーツァルトのウィーン定住、1784年の自作目録と予約演奏会、1785年「ハイドン・セット」、1787年作品50、1791年ザロモン演奏会とモーツァルトの最後の記入、1792年ベートーヴェンのウィーン、1795年作品1、1797年作品76、1798〜99年《天地創造》、1798〜1800年作品18）. https://veliq-academy.com/music/history/classical-era-music/（閲覧日 2026-12-08）"
   - "Veliq Academy「西洋音楽史の通史」（ソナタ形式の語の歴史：1793年コッホ、1838年・1845年マルクス。モーツァルトの没年月日、K. 番号、ベートーヴェンの交響曲第1番・第9番の初演日、1817年のメトロノーム表）. https://veliq-academy.com/music/history/western-music-history/（閲覧日 2026-12-08）"
 ---
 
@@ -32,7 +32,7 @@ sources:
 
 アメリカ独立宣言（1776年）、フランス革命（1789年）、ナポレオン戦争があり、1805年と1809年にはフランス軍がウィーンを占領した。ヴォルテール、ルソー、カントらの啓蒙思想が広がり、モーツァルトとハイドンはフリーメイソンの会員だった。啓蒙の思想が都市に広まる中で、作曲家は広い聴衆に向けて書いた。都市のアマチュアの演奏が、古典派の音楽を広げた。[（EBSCO）](https://www.ebsco.com/research-starters/music/classical-music/)
 
-- **公開演奏会**：パリのコンセール・スピリチュエルは、1725年3月18日に最初の演奏会を開いた。1769年にはコンセール・ド・ラ・ロージュ・オランピックが創設された。[（Veliq Academy）](https://veliq-academy.com/music/history/classical-era-music/)
+- **公開演奏会**：パリのコンセール・スピリチュエルは、1725年3月18日に最初の演奏会を開いた。1769年にはコンセール・デ・ザマトゥールが創設された。[（Veliq Academy）](https://veliq-academy.com/music/history/classical-era-music/)
 - **宮廷**：ハイドンは1761年にエステルハージ侯爵家の副楽長、1766年に楽長となり、1790年に侯のミクローシュが没するまで仕えた。[（EBSCO）](https://www.ebsco.com/research-starters/history/joseph-haydn/)
 - **予約演奏会**：モーツァルトは1784年3月17日に、ウィーンで予約演奏会の最初の回を開いた。[（Veliq Academy）](https://veliq-academy.com/music/history/classical-era-music/)
 

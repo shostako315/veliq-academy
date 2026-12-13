@@ -90,7 +90,7 @@ The subjects change: a fish (still life), a wife (figure and landscape), mythica
 
 ### Designation and ownership
 
-Three of the four are Important Cultural Properties, and their owners are divided between a university (Tokyo University of the Arts), a national museum (Tokyo National Museum) and a foundation (Ishibashi Foundation). Salmon was designated in 1967.
+All four are Important Cultural Properties, and their owners are divided between a university (Tokyo University of the Arts), a national museum (Tokyo National Museum) and a foundation (Ishibashi Foundation). Salmon was designated in 1967.
 
 ## Where to see them
 
