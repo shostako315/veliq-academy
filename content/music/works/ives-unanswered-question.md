@@ -1,5 +1,7 @@
 ---
 title: アイヴズ 《答えのない質問》
+seo_title: "アイヴズ《答えのない質問》の解説"
+description: "弦楽器、トランペット、4本のフルートの3群が別々のテンポで進む約6分の小品。トランペットが問いを、フルートが答えを受け持つ。1906〜08年ごろに書かれ、1946年5月11日にニューヨークで初演された。"
 slug: ives-unanswered-question
 section: works
 summary: 1906〜08年ごろに書かれ、1930〜35年に改訂された室内管弦楽のための小品。弦楽器、トランペット、4本のフルートの3群が別々のテンポで進む。1946年5月11日にニューヨークのコロンビア大学マクミリン劇場で、ジュリアード音楽院の大学院生の楽団により初演された。
@@ -21,7 +23,6 @@ sources:
   - "Leonard Bernstein Office「The Unanswered Question: Six Talks at Harvard」（1973年のノートン講義の題と主要な音楽例）. https://leonardbernstein.com/about/educator/norton-lectures（閲覧日 2026-11-07）"
   - "Gramophone「Top 10 Ives recordings」, 21 April 2016（バーンスタイン指揮ニューヨーク・フィルハーモニックの録音、DG）. https://www.gramophone.co.uk/feature/top-10-ives-recordings（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 1906〜08年ごろに室内合奏のために書かれ、1930〜35年に改訂された。1946年の初演は改訂版による。
 > - 弦楽器、独奏トランペット、4本のフルートの3群からなり、弦楽器は一定のテンポで和音を保ち、トランペットは同じ「問い」を7回くり返し、フルートは6回応じるたびに速く大きくなる。

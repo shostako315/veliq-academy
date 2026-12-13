@@ -1,5 +1,7 @@
 ---
 title: ベートーヴェン 序曲《コリオラン》ハ短調 作品62
+seo_title: "ベートーヴェン 序曲《コリオラン》作品62の解説"
+description: "序奏を置かずに弦のユニゾンで始まり、力強い終止をとらずに終わる、ハ短調・約8分の序曲。コリンの悲劇《コリオラン》のために1807年に書かれ、同年3月にウィーンで初演された。"
 slug: beethoven-coriolan-overture
 section: works
 summary: ハインリヒ・ヨーゼフ・フォン・コリンの悲劇《コリオラン》（1802年初演）のために、1807年1〜3月に作曲された序曲。1807年3月、ウィーンのロプコヴィッツ侯邸で、交響曲第4番、ピアノ協奏曲第4番とともに初演され、同年4月24日に一度だけ劇の上演の前奏として演奏された。コリンに献呈され、ウィーンの美術工芸社からパート譜で出版された（1808年1月9日告知）。
@@ -27,7 +29,6 @@ sources:
   - "William E. Runyan, Program note「Coriolan Overture, op. 62」, 2019. https://www.runyanprogramnotes.com/program_note/coriolan-overture-op-62/（閲覧日 2026-10-30）"
   - "Pristine Classical, PASC488「Furtwängler: Beethoven Symphony No. 3; Coriolan Overture (1943/44)」. https://pristineclassical.com/products/pasc488（閲覧日 2026-10-30）"
 ---
-
 ## 成立
 
 ### コリンの悲劇《コリオラン》

@@ -1,5 +1,7 @@
 ---
 title: ベルク ヴァイオリン協奏曲《ある天使の思い出に》
+seo_title: "ベルク ヴァイオリン協奏曲《ある天使の思い出に》"
+description: "音列にもとづく2楽章、約25分の協奏曲。18歳で没したマノン・グロピウスの思い出に献じられた。1935年の夏に書かれ、ベルクの没後の1936年4月19日にバルセロナで初演された。"
 slug: berg-violin-concerto
 section: works
 summary: アメリカのヴァイオリン奏者ルイス・クラスナーの依頼で、1935年5月から8月にケルンテンの「森の家」で書かれた2楽章の協奏曲。同年4月22日に18歳で没したマノン・グロピウスの思い出に献じられ、ベルクの没後の1936年4月19日、バルセロナの国際現代音楽協会の音楽祭でクラスナー独奏、ヘルマン・シェルヘン指揮で初演された。
@@ -18,7 +20,6 @@ sources:
   - "Bach Cantatas Website「Berg: Violin Concerto」（BWV 60 の《Es ist genug》、Adagio の2つのコラール変奏）. https://bach-cantatas.com/Arran/OT-Berg.htm（閲覧日 2026-11-07）"
   - "Gramophone「Gramophone Classical Music Awards 2012: Concerto」（ファウスト、アバド、オーケストラ・モーツァルト、Harmonia Mundi HMC90 2105、スティーヴン・プレイストウの評）. https://gramophone.co.uk/awards/gramophone-classical-music-awards-2012/concerto（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 1935年2月、アメリカのヴァイオリン奏者ルイス・クラスナー（Louis Krasner）が依頼した。ベルクはオペラ《ルル》の作曲を進めていた時期に、5月から8月にかけてケルンテンの「森の家」（Waldhaus）でこの曲を書いた。
 > - 1935年4月22日に18歳で没したマノン・グロピウス（Manon Gropius）の思い出に献じられ、表紙には「ルイス・クラスナーのために」「ある天使の思い出に」（Dem Andenken eines Engels）と書かれている。

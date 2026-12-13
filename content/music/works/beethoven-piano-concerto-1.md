@@ -1,5 +1,7 @@
 ---
 title: ベートーヴェン ピアノ協奏曲第1番 ハ長調 作品15
+seo_title: "ベートーヴェン ピアノ協奏曲第1番 作品15の解説"
+description: "ハ長調、3楽章、約35分の協奏曲。作曲は第2番より後だが、先に出版されたため第1番となった。1795年3月29日のウィーンでの演奏が初演とみられ、1801年3月に出版された。"
 slug: beethoven-piano-concerto-1
 section: works
 summary: 1793年に最初のスケッチが書かれ、1795年3月29日のウィーンでの演奏が初演とみられる協奏曲。1800年4月2日のベートーヴェン自身の演奏会のために書き直され、1801年3月にウィーンのモロから出版された。作曲は第2番より後だが、先に出版されたため第1番となった。バルバラ・オデスカルキ侯爵夫人（旧姓ケグレヴィチ）に献呈。
@@ -29,7 +31,6 @@ sources:
   - "Richard Osborne, Review: Beethoven Piano Concertos etc., Levin / Gardiner（Archiv 459 622-2AH4）, Gramophone, January 2000. https://gramophone.co.uk/review/beethoven-piano-concertos-etc（閲覧日 2026-10-30）"
   - "Gramophone, 「The 50 best Beethoven recordings」, 8 January 2025. https://gramophone.co.uk/feature/the-50-greatest-beethoven-recordings（閲覧日 2026-10-30）"
 ---
-
 ## 成立
 
 ### 番号と作曲順

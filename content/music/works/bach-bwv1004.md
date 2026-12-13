@@ -1,5 +1,8 @@
 ---
 title: バッハ 無伴奏ヴァイオリンのためのパルティータ第2番 ニ短調 BWV1004
+seo_title: "バッハ 無伴奏パルティータ第2番（シャコンヌ）BWV1004"
+description: "4つの舞曲のあとに約15分の変奏曲シャコンヌを置く、無伴奏ヴァイオリンのための5曲のパルティータ。1720年の日付をもつ自筆の清書譜に含まれ、初版は1802年にジムロックから出た。"
+aka: ["シャコンヌ"]
 slug: bach-bwv1004
 section: works
 summary: 1720年の日付をもつバッハ自筆の清書譜「Sei Solo」（6曲の無伴奏ヴァイオリンのためのソナタとパルティータ）に含まれる5曲構成のパルティータ。アルマンダ、コレンテ、サラバンダ、ジーガに続いて、4小節の主題による変奏曲シャコンヌ（チャッコーナ）が置かれる。初版は1802年にジムロックから出た。
@@ -25,7 +28,6 @@ sources:
   - "Review „Hilary Hahn plays Bach“, Gramophone, 2/1998（Sony SK62793、17歳、シャコンヌ17分47秒、評）. https://www.gramophone.co.uk/review/hilary-hahn-plays-bach（閲覧日 2026-11-07）"
   - "The Strad, „Eleven great performances of Bach's Chaconne“（グリュミオー、ミルシテイン、ムローヴァ、シャハム）. https://www.thestrad.com/eleven-great-performances-of-bachs-chaconne/2045.article（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 1720年の日付をもつバッハ自筆の清書譜「Sei Solo â Violino senza Basso accompagnato. Libro Primo」に、3つのソナタと3つのパルティータ（BWV1001〜1006）の1曲として収められている。
 > - アルマンダ、コレンテ、サラバンダ、ジーガの4つの舞曲の後に、4小節の主題による変奏曲チャッコーナ（シャコンヌ）が置かれる。シャコンヌは256小節あり、ニ短調―ニ長調―ニ短調の3部に分かれる。

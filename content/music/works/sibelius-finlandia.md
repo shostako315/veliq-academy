@@ -1,5 +1,7 @@
 ---
 title: シベリウス 交響詩《フィンランディア》 作品26
+seo_title: "シベリウス 交響詩《フィンランディア》作品26の解説"
+description: "序奏、Allegro moderato、賛歌、終結からなる約8〜10分の交響詩。1899年の「報道記念祭の音楽」の終曲〈フィンランドは目覚める〉を改訂したもので、改訂版は1900年7月2日にヘルシンキで演奏された。"
 slug: sibelius-finlandia
 section: works
 summary: 1899年11月4日にヘルシンキのスウェーデン劇場で上演された「報道記念祭の音楽」の終曲〈フィンランドは目覚める〉を改訂した交響詩。改訂版は1900年7月2日にヘルシンキでロベルト・カヤヌスの指揮により演奏され、同年のパリ万国博覧会への演奏旅行で各地で演奏された。《フィンランディア》の題は1900年11月にアクセル・カルペランの提案で付けられた。
@@ -23,7 +25,6 @@ sources:
   - "Dan Morgan, Review: The Sound of Sibelius, Lahti Symphony Orchestra / Osmo Vänskä, BIS-SACD-1645, MusicWeb International, 2010年3月（録音2006年11月・2007年5月、ラハティのシベリウス・ホール、《フィンランディア》7分57秒）. https://musicweb-international.com/classrev/2010/Mar10/Sound_Sibelius_BISSACD1645.htm（閲覧日 2026-11-07）"
   - "Robert Layton, Review: Sibelius Symphony No 1. Finlandia, Gothenburg Symphony Orchestra / Neeme Järvi, BIS LP221, Gramophone, 1983年6月. https://gramophone.co.uk/review/sibelius-symphony-no-1-finlandia（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 原型は**1899年11月4日**、ヘルシンキのスウェーデン劇場で上演された「報道記念祭の音楽」の終曲〈フィンランドは目覚める〉で、作曲者自身が指揮した。
 > - 改訂版は**1900年7月2日**、ヘルシンキでロベルト・カヤヌスの指揮により演奏され、同年のパリ万国博覧会への演奏旅行で各地で演奏された。

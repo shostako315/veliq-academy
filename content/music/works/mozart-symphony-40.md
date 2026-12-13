@@ -1,5 +1,7 @@
 ---
 title: モーツァルト 交響曲第40番 ト短調 K.550
+seo_title: "モーツァルト 交響曲第40番 ト短調 K.550の解説"
+description: "ヴィオラの分散和音の伴奏で始まる、ト短調・約30分の交響曲。1788年夏の最後の3曲の2曲目で、自作目録には7月25日の日付で記入された。のちにクラリネットを加えた第2版が作られた。"
 slug: mozart-symphony-40
 section: works
 summary: 1788年夏に書かれた最後の3曲の交響曲（第39〜41番）の2曲目で、作曲者の自作目録には7月25日の日付で記入された。最初の版はクラリネットを含まず、のちにモーツァルトがクラリネットを加えオーボエのパートを書き直した第2版を作った。
@@ -18,7 +20,6 @@ sources:
   - "Martin Pearlman, Program notes「Wolfgang Amadeus Mozart: Symphony No. 40」, Boston Baroque（最後の3曲を2か月足らずで完成、短調の交響曲は2曲、19世紀初めの評価）. https://baroque.boston/mozart-symphony-40（閲覧日 2026-11-07）"
   - "Richard Wigmore「Mozart's Symphony No 40: a deep dive into the best recordings」, Gramophone, 2022年3月2日（作曲の動機、ヴァン・スヴィーテンの演奏会の記録、1791年4月のブルク劇場、1915年の最初の録音、ビーチャム1937年、トスカニーニ1938〜39年、フルトヴェングラー1948〜49年、バーンスタイン1984年、ブリュッヘン2010年、インマゼール2001年、マッケラス）. https://gramophone.co.uk/articles/mozart-s-symphony-no-40-a-deep-dive-into-the-best-recordings（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 1788年夏、最後の3曲の交響曲（第39〜41番）の2曲目として書かれ、モーツァルトの自作目録には**7月25日**の日付で記入された。
 > - 最初の版はフルート1、オーボエ2、ファゴット2、ホルン2、弦楽で、トランペットとティンパニを含まない。のちに**クラリネット2を加え、オーボエのパートを書き直した第2版**が作られた。

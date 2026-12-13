@@ -1,5 +1,7 @@
 ---
 title: チャイコフスキー バレエ音楽《白鳥の湖》 作品20
+seo_title: "チャイコフスキー バレエ音楽《白鳥の湖》の解説"
+description: "序奏と4幕からなる、全曲で約140分のバレエ。1877年3月4日（旧暦2月20日）にモスクワのボリショイ劇場で初演され、作曲者の没後の1895年にプティパとイワノフの振付で上演された。"
 slug: tchaikovsky-swan
 section: works
 summary: 1875年春にモスクワのボリショイ劇場の依頼を受け、1876年4月にグレボヴォで完成した4幕のバレエ。1877年3月4日（旧暦2月20日）にボリショイ劇場でライジンガーの振付により初演され、作曲者の没後の1895年1月27日（旧暦15日）にマリインスキー劇場でプティパとイワノフの振付、ドリゴの改訂した音楽で上演された。
@@ -18,7 +20,6 @@ sources:
   - "Dan Morgan, Review: Tchaikovsky Ballets, André Previn / LSO（Warner Classics 9029597489）, MusicWeb International, 2019年1月（1976年キングズウェイ・ホール録音、156分02秒、スヴェトラーノフ盤との比較）. https://www.musicweb-international.com/classrev/2019/Jan/Tchaikovsky_ballets_9029597489.htm（閲覧日 2026-11-07）"
   - "John Phillips, Review: Tchaikovsky Ballets, John Lanchbery / Philharmonia（Classics for Pleasure）, MusicWeb International, 2002年11月（1982年アビー・ロード録音、第2幕の省略）. https://www.musicweb-international.com/classrev/2002/Nov02/TchaikovskyBallets_complete.htm（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1875年春、モスクワのボリショイ劇場の依頼**で作曲され、総譜は1876年4月10日（旧暦）にグレボヴォで書き終えられた。作曲者はチャイコフスキー（Pyotr Ilyich Tchaikovsky）。
 > - **1877年3月4日（旧暦2月20日）、ボリショイ劇場で初演**。振付はユリウス・ライジンガー、指揮はステパン・リャボフ、オデット役はペラゲーヤ・カルパコワ。

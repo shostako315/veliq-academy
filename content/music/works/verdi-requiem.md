@@ -1,5 +1,7 @@
 ---
 title: ヴェルディ レクイエム（マンゾーニ・レクイエム）
+seo_title: "ヴェルディ レクイエム（マンゾーニ・レクイエム）"
+description: "4人の独唱、混声合唱、管弦楽のための死者のためのミサ曲。第2曲は〈怒りの日〉。マンゾーニの死を受けて1873〜74年に作曲され、1874年5月22日にミラノのサン・マルコ教会で作曲者の指揮により初演された。"
 slug: verdi-requiem
 section: works
 summary: 詩人・小説家アレッサンドロ・マンゾーニの死を受けて1873〜74年に作曲された、4人の独唱、混声合唱、管弦楽のための死者のためのミサ曲。1874年5月22日、マンゾーニの一周忌に、ミラノのサン・マルコ教会でヴェルディ自身の指揮により初演された。
@@ -19,7 +21,6 @@ sources:
   - "Tully Potter「Carlo Maria Giulini – recording Verdi's Requiem」, Gramophone, 2009年9月（1963年9月と1964年4月7日のキングズウェイ・ホールでの録音、フィルハーモニア管弦楽団・合唱団、ピッツ、独唱者、レッグ、1929年サバイーノ盤、1960年の演奏）. https://gramophone.co.uk/features/article/carlo-maria-giulini-recording-verdi-s-requiem-by-tully-potter-gramophone-september-2009（閲覧日 2026-11-08）"
   - "IMSLP「Requiem (Verdi, Giuseppe)」（「1874, rev.1875」、7つの部分、ラテン語、オイレンブルク版とペータース版の版番号、録音の演奏時間）. https://cn.imslp.org/wiki/Requiem_(Verdi%2C_Giuseppe)（閲覧日 2026-11-08）"
 ---
-
 > **要点**
 > - 詩人・小説家アレッサンドロ・マンゾーニ（Alessandro Manzoni）が1873年5月22日に没したのを受けて書かれた、4人の独唱、混声合唱、管弦楽のためのレクイエム。「マンゾーニ・レクイエム」とも呼ばれる。
 > - 終曲〈リベラ・メ〉の元は、1868年に没したロッシーニを追悼する合作レクイエムのためにヴェルディが書いた曲である。合作は上演されなかった。

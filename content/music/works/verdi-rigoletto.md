@@ -1,5 +1,7 @@
 ---
 title: ヴェルディ オペラ《リゴレット》
+seo_title: "ヴェルディ オペラ《リゴレット》の解説"
+description: "ユゴーの戯曲『王は楽しむ』に基づく3幕のオペラで、〈女心の歌〉を含む。ヴェネツィアのフェニーチェ劇場の委嘱で書かれ、検閲による変更を受けたのち、1851年3月11日に同劇場で初演された。"
 slug: verdi-rigoletto
 section: works
 summary: ヴィクトル・ユゴーの戯曲『王は楽しむ』（1832年）に基づき、フランチェスコ・マリア・ピアーヴェの台本で書かれた3幕のオペラ。1850年にヴェネツィアのフェニーチェ劇場の委嘱で書かれ、検閲によって舞台をマントヴァに移すなどの変更を受けたのち、1851年3月11日に同劇場で初演された。
@@ -19,7 +21,6 @@ sources:
   - "Review: Verdi Rigoletto, Solti, BMG-RCA Red Seal 82876 70785 2, MusicWeb International, January 2006（1963年6月ローマのRCAイタリアーナ・スタジオ、配役、収録時間113分05秒、セラフィン、ガヴァッツェーニ、サンツォーニョ、クーベリック、ジュリーニの全曲盤）. https://musicweb-international.com/classrev/2006/Jan06/Verdi_Rigoletto_82876707852.htm（閲覧日 2026-11-08）"
   - "Review: Verdi Rigoletto, Perlea, Naxos Historical 8.111276, MusicWeb International, August 2008（1956年6月ローマ歌劇場、配役、ほかの全曲盤）. https://www.musicweb-international.com/classrev/2008/Aug08/Verdi_Rigoletto_8111276.htm（閲覧日 2026-11-08）"
 ---
-
 > **要点**
 > - 原作はヴィクトル・ユゴー（Victor Hugo）の戯曲『王は楽しむ（Le Roi s'amuse）』（1832年）で、パリで1回上演されただけで禁止された。台本はフランチェスコ・マリア・ピアーヴェ（Francesco Maria Piave）。
 > - ヴェネツィアのフェニーチェ劇場の委嘱で1850年に書かれた。当初の題は《呪い（La maledizione）》で、検閲によって禁止され、フランス王の宮廷はマントヴァ公爵の宮廷に、道化トリブレはリゴレットに改められた。

@@ -1,5 +1,8 @@
 ---
 title: ベートーヴェン ピアノ・ソナタ第8番 ハ短調 作品13《悲愴》
+seo_title: "ベートーヴェン ピアノ・ソナタ第8番《悲愴》の解説"
+description: "遅い序奏 Grave で始まり、第2楽章に Adagio cantabile を置く3楽章、約18分のピアノ・ソナタ。1799年秋に《大ソナタ・パテティック》の題で出版された。題は作曲者自身が付けた。"
+aka: ["悲愴", "悲愴ソナタ"]
 slug: beethoven-pathetique
 section: works
 summary: 1797年半ばから1798年半ばにかけて作曲の大部分が進んだピアノ・ソナタ。1799年秋にウィーンのホフマイスターから《大ソナタ・パテティック》の題で出版され、リヒノフスキー侯に献呈された。題は作曲者自身が付けた。
@@ -21,7 +24,6 @@ sources:
   - "Pristine Classical, PABX033 „Kempff: Beethoven – The Complete Piano Sonatas“（1951〜56年のスタジオ録音）. https://www.pristineclassical.com/products/pabx033（閲覧日 2026-11-07）"
   - "Stephen Johnson, Review „Beethoven Piano Sonatas Nos 8-11“（コヴァセヴィチ、EMI 556586-2）, Gramophone, 1998年9月. https://gramophone.co.uk/review/beethoven-piano-sonatas-nos-8-11（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 作曲の大部分は**1797年半ばから1798年半ば**に進んだとみられる。自筆譜は残っていない。
 > - **1799年秋、ウィーンのホフマイスター**から《大ソナタ・パテティック》（Grande Sonate pathétique）の題で出版され、**リヒノフスキー侯**に献呈された。

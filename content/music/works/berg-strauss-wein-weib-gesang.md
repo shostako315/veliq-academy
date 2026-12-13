@@ -1,5 +1,7 @@
 ---
 title: ベルク編曲 ヨハン・シュトラウス2世《酒・女・歌》（ピアノ・ハルモニウム・弦楽四重奏版）
+seo_title: "ベルク編曲 J.シュトラウス2世《酒・女・歌》（室内楽版）"
+description: "ヨハン・シュトラウス2世のワルツ《酒・女・歌》を、ピアノ・ハルモニウム・弦楽四重奏で演奏する編曲。ベルクが1921年に作り、同年5月27日、シェーンベルクの私的演奏協会の演奏会で演奏された。"
 slug: berg-strauss-wein-weib-gesang
 section: works
 summary: ベルクが1921年に、ヨハン・シュトラウス2世のワルツ《酒・女・歌》作品333を、ピアノ・ハルモニウム・弦楽四重奏のために編曲したもの。1921年5月27日、シェーンベルクの私的演奏協会の資金集めの演奏会で演奏され、演奏後の競売で手稿は5000クローネで落札された。手稿はベルリン国立図書館にある。
@@ -14,7 +16,6 @@ sources:
   - "Belmont Music Publishers「Verein arrangements」（各編曲の編曲者・編成、ベルクとウェーベルンの手稿のベルリン国立図書館での所蔵記号、ベルモント社の版）. https://schoenbergmusic.com/catalog/works-without-opus-numbers/verein（閲覧日 2026-11-18）"
   - "Universal Edition「Strauss: Wein, Weib und Gesang for small ensemble op. 333」（編曲者ベルク、小編成、UE 17103）. https://www.universaledition.com/en/Strauss-Wein-Weib-und-Gesang-for-small-ensemble-op.-333/P0041004（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - アルバン・[ベルク](/music/composers/berg/)が1921年に編曲した。原曲はヨハン・シュトラウス2世の[ワルツ《酒・女・歌》作品333](/music/works/strauss-j2-wein-weib-gesang/)（1869年）。
 > - 編成はピアノ、ハルモニウム、弦楽四重奏。

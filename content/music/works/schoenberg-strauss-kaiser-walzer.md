@@ -1,5 +1,7 @@
 ---
 title: シェーンベルク編曲 ヨハン・シュトラウス2世《皇帝円舞曲》（フルート・クラリネット・ピアノ・弦楽四重奏版）
+seo_title: "シェーンベルク編曲 J.シュトラウス2世《皇帝円舞曲》"
+description: "ヨハン・シュトラウス2世の《皇帝円舞曲》を、フルート、クラリネット、ピアノ、弦楽四重奏で演奏する編曲。シェーンベルクが1925年（推定）に作り、楽譜は1956年に出版された。"
 slug: schoenberg-strauss-kaiser-walzer
 section: works
 summary: シェーンベルクが1925年に、ヨハン・シュトラウス2世の《皇帝円舞曲》作品437を、フルート、クラリネット、ピアノ、弦楽四重奏のために編曲したもの。手稿には日付がなく、1925年は推定。楽譜は1956年にマインツのショット社から出版された。1921年の私的演奏協会の演奏会のための編曲ではない。
@@ -14,7 +16,6 @@ sources:
   - "IMSLP「Kaiser-Walzer, Op.437 (Strauss Jr., Johann)」（シェーンベルクの編曲の手稿［日付なし、1925年と推定］、マインツのショット社1956年、版番号39489、ベルモント社の再版）. https://imslp.org/wiki/Kaiser-Walzer,_Op.437_(Strauss_Jr.,_Johann)（閲覧日 2026-11-18）"
   - "Belmont Music Publishers「Verein arrangements」（各編曲の編曲者・編成、ベルクとウェーベルンの手稿のベルリン国立図書館での所蔵記号、ベルモント社の版）. https://schoenbergmusic.com/catalog/works-without-opus-numbers/verein（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - [シェーンベルク](/music/composers/schoenberg/)が1925年に編曲した。原曲はヨハン・シュトラウス2世の[《皇帝円舞曲》作品437](/music/works/strauss-j2-kaiser-walzer/)（1889年）。
 > - 編成はフルート、クラリネット、ピアノ、弦楽四重奏。

@@ -1,5 +1,7 @@
 ---
 title: ベッリーニ オペラ《ノルマ》
+seo_title: "ベッリーニ オペラ《ノルマ》の解説"
+description: "スーメの悲劇をもとにロマーニが台本を書いた2幕のオペラで、アリア〈清らかな女神〉を含む。1831年秋に作曲され、同年12月26日にミラノのスカラ座でパスタのノルマにより初演された。"
 slug: bellini-norma
 section: works
 summary: アレクサンドル・スーメの悲劇『ノルマ、または嬰児殺し』（1831年）をもとにフェリーチェ・ロマーニが台本を書いた2幕のオペラ。1831年秋に作曲され、同年12月26日にミラノのスカラ座で、ジュディッタ・パスタのノルマで初演された。
@@ -18,7 +20,6 @@ sources:
   - "Review: BELLINI Norma (Fiore), Gramophone, 2025年1月（ロジャー・パーカーの批判校訂版、ト長調の〈清らかな女神〉、第1幕フィナーレの削除箇所の復元、マドリード王立劇場2022年の録音）. https://gramophone.co.uk/review/bellini-norma-fiore（閲覧日 2026-11-07）"
   - "„Bartoli's Ground-Breaking Norma“, San Francisco Classical Voice, 2013年6月7日（ビオンディとミナージの批判校訂版、ラ・シンティッラ、A＝430、ソプラノのアダルジーザ、配役）. https://www.sfcv.org/articles/review/bartolis-ground-breaking-norma（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 台本はフェリーチェ・ロマーニ（Felice Romani）。原作はアレクサンドル・スーメ（Alexandre Soumet）の悲劇『ノルマ、または嬰児殺し（Norma, ou L'infanticide）』で、1831年4月6日にパリのオデオン座で上演された。
 > - 1831年12月26日、ミラノのスカラ座で謝肉祭シーズンの開幕として初演された。ノルマはジュディッタ・パスタ（Giuditta Pasta）、アダルジーザはジューリア・グリージ（Giulia Grisi）が歌った。初日は失敗に終わったが、そのシーズンに34回上演された。

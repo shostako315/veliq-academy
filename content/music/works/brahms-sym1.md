@@ -1,5 +1,7 @@
 ---
 title: ブラームス 交響曲第1番 ハ短調 作品68
+seo_title: "ブラームス 交響曲第1番 作品68の解説"
+description: "ハ短調で始まりハ長調で終わる、約45分の交響曲。指揮者ビューローが「第10」と呼んだ。1862年に第1楽章の初稿が知られ、1876年秋に完成。同年11月4日にカールスルーエで初演された。"
 slug: brahms-sym1
 section: works
 summary: 1862年に第1楽章の初稿が知られ、1876年秋に完成したブラームス最初の交響曲。1876年11月4日にカールスルーエでデッソフの指揮により初演され、第2楽章を改訂したうえで1877年10月にジムロックから出版された。
@@ -21,7 +23,6 @@ sources:
   - 'Review: Brahms, Symphony No. 1 etc., Orchestre Révolutionnaire et Romantique / Gardiner（SDG702）, MusicWeb International, September 2008. https://www.musicweb-international.com/classrev/2008/Sept08/Brahms1_Gardiner_sdg702.htm（閲覧日 2026-10-29）'
   - 'Ralph Moore, Review: Toscanini conducts Brahms, Complete Symphonies（Pristine PASC349）, MusicWeb International, August 2013. https://musicweb-international.com/classrev/2013/Aug13/Brahms_sys_PASC349.htm（閲覧日 2026-10-29）'
 ---
-
 ## 成立
 
 ### 1862年の第1楽章

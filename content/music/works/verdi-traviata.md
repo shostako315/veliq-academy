@@ -1,5 +1,7 @@
 ---
 title: ヴェルディ オペラ《椿姫（ラ・トラヴィアータ）》
+seo_title: "ヴェルディ オペラ《椿姫（ラ・トラヴィアータ）》"
+description: "デュマ・フィスの『椿姫』に基づく3幕のオペラで、〈乾杯の歌〉を含む。1853年3月6日のヴェネツィアのフェニーチェ劇場での初演は失敗し、手直しした版が1854年5月6日に上演されて成功した。"
 slug: verdi-traviata
 section: works
 summary: アレクサンドル・デュマ・フィスの『椿姫』に基づき、フランチェスコ・マリア・ピアーヴェの台本で書かれた3幕のオペラ。1853年3月6日にヴェネツィアのフェニーチェ劇場で初演されて失敗し、5曲を手直しした版が1854年5月6日に同じヴェネツィアのサン・ベネデット劇場で上演されて成功した。
@@ -19,7 +21,6 @@ sources:
   - "Ralph Moore「A partial survey of recordings of Verdi's La traviata」, MusicWeb International, July 2021（トスカニーニ1946年の放送、ジュリーニ1955年、ギオーネ1958年リスボン、レシーニョ1958年コヴェント・ガーデン、プリッチャード1962年の最初の完全全曲録音、クライバー1976〜77年、カラスのヴィオレッタ63回）. https://www.musicweb-international.com/classrev/2021/Jul/Verdi-traviata-survey.htm（閲覧日 2026-11-07）"
   - "Encyclopedia.com（Baker's Biographical Dictionary of Musicians）「Verdi, Giuseppe (Fortunino Francesco)」（《イル・トロヴァトーレ》1853年1月19日ローマ初演）. https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/verdi-giuseppe-fortunino-francesco-0（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 原作はアレクサンドル・デュマ・フィス（Alexandre Dumas fils）の小説『椿姫』（1848年）と、それを劇にした戯曲（1852年）。台本はフランチェスコ・マリア・ピアーヴェ（Francesco Maria Piave）。
 > - 1853年3月6日、ヴェネツィアのフェニーチェ劇場で初演され、失敗した。ヴェルディは自ら「失敗（fiasco）」と書いた。

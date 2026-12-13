@@ -1,5 +1,7 @@
 ---
 title: リスト ピアノ・ソナタ ロ短調 S.178
+seo_title: "リスト ピアノ・ソナタ ロ短調 S.178の解説"
+description: "単一楽章で約30分かかるピアノ・ソナタ。緩徐部とフガートを含む。自筆譜に1853年2月2日の完成の日付があり、1854年に出版されてロベルト・シューマンに献呈された。"
 slug: liszt-sonata
 section: works
 summary: 主な作業は1852〜53年に行われ、自筆譜の表紙に1853年2月2日の完成の日付がある単一楽章のピアノ・ソナタ。1854年4月にブライトコップフ・ウント・ヘルテルから出版されてロベルト・シューマンに献呈され、1857年1月22日にベルリンでハンス・フォン・ビューローが公開初演したとみられている。
@@ -21,7 +23,6 @@ sources:
   - "„Top 15 Liszt recordings“, Gramophone（アルゲリッチ1972年のDG録音、ツィマーマン、アムラン）. https://gramophone.co.uk/articles/top-15-liszt-recordings（閲覧日 2026-11-07）"
   - "Recording of the Month: Liszt Piano Sonata, Angela Hewitt, Hyperion CDA68067, MusicWeb International, February 2015（録音日と場所、ホロヴィッツ1932年の録音への言及）. https://musicweb-international.com/classrev/2015/Feb/Liszt_sonata_CDA68067p.htm（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 自筆譜の表紙に「Grande Sonate pour le Pianoforte par F. Liszt Terminé le 2 Fevrier 1853」とある。主な作業は**1852〜53年**に行われた。
 > - **1854年4月**にライプツィヒのブライトコップフ・ウント・ヘルテルから出版され、**ロベルト・シューマン**に献呈された。

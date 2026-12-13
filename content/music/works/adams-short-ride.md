@@ -1,5 +1,7 @@
 ---
 title: アダムズ 《ショート・ライド・イン・ア・ファスト・マシーン》
+seo_title: "アダムズ《ショート・ライド・イン・ア・ファスト・マシーン》"
+description: "ウッドブロックが4分音符を刻み続け、その拍の上を管弦楽が通り抜けていく約4分のファンファーレ。ティルソン・トーマスの委嘱で1986年に書かれ、同年6月13日にピッツバーグ交響楽団が初演した。"
 slug: adams-short-ride
 section: works
 summary: 1986年に書かれた管弦楽のためのファンファーレ。マイケル・ティルソン・トーマスの委嘱で、1986年6月13日にマサチューセッツ州マンスフィールドで、ティルソン・トーマス指揮ピッツバーグ交響楽団が初演した。ウッドブロックが4分音符を刻み続け、演奏時間は約4分。
@@ -20,7 +22,6 @@ sources:
   - "Review「The John Adams Album」, Gramophone（ナガノ指揮モントリオール交響楽団、Decca 483 4938、アダムズの作品で最も多く録音された曲であること）. https://gramophone.co.uk/review/the-john-adams-album（閲覧日 2026-11-07）"
   - "Malcolm Hayes, Review「Adams: Harmonielehre; Short Ride in a Fast Machine」, BBC Music Magazine, 4 July 2012（SFS0053、1986年の初演をティルソン・トーマスがピッツバーグ交響楽団と指揮したこと）. https://classical-music.com/reviews/orchestral/adams-harmonielehre-short-ride-fast-machine（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 1986年、マイケル・ティルソン・トーマスの委嘱で、マサチューセッツ州のグレート・ウッズ音楽祭の開幕のために書かれた管弦楽のファンファーレである。
 > - 初演は1986年6月13日、マサチューセッツ州マンスフィールドで、ティルソン・トーマス指揮ピッツバーグ交響楽団による。

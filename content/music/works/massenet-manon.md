@@ -1,5 +1,7 @@
 ---
 title: マスネ オペラ《マノン》
+seo_title: "マスネ オペラ《マノン》の解説"
+description: "プレヴォーの小説に基づく5幕6場のオペラ・コミック。アミアンの宿屋からル・アーヴルへの道まで、場面ごとに舞台が移る。1884年1月19日、パリのオペラ＝コミック座で初演された。"
 slug: massenet-manon
 section: works
 summary: アベ・プレヴォーの小説（1731年）に基づき、アンリ・メイヤックとフィリップ・ジルの台本で書かれた5幕6場のオペラ・コミック。1882年2月に委嘱が結ばれ、1883年8月に総譜が完成した。1884年1月19日にパリのオペラ＝コミック座（第2サル・ファヴァール）で、ジュール・ダンベの指揮により初演された。
@@ -21,7 +23,6 @@ sources:
   - "Christopher Cook, Review: Massenet Manon, Pappano（EMI）, BBC Music Magazine / classical-music.com, 2012（配役、楽団）. https://www.classical-music.com/reviews/opera/massenet-manon-0（閲覧日 2026-11-07）"
   - "Tchaikovsky Research「Jules Massenet」（1884年のチャイコフスキーの評）. https://en.tchaikovsky-research.net/pages/Jules_Massenet（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 原作はアベ・プレヴォー（Abbé Prévost）の小説『騎士デ・グリューとマノン・レスコーの物語』（1731年、アムステルダム）。台本はアンリ・メイヤック（Henri Meilhac）とフィリップ・ジル（Philippe Gille）。
 > - 1882年2月2日に委嘱が結ばれ、マスネは同年夏にハーグで作曲を進め、1883年8月に総譜を完成させた。

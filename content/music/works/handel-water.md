@@ -1,5 +1,7 @@
 ---
 title: ヘンデル 水上の音楽 HWV348–350
+seo_title: "ヘンデル 水上の音楽 HWV348–350の解説"
+description: "ヘ長調・ニ長調・ト長調の3つの組曲にまとめて演奏される管弦楽曲。約55分。最初に記録が残る演奏は1717年7月17日、ジョージ1世のテムズ川の舟遊びで、約50人の楽団が別の舟から演奏した。"
 slug: handel-water
 section: works
 summary: ヘンデルの管弦楽曲。最初に記録が残る演奏は1717年7月17日、ジョージ1世のテムズ川の舟遊びで、約50人の楽団が別の舟から演奏した。今日はヘ長調・ニ長調・ト長調の3つの組曲にまとめて演奏される。
@@ -21,7 +23,6 @@ sources:
   - "Freya Parr / Anna Picard, „Best recordings of Handel's Water Music“, BBC Music Magazine / classical-music.com, 14 July 2019（ラネラ卿邸での夕食、録音：ニケ、ベルリン古楽アカデミー、サヴァール、ガーディナー、ホグウッド）. https://classical-music.com/features/recordings/best-recordings-handel-s-water-music（閲覧日 2026-11-07）"
   - "„Handel's Water Music: a quick guide to essential recordings“, Gramophone, 7 July 2017（カミングス、ピノック、ブルック・ストリート・バンド）. https://gramophone.co.uk/feature/handel-water-music（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **最初に記録が残る演奏は1717年7月17日（水曜日）**。ジョージ1世の舟遊びで、約50人の楽団が王の舟のそばの舟から演奏し、王はこれを3回演奏させた。
 > - 今日は**ヘ長調（ホルン）、ニ長調（トランペット）、ト長調（フルートとリコーダー）の3つの組曲**にまとめて演奏されるが、作曲者がこの順序と分け方を定めた資料はない。

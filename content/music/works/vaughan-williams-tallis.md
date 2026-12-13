@@ -1,5 +1,7 @@
 ---
 title: ヴォーン・ウィリアムズ 《トマス・タリスの主題による幻想曲》
+seo_title: "ヴォーン・ウィリアムズ《トマス・タリスの主題による幻想曲》"
+description: "独奏弦楽四重奏と2群の弦楽合奏のための約15分の曲。タリスが1567年の詩篇歌集に寄せた旋律を主題とする。1910年9月6日、グロスター大聖堂で作曲者の指揮により初演された。"
 slug: vaughan-williams-tallis
 section: works
 summary: 1910年に作曲され、1913年と1919年に改訂された弦楽合奏曲。1910年9月6日にグロスター大聖堂のスリー・クワイアズ音楽祭で、作曲者の指揮、ロンドン交響楽団により初演された。独奏弦楽四重奏と2群の弦楽合奏のために書かれ、タリスが1567年のパーカー大主教の詩篇歌集に寄せた旋律を主題とする。
@@ -18,7 +20,6 @@ sources:
   - "Susan Lewis, WRTI「The Story Behind the Beloved Fantasia on a Theme by Thomas Tallis」, 2021年11月1日（スリー・クワイアズ音楽祭の3都市、9人の第2合奏、第3曲〈Why fum'th in fight〉）. https://www.wrti.org/arts-desk/2018-01-23/the-story-behind-the-beloved-fantasia-on-a-theme-by-thomas-tallis（閲覧日 2026-11-07）"
   - "Polska Biblioteka Muzyczna, Encyklopedia「Vaughan Williams Ralph」（1910年作曲、1913・1919年改訂、1910年9月6日グロスター初演）. https://polskabibliotekamuzyczna.pl/encyklopedia/vaughan-williams-ralph/?lang=en（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 1910年、グロスターで開かれたスリー・クワイアズ音楽祭のために書かれ、**1910年9月6日にグロスター大聖堂で作曲者の指揮、ロンドン交響楽団により初演**された。同じ演奏会ではエルガーの《ゲロンティアスの夢》が演奏された。
 > - 主題は、トマス・タリスが1567年のパーカー大主教の詩篇歌集に寄せた9つの旋律の第3曲で、フリギア旋法による。ヴォーン・ウィリアムズは『イングリッシュ・ヒムナル』（1906年）の編集でこの旋律を扱っていた。

@@ -1,5 +1,8 @@
 ---
 title: ベートーヴェン 交響曲第6番 ヘ長調 作品68《田園》
+seo_title: "ベートーヴェン 交響曲第6番 作品68《田園》の解説"
+description: "5つの楽章に標題をもち、小川のほとりの情景、雷雨と嵐、牧人の歌へと進む約40分の交響曲。1808年12月22日、アン・デア・ウィーン劇場で作曲者の指揮により初演された。"
+aka: ["田園"]
 slug: beethoven-symphony-6
 section: works
 summary: 1807年夏から1808年夏にかけて第5番と並行して書かれ、1808年12月22日にアン・デア・ウィーン劇場のベートーヴェン主催演奏会で作曲者の指揮により初演された5楽章の交響曲。各楽章に標題を持ち、1809年にブライトコップフ・ウント・ヘルテルからパート譜が出版された。
@@ -24,7 +27,6 @@ sources:
   - "Fusako Hamao, „Schoenberg's Metronome Markings“, European Journal of Musicology 22/2 (2024), DOI 10.5450/EJM.22.2.2024.5（AMZ 1817年12月の表題の引用）"
   - "録音データ：MusicWeb International（Harnoncourt Teldec 全集評 2003年8月）、Deutsche Grammophon（Böhm 1971）、Elusive Disc（Walter 1958）（閲覧日 2026-10-29）"
 ---
-
 ## 成立
 
 ### スケッチと作曲の時期

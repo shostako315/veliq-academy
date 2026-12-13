@@ -1,5 +1,8 @@
 ---
 title: マーラー 交響曲第1番 ニ長調
+seo_title: "マーラー 交響曲第1番《巨人》の解説"
+description: "第3楽章に童謡〈フレール・ジャック〉による葬送行進曲を置く、ニ長調・約50分の交響曲。《巨人》の題で演奏された時期がある。1889年11月20日にブダペストで初演され、1896年に4楽章の形になった。"
+aka: ["巨人"]
 slug: mahler-symphony-1
 section: works
 summary: 主に1888年2〜3月、ライプツィヒ歌劇場の指揮者だった時期に書かれた交響曲。1889年11月20日にブダペストで作曲者の指揮により2部5楽章の「交響詩」として初演され、改訂を重ねて1896年3月16日のベルリンの演奏で〈花の章〉を外した4楽章の交響曲となった。初版は1898〜99年にウィーンで出た。
@@ -19,7 +22,6 @@ sources:
   - "Berliner Philharmoniker, Programme notes「Gustav Mahler: Symphony No. 1 in D major」（作曲1885〜88年、初演地ハンガリー王立歌劇場、演奏時間50分、ベルリン・フィルの初演1896年3月16日、各楽章の表示、1888年3月の手紙の言葉、第2楽章と《田園》）. https://www.berliner-philharmoniker.de/en/programme-notes/gustav-mahler-symphony-no-1-in-d-major（閲覧日 2026-11-08）"
   - "Gramophone「Top 10 Gustav Mahler symphony recordings」（第1番：クーベリック指揮バイエルン放送交響楽団〔DG〕、デリック・クックの評、提示部の反復とレントラーの反復）. https://gramophone.co.uk/articles/top-10-gustav-mahler-symphony-recordings（閲覧日 2026-11-08）"
 ---
-
 > 要点
 > - **大部分は1888年2〜3月、ライプツィヒで書かれた**。素材には1884年の《さすらう若者の歌》と、劇の付随音楽から転用した〈花の章〉が含まれる。
 > - **1889年11月20日、ブダペストで作曲者の指揮により「交響詩」として初演された**。当時は2部5楽章で、第2楽章に〈花の章〉があった。

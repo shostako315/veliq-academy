@@ -1,5 +1,7 @@
 ---
 title: サン＝サーンス 組曲《動物の謝肉祭》
+seo_title: "サン＝サーンス《動物の謝肉祭》（白鳥ほか）の解説"
+description: "第13曲〈白鳥〉を含む14曲の組曲。副題は「動物学的大幻想曲」。1886年2月に数日で書かれた。作曲者は〈白鳥〉以外の出版を生前に認めず、全曲は没後の1922年に出版された。"
 slug: saint-saens-carnival
 section: works
 summary: 1886年2月、演奏旅行の後のオーストリア滞在中に数日で書かれた14曲の組曲。副題は「動物学的大幻想曲」。1886年3月9日にパリのチェロ奏者ルブークの謝肉祭の演奏会で初演された。サン＝サーンスは第13曲〈白鳥〉以外の出版を生前に認めず、全曲は没後の1922年3月にデュランから出版された。
@@ -15,7 +17,6 @@ sources:
   - "„Saint-Saëns's Carnival of the Animals“, Gramophone, The Gramophone Choice（カピュソン兄弟らによるヴァージン盤の演奏者）. https://gramophone.co.uk/features/article/saint-saens-s-carnival-of-the-animals（閲覧日 2026-11-07）"
   - "Boston Symphony Orchestra, „Symphony No. 3, Organ Symphony“（ドイツ演奏旅行中の作曲としての言及）. https://bso.org/works/saint-saens-symphony-no-3-organ-symphony（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 着想はサン＝サーンスがパリのニデルメイエール校で教えていた1861〜65年にさかのぼる。総譜は1886年2月、ドイツ演奏旅行の後に滞在したオーストリアの小村で数日のうちに書かれた。副題は「動物学的大幻想曲（Grande Fantaisie zoologique）」。
 > - 1886年3月9日（謝肉祭の火曜日）、パリのチェロ奏者シャルル＝ジョゼフ・ルブーク（Charles-Joseph Lebouc）の演奏会で、ポール・タファネル（Paul Taffanel）の指揮、サン＝サーンスとルイ・ディエメール（Louis Diémer）のピアノで初演された。

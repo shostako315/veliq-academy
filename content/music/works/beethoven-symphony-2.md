@@ -1,5 +1,7 @@
 ---
 title: ベートーヴェン 交響曲第2番 ニ長調 作品36
+seo_title: "ベートーヴェン 交響曲第2番 作品36の解説"
+description: "第3楽章にメヌエットではなくスケルツォを置く、ニ長調・約33分の交響曲。1800年頃に着手して1802年春までに完成し、1803年4月5日にアン・デア・ウィーン劇場で初演された。"
 slug: beethoven-symphony-2
 section: works
 summary: 1800年頃に着手し1802年春までに完成、1803年4月5日にアン・デア・ウィーン劇場で初演された交響曲。カール・リヒノフスキー侯に献呈され、1804年にウィーンの美術工芸社からパート譜で出版された。自筆譜は失われている。
@@ -22,7 +24,6 @@ sources:
   - "Pristine Classical, PABX029: Toscanini, Beethoven – The Symphonies (1948–53). https://pristineclassical.com/products/pabx029（閲覧日 2026-10-29）"
   - "Bärenreiter, Beethoven Symphony No. 5 Critical Commentary（BA 9005-40）商品頁（デル・マー校訂の交響曲全9曲が1996〜2000年に刊行）. https://www.barenreiter.co.uk/symphony-no-5-in-c-minor-op-67-critical-commentary.html（閲覧日 2026-10-29）"
 ---
-
 ## 成立
 
 ### 作曲の時期

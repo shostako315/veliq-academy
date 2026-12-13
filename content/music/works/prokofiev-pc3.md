@@ -1,5 +1,7 @@
 ---
 title: プロコフィエフ ピアノ協奏曲第3番 ハ長調 作品26
+seo_title: "プロコフィエフ ピアノ協奏曲第3番 作品26の解説"
+description: "クラリネットの独奏による民謡風の主題で始まり、第2楽章は主題と変奏。ハ長調、約27分の協奏曲。1921年夏にブルターニュで完成し、同年12月16日にシカゴで作曲者の独奏により初演された。"
 slug: prokofiev-pc3
 section: works
 summary: 1913年以来の楽想を用い、1921年夏にフランスのブルターニュで完成したピアノ協奏曲。1921年12月16日、シカゴで作曲者の独奏、フレデリック・ストック指揮シカゴ交響楽団により初演された。詩人コンスタンチン・バリモントに献呈。
@@ -21,7 +23,6 @@ sources:
   - "Vancouver Symphony Orchestra, Program Notes „Prokofiev and Strauss“, 2025（1922年パリでのクーセヴィツキーの演奏、1932年の作曲者の録音、楽章の表示）. https://www.vancouversymphony.ca/site-content/uploads/2025/06/MWG6-Program-Notes-for-VSO-Prokofiev-and-Strauss.pdf（閲覧日 2026-11-07）"
   - "David Gutman, „Prokofiev's Third Piano Concerto: a century of recordings – from the composer to contemporary mavericks“, Gramophone, 17 April 2025（録音史、Musical Times の評、1927年のペルシムファンス）. https://gramophone.co.uk/articles/prokofiev-s-third-piano-concerto-a-century-of-recordings-from-the-composer-to-contemporary-mavericks（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 第2楽章の主題は1913年、第1楽章の2つの主題は1916〜17年の楽想で、終楽章の主題には未完の弦楽四重奏曲の素材が使われた。完成は1921年夏、フランスのブルターニュ。
 > - 初演は1921年12月16日、シカゴ。作曲者の独奏、フレデリック・ストック指揮シカゴ交響楽団。

@@ -1,5 +1,8 @@
 ---
 title: マーラー 交響曲第5番 嬰ハ短調
+seo_title: "マーラー 交響曲第5番（アダージェット）の解説"
+description: "葬送行進曲で始まる5楽章、約70分の交響曲。第4楽章アダージェットは弦楽器とハープだけで演奏される。1901年と1902年の夏に書かれ、1904年10月18日にケルンで作曲者の指揮により初演された。"
+aka: ["アダージェット"]
 slug: mahler-sym5
 section: works
 summary: 1901年と1902年の夏にヴェルター湖畔マイアーニクで書かれた5楽章の交響曲。1904年10月18日にケルンで作曲者の指揮により初演され、同年ライプツィヒのペータース社から出版された。第4楽章アダージェットは弦楽器とハープだけで演奏される。
@@ -21,7 +24,6 @@ sources:
   - "College Music Society, Symposium「Music as Narrator: Mahler, Mussorgsky, and Beethoven in Visconti’s Death in Venice」（作家から音楽家への変更、第3番第4楽章の使用、ヴィスコンティの言葉）. https://symposium.music.org/index.php/49/item/9244-music-as-narrator-mahler-mussorgsky-and-beethoven-in-visconti-s-ideath-in-venice-i（閲覧日 2026-11-07）"
   - "Gramophone「Top 10 Gustav Mahler symphony recordings」（バーンスタイン指揮ウィーン・フィル、フランクフルトでのライヴ、1964年のニューヨーク・フィル盤、シノーポリ盤）. https://gramophone.co.uk/articles/top-10-gustav-mahler-symphony-recordings（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1901年と1902年の夏、ヴェルター湖畔マイアーニクで作曲された**。1902年秋に略式総譜が完成し、管弦楽化は続く冬に行われた。
 > - **初演は1904年10月18日、ケルン**。作曲者がギュルツェニヒ管弦楽団を指揮した。同じ1904年にライプツィヒのペータース社から出版された。

@@ -1,5 +1,7 @@
 ---
 title: ドビュッシー 海 — 管弦楽のための3つの交響的素描
+seo_title: "ドビュッシー《海》3つの交響的素描の解説"
+description: "〈海の夜明けから真昼まで〉〈波の戯れ〉〈風と海との対話〉の3楽章からなる約24分の管弦楽曲。1903年8月に着手して1905年3月5日に完成し、同年10月15日にパリで初演された。"
 slug: debussy-la-mer
 section: works
 summary: 1903年8月に着手し、1905年3月5日に完成した3楽章の管弦楽曲。1905年10月15日、パリのラムルー管弦楽団の演奏会でカミーユ・シュヴィヤールの指揮により初演され、同年デュランから出版された。1909年に改訂版が出た。
@@ -20,7 +22,6 @@ sources:
   - "Rob Cowan「Debussy's La mer: a complete guide to the best recordings」, Gramophone, 2018年9月（ジャージー島とディエップ、ジュマンの評、トスカニーニとチェロの補強、終楽章のファンファーレの削除、コッポラの1929年・1932年の録音、各録音のデータ）. https://gramophone.co.uk/articles/debussy-s-la-mer-a-complete-guide-to-the-best-recordings（閲覧日 2026-11-07）"
   - "Gramophone, Review「DEBUSSY La Mer. Images (Krivine)」（1909年版で演奏し、1905年版の終結部を付録として収録）. https://gramophone.co.uk/review/debussy-la-mer-images-krivine（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 1903年8月に着手し、**1905年3月5日**に完成した。3つの楽章に〈海の夜明けから真昼まで〉〈波の戯れ〉〈風と海との対話〉の題が付く。
 > - 初演は**1905年10月15日**、パリのラムルー管弦楽団の演奏会で、カミーユ・シュヴィヤール（Camille Chevillard）の指揮による。

@@ -1,5 +1,8 @@
 ---
 title: ショスタコーヴィチ 交響曲第7番 ハ長調 作品60《レニングラード》
+seo_title: "ショスタコーヴィチ 交響曲第7番《レニングラード》"
+description: "作曲者が終楽章を「勝利」と呼んだ、ハ長調・4楽章・約75〜80分の交響曲。1941年にレニングラードで書き始められ、1942年3月5日にクイビシェフで初演、同年8月9日に包囲下のレニングラードで演奏された。"
+aka: ["レニングラード"]
 slug: shostakovich-symphony-7
 section: works
 summary: 1941年7月19日に書き始められ、第3楽章までをレニングラードで、第4楽章を疎開先のクイビシェフで書いて同年12月27日に完成した交響曲。1942年3月5日、クイビシェフでサムイル・サモスード指揮ボリショイ劇場管弦楽団により初演され、同年8月9日には包囲下のレニングラードで演奏された。「レニングラード市に」献呈。
@@ -22,7 +25,6 @@ sources:
   - "Richard E. Rodda, program note „Béla Bartók: Concerto for Orchestra (1943)“（第7番第1楽章の行進の主題とレハール《メリー・ウィドウ》）. https://assets.culturaldistrict.org/culturaldistrict/system/assets/6202/original/bartok.pdf（閲覧日 2026-11-08）"
   - "Steven Ledbetter, program note „Béla Bartók: Concerto for Orchestra“, Aspen Music Festival and School（バルトークが第7番をラジオで聴いたこと）. https://www.aspenmusicfestival.com/program_notes/view/bartok-concerto-for-orchestra（閲覧日 2026-11-08）"
 ---
-
 > 要点
 > - **1941年7月19日に第1楽章の下書きを始め、12月27日に第4楽章の総譜を書き終えた**。第1〜3楽章はレニングラードで9月中に書かれ、第4楽章は疎開先のクイビシェフ（現サマーラ）で完成した。
 > - **初演は1942年3月5日、クイビシェフの文化宮殿で、サムイル・サモスード指揮ボリショイ劇場管弦楽団**による。献辞は「レニングラード市に」。

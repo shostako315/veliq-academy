@@ -1,5 +1,7 @@
 ---
 title: ベートーヴェン 交響曲第4番 変ロ長調 作品60
+seo_title: "ベートーヴェン 交響曲第4番 作品60の解説"
+description: "変ロ短調のピアニッシモの序奏で始まり、終楽章では16分音符の動きが休みなく続く。変ロ長調、約33分の交響曲。1806年夏から秋に書かれ、1807年3月にロプコヴィッツ侯邸で初演された。"
 slug: beethoven-symphony-4
 section: works
 summary: 1806年夏から秋、シレジアのオッパースドルフ伯の依頼で書かれた交響曲。1807年3月にロプコヴィッツ侯邸で私的に初演され、伯に献呈された。自筆総譜はベルリン国立図書館にあり、ベートーヴェンの交響曲で現存する最も早い自筆総譜である。
@@ -25,7 +27,6 @@ sources:
   - "Thomas May, „Ludwig van Beethoven: Symphony No. 4 in B-flat major, Op. 60“, Nashville Symphony, program note（シューマンの言葉、私的初演）. https://nashvillesymphony.org/classical-program-notes/ludwig-van-beethoven-symphony-no-4-in-b-flat-major-op-60（閲覧日 2026-11-03）"
   - "Bärenreiter, Beethoven Symphony No. 5 Critical Commentary（BA 9005-40）商品頁（デル・マー校訂の交響曲全9曲が1996〜2000年に刊行）. https://www.barenreiter.co.uk/symphony-no-5-in-c-minor-op-67-critical-commentary.html（閲覧日 2026-10-29）"
 ---
-
 ## 成立
 
 ### オッパースドルフ伯の依頼

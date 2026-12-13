@@ -1,5 +1,7 @@
 ---
 title: ラフマニノフ ピアノ協奏曲第2番 ハ短調 作品18
+seo_title: "ラフマニノフ ピアノ協奏曲第2番 作品18の解説"
+description: "独奏ピアノの和音が8小節続いて始まる、ハ短調・3楽章・約32分の協奏曲。医師ダーリの治療を受けた後の1900〜01年に書かれ、全曲は1901年10月27日（新暦11月9日）に初演された。"
 slug: rachmaninoff-pc2
 section: works
 summary: 医師ニコライ・ダーリの治療を受けた後の1900〜01年に書かれ、ダーリに献呈されたピアノ協奏曲。第2・第3楽章が1900年12月2日（新暦15日）にモスクワの慈善演奏会で先に演奏され、全曲は1901年10月27日（新暦11月9日）に作曲者の独奏、シロティの指揮で初演された。1901年にモスクワのグートヘイルから出版。
@@ -20,7 +22,6 @@ sources:
   - "„Rachmaninov's Piano Concerto No 2: A quick guide to the best recordings“, Gramophone, 2023年1月1日（推薦録音、第2楽章のクラリネット独奏と《逢びき》、作曲者より遅いテンポ）. https://gramophone.co.uk/features/article/the-best-recordings-of-rachmaninov-s-piano-concerto-no-2（閲覧日 2026-11-08）"
   - "Discography of American Historical Recordings（UC Santa Barbara Library）, Victor matrix CVE-48968（作曲者、フィラデルフィア管弦楽団、ストコフスキー、1929年4月13日、アカデミー・オブ・ミュージック、第2楽章の一部、発売番号）. https://adpprod1.library.ucsb.edu/index.php/matrix/refer/800022754（閲覧日 2026-11-08）"
 ---
-
 > 要点
 > - 1897年の交響曲第1番の初演が失敗した後、医師ニコライ・ダーリ（Nikolai Dahl）の治療を受けて書かれ、ダーリに献呈された。
 > - 第2・第3楽章が先に書かれ、1900年12月2日（新暦15日）にモスクワの慈善演奏会で作曲者の独奏により演奏された。全曲の初演は1901年10月27日（新暦11月9日）、作曲者の独奏、アレクサンドル・シロティの指揮による。

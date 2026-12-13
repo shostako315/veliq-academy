@@ -1,5 +1,7 @@
 ---
 title: モーツァルト ピアノ協奏曲第20番 ニ短調 K.466
+seo_title: "モーツァルト ピアノ協奏曲第20番 K.466の解説"
+description: "モーツァルトのピアノ協奏曲で短調のものは2曲で、その1曲。ニ短調、3楽章、約32分。第2楽章は変ロ長調のロマンス。1785年2月11日、ウィーンで作曲者の独奏により初演された。"
 slug: mozart-pc20
 section: works
 summary: 1785年2月10日に完成し、翌2月11日にウィーンの「メールグルーベ」の広間で開かれた作曲者の予約演奏会の初回で、作曲者の独奏により初演されたピアノ協奏曲。モーツァルトのピアノ協奏曲で短調のものは、この曲とハ短調 K.491 の2曲である。
@@ -20,7 +22,6 @@ sources:
   - "Gramophone, Review「Mozart Piano Concerto No 20」（ミヒャエル・リッシェ、ハワード・グリフィス、ケルン放送交響楽団、Profil PH09006、7人の作曲家による10のカデンツァ、モーツァルトのカデンツァが見つかっていないこと）. https://www.gramophone.co.uk/review/mozart-piano-concerto-no-20（閲覧日 2026-11-07）"
   - "Misha Donat, Review「Mozart: Piano Concerto No. 20 in D minor, K466; Piano Concerto No. 24 in C minor, K491」, BBC Music Magazine（classical-music.com）, 2012年1月20日（ブレンデル、マッケラス、スコットランド室内管弦楽団、Philips 462 622-2、ブレンデル自作のカデンツァ、ベートーヴェンのカデンツァ）. https://www.classical-music.com/reviews/orchestral/mozart-56（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 1785年2月10日に完成し、翌**2月11日**、ウィーンの「メールグルーベ（Zur Mehlgrube）」の広間で始まった6回の金曜予約演奏会の初回で、作曲者の独奏により初演された。
 > - 初演の日、写譜はまだ終わっておらず、モーツァルトは終楽章のロンドを通して弾く時間もなかったと、父レオポルトが娘に書き送っている。

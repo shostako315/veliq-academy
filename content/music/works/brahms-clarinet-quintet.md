@@ -1,5 +1,7 @@
 ---
 title: ブラームス クラリネット五重奏曲 ロ短調 作品115
+seo_title: "ブラームス クラリネット五重奏曲 作品115の解説"
+description: "弦楽器だけで始まり、終楽章は主題と5つの変奏で閉じる、ロ短調・約37分の五重奏曲。クラリネット奏者ミュールフェルトのために1891年夏に書かれ、同年12月12日にベルリンで公開初演された。"
 slug: brahms-clarinet-quintet
 section: works
 summary: 1891年夏、バート・イシュルでクラリネット三重奏曲作品114と並行して書かれた五重奏曲。マイニンゲン宮廷楽団のクラリネット奏者リヒャルト・ミュールフェルトのために書かれ、1891年12月12日にベルリンでミュールフェルトとヨアヒム四重奏団により公開初演された。1892年3月にジムロックから出版。
@@ -21,7 +23,6 @@ sources:
   - "Gramophone, Review: Brahms Clarinet Quintet, Clarinet Trio（Fröst, BIS 2063。ドレイパー、ケル、サーストン、ヴラッハの録音とメイ、マードックの見方）. https://gramophone.co.uk/review/brahms-clarinet-quintet-clarinet-trio（閲覧日 2026-11-08）"
   - "Chris Darwin, programme notes „Brahms Clarinet Quintet“, University of Sussex（終楽章の各変奏の楽器の受け持ち、第2楽章の調）. https://users.sussex.ac.uk/~cjd/WebProgNotes/pdfs/BrahmsClarinet5tet.pdf（閲覧日 2026-11-08）"
 ---
-
 > **要点**
 > - 1890年に作曲をやめるつもりでいたブラームスが、1891年3月にマイニンゲンでクラリネット奏者リヒャルト・ミュールフェルトを聴いた後に書いた作品の一つ。同じ夏にクラリネット三重奏曲作品114と並行して書かれた。
 > - 公開初演は1891年12月12日、ベルリンで、ミュールフェルトとヨアヒム四重奏団による。

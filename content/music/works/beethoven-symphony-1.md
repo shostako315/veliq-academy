@@ -1,5 +1,7 @@
 ---
 title: ベートーヴェン 交響曲第1番 ハ長調 作品21
+seo_title: "ベートーヴェン 交響曲第1番 作品21の解説"
+description: "序奏が主調ハ長調の主和音ではなく属七の和音で始まる、4楽章・約26分の交響曲。1800年4月2日、ウィーンのブルク劇場で開かれたベートーヴェン最初の自主演奏会で初演された。"
 slug: beethoven-symphony-1
 section: works
 summary: 1800年4月2日、ウィーンのブルク劇場で開かれたベートーヴェン最初の自主演奏会で初演された交響曲。ゴットフリート・ファン・スヴィーテン男爵に献呈され、1801年にライプツィヒのホフマイスター・ウント・キューネルからパート譜で出版された。
@@ -24,7 +26,6 @@ sources:
   - "Kenneth Woods（blog）, „What do you do when Beethoven doesn't give you a metronome marking?“（再掲記事, 2012-10-02、第1番第1楽章主部と第2楽章の音価）. https://kennethwoods.net/blog1/wp-json/wp/v2/posts/4679（閲覧日 2026-10-29）"
   - "All Classical Research, „Symphony No. 1 in C Major, Op. 21“（ファン・スヴィーテンについて。典拠 Grove Music Online: Douglas Johnson, Edward Olleson）. https://research.allclassical.org/?p=2647（閲覧日 2026-10-29）"
 ---
-
 ## 成立
 
 ### 作曲の時期とスケッチ

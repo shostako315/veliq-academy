@@ -1,5 +1,7 @@
 ---
 title: バルトーク 管弦楽のための協奏曲 Sz.116
+seo_title: "バルトーク 管弦楽のための協奏曲 Sz.116の解説"
+description: "5楽章、約35〜38分の管弦楽曲。第2楽章には「対の遊び」の題がある。クーセヴィツキー音楽財団の委嘱で1943年に書かれ、1944年12月1日にボストン交響楽団が初演した。"
 slug: bartok-concerto-for-orchestra
 section: works
 summary: クーセヴィツキー音楽財団の委嘱により、1943年8月15日から10月8日にかけて書かれた5楽章の管弦楽曲。1944年12月1日、ボストンのシンフォニー・ホールでクーセヴィツキー指揮ボストン交響楽団により初演された。3管編成にハープ2が加わる。
@@ -21,7 +23,6 @@ sources:
   - "Jessica Duchen, „Bartók's Concerto for Orchestra: A guide to Bartók's masterpiece and its best recordings“, BBC Music Magazine（classical-music.com）, 18 July 2023（2つの終結の違い、ヴィオラの旋律の歌の題、〈エレジア〉と《青ひげ公の城》、録音4種）. https://www.classical-music.com/features/recordings/bartoks-concerto-for-orchestra-best-recordings（閲覧日 2026-11-08）"
   - "Colin Clarke, review „Bartók: Concerto for Orchestra … Chicago SO / Reiner“, MusicWeb International, October 2004（1955年10月22日、シカゴのオーケストラ・ホールでの録音、RCA）. https://www.musicweb-international.com/classrev/2004/oct04/Bartok_Reiner.htm（閲覧日 2026-11-08）"
 ---
-
 > 要点
 > - **1943年8月15日に書き始められ、10月8日にニューヨーク州サラナク・レイクで完成**した。クーセヴィツキー音楽財団の委嘱で、前年に没したナタリー・クーセヴィツキーの追悼のための作品である。
 > - **1944年12月1日、ボストンのシンフォニー・ホールで、クーセヴィツキー指揮ボストン交響楽団が初演**した。作曲者は初演に立ち会った。

@@ -1,5 +1,7 @@
 ---
 title: シェーンベルク編曲 ヨハン・シュトラウス2世《南国のばら》（ピアノ・ハルモニウム・弦楽四重奏版）
+seo_title: "シェーンベルク編曲 J.シュトラウス2世《南国のばら》"
+description: "ヨハン・シュトラウス2世のワルツ《南国のばら》を、ピアノ・ハルモニウム・弦楽四重奏で演奏する編曲。シェーンベルクが1921年に作り、同年5月27日の私的演奏協会の演奏会で演奏された。"
 slug: schoenberg-strauss-rosen-aus-dem-suden
 section: works
 summary: シェーンベルクが1921年に、ヨハン・シュトラウス2世のワルツ《南国のばら》作品388を、ピアノ・ハルモニウム・弦楽四重奏のために編曲したもの。1921年5月27日、シェーンベルクの私的演奏協会の資金集めの演奏会で演奏され、演奏後の競売で手稿は17000クローネで落札された。
@@ -14,7 +16,6 @@ sources:
   - "Belmont Music Publishers「Verein arrangements」（各編曲の編曲者・編成、ベルクとウェーベルンの手稿のベルリン国立図書館での所蔵記号、ベルモント社の版）. https://schoenbergmusic.com/catalog/works-without-opus-numbers/verein（閲覧日 2026-11-18）"
   - "Universal Edition「Johann (Sohn) Strauß: Schatzwalzer」作品頁（私的演奏協会の設立1918年11月と活動の終わり1921年12月、オーケストラをもたず編曲で演奏したこと）. https://www.universaledition.com/en/Works/Schatzwalzer/P0032552（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - [シェーンベルク](/music/composers/schoenberg/)が1921年に編曲した。原曲はヨハン・シュトラウス2世の[ワルツ《南国のばら》作品388](/music/works/strauss-j2-rosen-aus-dem-suden/)（1880年）。
 > - 編成はピアノ、ハルモニウム、弦楽四重奏。

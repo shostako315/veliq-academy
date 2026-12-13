@@ -1,5 +1,7 @@
 ---
 title: ブラームス ヴァイオリン協奏曲 ニ長調 作品77
+seo_title: "ブラームス ヴァイオリン協奏曲 作品77の解説"
+description: "長い管弦楽の提示で始まり、第2楽章ではオーボエが主題を歌う。ニ長調、約38分の協奏曲。ヨアヒムの助言を受けて1878年夏に作曲され、1879年1月1日にライプツィヒで初演された。"
 slug: brahms-violin-concerto
 section: works
 summary: 1878年夏にヴェルター湖畔ペルチャッハで作曲され、ヨーゼフ・ヨアヒムの助言を受けて独奏パートが整えられた協奏曲。1879年1月1日にライプツィヒ・ゲヴァントハウスで、ヨアヒムの独奏、ブラームスの指揮により初演され、1879年10月にジムロックから出版された。ヨアヒムに献呈。
@@ -32,7 +34,6 @@ sources:
   - 'Universität Leipzig, Musik und Musiker in Leipzig（演奏会データベース）, Elftes Abonnement-Concert, 1. Januar 1879. https://musiclpz.dl.uni-leipzig.de/receive/MusicLpzEvent_event_00000221（閲覧日 2026-11-24）'
   - '録音データ：Audiophile Audition（Kreisler, Pristine PASC 765 評）, Casals Classical（Heifetz/Reiner RCA LSC-1903）, The Listeners'' Club（Oistrakh/Klemperer 1960）, Gramophone（Faust/Harding, harmonia mundi HMC902075 評）, harmonia mundi（HMM932075 商品頁）（閲覧日 2026-10-29）'
 ---
-
 ## 成立
 
 ### ペルチャッハの夏（1878年）

@@ -1,5 +1,7 @@
 ---
 title: ワーグナー 楽劇《ニュルンベルクのマイスタージンガー》
+seo_title: "ワーグナー 楽劇《ニュルンベルクのマイスタージンガー》"
+description: "前奏曲で始まり、第3幕の歌合戦で終わる3幕の作品。全曲で約4時間20分〜4時間55分。ワーグナーが自ら台本を書き、1868年6月21日にミュンヘンでハンス・フォン・ビューローの指揮により初演された。"
 slug: wagner-meistersinger
 section: works
 summary: ワーグナーが自ら台本を書いた3幕の作品。1845年7月にマリエンバートで散文の草稿を書き、1862年3月に前奏曲から作曲を始め、1867年に総譜を完成した。1868年6月21日、ミュンヘンの宮廷・国民劇場でハンス・フォン・ビューローの指揮により初演され、バイエルン王ルートヴィヒ2世に献呈された。
@@ -19,7 +21,6 @@ sources:
   - "Review: Wagner Die Meistersinger von Nürnberg, Karajan, Naxos 8.110872-75, MusicWeb International, July 2003（1951年7月27日と8月5・16・19・21・24日バイロイト祝祭劇場、配役、合唱指揮ピッツ、コロンビア初出、戦後バイロイト最初の上演、ほかの全曲録音の演奏時間）. https://www.musicweb-international.com/classrev/2003/July03/Wagner_Meistersinger_karajan_naxos.htm（閲覧日 2026-11-08）"
   - "Wagnerdisco「Die Meistersinger von Nürnberg, Bayreuth 1951, Karajan」（上演日、全配役、演出ルドルフ・オットー・ハルトマン、発売元）. https://wagnerdisco.net/ame/ame-1950-1959/1951-08-karajan-bayreuth/（閲覧日 2026-11-08）"
 ---
-
 > **要点**
 > - 台本と音楽はワーグナー（Richard Wagner）。舞台は16世紀半ばのニュルンベルクで、実在のニュルンベルクの詩人ハンス・ザックス（Hans Sachs、1494〜1576年）が登場する3幕の作品である。
 > - 1845年7月にマリエンバートで散文の草稿を書き、1861年に再び取り上げた。前奏曲は1862年3月に書かれ、総譜は1867年に完成した。

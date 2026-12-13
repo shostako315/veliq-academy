@@ -1,5 +1,7 @@
 ---
 title: ヨハン・シュトラウス2世 ワルツ《酒・女・歌》作品333
+seo_title: "ヨハン・シュトラウス2世 ワルツ《酒・女・歌》"
+description: "男声合唱付きのワルツ。約7分。1869年2月2日にウィーンで合唱の版が、同年3月16日にペシュトで管弦楽の版が初演された。1921年にベルクが室内楽用に編曲した。"
 slug: strauss-j2-wein-weib-gesang
 section: works
 summary: 1868〜69年に書かれた男声合唱付きのワルツ。1869年2月2日にウィーンのディアナザールで合唱の版が、同年3月16日にペシュトのレドゥーテンザールで管弦楽の版が初演された。指揮者・作曲家のヨハン・ヘルベックに献呈された。1921年にベルクが室内楽用に編曲した。
@@ -16,7 +18,6 @@ sources:
   - "Arnold Schönberg Center「Waltzes by Johann Strauss」（1921年5月27日の私的演奏協会の催し、ベルクの手稿の競売価格）. https://schoenberg.at/en/schoenberg/kompositionen/waltzes-by-johann-strauss（閲覧日 2026-11-18）"
   - "Universal Edition「Strauss: Wein, Weib und Gesang for small ensemble op. 333」（ベルクの編曲、UE 17103）. https://www.universaledition.com/en/Strauss-Wein-Weib-und-Gesang-for-small-ensemble-op.-333/P0041004（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - 男声合唱付きのワルツとして書かれ、合唱の版は**1869年2月2日、ウィーンのディアナザール**で初演された。
 > - 管弦楽の版の初演は**同年3月16日、ペシュト（現ブダペスト）のレドゥーテンザール**。

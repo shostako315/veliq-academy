@@ -1,5 +1,7 @@
 ---
 title: モーツァルト オペラ《魔笛》 K.620
+seo_title: "モーツァルト オペラ《魔笛》K.620の解説"
+description: "シカネーダーのドイツ語台本による2幕のジングシュピール。約2時間30分。夜の女王が第2幕で歌うアリアを含む。1791年9月30日、ウィーンのアウフ・デア・ヴィーデン劇場で作曲者の指揮により初演された。"
 slug: mozart-magic-flute
 section: works
 summary: シカネーダーのドイツ語台本による2幕のジングシュピール。1791年の春から夏に作曲され、序曲と〈僧侶の行進〉は初演2日前に完成した。1791年9月30日、ウィーンのアウフ・デア・ヴィーデン劇場（フライハウス劇場）でモーツァルトの指揮により初演された。
@@ -25,7 +27,6 @@ sources:
   - "Royal Opera House Collections, „Die Zauberflöte“（ロンドンでの上演記録）. https://www.rohcollections.org.uk/Work.aspx?work=593（閲覧日 2026-11-07）"
   - "„The best recordings of Mozart's The Magic Flute“, Classical Music（BBC Music Magazine）, 21 February 2024. https://www.classical-music.com/features/recordings/best-recordings-mozart-magic-flute（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 台本はアウフ・デア・ヴィーデン劇場を率いたエマヌエル・シカネーダー（Emanuel Schikaneder）。台詞と歌で進む2幕のジングシュピールである。
 > - モーツァルトは1791年7月に自作目録へ記入し、〈僧侶の行進〉と序曲は初演の2日前に完成した。

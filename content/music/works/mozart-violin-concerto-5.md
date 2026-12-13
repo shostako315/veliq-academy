@@ -1,5 +1,8 @@
 ---
 title: モーツァルト ヴァイオリン協奏曲第5番 イ長調 K.219《トルコ風》
+seo_title: "モーツァルト ヴァイオリン協奏曲第5番《トルコ風》"
+description: "終楽章のロンドにイ短調の「トルコ風」の部分があり、チェロとコントラバスが弓の木の部分で弦を打つ。イ長調、約30分。1775年12月20日の日付をもつ、5つのヴァイオリン協奏曲の最後の曲。"
+aka: ["トルコ風"]
 slug: mozart-violin-concerto-5
 section: works
 summary: 1775年12月20日の日付をもつ、モーツァルトの5つのヴァイオリン協奏曲の最後の曲。5曲は1775年4月から12月までの9か月の間に書かれた。終楽章のロンドの中にイ短調の「トルコ風」の部分があり、チェロとコントラバスが弓の木の部分で弦を打つ。演奏時間は約30分。
@@ -15,7 +18,6 @@ sources:
   - "IMSLP「Violin Concerto No.5 in A major, K.219 (Mozart, Wolfgang Amadeus)」（3楽章 Allegro aperto／Adagio／Rondeau. Tempo di menuetto、作曲1775年12月20日）. https://imslp.org/wiki/Violin_Concerto_No.5_in_A_major,_K.219_(Mozart,_Wolfgang_Amadeus)（閲覧日 2026-11-18）"
   - "Steve Lacoste, program note「Violin Concerto No. 5, “Turkish”」Los Angeles Philharmonic / Hollywood Bowl（5曲の協奏曲が1775年4〜12月の9か月で書かれたこと、レオポルトの教えとヴァイオリン教本、イタリア旅行とリンリー・ナルディーニ、各楽章の書法、独奏の Adagio での入り、ホ長調の第2楽章、フランス風のロンドとイ短調の「トルコ風」の部分、coll'arco al roverscio、編成、約30分）. https://www.hollywoodbowl.com/musicdb/pieces/4578/violin-concerto-no-5-turkish（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - IMSLP は作曲の日付を**1775年12月20日**としている。モーツァルトの5つのヴァイオリン協奏曲は、1775年4月から12月までの9か月の間に書かれ、これが最後の曲である。
 > - 第1楽章では、管弦楽が Allegro aperto で始めたあと、独奏ヴァイオリンが **Adagio** で入ってくる。

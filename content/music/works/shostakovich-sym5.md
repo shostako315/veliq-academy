@@ -1,5 +1,8 @@
 ---
 title: ショスタコーヴィチ 交響曲第5番 ニ短調 作品47
+seo_title: "ショスタコーヴィチ 交響曲第5番「革命」の解説"
+description: "金管楽器を使わない第3楽章 Largo をもつ、ニ短調・4楽章・約45〜50分の交響曲。日本では「革命」の呼び名で知られる。1937年11月21日、レニングラードでムラヴィンスキーの指揮により初演された。"
+aka: ["革命"]
 slug: shostakovich-sym5
 section: works
 summary: 1937年4月18日に書き始められ、同年7月20日に完成した交響曲。1937年11月21日、レニングラードでエフゲニー・ムラヴィンスキー指揮レニングラード・フィルハーモニー管弦楽団により初演された。2管編成に小クラリネット、コントラファゴット、ハープ2、ピアノ、チェレスタが加わる。
@@ -21,7 +24,6 @@ sources:
   - "Colin Anderson, „A Conductor's No-Nonsense Response to a Tempo Dilemma by Leonard Slatkin“, Colin's Column（終楽章コーダの4分音符＝188、各指揮者のテンポ、マシュー＝ウォーカーのコメント）. https://www.colinscolumn.com/a-conductors-no-nonsense-response-to-a-tempo-dilemma-by-leonard-slatkin/（閲覧日 2026-11-07）"
   - "„The best recordings of Shostakovich's Symphony No. 5“, BBC Music Magazine（ムラヴィンスキー1983年、マクシム・ショスタコーヴィチ1990年、レヴィ1990年、バーンスタイン1959年）. https://www.classical-music.com/features/recordings/best-recordings-shostakovichs-symphony-no-5/（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1937年4月18日に書き始め、7月20日に完成した**。前年1936年1月28日の『プラウダ』紙がオペラ《ムツェンスク郡のマクベス夫人》を批判し、ショスタコーヴィチは第4番の初演を取りやめていた。
 > - 1937年11月21日、レニングラードでムラヴィンスキー指揮レニングラード・フィルハーモニー管弦楽団が初演した。聴衆の拍手は約30分続いた。

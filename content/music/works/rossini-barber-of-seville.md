@@ -1,5 +1,7 @@
 ---
 title: ロッシーニ オペラ《セビリャの理髪師》
+seo_title: "ロッシーニ オペラ《セビリャの理髪師》の解説"
+description: "ボーマルシェの喜劇をもとにステルビーニが台本を書いた2幕のオペラ。約2時間35分。1816年2月20日、ローマのアルジェンティーナ劇場で《アルマヴィーヴァ、または無益な用心》の題で初演された。"
 slug: rossini-barber-of-seville
 section: works
 summary: ボーマルシェの喜劇（1775年）をもとにチェーザレ・ステルビーニが台本を書いた2幕のメロドランマ・ブッフォ。1816年2月20日、ローマのアルジェンティーナ劇場で《アルマヴィーヴァ、または無益な用心》の題で初演された。
@@ -23,7 +25,6 @@ sources:
   - "Review: Rossini Il barbiere di Siviglia（EMI 3920462、ガリエーラ、1957年2月7〜14日、キングズウェイ・ホール）, MusicWeb International, 2009年5月（カラスのメゾの調、1956年スカラ座のジュリーニ、パターネ1988年）. https://www.musicweb-international.com/classrev/2009/may09/Rossini_Barber_3920462.htm（閲覧日 2026-11-07）"
   - "Ralph Moore, Review: Rossini Il barbiere di Siviglia（Pristine PACO191、ガリエーラ1957年）, MusicWeb International, 2022年5月（カットと〈もう逆らうのはやめろ〉の省略）. https://www.musicweb-international.com/classrev/2022/May/Rossini-barber-PACO191.htm（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 原作はボーマルシェの喜劇『セビリャの理髪師、または無益な用心』（1775年）。台本は**チェーザレ・ステルビーニ**で、2幕のメロドランマ・ブッフォである。
 > - **1816年2月20日、ローマのアルジェンティーナ劇場**で、《アルマヴィーヴァ、または無益な用心》の題で初演された。初日は混乱し、2日目から受け入れられた。

@@ -1,5 +1,7 @@
 ---
 title: ストラヴィンスキー バレエ音楽《春の祭典》
+seo_title: "ストラヴィンスキー バレエ音楽《春の祭典》の解説"
+description: "〈大地の礼賛〉と〈生贄〉の2部からなる約33分のバレエ音楽。副題は「異教徒のロシアの情景」。1913年5月29日、パリのシャンゼリゼ劇場でモントゥーの指揮、ニジンスキーの振付により初演された。"
 slug: stravinsky-rite-of-spring
 section: works
 summary: 1911〜13年にディアギレフのバレエ・リュスのために書かれた2部からなるバレエ音楽。副題は「異教徒のロシアの情景」。1913年5月29日、パリのシャンゼリゼ劇場でピエール・モントゥーの指揮、ニジンスキーの振付、レーリヒの美術で初演され、1914年4月にパリで演奏会形式の初演が行われた。
@@ -18,7 +20,6 @@ sources:
   - "Jens F. Laurson, Review「Stravinsky: The Rite of Spring / Petrushka（Monteux, Eloquence 4808903; Boulez, Sony 88497 759030）」, MusicWeb International, 2018年2月（モントゥーの1951年ボストン、1956年11月パリ音楽院管、ブーレーズの1969年7月クリーヴランド管の録音データ）. https://www.musicweb-international.com/classrev/2018/Feb/Stravinsky_Monteux_4808903.htm（閲覧日 2026-11-07）"
   - "Los Angeles Philharmonic「Stravinsky in Los Angeles」（1928年のグーセンスによる西海岸初演、1937年のホートンによるハリウッド・ボウルでの上演）. https://www.laphil.com/posts/stravinsky-in-los-angeles（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - ディアギレフ（Sergei Diaghilev）のバレエ・リュスのために1911〜13年に書かれた。台本はストラヴィンスキーと画家・考古学者のニコライ・レーリヒ（Nicholas Roerich）による。
 > - **1913年5月29日**、パリのシャンゼリゼ劇場で初演された。指揮はピエール・モントゥー（Pierre Monteux）、振付はヴァーツラフ・ニジンスキー（Vaslav Nijinsky）。客席で騒動が起きた。

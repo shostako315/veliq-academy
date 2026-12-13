@@ -1,5 +1,7 @@
 ---
 title: ヴィラ＝ロボス 《ブラジル風バッハ》第5番（ソプラノとチェロ8部のための）
+seo_title: "ヴィラ＝ロボス《ブラジル風バッハ》第5番の解説"
+description: "ソプラノとチェロ8部のための2楽章、約11分の作品。第1楽章〈アリア（カンティレーナ）〉は1938年に書かれて1939年3月25日に初演され、第2楽章〈踊り（マルテロ）〉は1945年に加えられた。"
 slug: villa-lobos-bachianas-5
 section: works
 summary: ソプラノとチェロ8部のための2楽章の作品。第1楽章〈アリア（カンティレーナ）〉は1938年にリオデジャネイロで書かれ、1939年3月25日にルート・ヴァラダレス・コヘアの独唱で初演された。第2楽章〈踊り（マルテロ）〉は1945年に加えられ、詩はマヌエル・バンデイラによる。
@@ -19,7 +21,6 @@ sources:
   - "David P. Appleby「Villa-Lobos, Heitor (1887–1959)」, Encyclopedia of Latin American History and Culture, Encyclopedia.com（ヴィラ＝ロボスの作品で最もよく知られるのは1938年に書かれた第5番のアリアであること）. https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/villa-lobos-heitor-1887-1959（閲覧日 2026-11-07）"
   - "Encyclopædia Britannica「Heitor Villa-Lobos」（《ブラジル風バッハ》9曲1930〜45年とバッハ風の対位法、おばから与えられた《平均律》）. https://britannica.com/print/article/629023（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - ソプラノと**チェロ8部**のための2楽章の作品。《ブラジル風バッハ》9曲（1930〜45年）の第5番にあたる。
 > - 第1楽章〈アリア（カンティレーナ）〉は**1938年**に書かれ、**1939年3月25日**にリオデジャネイロで、詩を書いたソプラノのルート・ヴァラダレス・コヘアの独唱で初演された。

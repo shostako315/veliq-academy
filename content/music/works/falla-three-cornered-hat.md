@@ -1,5 +1,7 @@
 ---
 title: ファリャ バレエ《三角帽子》
+seo_title: "ファリャ バレエ《三角帽子》の解説"
+description: "アラルコンの小説による2部のバレエ。約34分。ディアギレフの依頼で拡大され、1919年7月22日にロンドンのアルハンブラ劇場で、アンセルメの指揮、マシーンの振付、ピカソの美術により初演された。"
 slug: falla-three-cornered-hat
 section: works
 summary: アラルコンの小説（1874年）による2部のバレエ。1917年4月にマドリードのエスラバ劇場で室内合奏のパントマイム《代官と粉屋の女房》として初演され、ディアギレフの依頼で管弦楽と舞曲を拡大したバレエ版が1919年7月22日にロンドンのアルハンブラ劇場で、アンセルメの指揮、マシーンの振付、ピカソの美術により初演された。
@@ -20,7 +22,6 @@ sources:
   - "Luis Herrera Albertazzi「Manuel de Falla's The Three-Cornered Hat」, The Orchestra Now（Bard College）Concert Notes, 2021（ファルーカの4分の4拍子、ホタの4分の3拍子と8分の6拍子、2つの組曲、約40分）. https://ton.bard.edu/manuel-de-fallas-the-three-cornered-hat/（閲覧日 2026-11-07）"
   - "IMSLP「El sombrero de tres picos, ballet (Falla, Manuel de)」（J. & W. Chester 1921年の総譜〔J.W.C. 43 C.〕と作曲者編のピアノ譜〔J. & W.C. 9710〕の書誌。スキャン譜の表紙で確認）. https://imslp.org/wiki/El_sombrero_de_tres_picos,_ballet_(Falla,_Manuel_de)（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 原作はペドロ・アントニオ・デ・アラルコンの小説『三角帽子』（1874年）。台本はグレゴリオ・マルティネス・シエラとマリア・レハラガ。
 > - まず室内合奏のパントマイム《代官と粉屋の女房》として1917年4月にマドリードのエスラバ劇場で初演され、ホアキン・トゥリーナが指揮した。

@@ -1,5 +1,7 @@
 ---
 title: ベートーヴェン 《フィデリオ》序曲 ホ長調 作品72
+seo_title: "ベートーヴェン《フィデリオ》序曲 作品72の解説"
+description: "オペラ《フィデリオ》の1814年の第3稿のために新たに書かれた、ホ長調・約7分の序曲。このオペラの4つ目の序曲で、1814年5月26日の2回目の上演で初めて演奏された。"
 slug: beethoven-fidelio-overture
 section: works
 summary: オペラ《フィデリオ》の1814年の第3稿のために新たに書かれた序曲。1814年5月23日の初日には間に合わず、5月26日の2回目の上演で初めて演奏された。1805年と1806年の上演に用いられた《レオノーレ》序曲第2番・第3番、1807年のプラハ上演計画のための第1番に続く、この作品の4つ目の序曲である。
@@ -26,7 +28,6 @@ sources:
   - "Sin80, „Beethoven: Fidelio Overture, Op.72c“（序曲の調と〈来たれ、希望よ〉の調）. https://sin80.com/en/work/beethoven-fidelio-overture-op72c（閲覧日 2026-10-29）"
   - "図書館目録 lma.vufind.net の書誌表示（検索結果の題名で確認）：「Leonoren-Ouvertüre Nr. 2 op. 72」「Nr. 3 op. 72a」「Ouvertüre Fidelio op. 72b」の表記. https://lma.vufind.net/lma/Record/a0015965/Similar?lng=fr（閲覧日 2026-10-29）"
 ---
-
 ## 成立
 
 ### オペラの3つの稿

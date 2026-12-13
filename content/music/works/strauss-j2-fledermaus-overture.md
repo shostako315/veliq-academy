@@ -1,5 +1,7 @@
 ---
 title: ヨハン・シュトラウス2世 喜歌劇《こうもり》序曲
+seo_title: "ヨハン・シュトラウス2世 喜歌劇《こうもり》序曲"
+description: "オペレッタの中の旋律を切れ目なくつないだ接続曲（ポプリ）の形で書かれた約10分の序曲。喜歌劇《こうもり》は1874年4月5日にウィーンのアン・デア・ウィーン劇場で初演された。"
 slug: strauss-j2-fledermaus-overture
 section: works
 summary: 1874年4月5日にウィーンのアン・デア・ウィーン劇場で初演された喜歌劇《こうもり》の序曲。オペレッタの中の旋律を切れ目なくつないだ接続曲（ポプリ）の形で書かれ、単独でも演奏会で演奏される。演奏時間は約10分。
@@ -15,7 +17,6 @@ sources:
   - "Kenneth C. Viant, program note「Overture to Die Fledermaus」Canton Symphony Orchestra（アン・デア・ウィーン劇場での初演と68回の上演、オペラの旋律をつないだポプリで展開をもたない形、序曲はオペレッタの大部分の後に書かれたとみられること、1874年の『ウィーナー・エクストラブラット』の評）. https://cantonsymphony.org/wp-content/uploads/2023/07/Strauss-J.-OVERTURE-TO-DIE-FLEDERMAUS.pdf（閲覧日 2026-11-18）"
   - "Thomas Aigner「Johann Strauss II acknowledges Richard Genée's support in the composition of Die Fledermaus」Wiener Institut für Strauss-Forschung（1890年12月30日付のジュネの手紙、音楽上の協力への300フローリン）. https://www.johann-strauss.at/en/forschung/forschungssplitter/johann-strauss-sohn-anerkennt-d-hilfestellung-richard-genees-bei-der-komposition-der-fledermaus/（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - 喜歌劇《こうもり（Die Fledermaus）》は**1874年4月5日、ウィーンのアン・デア・ウィーン劇場**で初演された。台本はカール・ハフナー（Carl Haffner）とリヒャルト・ジュネ（Richard Genée）。
 > - 序曲はオペレッタの旋律を切れ目なくつないだ接続曲（ポプリ）で、主題を展開する形はとらない。

@@ -1,5 +1,8 @@
 ---
 title: スメタナ 連作交響詩《わが祖国》
+seo_title: "スメタナ 連作交響詩《わが祖国》（モルダウ）の解説"
+description: "《ヴィシェフラド》《ヴルタヴァ》など6曲の交響詩の連作。全曲で約75分。第2曲《ヴルタヴァ》はドイツ語名の「モルダウ」でも呼ばれる。1879年に完成し、1882年11月5日にプラハで初めて通して演奏された。"
+aka: ["モルダウ", "ヴルタヴァ"]
 slug: smetana-ma-vlast
 section: works
 summary: 1872年11月に着手し、1879年3月9日に完成した6曲の交響詩の連作。各曲は1875〜80年にプラハで個別に初演され、全6曲は1882年11月5日にプラハのジョフィーン島の会場でアドルフ・チェフの指揮により初めて通して演奏された。プラハ市に献呈。
@@ -20,7 +23,6 @@ sources:
   - "Supraphon「Smetana: My Country」SU 4255-1（クーベリック指揮チェコ・フィル、1990年5月12日、市民会館スメタナ・ホール、各曲の演奏時間、Gramophone の評の引用）. https://www.supraphon.com/album/419202-smetana-my-country-a-cycle-of-symphonic-poems（閲覧日 2026-11-07）"
   - "Peter J Lawson, Review: Smetana Má Vlast, Czech PO / Ančerl（Supraphon 11 1925-2 011）, MusicWeb International, May 2002（1963年1月7・10・13・14日ルドルフィヌムの録音、各曲の演奏時間、ターリヒ1954年、クーベリック1990年）. https://musicweb-international.com/classrev/2002/May02/Smetana_MaVlast_Ancerl.htm（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **6曲の交響詩の連作**：《ヴィシェフラド》《ヴルタヴァ》《シャールカ》《ボヘミアの牧場と森から》《ターボル》《ブラニーク》。1872年11月に着手し、1879年3月9日に完成した。
 > - 第1曲《ヴィシェフラド》は1874年11月18日に完成した。スメタナはその約1か月前に聴力を完全に失っていた。

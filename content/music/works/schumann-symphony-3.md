@@ -1,5 +1,8 @@
 ---
 title: シューマン 交響曲第3番 変ホ長調 作品97《ライン》
+seo_title: "シューマン 交響曲第3番 作品97《ライン》の解説"
+description: "5つの楽章からなる変ホ長調・約33分の交響曲。第4楽章 Feierlich は変ホ短調。1850年にデュッセルドルフで書かれ、1851年2月6日に作曲者の指揮で初演された。「ライン」の呼び名は作曲者によるものではない。"
+aka: ["ライン"]
 slug: schumann-symphony-3
 section: works
 summary: デュッセルドルフ市の音楽監督に着任した直後の1850年11月2日に書き始められ、12月9日に総譜が完成した5楽章の交響曲。1851年2月6日にデュッセルドルフで作曲者の指揮で初演され、同年10月にボンのジムロックから総譜が出版された。「ライン」の呼び名は作曲者によるものではない。
@@ -21,7 +24,6 @@ sources:
   - "Terry Williams, „The best recordings of Schumann's Third Symphony „Rhenish““, BBC Music Magazine（classical-music.com）, 2022年2月16日（サヴァリッシュ／ドレスデン1973年、スクロヴァチェフスキ2008年、ティチアーティ2014年、クーベリック／ベルリン・フィル1964年、マーラー・ギーレン・セルの改変、「ライン河畔の生活の一片」）. https://classical-music.com/features/recordings/schumanns-third-symphony-rhenish-best-recordings（閲覧日 2026-11-08）"
   - "David Threasher, Review: Schumann Symphonies Nos 1 & 3（Gardiner, LSO Live LSO0844）, Gramophone, 2020年4月（1998年のアルヒーフ盤への言及）. https://gramophone.co.uk/review/schumann-symphonies-nos-1-and-3-gardiner（閲覧日 2026-11-08）"
 ---
-
 > 要点
 > - デュッセルドルフ市の音楽監督に着任した直後の**1850年11月2日に書き始め、12月9日に総譜を完成**した。
 > - **1851年2月6日、デュッセルドルフで作曲者の指揮により初演**。総譜は1851年10月にボンのジムロックから出版された。

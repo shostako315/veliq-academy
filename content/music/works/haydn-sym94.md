@@ -1,5 +1,8 @@
 ---
 title: ハイドン 交響曲第94番 ト長調 Hob.I:94《驚愕》
+seo_title: "ハイドン 交響曲第94番《驚愕》の解説"
+description: "第2楽章第16小節の全楽器のフォルティッシモの和音から「驚愕」と呼ばれる交響曲。ト長調、4楽章、約23分。1791年に書かれ、1792年3月23日にロンドンのザロモン演奏会で初演された。"
+aka: ["驚愕"]
 slug: haydn-sym94
 section: works
 summary: ハイドンの第1回ロンドン訪問中の1791年に書かれた交響曲。1792年3月23日、ロンドンのハノーヴァー・スクエアで開かれたザロモン演奏会の第6回で初演された。第2楽章第16小節の全楽器のフォルティッシモの和音から、英語とフランス語で「驚愕（Surprise）」、ドイツ語で「ティンパニの一打（Paukenschlag）つき」と呼ばれる。
@@ -22,7 +25,6 @@ sources:
   - "Richard Wigmore, Review „Haydn The London Symphonies“（Colin Davis, Concertgebouw Orchestra）, Gramophone, 7/1992. https://gramophone.co.uk/review/haydn-the-london-symphonies-0（閲覧日 2026-11-07）"
   - "David Threasher, Review „HAYDN Symphonies Nos 94, 95, 98 & 99 (Järvi)“, Gramophone, 2/2025. https://gramophone.co.uk/review/haydn-symphonies-nos-94-95-98-and-99-jarvi（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - ヴァイオリン奏者で興行主のザロモン（Johann Peter Salomon）がロンドンの演奏会のためにハイドンを招き、ハイドンは1791年1月1日にイングランドに着いた。第94番はこの契約のために書かれた6曲の交響曲のひとつで、自筆譜に1791年と記されている。
 > - 初演は1792年3月23日、ハノーヴァー・スクエアの「ザロモン演奏会」1792年シーズン第6回。

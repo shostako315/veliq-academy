@@ -1,5 +1,7 @@
 ---
 title: ドヴォルザーク 交響曲第8番 ト長調 作品88
+seo_title: "ドヴォルザーク 交響曲第8番 作品88の解説"
+description: "チェロの主題で始まり、終楽章はトランペットのファンファーレで始まる、ト長調・約36分の交響曲。1889年にボヘミアのヴィソカーで書かれ、1890年2月2日にプラハで作曲者の指揮により初演された。"
 slug: dvorak-symphony-8
 section: works
 summary: 1889年8月26日から11月8日にかけて、主にボヘミアのヴィソカーで書かれた交響曲。1890年2月2日にプラハのルドルフィヌムで作曲者の指揮により初演され、ジムロックとの交渉が決裂したため1892年にロンドンのノヴェロ社から出版された。
@@ -21,7 +23,6 @@ sources:
   - "IMSLP „Symphony No.8, Op.88 (Dvořák, Antonín)“（楽章の表示、ノヴェロ初版の版番号：総譜9231・パート9220、王立音楽大学図書館の筆写譜 MS 5067、バルトシュ校訂の全集版1956年）. https://imslp.org/wiki/Symphony_No.8,_Op.88_(Dvořák,_Antonín)（閲覧日 2026-11-07）"
   - "Terry Williams, „The best recordings of Dvořák's Symphony No. 8“, BBC Music Magazine（classical-music.com）, 2021-04-21（マッケラス、ケルテス、アーノンクール、ターリヒ、ドラティ、C.デイヴィス、I.フィッシャー、ジュリーニの録音）. https://www.classical-music.com/features/recordings/dvoraks-symphony-no-8-best-recordings/（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 1889年8月26日から11月8日にかけて、主に夏の家のあるヴィソカーで作曲された。
 > - 1890年2月2日、プラハのルドルフィヌムで作曲者の指揮、国民劇場管弦楽団により初演された。

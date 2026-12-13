@@ -1,5 +1,7 @@
 ---
 title: ラフマニノフ パガニーニの主題による狂詩曲 作品43
+seo_title: "ラフマニノフ パガニーニの主題による狂詩曲の解説"
+description: "パガニーニの《24のカプリース》第24番の主題による序奏と24の変奏からなる、独奏ピアノと管弦楽のための約24分の作品。1934年の夏に書かれ、同年11月7日にボルティモアで作曲者の独奏により初演された。"
 slug: rachmaninoff-paganini-rhapsody
 section: works
 summary: 1934年の夏、スイスのルツェルン湖畔の自宅で約7週間で書かれた、独奏ピアノと管弦楽のための作品。パガニーニの《24のカプリース》第24番の主題による序奏と24の変奏からなる。1934年11月7日、ボルティモアで作曲者の独奏、レオポルド・ストコフスキー指揮フィラデルフィア管弦楽団により初演された。
@@ -21,7 +23,6 @@ sources:
   - "PTNA ピアノ曲事典「Rhapsody on a Theme of Paganini Op.43」英語版頁（解説 Okada Akihiro、2010年3月1日更新。序奏・主題の Allegro vivace、第11変奏 Moderato、第12変奏 Tempo di minuetto ニ短調、第14・15変奏ヘ長調、第18変奏変ニ長調、第19〜21変奏 Vivace、約25分）. https://enc.piano.or.jp/en/musics/337（閲覧日 2026-11-08）"
   - "IMSLP「Rhapsody on a Theme of Paganini, Op.43 (Rachmaninoff, Sergei)」（初版：ニューヨーク、チャールズ・フォーリー、1934年、版番号 R1 の楽譜画像）. https://imslp.org/wiki/Rhapsody_on_a_Theme_of_Paganini%2C_Op.43_(Rachmaninoff%2C_Sergei)（閲覧日 2026-11-08）"
 ---
-
 > 要点
 > - 1934年の夏、スイスのルツェルン湖畔の自宅で書かれた。作曲期間はおよそ7週間である。
 > - 1934年11月7日、ボルティモアのリリック劇場で、作曲者の独奏、ストコフスキー指揮フィラデルフィア管弦楽団により初演された。同年12月24日、同じ顔ぶれで録音された。

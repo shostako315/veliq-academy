@@ -1,5 +1,7 @@
 ---
 title: ヨハン・シュトラウス2世 《アンネン・ポルカ》作品117
+seo_title: "ヨハン・シュトラウス2世《アンネン・ポルカ》の解説"
+description: "ヨハン・シュトラウス2世が1852年に作曲・初演したポルカ。作品117。ピアノ版がウィーンのカール・ハスリンガーから出版された。"
 slug: strauss-j2-annen-polka
 section: works
 summary: 1852年に作曲・初演されたヨハン・シュトラウス2世のポルカ（IMSLP の作品情報による）。ピアノ版がウィーンのカール・ハスリンガーから出版された。ウィーン・シュトラウス研究所は、1854年7月18日の日付をもつ自筆の書き込み譜を紹介している。
@@ -12,7 +14,6 @@ sources:
   - "IMSLP「Annen-Polka, Op.117 (Strauss Jr., Johann)」General Information（作曲年1852、初演1852年ウィーン、初版1852〜53年ウィーン）. https://imslp.org/wiki/Annen-Polka,_Op.117_(Strauss_Jr.,_Johann)（閲覧日 2026-12-13）"
   - "Norbert Rubey「Annen-Polka」Wiener Institut für Strauss-Forschung（英訳 Leigh Bailey）（作品117、作曲と初演を1855年とする記述、カール・ハスリンガーのピアノ版、「親しい記念に／ヨハン・シュトラウス／1854年7月18日」と書かれた自筆譜と、1854年夏のバート・ガスタインでの滞在、版との違い）. https://www.johann-strauss.at/en/forschung/forschungssplitter/annen-polka/（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - 作品117。IMSLP の作品情報によれば、**1852年**に作曲され、同年ウィーンで初演された。
 > - ピアノ版はウィーンのカール・ハスリンガー（Carl Haslinger）から出版された。

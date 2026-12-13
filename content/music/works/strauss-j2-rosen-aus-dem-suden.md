@@ -1,5 +1,7 @@
 ---
 title: ヨハン・シュトラウス2世 ワルツ《南国のばら》作品388
+seo_title: "ヨハン・シュトラウス2世 ワルツ《南国のばら》"
+description: "オペレッタ《女王のレースのハンカチ》の旋律から作られたワルツ。導入、4つのワルツ、コーダからなる。1880年11月、ウィーンの楽友協会でエドゥアルト・シュトラウスの指揮により初演された。"
 slug: strauss-j2-rosen-aus-dem-suden
 section: works
 summary: オペレッタ《女王のレースのハンカチ》の旋律から作られたワルツ。1880年11月、ウィーンの楽友協会で弟エドゥアルト・シュトラウスの指揮するシュトラウス楽団によって初演された。導入、4つのワルツ、コーダからなる。1921年にシェーンベルクが弦楽四重奏・ピアノ・ハルモニウムのために編曲した。
@@ -13,7 +15,6 @@ sources:
   - "IMSLP「Rosen aus dem Süden, Op.388 (Strauss Jr., Johann)」General Information（別題「オペレッタ《女王のレースのハンカチ》のワルツ」、導入［Allegro agitato］・4つのワルツ・コーダ、作曲年1880、初演1880年11月ウィーン楽友協会、シュトラウス楽団、エドゥアルト・シュトラウス指揮、初版1880年、編成）. https://imslp.org/wiki/Rosen_aus_dem_S%C3%BCden,_Op.388_(Strauss_Jr.,_Johann)（閲覧日 2026-11-18）"
   - "Arnold Schönberg Center「Waltzes by Johann Strauss」（シェーンベルクの編曲、ピアノ・ハルモニウム・弦楽四重奏、1921年、1921年5月27日の催し、手稿の競売価格17000クローネ）. https://schoenberg.at/en/schoenberg/kompositionen/waltzes-by-johann-strauss（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - オペレッタ《女王のレースのハンカチ（Das Spitzentuch der Königin）》の旋律をもとにしたワルツ。
 > - 初演は**1880年11月、ウィーンの楽友協会**。弟エドゥアルト・シュトラウス（Eduard Strauss）がシュトラウス楽団を指揮した。

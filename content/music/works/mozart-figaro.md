@@ -1,5 +1,7 @@
 ---
 title: モーツァルト オペラ《フィガロの結婚》 K.492
+seo_title: "モーツァルト オペラ《フィガロの結婚》K.492の解説"
+description: "ボーマルシェの喜劇をもとにダ・ポンテが台本を書いた4幕のオペラ・ブッファ。ケルビーノの〈恋とはどんなものかしら〉を含む。1786年5月1日、ウィーンのブルク劇場で初演された。"
 slug: mozart-figaro
 section: works
 summary: ボーマルシェの喜劇をもとにダ・ポンテがイタリア語の台本を書いた4幕のオペラ・ブッファ。モーツァルトは1786年4月29日に自作目録に記入し、5月1日にウィーンのブルク劇場で初演された。1789年8月29日の再演では、スザンナ役のアリアが2曲差し替えられた。
@@ -21,7 +23,6 @@ sources:
   - "Göran Forsling, Review: Mozart Le nozze di Figaro, Kleiber（Decca 478 1720、1955年6月、レドゥーテンザール）, MusicWeb International, 2010年1月. https://www.musicweb-international.com/classrev/2010/jan10/mozart_nozze_4781720.htm（閲覧日 2026-11-07）"
   - "Göran Forsling, Review: Mozart Le nozze di Figaro, Giulini（Warner 7359592、1959年9月・11月、キングズウェイ・ホール）, MusicWeb International, 2013年11月. https://www.musicweb-international.com/classrev/2013/Nov13/Mozart_Figaro_7359592p.htm（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 台本は**ロレンツォ・ダ・ポンテ**。原作はボーマルシェの喜劇『フィガロの結婚』（1784年）で、ウィーンでは戯曲としての上演が禁じられていた。
 > - モーツァルトは**1786年4月29日**に自作目録に記入し、**1786年5月1日、ウィーンのブルク劇場**で初演された。スザンナはナンシー・ストラーチェ、フィガロはベヌッチが歌った。

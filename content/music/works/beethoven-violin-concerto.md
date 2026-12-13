@@ -1,5 +1,7 @@
 ---
 title: ベートーヴェン ヴァイオリン協奏曲 ニ長調 作品61
+seo_title: "ベートーヴェン ヴァイオリン協奏曲 作品61の解説"
+description: "ティンパニが1音を4回弱く打って始まる、ニ長調・約45分の協奏曲。ヴァイオリン奏者フランツ・クレメントのために書かれ、1806年12月23日にアン・デア・ウィーン劇場で初演された。"
 slug: beethoven-violin-concerto
 section: works
 summary: 1806年11〜12月にヴァイオリン奏者フランツ・クレメントのために書かれ、1806年12月23日にアン・デア・ウィーン劇場でクレメントの独奏により初演された協奏曲。ベートーヴェンは初演後に独奏パートを改訂し、1807年4月のクレメンティとの契約に基づいてピアノ版も作った。ウィーンの美術工芸社から出版され、ヴァイオリン版はシュテファン・フォン・ブロイニングに、ピアノ版はその妻ユーリエに献呈された。
@@ -27,7 +29,6 @@ sources:
   - "The Strad, Review: Beethoven Complete Works for Violin and Orchestra, Kopatchinskaja / Orchestre des Champs-Elysées / Herreweghe, January 2009. https://www.thestrad.com/beethoven-complete-works-for-violin-and-orchestra-violin-concertos-in-d-major-op61-and-c-major-woo5-fragment-romances-in-g-major-op40-and-f-major-op50/834.article（閲覧日 2026-10-30）"
   - "Gramophone, 「The 50 best Beethoven recordings」, 8 January 2025. https://gramophone.co.uk/feature/the-50-greatest-beethoven-recordings（閲覧日 2026-10-30）"
 ---
-
 ## 成立
 
 ### クレメントとの関係

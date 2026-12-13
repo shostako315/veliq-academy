@@ -1,5 +1,7 @@
 ---
 title: グリーグ ピアノ協奏曲 イ短調 作品16
+seo_title: "グリーグ ピアノ協奏曲 イ短調 作品16の解説"
+description: "ティンパニのロールに続いて独奏ピアノが入って始まる、イ短調・約30分の協奏曲。グリーグ唯一のピアノ協奏曲で、1868年夏にデンマークで書かれ、1869年4月3日にコペンハーゲンで初演された。"
 slug: grieg-pc
 section: works
 summary: 1868年夏にデンマークのセレレズで書かれたグリーグ唯一のピアノ協奏曲。1869年4月3日にコペンハーゲンでエドムンド・ノイペルトの独奏、ホルガー・シモン・パウリの指揮で初演され、1872年に出版された。グリーグは1907年まで改訂を続けた。
@@ -23,7 +25,6 @@ sources:
   - "Dinu Lipatti「The Complete Commercial Piano Concerto Recordings」（リパッティのグリーグの録音日1947年9月18・19日、アビー・ロード）. https://dinulipatti.com/2011/03/dinu-lipatti-the-complete-commercial-piano-concerto-recordings（閲覧日 2026-11-07）"
   - "Bergen Public Library「Summary of The Grieg Archives」（協奏曲の100を超える録音の所蔵、ロ短調協奏曲のスケッチ）. https://bergenbibliotek.no/grieg/english/griegintro-eng（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1868年夏、デンマークのセレレズで作曲**。グリーグ（Edvard Grieg）が完成させた唯一のピアノ協奏曲である。
 > - **1869年4月3日、コペンハーゲンで初演**。独奏はエドムンド・ノイペルト、指揮はホルガー・シモン・パウリ。

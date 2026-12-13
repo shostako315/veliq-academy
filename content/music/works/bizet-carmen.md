@@ -1,5 +1,7 @@
 ---
 title: ビゼー オペラ《カルメン》
+seo_title: "ビゼー オペラ《カルメン》の解説"
+description: "セビーリャの煙草工場の前から闘牛場の入口まで、4幕で進むオペラ・コミック。第1幕でカルメンが〈ハバネラ〉を歌う。メリメの小説に基づき、1875年3月3日にパリのオペラ＝コミック座で初演された。"
 slug: bizet-carmen
 section: works
 summary: プロスペル・メリメの小説（1845年）に基づき、アンリ・メイヤックとリュドヴィク・アレヴィの台本で書かれた4幕のオペラ・コミック。1875年3月3日にパリのオペラ＝コミック座で初演された。
@@ -18,7 +20,6 @@ sources:
   - "Britannica Kids / Britannica School「Georges Bizet」（作曲1873〜74年）. https://kids.britannica.com/students/article/Georges-Bizet/273237（閲覧日 2026-11-07）"
   - "Gramophone「Bizet's Carmen: A quick guide to essential recordings」2021年5月25日（ビーチャム、アバド、プラッソンの録音）. https://gramophone.co.uk/feature/bizet-carmen（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 1872年にオペラ＝コミック座がビゼーに委嘱した。原作はプロスペル・メリメ（Prosper Mérimée）の小説『カルメン』（1845年）、台本はアンリ・メイヤック（Henri Meilhac）とリュドヴィク・アレヴィ（Ludovic Halévy）。
 > - 台詞と歌の番号を組み合わせたオペラ・コミックで、1875年3月3日、オペラ＝コミック座（第2サル・ファヴァール）で初演された。カルメンはセレスティーヌ・ガリ＝マリエ（Célestine Galli-Marié）が歌った。

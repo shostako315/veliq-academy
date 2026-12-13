@@ -1,5 +1,8 @@
 ---
 title: シューベルト 交響曲第8（9）番 ハ長調 D944《グレート》
+seo_title: "シューベルト 交響曲第8（9）番《グレート》の解説"
+description: "ホルンが民謡風の旋律を吹いて始まる、ハ長調・4楽章・約50分の交響曲。シューベルトの生前には公開で演奏されず、1839年3月21日にメンデルスゾーン指揮ゲヴァントハウス管弦楽団が初演した。"
+aka: ["グレート", "ザ・グレート"]
 slug: schubert-symphony-9
 section: works
 summary: 1825年に書き始められ、遅くとも1827年初めまでに現在の形になった4楽章の交響曲。シューベルトの生前には公開の場で演奏されず、1839年3月21日にライプツィヒでメンデルスゾーン指揮ゲヴァントハウス管弦楽団が短縮した形で初演した。番号は第7番・第9番と呼ばれてきたが、現在は第8番とされる。
@@ -19,7 +22,6 @@ sources:
   - "Bellmans, Lot 515 „Schubert, Franz … Symphonie C Dur. für grosses Orchester“, Leipzig: Breitkopf und Härtel, [1849]（総譜初版の書誌）. https://app.bellmans.co.uk/en/auction/dec-books-2021-printed-books-manuscripts-and-maps/515-schubert-franz-1797-1828-symphonie-c-dur-fuer-grosses-orchester-1849-original-cloth-first-edition（閲覧日 2026-11-07）"
   - "France Musique 放送案内（classiquenews.com 掲載）„Franz Schubert: Symphonie n°9 « La Grande », D 944“（繰り返しを含む演奏時間約1時間）. https://www.classiquenews.com/franz-schubert-symphonie-n9-la-grande-d-944/?print=pdf（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 1825年に書き始められ、楽団の解説は1826年の完成とする。用紙の研究では本体は1825年夏の紙に書かれ、遅くとも1827年初めには現在の形になっていた。自筆総譜の第1頁には「März 1828」と書かれている。
 > - シューベルトの生前には公開の場で演奏されなかった。ウィーン楽友協会は総譜を受け取り試演したが、長さと難しさから演奏を見送った。

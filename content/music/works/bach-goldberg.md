@@ -1,5 +1,7 @@
 ---
 title: バッハ ゴルトベルク変奏曲 ト長調 BWV988
+seo_title: "バッハ ゴルトベルク変奏曲 BWV988の解説"
+description: "アリアと30の変奏からなるチェンバロ曲。3曲ごとにカノンが置かれ、最後にアリアが戻る。1739年以降に作曲され、1741年にニュルンベルクで「クラヴィーア練習曲集」として出版された。"
 slug: bach-goldberg
 section: works
 summary: アリアと30の変奏、アリアの再現からなる2段鍵盤のチェンバロのための変奏曲。1739年以降に作曲され、1741年（ヴォルフによれば1741/42年）にニュルンベルクのバルタザール・シュミートから「クラヴィーア練習曲集」として出版された。3曲ごとにカノンが置かれ、模倣の音程が同度から9度まで広がる。
@@ -20,7 +22,6 @@ sources:
   - "Gramophone「Bach's Goldberg Variations: a quick guide to essential recordings」2021年5月24日（グールド1981年の再録音、ペライア、セリーヌ・フリッシュ）. https://gramophone.co.uk/feature/bach-goldberg-variations（閲覧日 2026-11-07）"
   - "Sony Classical / glenngould.com「A State of Wonder – The Goldberg Variations (1955 and 1981 recordings)」（1955年録音と1981年録音、2002年の発売）. https://glenngould.com/the-bach-box-the-complete-remastered-masterworks-recordings-copy/（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **アリア、30の変奏、アリアの再現の計32曲**。アリアの低音と和声の枠組みが全変奏の土台になる。
 > - **1741年（ヴォルフによれば1741/42年）にニュルンベルクのシュミートから出版**された「クラヴィーア練習曲集」の一冊で、表題は「2段鍵盤のチェンバロのための、さまざまな変奏をもつアリア」。

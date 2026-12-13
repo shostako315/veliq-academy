@@ -1,5 +1,7 @@
 ---
 title: ヘンデル オラトリオ《メサイア》 HWV56
+seo_title: "ヘンデル オラトリオ《メサイア》HWV56の解説"
+description: "ジェネンズが聖書から編んだ英語の台本による3部のオラトリオで、合唱〈ハレルヤ〉を含む。1741年8月22日から9月14日にかけて作曲され、1742年4月13日にダブリンで初演された。"
 slug: handel-messiah
 section: works
 summary: チャールズ・ジェネンズが聖書から編んだ英語の台本により、1741年8月22日から9月14日にかけて作曲されたオラトリオ。1742年4月13日にダブリンのフィシャンブル通りの音楽堂で慈善演奏会として初演され、ロンドン初演は1743年3月23日のコヴェント・ガーデン。1750年からはファウンドリング病院で毎年演奏された。
@@ -21,7 +23,6 @@ sources:
   - "Donald Burrows, Handel: Messiah (Cambridge Music Handbooks), Cambridge University Press, 1991（書誌と章立て）／同書 „Messiah sources“ 抜粋（フィッツウィリアム博物館のスケッチ1葉、〈アーメン〉）. https://www.cambridge.org/core/books/handel-messiah/97AB3F8833EDBE50A514E7FA23863C59 ／ https://www.cambridge.org/core/books/abs/handel-messiah/messiah-sources/489CAFD9DF6D0E5952452BF51F1E97AB（閲覧日 2026-11-07）"
   - "Bärenreiter, „Handel: Messiah, HWV 56“（自筆譜の複製、ドナルド・バロウズ編・序文、大英図書館と共同、2009年、フィッツウィリアム博物館のスケッチ2頁）. https://www.barenreiter.us/products/handel-messiah-hwv-56-barenreiter-2（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 台本はチャールズ・ジェネンズが旧約・新約聖書から編んだ。自筆譜にはヘンデル自身が**1741年8月22日**と**9月14日**の日付を記している。
 > - 初演は**1742年4月13日、ダブリンのフィシャンブル通りの音楽堂**。3つの慈善団体のための演奏会であった。

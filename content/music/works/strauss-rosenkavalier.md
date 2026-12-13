@@ -1,5 +1,7 @@
 ---
 title: リヒャルト・シュトラウス オペラ《ばらの騎士》 作品59
+seo_title: "リヒャルト・シュトラウス オペラ《ばらの騎士》"
+description: "ホフマンスタールの台本による3幕の「音楽のための喜劇」。第2幕は「ばらの献呈」。約195〜200分。1909〜1910年に作曲され、1911年1月26日にドレスデン宮廷歌劇場で初演された。"
 slug: strauss-rosenkavalier
 section: works
 summary: ホフマンスタールの台本による3幕の「音楽のための喜劇」。1909〜1910年に作曲され、1911年1月26日にドレスデン宮廷歌劇場でエルンスト・フォン・シューフの指揮により初演された。演出はゲオルク・トラー、装置と衣裳はアルフレート・ロラー。
@@ -24,7 +26,6 @@ sources:
   - "Harvard Library, Online exhibit „Solti: Richard Strauss“（1949年6月11日のミュンヘン上演、葬儀での三重唱と歌手、1959年12月4日のコヴェント・ガーデン・デビュー）. https://library.harvard.edu/sites/default/files/static/onlineexhibits/solti/opera-choral/strauss/index.html（閲覧日 2026-11-07）"
   - "Sheet Music International, Program notes: Strauss, Der Rosenkavalier（各幕の筋）. https://sheetmusicinternational.com/program-notes/strauss-richard-1864-1949-opera-der-rosenkavalier-782（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - フーゴー・フォン・ホフマンスタールの台本による3幕の「音楽のための喜劇」（Komödie für Musik）。1909年2月に台本の構想が届き、**1909〜1910年**に作曲された。
 > - **1911年1月26日**、ドレスデン宮廷歌劇場でエルンスト・フォン・シューフの指揮により初演。演出はゲオルク・トラー、装置と衣裳はアルフレート・ロラーで、マックス・ラインハルトが演出に協力した。

@@ -1,5 +1,8 @@
 ---
 title: モーツァルト 交響曲第38番 ニ長調 K.504《プラハ》
+seo_title: "モーツァルト 交響曲第38番 K.504《プラハ》の解説"
+description: "メヌエットをもたない3楽章、約35分の交響曲。ニ長調。自筆譜に1786年12月6日、ウィーンの日付があり、1787年1月19日にプラハの国民劇場で開いた演奏会で初演された。"
+aka: ["プラハ"]
 slug: mozart-symphony-38
 section: works
 summary: 自筆譜に1786年12月6日、ウィーンの日付をもつ3楽章の交響曲。モーツァルトがウィーンからプラハに持参し、1787年1月19日、プラハの国民劇場で開いた演奏会で初演された。メヌエットをもたない。演奏時間は約35分。
@@ -15,7 +18,6 @@ sources:
   - "John Mangum, program note「Symphony No. 38, K. 504, “Prague”」Los Angeles Philharmonic / Hollywood Bowl（自筆譜の日付1786年12月6日、プラハへの持参、初演1787年1月19日国民劇場、ニーメチェクの証言、メヌエットのないこと、各楽章の書法、3日後の《フィガロの結婚》の指揮、編成、約35分）. https://www.hollywoodbowl.com/musicdb/pieces/3980/symphony-no-38-k-504-prague（閲覧日 2026-11-18）"
   - "IMSLP「Symphony No.38 in D major, K.504 (Mozart, Wolfgang Amadeus)」（3楽章、Adagio – Allegro／Andante／Finale. Presto、作曲1786年12月6日ウィーン）. https://imslp.org/wiki/Symphony_No.38_in_D_major,_K.504_(Mozart,_Wolfgang_Amadeus)（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - 自筆譜に**1786年12月6日、ウィーン**の日付がある。
 > - **1787年1月19日、プラハの国民劇場**で、モーツァルトが開いた演奏会で初演された。3日後には同じ劇場で《フィガロの結婚》を指揮している。

@@ -1,5 +1,7 @@
 ---
 title: スクリャービン 《法悦の詩》 作品54
+seo_title: "スクリャービン《法悦の詩》作品54の解説"
+description: "8本のホルン、5本のトランペット、オルガンを含む大編成で、ハ長調で終わる単一楽章・約20分の管弦楽曲。1905〜08年に作曲され、1908年12月10日にニューヨークで初演された。"
 slug: scriabin-poem-of-ecstasy
 section: works
 summary: 1905〜08年に主にイタリアとフランスで作曲された単一楽章の管弦楽曲。1908年12月10日にニューヨークでモデスト・アルトシューラー指揮ロシア交響楽団が初演し、同年ライプツィヒのベリャーエフ社から総譜が出版された。8本のホルン、5本のトランペット、オルガンを含む大編成で、ハ長調で終わる。
@@ -20,7 +22,6 @@ sources:
   - "Deutsche Grammophon Store「Claudio Abbado, Boston Symphony Orchestra – Scriabin: Poem of Ecstasy / Tchaikovsky: Romeo and Juliet」（1971年、ボストンのシンフォニー・ホールでの録音、2025年2月14日の再発売）. https://store.deutschegrammophon.com/en-de/products/claudio-abbado-boston-symphony-orchestra-scriabin-poem-of-ecstasy-tchaikovsky-romeo-and-juliet（閲覧日 2026-11-07）"
   - "MusicWeb International, Review: Scriabin Symphony No. 3 / Le Poème de l'extase, LSO / Gergiev, LSO Live LSO0771, 2015年11月（2014年3・4月バービカンでのライヴ録音、20分35秒、終盤の任意のハルモニウム）. https://musicweb-international.com/classrev/2015/Nov/Scriabin_sys_LSO0771.htm（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 1905〜08年に作曲された単一楽章の管弦楽曲。仮題は《狂乱の詩（Poème orgiaque）》で、同じ題の約300行の詩とともに構想された。
 > - 1908年12月10日、ニューヨークでモデスト・アルトシューラー（Modest Altschuler）指揮ロシア交響楽団が初演した。ロシアでは1909年初めにペテルブルクとモスクワで演奏された。

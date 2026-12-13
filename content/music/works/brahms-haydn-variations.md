@@ -1,5 +1,7 @@
 ---
 title: ブラームス ハイドンの主題による変奏曲 変ロ長調 作品56a
+seo_title: "ブラームス ハイドンの主題による変奏曲の解説"
+description: "「聖アントニウスのコラール」を主題とする約18分の変奏曲。この主題は現在ハイドンの作ではないとされる。1873年夏に作曲され、管弦楽版は同年11月2日にウィーンでブラームスの指揮により初演された。"
 slug: brahms-haydn-variations
 section: works
 summary: 1873年夏にバイエルンのトゥッツィングで、2台ピアノ版（作品56b）と管弦楽版（作品56a）がほぼ同時に作曲された変奏曲。主題はハイドン作とされた管楽合奏のディヴェルティメントの「聖アントニウスのコラール」だが、現在この曲はハイドンの作ではないとされる。管弦楽版は1873年11月2日にウィーンでブラームスの指揮により初演された。
@@ -26,7 +28,6 @@ sources:
   - '録音データ：MusicWeb International（Klemperer EMI 5 62742 2 評 2004年3月）（閲覧日 2026-10-29）'
   - 'Christopher Howell, Review: Brahms, Symphonies etc., Philharmonia Orchestra / Klemperer（EMI 5 62742 2）, MusicWeb International, March 2004. https://musicweb-international.com/classrev/2004/Mar04/Brahms_Klemperer.htm（閲覧日 2026-10-29）'
 ---
-
 ## 成立
 
 ### 主題との出会い（1870年）

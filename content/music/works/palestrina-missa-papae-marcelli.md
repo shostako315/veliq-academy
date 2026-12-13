@@ -1,5 +1,7 @@
 ---
 title: パレストリーナ 《教皇マルチェルスのミサ》
+seo_title: "パレストリーナ《教皇マルチェルスのミサ》の解説"
+description: "キリエ、グローリア、クレド、アニュス・デイなどからなる6声のミサ曲。1555年に在位約3週間で没した教皇マルチェルス2世の名を冠する。1567年にローマで出版されたミサ曲集第2巻に収められた。"
 slug: palestrina-missa-papae-marcelli
 section: works
 summary: 1555年から1567年のあいだ、おそらく1560年代に書かれた6声のミサ曲。1567年にローマで出版されたミサ曲集第2巻（スペイン王フェリペ2世に献呈）の最後に収められた。1555年に在位約3週間で没した教皇マルチェルス2世の名を冠する。
@@ -19,7 +21,6 @@ sources:
   - "Roger Blanchard「Palestrina Giovanni Pierluigi da」書誌, Encyclopædia Universalis（ロックウッド編『Pope Marcellus Mass』Norton 1975年）. https://www.universalis.fr/encyclopedie/giovanni-pierluigi-da-palestrina/6-bibliographie/（閲覧日 2026-11-07）"
   - "IMSLP「Opera omnia Ioannis Petraloysii Praenestini」（ブライトコップフ版全集第11巻〔ミサ曲集第2巻、1881年刊〕）. https://imslp.org/wiki/Giovanni_Palestrina%2C_Haberl_edition（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 1567年にローマで出版されたパレストリーナの**ミサ曲集第2巻**の最後に置かれた**6声**のミサ曲。曲集はスペイン王フェリペ2世に献呈された。
 > - 作曲年は分かっていない。カルス社の解説は1555年から1567年のあいだ、おそらく1560年代とし、イェッペセンは1562〜63年とした。

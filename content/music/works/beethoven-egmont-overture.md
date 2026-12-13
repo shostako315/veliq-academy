@@ -1,5 +1,7 @@
 ---
 title: ベートーヴェン 《エグモント》序曲 作品84
+seo_title: "ベートーヴェン《エグモント》序曲 作品84の解説"
+description: "ゲーテの悲劇《エグモント》の付随音楽の序曲。ヘ短調、約9分。ウィーンのブルク劇場の上演のために1809〜10年に書かれ、1810年6月15日の上演で初めて演奏された。"
 slug: beethoven-egmont-overture
 section: works
 summary: ウィーンのブルク劇場によるゲーテの悲劇《エグモント》の上演のため、1809年秋から1810年6月にかけて書かれた付随音楽の序曲。音楽は1810年6月15日の上演で初めて演奏され、序曲は同年12月にブライトコップフ・ウント・ヘルテルからパート譜で出版された。
@@ -29,7 +31,6 @@ sources:
   - "Elusive Disc, Beethoven: Egmont (Complete), Decca / Speakers Corner LP 商品頁（ローレンガー、ヴソウの参加）. https://elusivedisc.com/beethoven-egmont-complete-decca-180g-lp/（閲覧日 2026-10-29）"
   - "Raygum, „Egmont: Complete Incidental Music“（セル指揮ウィーン・フィル、ローレンガー、ヴソウ）. https://raygum.com/releases/vdKeDAuyvTPa/egmont-complete-incidental-music（閲覧日 2026-10-29）"
 ---
-
 ## 成立
 
 ### 劇場からの依頼

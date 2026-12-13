@@ -1,5 +1,7 @@
 ---
 title: リヒャルト・シュトラウス 交響詩《ドン・ファン》 作品20
+seo_title: "リヒャルト・シュトラウス 交響詩《ドン・ファン》"
+description: "管弦楽の上行する音型で始まり、途中で4本のホルンがユニゾンで新しい主題を吹く、約17〜19分の交響詩。レーナウの劇詩により1888年に作曲され、1889年11月11日にヴァイマルで初演された。"
 slug: strauss-r-don-juan
 section: works
 summary: ニコラウス・レーナウの劇詩による交響詩。1888年に作曲され、1889年11月11日にヴァイマルで作曲者の指揮するヴァイマル宮廷楽団により初演された。総譜は1890年にミュンヘンのヨーゼフ・アイブルから出版された。
@@ -19,7 +21,6 @@ sources:
   - "All Classical Portland, Research「Don Juan, Op. 20」（Grove Music Online〔Gilliam / Youmans〕を引いて1888〜89年、上演では2作目の交響詩、トゥイレへの献呈）. https://research.allclassical.org/composer/strauss-richard/don-juan-op-20/（閲覧日 2026-11-08）"
   - "Gramophone「Richard Strauss: Don Quixote and Don Juan」（1997年6月号。ライナー指揮シカゴ交響楽団、1954年12月録音、RCA Living Stereo）. https://gramophone.co.uk/review/richard-strauss-don-quixote-and-don-juan（閲覧日 2026-11-08）"
 ---
-
 > 要点
 > - **1888年に作曲され、1889年11月11日にヴァイマルで、作曲者の指揮するヴァイマル宮廷楽団が初演した**。シュトラウスは25歳で、2か月前にヴァイマル宮廷劇場の第2楽長に着任していた。
 > - 題材はニコラウス・レーナウが1844年に書いた未完の劇詩で、シュトラウスはその3つの断片を総譜の冒頭に印刷した。

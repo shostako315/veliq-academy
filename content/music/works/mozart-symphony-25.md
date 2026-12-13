@@ -1,5 +1,8 @@
 ---
 title: モーツァルト 交響曲第25番 ト短調 K.183
+seo_title: "モーツァルト 交響曲第25番 K.183（小ト短調）の解説"
+description: "モーツァルトが短調で書いた最初の交響曲。ホルン4本を使い、「小ト短調」と呼ばれる。約24分。1773年、17歳のときにザルツブルクで書かれた。"
+aka: ["小ト短調"]
 slug: mozart-symphony-25
 section: works
 summary: 1773年、17歳のモーツァルトがザルツブルクで書いた交響曲で、自筆譜には「1773年10月5日」の日付が消された跡とともに残る。オーボエ2、ファゴット2、ホルン4、弦楽の編成で、モーツァルトが短調で書いた最初の交響曲である。
@@ -20,7 +23,6 @@ sources:
   - "John Duarte, Review「Mozart Symphonies, Vol. 4」, Gramophone, 1987年12月号（エンシェント室内管弦楽団、ホグウッド、シュレーダー、Florilegium 417 841-2OH3、トリオのファゴット）. https://gramophone.co.uk/review/mozart-symphonies-vol-4（閲覧日 2026-11-07）"
   - "Edward Greenfield, Review「Mozart: Symphonies」, Gramophone, 1991年7月号（イングリッシュ・コンサート、ピノック、Archiv 431 679-2AH）. https://gramophone.co.uk/review/mozart-symphonies-18（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 1773年、17歳のモーツァルトがザルツブルクで書いた。自筆譜には「1773/li 5 d'ottobre（1773年10月5日）」の日付が、何者かに消されたうえで読める形で残る。
 > - モーツァルトが短調で書いた最初の交響曲である。モーツァルトの短調の交響曲は2曲で、どちらもト短調である（もう1曲は1788年の第40番 K.550）。

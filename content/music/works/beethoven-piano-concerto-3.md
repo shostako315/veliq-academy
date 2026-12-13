@@ -1,5 +1,7 @@
 ---
 title: ベートーヴェン ピアノ協奏曲第3番 ハ短調 作品37
+seo_title: "ベートーヴェン ピアノ協奏曲第3番 作品37の解説"
+description: "ハ短調、3楽章、約35分の協奏曲。第2楽章 Largo は遠い調のホ長調で書かれている。1803年4月5日、アン・デア・ウィーン劇場でベートーヴェンの独奏により初演された。"
 slug: beethoven-piano-concerto-3
 section: works
 summary: 1796年に最初の楽想が書きとめられ、1800年の演奏会に間に合わず、1803年4月5日にアン・デア・ウィーン劇場でベートーヴェンの独奏により初演された協奏曲。独奏パートは初演時には書き上がっておらず、1804年7月19日のフェルディナント・リースの演奏のために完成された。1804年11月にウィーンの美術工芸社から出版され、プロイセンのルイ・フェルディナント王子に献呈された。
@@ -27,7 +29,6 @@ sources:
   - "Gramophone, 「The 50 best Beethoven recordings」, 8 January 2025. https://gramophone.co.uk/feature/the-50-greatest-beethoven-recordings（閲覧日 2026-10-30）"
   - "Richard Osborne, Review: Beethoven Piano Concertos etc., Levin / Gardiner（Archiv 459 622-2AH4）, Gramophone, January 2000. https://gramophone.co.uk/review/beethoven-piano-concertos-etc（閲覧日 2026-10-30）"
 ---
-
 ## 成立
 
 ### 1796年の書き込み

@@ -1,5 +1,7 @@
 ---
 title: チャイコフスキー バレエ音楽《くるみ割り人形》 作品71
+seo_title: "チャイコフスキー バレエ《くるみ割り人形》の解説"
+description: "〈花のワルツ〉を含む2幕3場のバレエ。チェレスタを用いる。全曲で約90分。ホフマンの物語をもとに1892年に完成し、同年12月18日（旧暦6日）にサンクトペテルブルクのマリインスキー劇場で初演された。"
 slug: tchaikovsky-nutcracker
 section: works
 summary: 帝室劇場支配人フセヴォロジスキーの委嘱で、ホフマンの物語のデュマによる翻案をもとに書かれた2幕3場のバレエ。1891年2月に着手し1892年に完成した。1892年12月18日（旧暦6日）にサンクトペテルブルクのマリインスキー劇場で、オペラ《イオランタ》と同じ夜に、レフ・イワノフの振付で初演された。チェレスタを用いる。
@@ -20,7 +22,6 @@ sources:
   - "Hungarian National Philharmonic（Nemzeti Filharmonikusok）「The Nutcracker」（ホフマンの1816〜17年の物語、1890年の委嘱、ミュステルのチェレスタ〔1886年〕、管弦楽の書法、各幕の構成、〈コーヒー〉のグルジア民謡、フランス民謡2曲、パ・ド・ドゥ、初演の評）. https://www.filharmonikusok.hu/en/?p=91791（閲覧日 2026-11-08）"
   - "Dan Morgan, Review: Tchaikovsky The Nutcracker, Previn / LSO（EMI Classics 9 67694 2）, MusicWeb International, 2010年3月（1972年5月キングズウェイ・ホール録音、アンブロジアン・シンガーズ、86分07秒）. https://www.musicweb-international.com/classrev/2010/Mar10/Tchaikovsky_Nutcracker_9676942.htm（閲覧日 2026-11-08）"
 ---
-
 > 要点
 > - 帝室劇場支配人イワン・フセヴォロジスキー（Ivan Vsevolozhsky）の委嘱で、《眠れる森の美女》の後に書かれた。原作はE. T. A. ホフマン（E. T. A. Hoffmann）の『くるみ割り人形とねずみの王様』を、アレクサンドル・デュマ（Alexandre Dumas）が短くまとめた翻案である。
 > - **1891年2月25日（旧暦13日）に着手**し、姉の死による延期をはさんで1892年に完成した。チャイコフスキーの3作目で最後のバレエである。

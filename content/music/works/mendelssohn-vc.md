@@ -1,5 +1,7 @@
 ---
 title: メンデルスゾーン ヴァイオリン協奏曲 ホ短調 作品64
+seo_title: "メンデルスゾーン ヴァイオリン協奏曲 作品64の解説"
+description: "ホ短調、3楽章、約25分のヴァイオリン協奏曲。第2楽章はハ長調の Andante。1844年9月16日に自筆総譜が完成し、1845年3月13日にライプツィヒでダーヴィトの独奏により初演された。"
 slug: mendelssohn-vc
 section: works
 summary: 1838年7月30日のダーヴィト宛書簡で構想が伝えられ、1844年9月16日に自筆総譜が完成したヴァイオリン協奏曲。1845年3月13日にライプツィヒ・ゲヴァントハウスで、フェルディナント・ダーヴィトの独奏、ニルス・ゲーデの指揮で初演され、同年6月にブライトコップフ・ウント・ヘルテルから出版された。
@@ -22,7 +24,6 @@ sources:
   - "Review: Mendelssohn, Violin Concerto (1844 version), Octet, Daniel Hope / Chamber Orchestra of Europe / Hengelbrock, DG 4776634, MusicWeb International, December 2007（2007年6月グラーツでの録音、1844年稿の音域）. https://www.musicweb-international.com/classrev/2007/dec07/Mendelssohn_Hope_4776634.htm（閲覧日 2026-11-07）"
   - "MPR News, „New Classical Tracks: Mendelssohn as you’ve never heard it“, 12 February 2008（1844年稿の速度表示、カデンツァ、第2楽章の音域と強弱）. https://www.mprnews.org/story/2008/02/12/classical_tracks（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1838年7月30日**、メンデルスゾーンはゲヴァントハウス管弦楽団のコンサートマスター、フェルディナント・ダーヴィトに、ホ短調の協奏曲の構想を書き送った。自筆総譜の完成は**1844年9月16日**。
 > - 初演は**1845年3月13日、ライプツィヒ・ゲヴァントハウス**。独奏ダーヴィト、指揮ニルス・ゲーデ。出版は1845年6月、ブライトコップフ・ウント・ヘルテル。

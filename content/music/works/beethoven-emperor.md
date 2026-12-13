@@ -1,5 +1,8 @@
 ---
 title: ベートーヴェン ピアノ協奏曲第5番 変ホ長調 作品73《皇帝》
+seo_title: "ベートーヴェン ピアノ協奏曲第5番《皇帝》の解説"
+description: "変ホ長調、3楽章、約38分のピアノ協奏曲。第2楽章は弱音器を付けた弦の静かな主題で始まる。1811年11月28日にライプツィヒ・ゲヴァントハウスで初演された。《皇帝》の名は作曲者によるものではない。"
+aka: ["皇帝"]
 slug: beethoven-emperor
 section: works
 summary: 1809年初めに書き始められ、1810年2月にひとまず完成し、同年夏に改訂を終えた協奏曲。ナポレオン軍のウィーン砲撃と占領の時期に書かれた。1810年11月1日にロンドンのクレメンティ社、1811年2月にライプツィヒのブライトコップフ・ウント・ヘルテルから出版され、1811年11月28日にライプツィヒ・ゲヴァントハウスでフリードリヒ・シュナイダーの独奏により初演された。ルドルフ大公に献呈。《皇帝》の名は作曲者によるものではない。
@@ -26,7 +29,6 @@ sources:
   - "Richard Osborne, Review: Beethoven Piano Concertos etc., Levin / Gardiner（Archiv 459 622-2AH4）, Gramophone, January 2000. https://gramophone.co.uk/review/beethoven-piano-concertos-etc（閲覧日 2026-10-30）"
   - "Joe Milicia, Review: Leon Fleisher / George Szell, Enjoy the Music.com. https://www.enjoythemusic.com/magazine/music/1113/classical/fleisher.htm（閲覧日 2026-10-30）"
 ---
-
 ## 成立
 
 ### 1809年3月の年金契約

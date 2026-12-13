@@ -1,5 +1,7 @@
 ---
 title: バーンスタイン ミュージカル《ウエスト・サイド・ストーリー》
+seo_title: "バーンスタイン《ウエスト・サイド・ストーリー》の解説"
+description: "『ロミオとジュリエット』をニューヨークの西側に移した2幕のミュージカルで、〈マリア〉〈トゥナイト〉〈アメリカ〉を含む。1957年9月26日にブロードウェイで開幕し、732回上演された。"
 slug: bernstein-west-side-story
 section: works
 summary: シェイクスピア『ロミオとジュリエット』をニューヨークの西側に移した2幕のミュージカル。台本アーサー・ローレンツ、詞スティーヴン・ソンドハイム、演出・振付ジェローム・ロビンズ。1957年8月19日にワシントンのナショナル劇場で試演を始め、9月26日にブロードウェイのウィンター・ガーデン劇場で開幕して732回上演された。
@@ -20,7 +22,6 @@ sources:
   - "Andrew Aziz「Tonal Rumble: Simultaneous and Successive Bitonality in West Side Story」, Intégral 37 (2024), pp. 1–27（ト―ハ―嬰ヘの動機と使われる曲、〈プロローグ〉〈ジェット・ソング〉〈トゥナイト〉〈五重唱〉〈フィナーレ〉の調と小節番号）. https://theory.esm.rochester.edu/integral/37-2024/aziz（閲覧日 2026-11-08）"
   - "Gramophone「Classics reconsidered: Leonard Bernstein's 1984 DG recording of West Side Story」（1984年DG録音の配役、合唱、台詞、バートンの記録映像、1985年4月号のグリーンフィールドの評）. https://gramophone.co.uk/features/article/classics-reconsidered-leonard-bernstein-s-1984-dg-recording-of-west-side-story（閲覧日 2026-11-08）"
 ---
-
 > 要点
 > - シェイクスピア『ロミオとジュリエット』を、ニューヨークの西側の2つの少年団、ジェッツとシャークスの対立に移した2幕のミュージカルである。
 > - 音楽バーンスタイン、台本アーサー・ローレンツ、詞スティーヴン・ソンドハイム、演出・振付ジェローム・ロビンズ。編曲はバーンスタイン、シド・ラミン、アーウィン・コスタル。

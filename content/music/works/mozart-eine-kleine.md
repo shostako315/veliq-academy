@@ -1,5 +1,8 @@
 ---
 title: モーツァルト セレナード第13番 ト長調 K.525《アイネ・クライネ・ナハトムジーク》
+seo_title: "モーツァルト《アイネ・クライネ・ナハトムジーク》K.525"
+description: "上行する「マンハイム・ロケット」の主題で始まる、弦楽のための4楽章、約18分の作品。目録では5楽章とされるが、メヌエット1つが失われた。自作目録の日付は1787年8月10日、ウィーン。"
+aka: ["アイネ・クライネ・ナハトムジーク"]
 slug: mozart-eine-kleine
 section: works
 summary: モーツァルトの自作目録に1787年8月10日、ウィーンの日付で記入された弦楽のための作品。目録では5楽章とされるが、2番目のメヌエットとトリオが失われ、4楽章で伝わる。作曲の機会と初演の記録はなく、初版は1825年にオッフェンバッハのアンドレから「セレナード」の題で出た。
@@ -21,7 +24,6 @@ sources:
   - "J. Gordon Holt「Recording of August 1985: Mozart: Eine Kleine Nachtmusik」, Stereophile（マッケラス指揮プラハ室内管弦楽団、Telarc CD 80108）. https://stereophile.com/content/recording-august-1985-mozart-eine-kleine-nachtmusik（閲覧日 2026-11-07）"
   - "Musical Offering「Wolfgang Amadeus Mozart: Eine kleine Nachtmusik – La Petite Bande, Sigiswald Kuijken」（四重奏の編成による演奏）. https://www.musicaloffering.gr/en/shop/classical-music-en/4015023270039-wolfgang-amadeus-mozart-eine-kleine-nachtmusik-la-petite-bande-sigiswald/（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - モーツァルトは自作目録に**1787年8月10日**、ウィーンの日付でこの曲を記入した。《ドン・ジョヴァンニ》の第2幕に取り組んでいた時期で、父レオポルトの死から約2か月半後である。
 > - 目録には5つの楽章が書かれているが、2番目にあったメヌエットとトリオは失われ、4楽章で伝わっている。

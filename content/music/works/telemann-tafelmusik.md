@@ -1,5 +1,7 @@
 ---
 title: テレマン ターフェルムジーク（食卓の音楽）《ミュジック・ド・ターブル》
+seo_title: "テレマン ターフェルムジーク（食卓の音楽）の解説"
+description: "3つの「プロダクション」がそれぞれ序曲、四重奏曲、協奏曲、トリオ、独奏ソナタ、終曲の6曲を収める器楽曲集。全曲で約4時間。1733年にハンブルクで予約出版され、予約者にヘンデルがいた。"
 slug: telemann-tafelmusik
 section: works
 summary: テレマンが1733年にハンブルクで予約出版した器楽曲集。3つの「プロダクション」からなり、それぞれ序曲（組曲）、四重奏曲、協奏曲、トリオ、独奏ソナタ、終曲（コンクルジオン）の6曲を収める。185人の予約者が206部を注文し、その中にロンドンのヘンデルがいた。
@@ -20,7 +22,6 @@ sources:
   - "MusicWeb International, Review: Telemann, Musique de Table, Musica Amphion / Belder（Brilliant 92177、2003年録音、ヘンデルとの類似）. https://www.musicweb-international.com/classrev/2004/May04/telemann_tafelmusic.htm（閲覧日 2026-11-07）"
   - "Center for the History of Music Theory and Literature, Indiana University, Musical Borrowing bibliography, record 1400（John H. Roberts, „Handel's Borrowings from Telemann: An Inventory“, Göttinger Händel-Beiträge 1, 1984, pp. 147–71）. https://chmtl.indiana.edu/borrowing/records/1400（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1733年にハンブルクでテレマン自身が予約出版した**器楽曲集。原題は《ミュジック・ド・ターブル》（Musique de table）で、7冊のパート譜として刊行された。
 > - **3つの「プロダクション」**からなり、それぞれが**序曲（組曲）・四重奏曲・協奏曲・トリオ・独奏ソナタ・終曲**の6曲を同じ順序で収める。全18曲。

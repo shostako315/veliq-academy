@@ -1,5 +1,7 @@
 ---
 title: シュトックハウゼン 3群の管弦楽のための《グルッペン》
+seo_title: "シュトックハウゼン《グルッペン》の解説"
+description: "109人の奏者を3群に分けて聴衆の前方・左・右に置き、3人の指揮者が異なるテンポを同時に振る約24分の管弦楽曲。1955〜57年に書かれ、1958年3月24日にケルンで初演された。"
 slug: stockhausen-gruppen
 section: works
 summary: 1955〜57年に書かれた、109人の奏者と3人の指揮者のための管弦楽曲。1958年3月24日にケルンで、ケルン放送交響楽団をブーレーズ、マデルナ、シュトックハウゼンの3人が指揮して初演した。3群の管弦楽は聴衆の前方・左・右に置かれ、多くの部分で異なるテンポを同時に奏する。
@@ -23,7 +25,6 @@ sources:
   - "Jānis Petraškevičs「About the Basic Principles of Serial Organization of Gruppen by Karlheinz Stockhausen」Mūzikas akadēmijas Raksti 6, 2024, pp. 235–263 の要旨（群による作曲、集合の現象、新しい時間の概念）. https://jvlma.rta.lv/index.php/mar/article/view/178（閲覧日 2026-11-07）"
   - "London Sinfonietta「Stockhausen: Gruppen」公演プログラム（issuu、2013年10月6日ロイヤル・フェスティヴァル・ホール）. https://issuu.com/londonsinfonietta/docs/gruppen_programme_redone/6（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1955〜57年**作曲。**109人**の奏者が3つの管弦楽（37人・36人・36人）に分かれ、それぞれに指揮者が付く。
 > - **1958年3月24日**、ケルンでケルン放送交響楽団により初演された。指揮は**ピエール・ブーレーズ、ブルーノ・マデルナ、シュトックハウゼン**の3人である。

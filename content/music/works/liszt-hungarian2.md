@@ -1,5 +1,7 @@
 ---
 title: リスト ハンガリー狂詩曲第2番 嬰ハ短調 S.244/2
+seo_title: "リスト ハンガリー狂詩曲第2番 S.244/2の解説"
+description: "遅い「ラッサン」と速い「フリスカ」の2部分からなる約10〜13分のピアノ曲。19曲のハンガリー狂詩曲の第2番で、1847年に作曲され、1851年に出版された。管弦楽版もある。"
 slug: liszt-hungarian2
 section: works
 summary: リストの19曲のハンガリー狂詩曲の第2番。1847年に作曲され、1851年にライプツィヒのゼンフから「テレキ伯に」の献辞を付けて出版された。遅い「ラッサン」と速い「フリスカ」の2部分からなり、のちにドップラーとの共同で管弦楽版（ニ短調）が作られた。
@@ -21,7 +23,6 @@ sources:
   - "Alfred Music / Kalmus「Hungarian Rhapsody No. 2, S.244/2 (also S.359/4) [Doppler]」（管弦楽版の編成、ニ短調、ドップラーの管弦楽化とリストの手直し）. https://www.alfred.com/36-A518301（閲覧日 2026-11-07）"
   - "forte-piano-pianissimo「Liszt Hungarian Rhapsody」（録音の一覧と年、パデレフスキの1910年録音のカデンツァ、リスト＝ホロヴィッツ版）. https://forte-piano-pianissimo.com/LisztHungarianRhapsody.html（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - リスト（Franz Liszt）の19曲のハンガリー狂詩曲の第2番。1847年に作曲され、1851年にライプツィヒのバルトルフ・ゼンフ（Bartholf Senff）から出版された。初版には「テレキ伯に（Au comte Ladislas Teleky）」と記されている。
 > - 遅い「ラッサン」と速い「フリスカ」の2部分からなる。ラッサンは嬰ハ短調、フリスカは嬰ヘ短調で始まり嬰ヘ長調で終わる。

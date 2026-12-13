@@ -1,5 +1,7 @@
 ---
 title: ヨーゼフ・シュトラウス ワルツ《天体の音楽》作品235
+seo_title: "ヨーゼフ・シュトラウス ワルツ《天体の音楽》の解説"
+description: "ヨーゼフ・シュトラウスが1868年に書いた約9分のワルツ。作品235、ニ長調。1868年1月21日にウィーンのゾフィーエンザールで初演され、同年ウィーンのシュピーナから出版された。"
 slug: strauss-josef-spharenklange
 section: works
 summary: ヨーゼフ・シュトラウスが1868年に書いたワルツ。1868年1月21日、ウィーンのゾフィーエンザールで初演され、同年ウィーンのシュピーナから出版された。演奏時間は約9分。
@@ -15,7 +17,6 @@ sources:
   - "IMSLP「Sphärenklänge Walzer, Op.235 (Strauss, Josef)」General Information（調、作曲年1868、初演1868年1月21日ウィーンのゾフィーエンザール、初版1868年ウィーンのシュピーナ［管弦楽版とピアノ独奏版］、編成、平均9分）. https://imslp.org/wiki/Sph%C3%A4renkl%C3%A4nge_Walzer,_Op.235_(Strauss,_Josef)（閲覧日 2026-11-18）"
   - "Werner Bodendorff「Strauss, Josef」Neue Deutsche Biographie 25 (2013), S. 500–501（主要作品としての《天体の音楽》作品235、1868年）. https://www.deutsche-biographie.de/sfz128467.html（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - [ヨーゼフ・シュトラウス](/music/composers/strauss-josef/)の1868年の作。初演は**1868年1月21日、ウィーンのゾフィーエンザール**。
 > - 楽譜は同年ウィーンのシュピーナから、管弦楽版とピアノ独奏版が出版された。

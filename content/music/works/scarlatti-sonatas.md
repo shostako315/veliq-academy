@@ -1,5 +1,7 @@
 ---
 title: スカルラッティ 鍵盤ソナタ集（K.1〜555）
+seo_title: "スカルラッティ 鍵盤ソナタ集（K.1〜555）の解説"
+description: "単一楽章の鍵盤ソナタ群で、カークパトリックの目録で555曲を数える。1曲約2〜7分。生前の出版は1738年の《チェンバロのための練習曲集》などに限られ、大半は写本で伝わる。"
 slug: scarlatti-sonatas
 section: works
 summary: ドメニコ・スカルラッティの単一楽章の鍵盤ソナタ群。カークパトリックの目録で555曲を数える。生前の出版は1738年ロンドンの《チェンバロのための練習曲集》（K.1〜30、ジョアン5世に献呈）などに限られ、大半は1742年から1757年にスペインで作られた写本（ヴェネツィア15巻496曲、パルマ15巻463曲）で伝わる。自筆譜は残っていない。
@@ -23,7 +25,6 @@ sources:
   - "Dominy Clements, Review: The Essential Scarlatti, Michael Korstick（CPO 555 473-2）, MusicWeb International, 2022年3月（録音日、ヘンレ版選集第4巻に基づく曲目と調、K.159《狩り》、K.208 Adagio e cantabile、K.380、K.247）. https://musicweb-international.com/classrev/2022/Mar/Scarlatti-essential-5554732.htm（閲覧日 2026-11-07）"
   - "Kate Bolton-Porciatti, Review: Yevgeny Sudbin plays D Scarlatti's Keyboard Sonatas（BIS-2138）, BBC Music Magazine, 2016年10月20日. https://www.classical-music.com/reviews/instrumental/yevgeny-sudbin-plays-d-scarlattis-keyboard-sonatas（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - ドメニコ・スカルラッティの鍵盤ソナタは、**カークパトリックの目録で555曲（K.1〜555）**。ほとんどが単一楽章の二部形式である。
 > - 生前の出版は、**1738年ロンドンの《チェンバロのための練習曲集》（K.1〜30）**などに限られる。この曲集はポルトガル王ジョアン5世に献呈された。

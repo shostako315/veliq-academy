@@ -1,5 +1,8 @@
 ---
 title: ベートーヴェン ピアノ・ソナタ第14番 嬰ハ短調 作品27-2《月光》
+seo_title: "ベートーヴェン ピアノ・ソナタ第14番《月光》の解説"
+description: "遅い第1楽章 Adagio sostenuto で始まり、Presto agitato の終楽章で終わる3楽章、約16分のピアノ・ソナタ。1801年に作曲された。「月光」の呼び名は作曲者のものではない。"
+aka: ["月光", "月光ソナタ"]
 slug: beethoven-moonlight
 section: works
 summary: 1801年に作曲され、1802年3月にウィーンのカッピから「幻想曲風ソナタ（Sonata quasi una fantasia）」の題で作品27-1とともに出版されたピアノ・ソナタ。伯爵令嬢ジュリエッタ（ユリエ）・グイチャルディに献呈。「月光」の呼び名は作曲者のものではなく、詩人レルシュタープの1823年の小説に由来するとされる。
@@ -23,7 +26,6 @@ sources:
   - "Freya Parr, „The best recordings of Beethoven's Moonlight Sonata“, BBC Music Magazine, 15 January 2020（コヴァセヴィチ1999、ルプー1972、ローゼンの言葉）. https://www.classical-music.com/features/recordings/best-recordings-beethovens-moonlight-sonata/（閲覧日 2026-11-07）"
   - "All Classical Research「Piano Sonata No. 14 in C-sharp minor, 'Moonlight,' Op. 27 No. 2」（ヴェーゲラー宛書簡の引用、グイチャルディの結婚）. https://research.allclassical.org/?p=1810（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1801年に作曲**され、**1802年3月**にウィーンの**カッピ**から「Sonata quasi una fantasia」の題で出版された（版番号879）。
 > - 献呈先は弟子の伯爵令嬢**ジュリエッタ（ユリエ）・グイチャルディ**。

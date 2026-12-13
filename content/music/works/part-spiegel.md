@@ -1,5 +1,7 @@
 ---
 title: ペルト 鏡の中の鏡
+seo_title: "ペルト 鏡の中の鏡の解説"
+description: "ヴァイオリンとピアノのための約10分の曲。ティンティナブリの2つの声部で組み立てられる。1978年にスピヴァコフの委嘱で書かれ、同年12月27日にモスクワ音楽院大ホールで初演された。"
 slug: part-spiegel
 section: works
 summary: 1978年にヴァイオリン奏者ウラディーミル・スピヴァコフの委嘱で書かれ、彼に献呈されたヴァイオリンとピアノのための曲。同年12月27日にモスクワ音楽院大ホールでスピヴァコフとボリス・ベフテレフが初演した。ペルトがエストニアを出国する前の最後期の作品で、のちにチェロ、ヴィオラ、コントラバス、アルト・フルートなど多くの楽器のための版が作られた。
@@ -22,7 +24,6 @@ sources:
   - "Alexander Lingas「Christian Liturgical Chant and the Musical Reorientation of Arvo Pärt」, in: Bouteneff, Engelhardt & Saler (eds.), Fordham University Press, 2020（ティンティナブリの定義：M声部とT声部）. https://openaccess.city.ac.uk/id/eprint/21531/3/Lingas%20Christian%20Liturgical%20Chant%20and%20the%20Musical%20Reorientation%20of%20Arvo%20P%C3%A4rt%20plain%20text.pdf（閲覧日 2026-11-07）"
   - "Katie Buzard「Happy 90th birthday, Arvo Pärt」, Illinois Public Media（WILL）Clef Notes, 2025年8月21日（ティンティナブリの名の由来、《フラトレス》の翌年の作曲、ピアノの上行するアルペッジョ）. https://will.illinois.edu/clefnotes/entry/happy-90th-birthday-arvo-paert（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1978年、ヴァイオリン奏者ウラディーミル・スピヴァコフの委嘱で書かれ、彼に献呈された**。ペルトがエストニアを出国する前に書いた最後期の作品のひとつである。
 > - 初演は**1978年12月27日、モスクワ音楽院大ホール**で、スピヴァコフ（ヴァイオリン）とボリス・ベフテレフ（ピアノ）による。

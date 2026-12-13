@@ -1,5 +1,7 @@
 ---
 title: ブルックナー 交響曲第7番 ホ長調 WAB107
+seo_title: "ブルックナー 交響曲第7番 WAB107の解説"
+description: "弦のトレモロの上でチェロが主題を弾いて始まる、ホ長調・約65分の交響曲。第2楽章のコーダはワーグナーの死を受けて書かれた。1884年12月30日、ライプツィヒでニキシュの指揮により初演された。"
 slug: bruckner-sym7
 section: works
 summary: 1881年9月から1883年9月にかけて作曲された交響曲。第2楽章のコーダはワーグナーの死を受けて書かれた。1884年12月30日にライプツィヒでアルトゥール・ニキシュの指揮で初演され、1885年に出版された。バイエルン王ルートヴィヒ2世に献呈。
@@ -21,7 +23,6 @@ sources:
   - "Kit Soden, „Bruckner | Symphony No. 7“, Timbre and Orchestration Resource（楽章の速度表示と調、トリオの表示、インバル盤の楽章開始時刻）. https://timbreandorchestration.org/learn-about-orchestration/scores-and-recordings/bruckner/symphony-no-7（閲覧日 2026-11-07）"
   - "Gramophone, review „Bruckner Symphony No.7“（ヤンソンス／バイエルン放送響2007年、比較として挙げられたジュリーニ1986年、カラヤン1989年、クナッパーツブッシュ1949年）. https://www.gramophone.co.uk/review/bruckner-symphony-no7（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1881年9月23日**に書き始められ、**1883年9月5日**に終楽章が完成した。
 > - 第2楽章（Adagio）を書いている最中の**1883年2月13日**にワーグナーが没し、ブルックナーはこの楽章を葬送の音楽で結んだ。4本の**ワーグナー・テューバ**が使われる。

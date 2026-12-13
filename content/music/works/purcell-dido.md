@@ -1,5 +1,7 @@
 ---
 title: パーセル オペラ《ディドとエネアス》 Z.626
+seo_title: "パーセル オペラ《ディドとエネアス》Z.626の解説"
+description: "テイトの英語台本による、プロローグと3幕のオペラ。最初に確認できる上演はチェルシーの女子寄宿学校でのもので、従来は1689年とされてきた。自筆譜は残っていない。"
 slug: purcell-dido
 section: works
 summary: ネイハム・テイトの英語台本による、プロローグと3幕のオペラ。上演が確認できる最初の記録はチェルシーのジョサイアス・プリーストの女子寄宿学校での上演で、従来は1689年とされてきたが、作曲を1683〜84年や1687年とする説もある。自筆譜は残らず、主な楽譜資料は1777年以降の筆写譜である。
@@ -23,7 +25,6 @@ sources:
   - "Review: Purcell Dido and Aeneas（Norman, Allen / ECO / Leppard, Philips 416 299-2）, Gramophone. https://gramophone.co.uk/review/purcell-dido-and-aeneas-14（閲覧日 2026-11-07）"
   - "Sarge Gerbode (ed.), Purcell, Dido and Aeneas Z626, No. 38, lutemusic.org（作品番号 Z626）. https://lutemusic.org/sources/PurcellH/Z626_dido_and_aeneas/38_when_i_am_laid_in_earth/pdf/38_when_i_am_laid_in_earth_VT.pdf（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **ネイハム・テイト（Nahum Tate）の英語台本による、プロローグと3幕のオペラ**。典拠はウェルギリウス『アエネーイス』第4巻と、テイト自身の戯曲《アルバの王ブルータス》（1678年）。
 > - 上演が確認できる最初の記録は、**チェルシーのジョサイアス・プリースト（Josias Priest）の女子寄宿学校**での上演である。年は台本に書かれておらず、従来の1689年説に対し、**1683〜84年に宮廷のために書かれたとする説**、**1687年末に学校で上演されたとする説**が出ている。

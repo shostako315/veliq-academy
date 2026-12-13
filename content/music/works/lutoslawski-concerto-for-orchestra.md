@@ -1,5 +1,7 @@
 ---
 title: ルトスワフスキ 管弦楽のための協奏曲
+seo_title: "ルトスワフスキ 管弦楽のための協奏曲の解説"
+description: "マゾフシェ地方の民謡を素材とする3楽章、約29分の管弦楽曲。終楽章はパッサカリア、トッカータとコラール。1954年に完成し、同年11月26日にロヴィツキ指揮ワルシャワ・フィルハーモニーが初演した。"
 slug: lutoslawski-concerto-for-orchestra
 section: works
 summary: 1950年にワルシャワ・フィルハーモニーの音楽監督ヴィトルト・ロヴィツキの求めで着手し、1954年に完成した3楽章の管弦楽曲。マゾフシェ地方の民謡を素材とし、1954年11月26日にロヴィツキ指揮ワルシャワ・フィルハーモニーが初演した。ロヴィツキに献呈。
@@ -20,7 +22,6 @@ sources:
   - "Arnold Whittall, review „Lutosławski Cello Concerto; Concerto for Orchestra“, Gramophone, June 2006（ヴィト指揮ワルシャワ・フィル、Dux DUX0499、比較に挙げられたトルトゥリエ〔Chandos〕、バレンボイム〔Erato〕、ヴィト〔Naxos〕）. https://gramophone.co.uk/review/lutoslawski-cello-concerto-concerto-for-orchestra（閲覧日 2026-11-07）"
   - "MusicWeb International, review of Chandos CHSA 5082（ガードナー指揮BBC交響楽団、2010年7月5〜6日ウォルサムストウ、27分51秒、ヴィト〔Naxos、1996/97年録音〕と作曲者〔EMI〕の録音との比較）. https://musicweb-international.com/classrev/2010/Dec10/Lutoslawski_Gardner_5082.htm（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - ワルシャワ・フィルハーモニーの音楽監督**ヴィトルト・ロヴィツキの求めで1950年に着手し、ほぼ4年をかけて1954年に完成**した。ロヴィツキに献呈。
 > - **1954年11月26日**、ワルシャワのローマ・ホールでロヴィツキ指揮ワルシャワ・フィルハーモニーが初演し、1955年に国家賞を受けた。

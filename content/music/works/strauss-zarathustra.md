@@ -1,5 +1,7 @@
 ---
 title: リヒャルト・シュトラウス 交響詩《ツァラトゥストラはかく語りき》 作品30
+seo_title: "R.シュトラウス《ツァラトゥストラはかく語りき》の解説"
+description: "序奏（日の出）で始まる大編成の交響詩。約33〜34分。冒頭は1968年の映画『2001年宇宙の旅』に使われた。ニーチェの著作により1896年に書かれ、同年11月27日にフランクフルトで初演された。"
 slug: strauss-zarathustra
 section: works
 summary: ニーチェの同名の著作に「自由に基づいて」書かれた大編成の交響詩。1896年2月4日にミュンヘンで着手され、同年8月24日に完成し、11月27日にフランクフルト・アム・マインで作曲者の指揮により初演された。同年ミュンヘンのヨーゼフ・アイブルから出版された。
@@ -18,7 +20,6 @@ sources:
   - "IRCAM, B.R.A.H.M.S. 作品データベース: Richard Strauss, Also sprach Zarathustra（作曲年1896年、Trenner 176、編成）. https://brahms-old.ircam.fr/en/works/work/36711（閲覧日 2026-11-07）"
   - "Pentatone, Also sprach Zarathustra, Rundfunk-Sinfonieorchester Berlin / Vladimir Jurowski, PTC 5187121（2023年8月11日発売、各部分の演奏時間）. https://www.pentatonemusic.com/product/also-sprach-zarathustra/（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1896年2月4日**にミュンヘンで着手、**8月24日**に完成。同年**11月27日**、フランクフルト・アム・マインで作曲者の指揮により初演された。
 > - 単一の楽章で、序奏（日の出）とニーチェの著作から取った8つの章題をもつ部分からなる。

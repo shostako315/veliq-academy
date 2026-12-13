@@ -1,5 +1,8 @@
 ---
 title: グレツキ 交響曲第3番 作品36《悲歌のシンフォニー》
+seo_title: "グレツキ 交響曲第3番《悲歌のシンフォニー》の解説"
+description: "ソプラノと管弦楽のための3楽章、約54分の交響曲。3つの楽章はどれも Lento で始まる。1976年にカトヴィツェで書かれ、1977年4月4日にロワイヤンの国際現代芸術祭で初演された。"
+aka: ["悲歌のシンフォニー"]
 slug: gorecki-symphony-3
 section: works
 summary: 南西ドイツ放送（バーデン＝バーデン）の委嘱で1976年10月30日から12月30日にカトヴィツェで書かれた、ソプラノと管弦楽のための3楽章の交響曲。1977年4月4日にロワイヤンの第14回国際現代芸術祭で、ヴォイトヴィチ独奏、ブール指揮南西ドイツ放送交響楽団により初演された。作曲者の妻に献呈。
@@ -21,7 +24,6 @@ sources:
   - "Siri Livingston, Interlude「The Extraordinary Story of Henryk Górecki's Symphony of Sorrowful Songs – Part I」2025年2月4日（1978年のポルスキェ・ナグラニア盤と1982年の再録音、ピアラ《ポリス》での無断使用とエラート盤、コッホ＝シュヴァン、ビルボード）. https://interlude.hk/the-extraordinary-story-of-henryk-goreckis-symphony-of-sorrowful-songs-part-i/（閲覧日 2026-11-07）"
   - "Classic FM「Henryk Górecki: Symphony No.3 ('Symphony of Sorrowful Songs')」（開局第1週の放送、品番 Nonesuch 7559 792822）. https://www.classicfm.com/composers/gorecki/music/symphony-no3-symphony-sorrowful-son/（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 南西ドイツ放送（Südwestfunk、バーデン＝バーデン）の委嘱により、**1976年10月30日から12月30日**にカトヴィツェで書かれた。作曲者の妻に献呈。
 > - **1977年4月4日**、フランスのロワイヤンで開かれた第14回国際現代芸術祭で、ステファニア・ヴォイトヴィチ独唱、エルネスト・ブール指揮南西ドイツ放送交響楽団により初演された。

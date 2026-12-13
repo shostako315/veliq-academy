@@ -1,5 +1,8 @@
 ---
 title: サン＝サーンス 交響曲第3番 ハ短調 作品78《オルガン付き》
+seo_title: "サン＝サーンス 交響曲第3番《オルガン付き》の解説"
+description: "オルガンと4手のピアノを加え、全体を2つの部分にまとめた、ハ短調・約35分の交響曲。ロンドンのフィルハーモニック協会の依頼で書かれ、1886年5月19日にロンドンで作曲者の指揮により初演された。"
+aka: ["オルガン付き"]
 slug: saint-saens-organ
 section: works
 summary: ロンドンのフィルハーモニック協会の依頼で1886年初めにパリとドイツで書かれた交響曲。1886年5月19日にロンドンのセント・ジェームズ・ホールで作曲者の指揮により初演され、同年11月にデュランから出版された。オルガンと4手のピアノを加え、全体を2つの部分にまとめている。リストの思い出に献呈。
@@ -20,7 +23,6 @@ sources:
   - "„Saint-Saëns: Symphony No 3 ‚Organ‘ Essential Recordings“, Hi-Fi News（推薦録音の演奏者とレーベル）. https://hifinews.com/content/saint-sa%C3%ABns-symphony-no-3-organ-essential-recordings-0（閲覧日 2026-11-07）"
   - "HIGHRESAUDIO, „Saint-Saëns Symphony No. 3 / Debussy: La Mer / Ibert: Escales – Berj Zamkochian, Boston Symphony Orchestra, Charles Munch“（録音年1956・1959、録音技師レイトン、プロデューサー・モー）. https://m.highresaudio.com/album/view/ziu2dd/berj-zamkochian-saint-sans-symphony-no-3-debussy-la-mer-ibert-escales（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - ロンドンのフィルハーモニック協会の名誉書記フランチェスコ・ベルジェ（Francesco Berger）の依頼で、1886年初めにパリとドイツで書かれた。サン＝サーンスにとって26年ぶりの交響曲である。
 > - 1886年5月19日、ロンドンのセント・ジェームズ・ホールで作曲者の指揮により初演された。パリ初演は1887年1月9日、パリ音楽院演奏協会の演奏会である。

@@ -1,5 +1,8 @@
 ---
 title: マーラー 交響曲第2番 ハ短調《復活》
+seo_title: "マーラー 交響曲第2番《復活》の解説"
+description: "終楽章でクロプシュトックの賛歌にマーラー自身の詩句を加えたテクストを独唱と合唱が歌う、5楽章・約80分の交響曲。全曲は1895年12月13日にベルリンで作曲者の指揮により初演された。"
+aka: ["復活"]
 slug: mahler-symphony-2
 section: works
 summary: 1888年に第1楽章が書かれ、1893年から1894年にかけて残りの楽章が書かれた5楽章の交響曲。1895年3月4日に第1〜3楽章が、同年12月13日に全曲が、いずれもベルリンで作曲者の指揮により初演された。終楽章ではクロプシュトックの賛歌にマーラー自身の詩句を加えたテクストを独唱と合唱が歌う。
@@ -23,7 +26,6 @@ sources:
   - "Gramophone「Gilbert Kaplan, Mahler expert, has died」（キャプランの経歴と2種の録音、シュタルク＝フォイトとの校訂版）. https://gramophone.co.uk/classical%20music%20news/article/gilbert-kaplan-mahler-expert-has-died（閲覧日 2026-11-07）"
   - "Gramophone「Top 10 Gustav Mahler symphony recordings」（ユロフスキ指揮ロンドン・フィル、2009年9月ロイヤル・フェスティヴァル・ホールのライヴ）. https://gramophone.co.uk/articles/top-10-gustav-mahler-symphony-recordings（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **第1楽章は1888年に交響詩《葬礼》（Todtenfeier）として書かれた**。第2〜4楽章は1893年夏、終楽章は1894年に書かれ、総譜は1894年12月に完成した。
 > - **終楽章は、1894年3月29日にハンブルクで行われたハンス・フォン・ビューローの葬儀で、クロプシュトックの賛歌「復活」を聴いたことから生まれた**。

@@ -1,5 +1,7 @@
 ---
 title: モンテヴェルディ 聖母マリアの夕べの祈り（1610年）
+seo_title: "モンテヴェルディ 聖母マリアの夕べの祈り（1610年）"
+description: "詩篇5曲、コンチェルト4曲、ソナタ、賛歌、2つのマニフィカトなど14曲からなる晩課の音楽。詩篇・賛歌・マニフィカトはグレゴリオ聖歌を定旋律に用いる。1610年9月にヴェネツィアで出版された。"
 slug: monteverdi-vespers
 section: works
 summary: 1610年9月、6声のミサ曲《その時》とともに1冊の曲集としてヴェネツィアのリッチャルド・アマディーノから出版され、教皇パウルス5世に献呈された晩課の音楽。詩篇5曲、コンチェルト4曲、ソナタ、賛歌、2つのマニフィカトなど14曲からなり、詩篇・賛歌・マニフィカトはグレゴリオ聖歌を定旋律に用いる。
@@ -15,7 +17,6 @@ sources:
   - "Tim Carter, „Claudio Monteverdi: A Chronology“, The Journal of Seventeenth-Century Music 18/1（1610年9月1日の出版、パウルス5世への献呈、10月のローマ行き、1613年8月15日の試験と19日の任命）. https://sscm-jscm.org/jscm-issues/volume-18-no-1/claudio-monteverdi-a-chronology/（閲覧日 2026-11-07）"
   - "Gustav Leonhardt discography, „1968 SAWT 9501/02-A Monteverdi Vespro“（ユルゲンス指揮、アーノンクールの楽器編成、1966年10月ウィーンのカジノ・ツェーゲルニッツ録音、テレフンケン1968年）. https://www.heinrichvontrotta.eu/Leonhardt/Label/Telefunken/1968-SAWT-9501-02-A-Monteverdi-Vespro.html（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1610年9月、ヴェネツィアのリッチャルド・アマディーノから、6声のミサ曲《その時》（Missa „In illo tempore“）と晩課のための14曲を収めた曲集として出版**され、教皇パウルス5世に献呈された。「聖母マリアの夕べの祈り」（Vespro della Beata Vergine）という題は、通奏低音パートにだけ記されている。
 > - 詩篇5曲と、その間に置かれたコンチェルト（独唱・重唱の小宗教曲）4曲、ソナタ、賛歌、2つのマニフィカトからなる。**詩篇・賛歌・マニフィカトはグレゴリオ聖歌を定旋律として用いる**。

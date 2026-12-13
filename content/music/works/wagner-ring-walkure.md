@@ -1,5 +1,7 @@
 ---
 title: ワーグナー ワルキューレの騎行（楽劇《ワルキューレ》第3幕より） WWV 86B
+seo_title: "ワーグナー「ワルキューレの騎行」の解説"
+description: "《ニーベルングの指環》の第1日《ワルキューレ》第3幕の冒頭の音楽。演奏会用版で約5分。演奏会では声部を除いた管弦楽版で演奏されることが多い。楽劇は1870年6月26日にミュンヘンで初演された。"
 slug: wagner-ring-walkure
 section: works
 summary: 《ニーベルングの指環》の第1日《ワルキューレ》第3幕の冒頭の音楽。楽劇の音楽は1854年12月に書き上げられ、管弦楽法はその約1年半後に完成した。全曲は1870年6月26日にミュンヘンの宮廷・国民劇場でフランツ・ヴュルナーの指揮で初演された。演奏会では声部を除いた管弦楽版で演奏されることが多い。
@@ -24,7 +26,6 @@ sources:
   - "Alan Blyth, Review: Wagner, Die Walküre Act 1 etc. (Fricsay), Myto 3MCD93381, Gramophone, March 1994（1951年ベルリンの放送録音）. https://gramophone.co.uk/review/wagner-die-walküre-etc（閲覧日 2026-11-07）"
   - "Berliner Philharmoniker, Digital Concert Hall, „Die Walküre: Walkürenritt“（レヴァイン指揮、ヴァルトビューネでの演奏）. https://www.digitalconcerthall.com/en/work/12013-11（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 楽劇《ワルキューレ》（《ニーベルングの指環》第1日）第3幕の冒頭の音楽で、ドイツ語では「Walkürenritt」と呼ばれる。岩山にワルキューレたちが集まる場面である。
 > - 楽劇の音楽は1854年12月に書き上げられ、管弦楽法はその約1年半後に完成した。全曲の初演は1870年6月26日、ミュンヘンの宮廷・国民劇場で、指揮はフランツ・ヴュルナー（Franz Wüllner）。

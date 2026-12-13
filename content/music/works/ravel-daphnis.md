@@ -1,5 +1,7 @@
 ---
 title: ラヴェル バレエ音楽《ダフニスとクロエ》
+seo_title: "ラヴェル バレエ音楽《ダフニスとクロエ》の解説"
+description: "歌詞のない混声合唱を伴う3部、約55分のバレエ音楽。第3部は〈夜明け〉で始まる。ディアギレフのバレエ・リュスの委嘱で書かれ、1912年6月8日にパリのシャトレ座で初演された。"
 slug: ravel-daphnis
 section: works
 summary: ディアギレフのバレエ・リュスの委嘱で1909年に着手し、1912年4月5日に管弦楽総譜を完成した3部からなるバレエ音楽。1912年6月8日にパリのシャトレ座でピエール・モントゥーの指揮、フォーキンの振付、ニジンスキーとカルサヴィナの主演で初演された。歌詞のない混声合唱を伴う。
@@ -19,7 +21,6 @@ sources:
   - "„Ravel’s Daphnis et Chloé: we delve into this sensuous masterpiece and its best recordings“, BBC Music Magazine / classical-music.com（1910年シーズンに間に合わなかった経緯、フォーキンとラヴェルの言葉の問題、終曲の5拍子、推薦録音）. https://www.classical-music.com/features/recordings/ravel-daphnis-et-chloe-guide-and-best-recordings（閲覧日 2026-11-07）"
   - "Encyclopædia Britannica, „Daphnis and Chloe (ballet by Fokine)“（フォーキンの帝室劇場への提案、ラヴェルの呼称）. https://www.britannica.com/topic/Daphnis-and-Chloe-ballet-by-Fokine（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - セルゲイ・ディアギレフ（Sergei Diaghilev）のバレエ・リュスの委嘱で1909年に着手し、ピアノ譜は1910年5月1日、管弦楽総譜は1912年4月5日に完成した。台本はミハイル・フォーキン（Michel Fokine）とラヴェルによる、ロンゴスの物語に基づく。
 > - 1912年6月8日、パリのシャトレ座でピエール・モントゥー（Pierre Monteux）の指揮、フォーキンの振付、レオン・バクスト（Léon Bakst）の美術、ヴァーツラフ・ニジンスキー（Vaslav Nijinsky）のダフニス、タマラ・カルサヴィナ（Tamara Karsavina）のクロエで初演された。

@@ -1,5 +1,7 @@
 ---
 title: コレッリ 合奏協奏曲集 作品6
+seo_title: "コレッリ 合奏協奏曲集 作品6の解説"
+description: "12曲の合奏協奏曲集。第1〜8番が教会協奏曲、第9〜12番が室内協奏曲で、第8番に「降誕祭の夜のために作られた」と記されている。没後の1714年にアムステルダムで出版された。"
 slug: corelli-op6
 section: works
 summary: コレッリが1712年12月3日の日付でプファルツ選帝侯ヨハン・ヴィルヘルムに献じ、没後の1714年にアムステルダムのエティエンヌ・ロジェから出版された12曲の合奏協奏曲集。第1〜8番が教会協奏曲、第9〜12番が室内協奏曲で、第8番に「降誕祭の夜のために作られた」と記されている。
@@ -20,7 +22,6 @@ sources:
   - "Harmonia Mundi「Corelli: Concerti grossi op. 6 / Ensemble 415, Chiara Banchini, Jesper Christensen」HMG501406.07（初出1992年、収録順と各曲の調・楽章名）. https://www.harmoniamundi.com/wp-content/uploads/pdf/corelli-concerti-grossi-op-6-HMG501406.07-fr.pdf（閲覧日 2026-11-07）"
   - "MusicWeb International, Review「Corelli Concerti Grossi Op. 6」（The Avison Ensemble / Pavlo Beznosiuk, Linn CKD411、2011年7月23〜30日ロンドン、セント・サイラス教会で録音）. https://musicweb-international.com/classrev/2012/Nov12/Corelli_concertos_CKD411.htm（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 12曲の合奏協奏曲集。献辞はローマで**1712年12月3日**に署名され、コレッリの没後、**1714年**にアムステルダムのエティエンヌ・ロジェから出版された。献呈先はプファルツ選帝侯ヨハン・ヴィルヘルム。
 > - 2つのヴァイオリンとチェロの独奏群（コンチェルティーノ）が必須で、大きな合奏（コンチェルト・グロッソ）は任意とされた。

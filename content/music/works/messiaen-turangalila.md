@@ -1,5 +1,7 @@
 ---
 title: メシアン トゥーランガリーラ交響曲
+seo_title: "メシアン トゥーランガリーラ交響曲の解説"
+description: "独奏ピアノとオンド・マルトノを伴う10楽章、約75〜80分の交響曲。クーセヴィツキー音楽財団の委嘱で1946〜48年に作曲され、1949年12月2日にバーンスタイン指揮ボストン交響楽団が初演した。"
 slug: messiaen-turangalila
 section: works
 summary: クーセヴィツキー音楽財団の委嘱で1946年7月17日から1948年11月29日にかけて作曲された、独奏ピアノとオンド・マルトノを伴う10楽章の交響曲。1949年12月2日、ボストンのシンフォニー・ホールでバーンスタイン指揮ボストン交響楽団により初演された。
@@ -23,7 +25,6 @@ sources:
   - "Gramophone, review「Messiaen Turangalila Symphony」（チョン指揮パリ・オペラ・バスティーユ管弦楽団、DG 431 781-2GH。1978年当時の演奏頻度）. https://gramophone.co.uk/review/messiaen-turangalila-symphony-4（閲覧日 2026-11-07）"
   - "Deutsche Grammophon「MESSIAEN Turangalîla-Symphonie Chung」（演奏者、発売日1991年9月30日）. https://www.deutschegrammophon.com/en/catalogue/products/messiaen-turangalla-symphonie-chung-9670（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **クーセヴィツキー音楽財団が1945年に委嘱**し、メシアンは1946年7月17日から1948年11月29日までかけて書いた。演奏時間は75〜80分。
 > - **独奏ピアノとオンド・マルトノ**を伴う10楽章。ピアノはイヴォンヌ・ロリオのために書かれた。

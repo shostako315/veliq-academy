@@ -1,5 +1,7 @@
 ---
 title: ガーシュウィン 《ラプソディ・イン・ブルー》
+seo_title: "ガーシュウィン《ラプソディ・イン・ブルー》の解説"
+description: "クラリネットのグリッサンドで始まる、独奏ピアノとジャズ・バンドのための約15分のラプソディ。管弦楽化はグローフェ。1924年2月12日、ニューヨークのエオリアン・ホールで作曲者の独奏により初演された。"
 slug: gershwin-rhapsody-in-blue
 section: works
 summary: ポール・ホワイトマンの依頼で1924年1〜2月に書かれた、独奏ピアノとジャズ・バンドのためのラプソディ。管弦楽化はファーディ・グローフェで、1924年2月12日にニューヨークのエオリアン・ホールで作曲者の独奏とホワイトマン楽団により初演された。グローフェは1926年と1942年に管弦楽版を作った。
@@ -19,7 +21,6 @@ sources:
   - "UC Santa Barbara Library, Discography of American Historical Recordings「Gramophone C-1395」（1927年4月21日、ガーシュウィンとポール・ホワイトマン・コンサート・オーケストラ、マトリクス CVE-30173 テイク8・CVE-30174 テイク6）. https://adp.library.ucsb.edu/index.php/objects/refer/78912（閲覧日 2026-11-07）"
   - "UC Santa Barbara Library, Discography of American Historical Recordings「Gramophone 5-0594 (Not issued)」（1927年4月21日、CVE-30173 テイク8、名前索引のホワイトマン、シルクレット、グローフェ）. https://adpprod2.library.ucsb.edu/index.php/objects/refer/171901（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **初演まで5週間の1924年1月7日に着手した**。ガーシュウィンは2台ピアノの形で書き、ホワイトマン楽団の編曲者ファーディ・グローフェが管弦楽化した。
 > - **初演は1924年2月12日、ニューヨークのエオリアン・ホール**。ポール・ホワイトマンの演奏会「近代音楽の実験」で、作曲者が独奏を弾いた。

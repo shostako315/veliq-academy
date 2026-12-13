@@ -1,5 +1,7 @@
 ---
 title: バッハ 平均律クラヴィーア曲集 第1巻 BWV846–869
+seo_title: "バッハ 平均律クラヴィーア曲集 第1巻の解説"
+description: "24のすべての長調・短調による前奏曲とフーガ24組の鍵盤曲集。全曲で約2時間。ケーテン宮廷楽長時代の1722年の日付をもつ自筆清書譜が残り、印刷譜の出版は没後の1800年頃である。"
 slug: bach-wtc1
 section: works
 summary: 24のすべての長調・短調による前奏曲とフーガ24組からなる鍵盤曲集。ケーテン宮廷楽長時代の1722年の日付をもつ自筆清書譜（ベルリン国立図書館 P 415）が残る。印刷譜の出版はバッハの没後、1800年頃である。
@@ -21,7 +23,6 @@ sources:
   - "Enjoy the Music.com, Review: Angela Hewitt, The Well-Tempered Clavier Books 1 & 2（Hyperion, 2008）（調の配列：ハ長調から同主短調、半音上へ）. https://www.enjoythemusic.com/magazine/music/1109/classical/bach.htm（閲覧日 2026-11-07）"
   - "Kirk McElhearn, Review: Bach, Well-Tempered Clavier Book I, Angela Hewitt（Hyperion CDA67301/2）, MusicWeb International, October 2001（1997年6月・12月、ハノーファー、116分37秒）. https://musicweb-international.com/classrev/2001/Oct01/Bach_WellT_Hewitt.htm（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - ハ長調から半音ずつ上がり、各調で長調・短調の順に並ぶ**前奏曲とフーガ24組**。1722年の日付をもつ自筆清書譜がベルリン国立図書館にある（Mus. ms. Bach P 415）。
 > - 表題は「学ぶことを望む音楽の若者の利益と使用のため、またこの分野にすでに熟達した人々の特別な楽しみのため」に書かれたと記す。

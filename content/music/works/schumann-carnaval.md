@@ -1,5 +1,7 @@
 ---
 title: シューマン 《謝肉祭》作品9
+seo_title: "シューマン《謝肉祭》作品9の解説"
+description: "アッシュ（Asch）の文字による4つの音から作られた22の小品からなる、約32分のピアノ曲集。1834〜35年に書かれ、1837年8月にライプツィヒで出版された。"
 slug: schumann-carnaval
 section: works
 summary: 1834年にツヴィッカウで書き始められ、1834〜35年の冬に清書されたピアノ独奏のための曲集。婚約者エルネスティーネ・フォン・フリッケンの故郷アッシュ（Asch）の文字による4つの音から作られ、22の小品からなる。1837年8月にライプツィヒのブライトコップフ・ウント・ヘルテルから出版され、ヴァイオリン奏者リピンスキに献呈された。
@@ -19,7 +21,6 @@ sources:
   - "Gramophone, Review: Schumann Carnaval, Op 9; Faschingsschwank aus Wien（バリーニ、コツィアン。〈パピヨン〉の基準としてのラフマニノフとアムラン）. https://gramophone.co.uk/review/schumann-carnaval-op-9-faschingsschwank-aus-wien（閲覧日 2026-11-08）"
   - "Eric Sams, Review: Schumann Carnaval op. 9（Michelangeli, HMV）, The Musical Times, February 1976, p. 143（ericsams.org 掲載）. https://ericsams.org/index.php/music-reviews/schumann/record-reviews/404-carnaval-op-9-three-pieces-from-album-for-the-young-op-68-michelangeli（閲覧日 2026-11-08）"
 ---
-
 > 要点
 > - 1834年にツヴィッカウで書き始められ、**1834〜35年の冬に清書**された。原題は《Fasching（ファッシング）。4つの音による小話》。
 > - 婚約者エルネスティーネ・フォン・フリッケンの故郷**アッシュ（Asch）**の文字を音名に読みかえた A–Es–C–H（As–C–H）が、ほとんどの曲の素材になっている。

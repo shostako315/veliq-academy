@@ -1,5 +1,7 @@
 ---
 title: シェーンベルク 浄夜 作品4
+seo_title: "シェーンベルク 浄夜 作品4の解説"
+description: "デーメルの同名の詩に基づく、5つの部分からなる約28分の弦楽六重奏曲。1899年9月に3週間で書かれ、1902年3月18日にウィーンで初演された。1917年と1943年に弦楽合奏版が作られた。"
 slug: schoenberg-verklarte
 section: works
 summary: リヒャルト・デーメルの詩集『女と世界』（1896年）所収の同名の詩に基づく弦楽六重奏曲。1899年9月にパイヤーバッハで3週間で書かれ、最終稿の日付は1899年12月1日。1902年3月18日にウィーンでロゼー四重奏団と2人の奏者により初演された。1917年と1943年に弦楽合奏版が作られた。
@@ -16,7 +18,6 @@ sources:
   - "AJ Harbison, Program notes, Kansas City Symphony, 20 June 2021（ウィーンの音楽協会による演奏の拒否と転回された9の和音、シェーンベルクの言葉、詩の筋、1943年版がよく演奏されること）. https://www.kcsymphony.org/wp-content/uploads/2021/06/PROGRAM-NOTES-June-20-Final.pdf（閲覧日 2026-11-07）"
   - "Brian Wise, Program note, Colorado Music Festival, 14 July 2024（1899年12月の提出、ツェムリンスキーの助力、作曲家団体の拒否と会員の言葉、ロゼー四重奏団、マーラー、デーメル宛の言葉）. https://coloradomusicfestival.org/july-14-bruckner-bicentennial-symphony-no-4/（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - リヒャルト・デーメル（Richard Dehmel）の詩集『女と世界（Weib und Welt）』（1896年）所収の詩「浄められた夜」に基づく。1899年9月、ゼメリング地方のパイヤーバッハで3週間で書かれ、最終稿の日付は1899年12月1日である。
 > - 1902年3月18日、ウィーンでロゼー四重奏団に、ウィーン・フィルのフランツ・イェリネク（Franz Jelinek、第2ヴィオラ）とフランツ・シュミット（Franz Schmidt、第2チェロ）が加わって初演された。

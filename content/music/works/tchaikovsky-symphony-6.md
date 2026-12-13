@@ -1,5 +1,8 @@
 ---
 title: チャイコフスキー 交響曲第6番 ロ短調 作品74《悲愴》
+seo_title: "チャイコフスキー 交響曲第6番 作品74《悲愴》の解説"
+description: "第2楽章が5/4拍子のワルツ風、終楽章が Adagio lamentoso で書かれた、ロ短調・約45〜50分の交響曲。1893年10月28日（新暦）に作曲者の指揮で初演され、作曲者はその9日後に没した。"
+aka: ["悲愴"]
 slug: tchaikovsky-symphony-6
 section: works
 summary: 1893年2月にスケッチが始まり、同年8月に総譜が完成した交響曲。1893年10月28日（新暦）にサンクトペテルブルクのロシア音楽協会の演奏会で作曲者の指揮により初演され、作曲者はその9日後に没した。甥のウラジーミル・ダヴィドフに献呈され、1894年にユルゲンソンから総譜が出版された。
@@ -20,7 +23,6 @@ sources:
   - "All Classical Portland, Research, „Symphony No. 6 in b minor, \"Pathétique,\" Op. 74“（ダヴィドフへの献呈と《子供のためのアルバム》、死因をめぐるオルローヴァの1980年の説。典拠は Grove Music Online の Wiley 項目）. https://research.allclassical.org/?p=2077（閲覧日 2026-11-07）"
   - "HIGHRESAUDIO, „Tchaikovsky: Symphony No. 6 – Mussorgsky: Prelude to Khovanshchina“, London Symphony Orchestra / Gianandrea Noseda, LSO Live（録音時期・会場、楽章の表示と時間）. https://www.highresaudio.com/en/album/view/85hhnm/london-symphony-orchestra-gianandrea-noseda-tchaikovsky-symphony-no-6-mussorgsky-prelude-to-khovanshchina（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 1893年2月16〜21日（新暦）にスケッチ、4月5日（新暦）に下書きを終え、7月末から管弦楽化して8月31日（新暦）の日付で総譜を仕上げた。
 > - 1893年10月28日（新暦。旧暦10月16日）、サンクトペテルブルクのロシア音楽協会第1回交響曲演奏会で、作曲者の指揮により初演された。チャイコフスキーは11月6日に没した。

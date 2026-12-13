@@ -1,5 +1,7 @@
 ---
 title: ヴェルディ オペラ《オテロ》
+seo_title: "ヴェルディ オペラ《オテロ》の解説"
+description: "シェイクスピアの『オセロー』をもとにボーイトが台本を書いた4幕の「抒情劇」。キプロスの港で始まり、デズデーモナの寝室で終わる。1887年2月5日、ミラノのスカラ座で初演された。"
 slug: verdi-otello
 section: works
 summary: シェイクスピアの『オセロー』をもとにボーイトが台本を書いた4幕の「抒情劇」。1884〜86年に作曲され、1887年2月5日にミラノのスカラ座で、フランコ・ファッチョの指揮、タマーニョのオテロで初演された。
@@ -18,7 +20,6 @@ sources:
   - "Ralph Moore「Verdi's Otello - A partial discographical survey」, MusicWeb International, 2019年3月（35種の録音、パリ上演のためのバレエと第3幕の短い代替合奏、ムーティ2011年盤での採用、バルビローリの父と祖父がトスカニーニと並んでチェロを弾いたこと、カラヤン1971年ザルツブルク・ライヴ）. https://www.musicweb-international.com/classrev/2019/Mar/Verdi-Otello-survey.htm（閲覧日 2026-11-08）"
   - "IMSLP「Otello (Verdi, Giuseppe)」（4幕、イタリア語、リコルディの総譜（1913年頃、版番号113955）、バレエ音楽の楽譜、〈クレド〉の単独出版（1888年頃））. https://cn.imslp.org/wiki/Otello_(Verdi,_Giuseppe)（閲覧日 2026-11-08）"
 ---
-
 > **要点**
 > - シェイクスピアの『オセロー』をもとに、アッリーゴ・ボーイト（Arrigo Boito）がイタリア語の台本を書いた4幕の「抒情劇（dramma lirico）」。《オテッロ》とも表記される。
 > - 1879年に出版社のジューリオ・リコルディ（Giulio Ricordi）が題材を持ちかけ、ヴェルディは1884年3月に第1幕に着手し、1886年まで作曲した。

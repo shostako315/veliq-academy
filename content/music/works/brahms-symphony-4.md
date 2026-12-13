@@ -1,5 +1,7 @@
 ---
 title: ブラームス 交響曲第4番 ホ短調 作品98
+seo_title: "ブラームス 交響曲第4番 作品98の解説"
+description: "終楽章が8小節の主題による30の変奏とコーダからなるパッサカリアで書かれた、ブラームス最後の交響曲。ホ短調、約40分。1885年10月25日、マイニンゲンで作曲者自身の指揮により初演された。"
 slug: brahms-symphony-4
 section: works
 summary: 1884年と1885年の夏にシュタイアーマルクのミュルツツーシュラークで作曲されたブラームス最後の交響曲。1885年10月25日にマイニンゲン宮廷劇場で作曲者自身の指揮により初演され、1886年10月にジムロックから出版された。終楽章は8小節の主題による30の変奏とコーダからなるパッサカリア（シャコンヌ）である。
@@ -21,7 +23,6 @@ sources:
   - 'Terry Barfoot, Review: Brahms, Symphonies Nos 3 & 4, Scottish Chamber Orchestra / Mackerras（Telarc CD-80465）, MusicWeb International, November 2005. https://www.musicweb-international.com/classrev/2005/Nov05/Brahms34__Mackerras%20CD80465.htm（閲覧日 2026-10-29）'
   - 'Review: Brahms, Symphonies Nos 1–4 etc., Scottish Chamber Orchestra / Mackerras（Telarc CD80450）, Gramophone, October 1997. https://gramophone.co.uk/review/brahms-symphonies-nos-1-4-academic-festival-overture（閲覧日 2026-10-29）'
 ---
-
 ## 成立
 
 ### ミュルツツーシュラークでの二夏

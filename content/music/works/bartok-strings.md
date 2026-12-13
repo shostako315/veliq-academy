@@ -1,5 +1,7 @@
 ---
 title: バルトーク 弦楽器、打楽器とチェレスタのための音楽 Sz.106
+seo_title: "バルトーク 弦楽器、打楽器とチェレスタのための音楽"
+description: "弦楽器を2群に分け、打楽器、ハープ、ピアノ、チェレスタを加えた4楽章、約27分の作品。パウル・ザッハーの委嘱で1936年に書かれ、1937年1月21日にバーゼルで初演された。"
 slug: bartok-strings
 section: works
 summary: パウル・ザッハーの委嘱により、バーゼル室内管弦楽団の創立10周年記念演奏会のために書かれた4楽章の作品。1936年9月7日に総譜が完成し、1937年1月21日にバーゼルでザッハー指揮の同楽団により初演された。弦楽器を2群に分け、打楽器、ハープ、ピアノ、チェレスタを加える。
@@ -23,7 +25,6 @@ sources:
   - "MusicWeb International, Review: Bartók, Concerto for Orchestra / Music for Strings, Percussion and Celesta, Chicago Symphony Orchestra / Fritz Reiner（RCA, 2004）（録音日・会場）. https://musicweb-international.com/classrev/2004/Oct04/Bartok_Reiner.htm（閲覧日 2026-11-07）"
   - "Gramophone, Review „Bartók Concerto; Music for Strings, Percussion & Celesta“（デュトワ／モントリオール響、バーンスタイン／ニューヨーク・フィル）. https://gramophone.co.uk/review/bart%C3%B3k-concerto-music-for-strings-percussion-celesta（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - パウル・ザッハーが1936年6月23日に依頼し、バルトークが6月27日に受諾した。総譜は1936年9月7日に完成した。
 > - 初演は1937年1月21日、バーゼルでザッハー指揮バーゼル室内管弦楽団。終楽章が繰り返された。

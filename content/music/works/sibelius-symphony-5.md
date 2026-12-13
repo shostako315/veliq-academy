@@ -1,5 +1,7 @@
 ---
 title: シベリウス 交響曲第5番 変ホ長調 作品82
+seo_title: "シベリウス 交響曲第5番 作品82の解説"
+description: "ティンパニのトレモロに続くホルンの呼びかけで始まる、変ホ長調・3楽章・約30〜35分の交響曲。1915年12月8日、作曲者50歳の誕生日に初演され、最終稿は1919年11月24日に初演された。"
 slug: sibelius-symphony-5
 section: works
 summary: 1914〜15年に作曲され、1915年12月8日、作曲者50歳の誕生日にヘルシンキで初演された交響曲。1916年と1919年に改訂され、3楽章の最終稿は1919年11月24日にヘルシンキで作曲者の指揮により初演された。1921年にコペンハーゲンのヴィルヘルム・ハンセンから出版。
@@ -19,7 +21,6 @@ sources:
   - "Gramophone, Review: Sibelius Symphony No 5（original 1915 version）; En Saga, Lahti SO / Vänskä, BIS-CD800（1915年稿の総譜は残らずパート譜から復元、冒頭のホルンの動機と終結の和音の欠如）. https://gramophone.co.uk/review/sibelius-symphony-no-5-original-1915-version-en-saga-op-9（閲覧日 2026-11-08）"
   - "Jan Smaczny, Review: Sibelius, Symphony No. 5（1915 & 1919 versions）, BIS-CD-863, BBC Music Magazine / Classical Music, 2012年1月20日（1915年稿の録音の最初の発売1996年）. https://www.classical-music.com/reviews/orchestral/sibelius-73（閲覧日 2026-11-08）"
 ---
-
 > 要点
 > - 1914年秋から1915年にかけて書かれ、1915年12月8日、シベリウス50歳の誕生日に作曲者の指揮でヘルシンキで初演された。この時は4楽章だった。
 > - 1916年12月8日にトゥルクで改訂稿、1919年11月24日にヘルシンキで3楽章の最終稿が、いずれも作曲者の指揮で初演された。

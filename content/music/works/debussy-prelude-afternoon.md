@@ -1,5 +1,7 @@
 ---
 title: ドビュッシー 《牧神の午後への前奏曲》
+seo_title: "ドビュッシー《牧神の午後への前奏曲》の解説"
+description: "フルートで始まる約10分の管弦楽曲。トランペット、トロンボーン、ティンパニを使わず、ハープ2台とアンティーク・シンバルを用いる。マラルメの詩に基づき、1894年12月22日にパリで初演された。"
 slug: debussy-prelude-afternoon
 section: works
 summary: マラルメの詩《半獣神の午後》に基づき、1892年から1894年にかけて作曲された管弦楽曲。1894年12月22日、パリのアルクール会館で国民音楽協会の演奏会においてギュスターヴ・ドレの指揮で初演され、1895年10月にフロモン社から出版された。トランペット、トロンボーン、ティンパニを含まない編成で、ハープ2台とアンティーク・シンバルを用いる。
@@ -24,7 +26,6 @@ sources:
   - "Gramophone, „Claude Debussy: Top 20 Recordings“（カラヤン／ベルリン・フィル、ウィルソン／シンフォニア・オブ・ロンドン）. https://gramophone.co.uk/feature/top-10-debussy-recordings（閲覧日 2026-11-07）"
   - "MusicWeb International, Review: Debussy Orchestral Works, Martinon（フランス国立放送管、サル・ワグラム、1973年2月・1974年4月、EMI。比較盤としてストコフスキー1957年 EMI）. https://musicweb-international.com/classRev/2006/Dec06/Debussy_Martinon_3652352_3652402.htm（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - マラルメ（Stéphane Mallarmé）の詩《半獣神の午後》に基づく。3部作として構想されたうち、前奏曲だけが書かれた。
 > - 1892年に着想され、1894年9月に管弦楽法が完成した。1894年12月22日・23日、パリのアルクール会館で国民音楽協会の演奏会においてギュスターヴ・ドレ（Gustave Doret）の指揮で初演され、アンコールされた。
