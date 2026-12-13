@@ -4,7 +4,7 @@ slug: concert-basics
 section: intro
 order: 4
 summary: 演奏会は約2時間で途中に休憩があり、拍手は曲全体が終わって指揮者が腕を下ろしてからが今の習慣で、服装の決まりはない。
-aliases: ["演奏会の楽しみ方", "拍手のタイミング", "曲目解説", "プログラムノート", "コンサートマナー"]
+aliases: ["演奏会の楽しみ方", "曲目解説", "プログラムノート", "コンサートマナー"]
 updated: 2026-12-13
 sources:
   - 'サントリーホール「コンサートマナー」（演奏中は客席に入れない、携帯電話、開演中の撮影・録音の禁止、拍手とブラボーは指揮者がタクトをおろすまで控える、咳、帽子、音の出る物） https://www.suntory.co.jp/suntoryhall/etiquette/ 閲覧日 2026-12-13'
@@ -41,7 +41,7 @@ sources:
 
 ### 服装
 
-**服装の決まりはない。** トロント交響楽団は、着心地のよいものでよいと案内している。[（Toronto Symphony Orchestra）](https://www.tso.ca/noteworthy/five-things-nobody-tells-you-about-going-to-the-symphony)
+**服装の決まりはない。** トロント交響楽団は、着心地のよいものでよいと案内している。[（Toronto Symphony Orchestra）](https://www.tso.ca/noteworthy/five-things-nobody-tells-you-about-going-to-the-symphony)避けたほうがよいもの、コートと荷物の扱いは[クラシックの演奏会に着ていく服](/music/intro/concert-dress-code/)にある。
 
 ### 着く時刻
 
@@ -98,7 +98,7 @@ sources:
 
 サントリーホールは、拍手と「ブラボー」は指揮者がタクトを下ろすまで控え、余韻も味わうよう案内している。[（サントリーホール）](https://www.suntory.co.jp/suntoryhall/etiquette/)静かに終わる曲では、指揮者が腕を止めたまま数秒動かないことがある。その間も演奏の一部である。
 
-迷ったときは、周りの客席に合わせればよい。[（Toronto Symphony Orchestra）](https://www.tso.ca/noteworthy/five-things-nobody-tells-you-about-going-to-the-symphony)
+迷ったときは、周りの客席に合わせればよい。[（Toronto Symphony Orchestra）](https://www.tso.ca/noteworthy/five-things-nobody-tells-you-about-going-to-the-symphony)曲の終わりの見分け方、間違えやすい曲、アンコールとカーテンコールは[拍手はいつするか](/music/intro/applause-timing/)に詳しい。
 
 ### 昔は演奏中にも拍手があった
 
