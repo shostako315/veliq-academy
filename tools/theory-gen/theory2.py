@@ -307,10 +307,10 @@ def page_chords():
     rows = []
     for k, q in TRIADS.items():
         c = chord(C4, q)
-        rows.append([k, f"{q[0]}3度＋{iname(c[1], c[2])}", "・".join(p.ja() for p in c), " ".join(str(x) for x in chord_semis(c)), code_name(c)])
+        rows.append([k, f"{q[0]}3度＋{iname(c[1], c[2])}", "・".join(p.ja() for p in c), "・".join(str(x) for x in chord_semis(c)), code_name(c)])
     for k, q in SEVENTHS.items():
         c = chord(C4, q)
-        rows.append([k, f"{triad_quality(c[:3])}＋根音から{q[2]}7度", "・".join(p.ja() for p in c), " ".join(str(x) for x in chord_semis(c)), code_name(c)])
+        rows.append([k, f"{triad_quality(c[:3])}＋根音から{q[2]}7度", "・".join(p.ja() for p in c), "・".join(str(x) for x in chord_semis(c)), code_name(c)])
     t_c = tbl(["和音", "組み立て", "ハを根音とした構成音", "根音からの半音数", "コードネーム"], rows)
 
     # 転回形

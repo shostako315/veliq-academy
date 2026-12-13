@@ -10,7 +10,7 @@
   function run() {
   [].forEach.call(document.querySelectorAll("table"), function (t) {
     if (t.closest("header,nav,footer,[role=presentation]")) return;
-    if (t.classList.contains("vq-stk") || t.classList.contains("vt-stack") || t.hasAttribute("data-stack") || t.hasAttribute("data-k2")) return;
+    if (t.classList.contains("vq-stk") || t.classList.contains("vt-stack") || t.hasAttribute("data-stack") || t.hasAttribute("data-k2") || t.hasAttribute("data-fit")) return;
     if (t.querySelector("input,select,textarea,button,table")) return;
     var rows = [].slice.call(t.rows); if (rows.length < 2) return;
     var head = t.tHead && t.tHead.rows.length ? t.tHead.rows[t.tHead.rows.length - 1] : null;
@@ -32,11 +32,16 @@
     });
     if (!tight) return;
     var heads = head ? [].map.call(head.cells, function (c) { return (c.textContent || "").trim(); }) : [];
+    /* 値の短い列（16px で段の半分に収まる）は .s：2つ横に並べる（2026-12-13） */
+    function dw(s) { var w = 0; for (var i = 0; i < s.length; i++) { var o = s.charCodeAt(i); w += o >= 0x2E80 ? 1 : s[i] === " " ? 0.3 : 0.6; } return w; }
+    var vmax = [];
+    body.forEach(function (r) { [].forEach.call(r.cells, function (c, k) { vmax[k] = Math.max(vmax[k] || 0, dw((c.textContent || "").trim())); }); });
     body.forEach(function (r) {
       [].forEach.call(r.cells, function (c, k) {
         if (k === 0) c.classList.add("vq-stk-h");
         else {
           if (ncol > 2 && heads[k]) c.setAttribute("data-label", heads[k]);
+          if (ncol > 2 && heads[k] && vmax[k] <= 10 && dw(heads[k]) <= 12.5) c.classList.add("s");
           if (!txt(c) && !c.querySelector("img,svg")) c.classList.add("vq-stk-e");
         }
       });
@@ -50,7 +55,7 @@
   function fit() {
   [].forEach.call(document.querySelectorAll("table"), function (t) {
     if (t.closest("header,nav,footer,[role=presentation]") || t.querySelector("input,select,textarea,button")) return;
-    if (t.classList.contains("vq-stk") || t.classList.contains("vt-stack") || t.classList.contains("vq-fit") || t.hasAttribute("data-stack")) return;
+    if (t.classList.contains("vq-stk") || t.classList.contains("vt-stack") || t.classList.contains("vq-fit") || t.hasAttribute("data-stack") || t.hasAttribute("data-fit")) return;
     var box = t.parentElement; if (!box) return;
     var over = function () { return Math.max(t.getBoundingClientRect().width, box.scrollWidth) - box.clientWidth; };
     var ncol = Math.max.apply(null, [].map.call(t.rows, function (r) { return r.cells.length; }).concat([0]));

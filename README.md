@@ -57,3 +57,8 @@ cd veliq-academy && python3 -m http.server 8080
 ## 2026-12-13 の変更（入門）
 - 入門の分野：音楽 `content/music/intro/<slug>.md` → `/music/intro/<slug>/`、美術 `content/art/basics/<slug>.md` → `/art/basics/<slug>/`（美術は section 名が音楽と重ならないよう `basics`）。前付けの `order` で読む順に並び、音楽・美術の学科トップの最初に「はじめての方へ」として出る
 - 見出しの手書き番号を外す処理が「1600年前後」「3種類の」のような数字で始まる見出しの数字まで消していたのを直した（番号は「1.」「2-1」のように区切りか空白が続くときだけ外す）
+
+## 2026-12-13 の変更（スマホの表・項目と値）
+- `tools/vq_mobile_tables.py`（build.py・build_en.py が `_net/vq_net.py` の表の処理の後に通す）：3列以上の表を、390px の本文幅に表のまま収まるか文字数から見積もる。収まる表は `data-fit`（スマホでも表のまま、一番長い列だけ折り返す）、収まらない表は `data-stack`（1行を1段に。列名13pxを値16pxの上に1行で置き、値の短い列 `.s` は2つ横に並べる）
+- 見た目は `assets/vq-ui.css` の末尾「vq-mobile」。`dl.va-meta`・目録の `.wk dl`・基本情報の表 `.va-kv` はラベルの列を一番長いラベルの幅で1行にした。目次の番号（2-5 など）を折らない
+- `assets/vq-stack.js`（Worker が組む目録の頁の表など、ビルドを通らない表）も同じ段の形で、`data-fit` の表には触らない
