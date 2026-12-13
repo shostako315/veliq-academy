@@ -62,9 +62,9 @@ sources:
 
 ### 出版と晩年（1716〜1733年）
 
-1716年に奏法書『クラヴサン奏法』（L'Art de toucher le clavecin）を出版した。[（Concise Oxford）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/couperin-francois)1717年に宮廷クラヴサン奏者ダングルベール（Jean-Henri d'Anglebert）の職を継ぐ権利（survivance）を得た。[（Britannica）](https://www.britannica.com/print/article/140461)同じ1717年に「王の室内楽常任奏者」（Ordinaire de la musique de la chambre du roi）の称号を受けた。[（Baker's）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/couperin-francois-0)
+1716年に奏法書『クラヴサン奏法』（L'Art de toucher le clavecin）を出版した。[（Concise Oxford）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/couperin-francois)1717年に宮廷クラヴサン奏者ダングルベール（Jean-Baptiste-Henry d'Anglebert）の職を継ぐ権利（survivance）を得た。[（Britannica）](https://www.britannica.com/print/article/140461)同じ1717年に「王の室内楽常任奏者」（Ordinaire de la musique de la chambre du roi）の称号を受けた。[（Baker's）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/couperin-francois-0)
 
-1722年に《クラヴサン曲集》第3巻と《王宮のコンセール》、1724年に《趣味の融合》、1725年に《リュリ賛》、1726年に《諸国の人々》を出版した。[（Concise Oxford）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/couperin-francois)健康を損ない、1723年までにサン＝ジェルヴェの継承権を従弟ニコラに譲った。1730年にはダングルベールの継承権を娘マルグリット＝アントワネットに譲った。[（Britannica）](https://www.britannica.com/print/article/140461)マルグリット＝アントワネットは1731年から1733年まで父の代わりに王のクラヴサン奏者を務めた。Baker's 人名事典は、この職に就いた最初の女性とする。[（Baker's）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/couperin-francois-0)1730年に《クラヴサン曲集》第4巻を出版し[（Gramophone）](https://gramophone.co.uk/review/f-couperin-harpsichord-works)、1733年9月11日にパリで没した。[（Britannica）](https://www.britannica.com/print/article/140461)サン＝ジェルヴェの職は甥に引き継がれ、フランス革命まで一族が保った。[（Encyclopedia.com）](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/francois-couperin)
+1722年に《クラヴサン曲集》第3巻と《王宮のコンセール》、1724年に《趣味の融合》、1725年に《リュリ賛》、1726年に《諸国の人々》を出版した。[（Concise Oxford）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/couperin-francois)健康を損ない、1723年までにサン＝ジェルヴェの継承権を従弟ニコラに譲った。1730年にはダングルベールの継承権を娘マルグリット＝アントワネットに譲った。[（Britannica）](https://www.britannica.com/print/article/140461)マルグリット＝アントワネットは1731年から1733年まで父の代わりに王のクラヴサン奏者を務めた。Baker's 人名事典は、この職に就いた最初の女性とする。[（Baker's）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/couperin-francois-0)1730年に《クラヴサン曲集》第4巻を出版し[（Gramophone）](https://gramophone.co.uk/review/f-couperin-harpsichord-works)、1733年9月11日にパリで没した。[（Britannica）](https://www.britannica.com/print/article/140461)サン＝ジェルヴェの職は従弟ニコラに引き継がれ、フランス革命まで一族が保った。[（Encyclopedia.com）](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/francois-couperin)
 
 ## 作風
 
@@ -87,7 +87,7 @@ sources:
 | 作品 | 出版 | 内容 |
 |---|---|---|
 | 《クラヴサン曲集》第1巻 | 1713年 | 第1〜5オルドル |
-| 《クラヴサン曲集》第2巻 | 1716年（Baker's）／1717年（Concise Oxford） | 第6〜12オルドル |
+| 《クラヴサン曲集》第2巻 | 1716〜17年 | 第6〜12オルドル |
 | 『クラヴサン奏法』 | 1716年 | 奏法書 |
 | 《クラヴサン曲集》第3巻 | 1722年 | 第13〜19オルドル |
 | 《クラヴサン曲集》第4巻 | 1730年 | 第20〜27オルドル |
@@ -100,10 +100,10 @@ sources:
 |---|---|---|
 | 《王宮のコンセール》 | 1714〜15年作、1722年出版 | 4曲。王の日曜の演奏会のため |
 | 《趣味の融合、または新しいコンセール》 | 1724年 | 10のコンセール、「コレッリ」の大トリオ・ソナタを含む |
-| 《パルナッソス山、またはコレッリ賛》 | — | 大トリオ・ソナタ |
+| 《パルナッソス山、またはコレッリ賛》 | 1724年 | 大トリオ・ソナタ。《趣味の融合》とともに出版 |
 | 《リュリ賛》 | 1725年 | 「不滅のリュリを記念して」 |
 | 《諸国の人々》 | 1726年 | 2つのヴァイオリンとクラヴサンのための4つのオルドル |
-| 《ヴィオール曲集》 | — | 数字付き低音を伴う |
+| 《ヴィオール曲集》 | 1728年 | 数字付き低音を伴う |
 
 [（Concise Oxford）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/couperin-francois)[（Baker's）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/couperin-francois-0)
 
@@ -125,7 +125,7 @@ sources:
 
 ### 楽譜の刊行
 
-クラヴサン曲の最初の全集は、ブラームス（Johannes Brahms）とクリュザンダー（Friedrich Chrysander）が1871〜88年に編んだ。[（Concise Oxford）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/couperin-francois)全作品の『全集』（Œuvres complètes）12巻は、1933年にパリのリラバード社（L'Oiseau-Lyre）から出た。編集の中心はコーシー（Maurice Cauchie）で、ブリュノルド（Paul Brunold）、ガストゥエ（Amédée Gastoué）、テシエ（André Tessier）、シェフネル（André Schaeffner）が協力した。1968〜74年には「ル・ピュピトル」叢書で新しい版が出た。[（Baker's）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/couperin-francois-0)
+クラヴサン曲の最初の全集は、ブラームス（Johannes Brahms）とクリュザンダー（Friedrich Chrysander）が1871〜88年に編んだ。[（Concise Oxford）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/couperin-francois)全作品の『全集』（Œuvres complètes）12巻は、1933年にパリのオワゾー＝リール社（L'Oiseau-Lyre）から出た。編集の中心はコーシー（Maurice Cauchie）で、ブリュノルド（Paul Brunold）、ガストゥエ（Amédée Gastoué）、テシエ（André Tessier）、シェフネル（André Schaeffner）が協力した。1968〜74年には「ル・ピュピトル」叢書で新しい版が出た。[（Baker's）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/couperin-francois-0)
 
 ### 20世紀の作曲家
 
@@ -147,9 +147,7 @@ Gramophone 誌（1993年8月号）は、27のオルドルの全曲録音とし�
 
 ## もっと深く
 
-- **没日**：ブリタニカと Baker's は1733年9月11日、Encyclopedia.com の別の記事は9月12日とする。
 - **サン＝ジェルヴェ就任の年**：Baker's とオックスフォード音楽辞典は1685年とする。ブリタニカは父の死（1679年）に10歳ほどだったこと、18歳の誕生日（1686年11月）の少し前に職に就いたことを記す。Encyclopedia.com とブリタニカは1723年までに従弟ニコラに継承権を譲ったとするので、「没するまで在職」とする記述とは食い違う。
-- **《クラヴサン曲集》第2巻の年**：Baker's は1716年、オックスフォード音楽辞典は1717年とする。
 - **《ルソン・ド・テネブル》の年**：ヴェルサイユのプログラムと Encyclopedia.com は1714年、ブリタニカは1715年頃とする。Encyclopedia.com は、計画された9曲のうち現存するのが3曲だとする。
 - **「王の室内楽常任奏者」の称号**：Baker's とオックスフォード音楽辞典は1717年、Encyclopedia.com は1718年とする。Baker's はこれとは別に、1701年に「王の室内のクラヴサン奏者、礼拝堂のオルガン奏者」の称号を挙げる。
 - **1690年のオルガン・ミサの作者**：Baker's によれば、この曲集はかつて叔父のフランソワ・クープランの作とされていたが、その後の研究で大クープランの作とされた。

@@ -130,7 +130,6 @@ sources:
 
 ## もっと深く
 
-- **《恋は魔術師》の初演日と年**：人名事典は1915年4月2日とする。カタルーニャの百科事典は作品の年を1916年とする。人名事典は演奏会版を1916年としている。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/falla-y-matheu-manuel-maria-de)[（Gran Enciclopèdia Catalana）](https://www.enciclopedia.cat/gran-enciclopedia-catalana/manuel-de-falla-matheu)
-- **《三角帽子》と《ペドロ親方の人形芝居》の年**：カタルーニャの百科事典は《三角帽子》を1921年、《ペドロ親方の人形芝居》を1922年とし、人名事典は初演をそれぞれ1919年、1923年とする。[（Gran Enciclopèdia Catalana）](https://www.enciclopedia.cat/gran-enciclopedia-catalana/manuel-de-falla-matheu)[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/falla-y-matheu-manuel-maria-de)
+- **《恋は魔術師》の初演日**：1915年4月15日、マドリードのララ劇場である。演奏会版は1916年に初演された。
 - **グラナダへの移住の年**：人名事典は1919年、Oxford Song は1921年、アンダルシア州観光局は家に住んだ期間を1922〜36年とする。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/falla-y-matheu-manuel-maria-de)[（Oxford Song）](https://oxfordsong.org/composer/manuel-de-falla)[（Andalucía）](https://andalucia.org/en/granada-capital-of-the-memory-of-manuel-de-falla)
 - **グラナダを離れた時期**：カタルーニャの百科事典は1939年までグラナダに住んだとし、ブリタニカは1926年以後まずマヨルカに住んだとする。[（Gran Enciclopèdia Catalana）](https://www.enciclopedia.cat/gran-enciclopedia-catalana/manuel-de-falla-matheu)[（Britannica）](https://www.britannica.com/print/article/200829)

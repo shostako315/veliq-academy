@@ -48,8 +48,8 @@ sources:
 | 1910 | この頃から難聴が進む |
 | 1913 | 3月4日、オペラ《ペネロープ》をモンテカルロで初演 |
 | 1919 | 《マスクとベルガマスク》 |
-| 1920 | 音楽院の院長を退く |
-| 1922 | レジオン・ドヌール大十字章。ソルボンヌで祝賀の催し |
+| 1920 | 音楽院の院長を退く。レジオン・ドヌール大十字章 |
+| 1922 | ソルボンヌで祝賀の催し |
 | 1924 | 10月、弦楽四重奏曲を完成。11月4日、パリで肺炎により没する |
 
 ### パミエからニーデルメイエール校へ（1845〜1865年）
@@ -80,7 +80,7 @@ sources:
 
 ### 晩年（1920〜1924年）
 
-1922年にレジオン・ドヌール大十字章を受け[（EBSCO）](https://www.ebsco.com/research-starters/music/gabriel-faure/)、同年ソルボンヌで国家的な祝賀の催しが開かれた[（SFCV）](https://www.sfcv.org/learn/composer-gallery/gabriel-faure)。晩年には歌曲集《幻想の水平線》（1922年）、チェロ・ソナタ第2番（1922年）、ピアノ三重奏曲（1923年）を書いた[（MusicWeb International）](https://www.musicweb-international.com/Classpedia/Faure.htm)。弦楽四重奏曲を1924年10月に完成させ、その数週間後の11月4日にパリで肺炎のため没した[（Bärenreiter）](https://www.barenreiter.co.uk/prefaces/9790006544509.pdf)。葬儀は数日の議論の末に国葬とされ、マドレーヌ教会で行われ、《レクイエム》の管弦楽版が演奏された[（Interlude）](https://interlude.hk/?p=152926)。
+1920年にレジオン・ドヌール大十字章を受け[（EBSCO）](https://www.ebsco.com/research-starters/music/gabriel-faure/)、1922年にソルボンヌで国家的な祝賀の催しが開かれた[（SFCV）](https://www.sfcv.org/learn/composer-gallery/gabriel-faure)。晩年には歌曲集《幻想の水平線》（1922年）、チェロ・ソナタ第2番（1922年）、ピアノ三重奏曲（1923年）を書いた[（MusicWeb International）](https://www.musicweb-international.com/Classpedia/Faure.htm)。弦楽四重奏曲を1924年10月に完成させ、その数週間後の11月4日にパリで肺炎のため没した[（Bärenreiter）](https://www.barenreiter.co.uk/prefaces/9790006544509.pdf)。葬儀は数日の議論の末に国葬とされ、マドレーヌ教会で行われ、《レクイエム》の管弦楽版が演奏された[（Interlude）](https://interlude.hk/?p=152926)。
 
 ## 作風
 
@@ -117,7 +117,7 @@ sources:
 
 ### 室内楽
 
-ヴァイオリン・ソナタ第1番イ長調（1877年1月初演）、ヴァイオリンとピアノのための《子守歌》作品16（1880年初演）[（Henle）](https://henle.de/cn/Berceuse-op.-16/HN-1101)、ピアノ四重奏曲第1番ハ短調（1879年）・第2番ト短調（1886年）、チェロとピアノのための《エレジー》（ブリタニカでは1880年、管弦楽版1896年。MusicWeb は1883年、SFCV は1879年とする）、ピアノ五重奏曲第1番ニ短調（1906年）・第2番ハ短調（1921年）、ヴァイオリン・ソナタ第2番ホ短調（1917年）、チェロ・ソナタ第1番ニ短調（1918年）・第2番ト短調（1922年）、ピアノ三重奏曲ニ短調（1923年）、弦楽四重奏曲（1924年）[（MusicWeb International）](https://www.musicweb-international.com/Classpedia/Faure.htm)。
+ヴァイオリン・ソナタ第1番イ長調（1877年1月初演）、ヴァイオリンとピアノのための《子守歌》作品16（1880年初演）[（Henle）](https://henle.de/cn/Berceuse-op.-16/HN-1101)、ピアノ四重奏曲第1番ハ短調（1879年）・第2番ト短調（1886年）、チェロとピアノのための《エレジー》（1880年）、ピアノ五重奏曲第1番ニ短調（1906年）・第2番ハ短調（1921年）、ヴァイオリン・ソナタ第2番ホ短調（1917年）、チェロ・ソナタ第1番ニ短調（1918年）・第2番ト短調（1922年）、ピアノ三重奏曲ニ短調（1923年）、弦楽四重奏曲（1924年）[（MusicWeb International）](https://www.musicweb-international.com/Classpedia/Faure.htm)。
 
 ### ピアノ曲
 
@@ -125,7 +125,7 @@ sources:
 
 ### 歌曲
 
-100曲を超える。《夢のあとに》（1877年）、《イスファハンのばら》（1884年）、歌曲集《優しい歌》（1891〜92年）、《幻想の水平線》（1922年）[（Britannica）](https://www.britannica.com/EBchecked/topic/202792/Gabriel-Faure)、《ヴェルレーヌの5つの歌》（1890年）、《イヴの歌》（1906〜10年）、《閉ざされた庭》（1915〜18年）、《幻影》（1919年）[（MusicWeb International）](https://www.musicweb-international.com/Classpedia/Faure.htm)。
+100曲を超える。《夢のあとに》（1877年）、《イスファハンのばら》（1884年）、歌曲集《優しい歌》（1892〜94年）、《幻想の水平線》（1922年）[（Britannica）](https://www.britannica.com/EBchecked/topic/202792/Gabriel-Faure)、《ヴェルレーヌの5つの歌》（1890年）、《イヴの歌》（1906〜10年）、《閉ざされた庭》（1915〜18年）、《幻影》（1919年）[（MusicWeb International）](https://www.musicweb-international.com/Classpedia/Faure.htm)。
 
 ## 受容と演奏史
 
@@ -141,6 +141,6 @@ sources:
 
 - **自筆資料の所在**：フォーレの遺族は1978年に遺稿をフランス国立図書館（BnF）に寄贈した。ネクトゥーによれば、これは作品全体の自筆資料の半分から3分の2にあたり、1980年代にも追加の手稿がBnFに入った[（Bärenreiter）](https://www.barenreiter.co.uk/prefaces/9790006544509.pdf)。
 - **全集の編集方針**：全集は作曲者の最終意図に従い、初版・第2版の彫版段階での修正と、フォーレ自身の所有譜への書き込みを採る。校訂者の補いは小さな活字か角括弧で示す[（Bärenreiter）](https://www.barenreiter.co.uk/prefaces/9790006544509.pdf)。
-- **《レクイエム》と両親の死**：1885年の父の死、1887年の母の死との関係を指摘する解説がある[（Interlude）](https://interlude.hk/?p=152926)。一方、英国の合唱団向けの解説は、母の死を初演の直後としており、資料によって前後関係が異なる[（Choirs.org.uk）](https://www.choirs.org.uk/prognotes/faure%20requiem.htm)。
+- **《レクイエム》と両親の死**：1885年の父の死、1887年の母の死との関係を指摘する解説がある[（Interlude）](https://interlude.hk/?p=152926)。母の死は初演の前の1887年12月31日である[（Choirs.org.uk）](https://www.choirs.org.uk/prognotes/faure%20requiem.htm)。
 - **レンヌ時代の期間**：ヘンレ社の年表はレンヌのサン＝ソヴール教会を1866〜70年とし[（Henle）](https://henle.de/cn/Berceuse-op.-16/HN-1101)、SFCV は1866〜74年とする[（SFCV）](https://www.sfcv.org/learn/composer-gallery/gabriel-faure)。
 - **マドレーヌ教会の職の期間**：ブリュ・ザーヌ財団は聖歌隊長を1877〜1905年、正オルガン奏者を1896〜1905年とする[（Bru Zane）](https://bruzanemediabase.com/en/node/469)。院長就任の年に教会の職を離れたことになる。

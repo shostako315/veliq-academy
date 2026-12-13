@@ -130,7 +130,7 @@ sources:
 
 ### 映画音楽
 
-《コヤニスカッツィ》（1982年）、《ミシマ》（1984年）、《ポワカッツィ》（1987年）、《シン・ブルー・ライン》（1988年）、《キャンディマン》（1992年）、《クンドゥン》（1997年）、《トゥルーマン・ショー》（1998年）、《めぐりあう時間たち》（2002年）、《フォッグ・オブ・ウォー》（2003年）などがある。[（Encyclopedia.com）](https://encyclopedia.com/arts/educational-magazines/glass-philip-1937)《クンドゥン》《めぐりあう時間たち》《あるスキャンダルの覚え書き》でアカデミー賞にノミネートされ、《トゥルーマン・ショー》でゴールデングローブ賞を、《めぐりあう時間たち》で英国アカデミー賞（BAFTA）を受けた。[（Wise Music Classical）](https://wisemusicclassical.com/composer/short-bio/540)
+《コヤニスカッツィ》（1982年）、《ミシマ》（1985年）、《ポワカッツィ》（1988年）、《シン・ブルー・ライン》（1988年）、《キャンディマン》（1992年）、《クンドゥン》（1997年）、《トゥルーマン・ショー》（1998年）、《めぐりあう時間たち》（2002年）、《フォッグ・オブ・ウォー》（2003年）などがある。[（Encyclopedia.com）](https://encyclopedia.com/arts/educational-magazines/glass-philip-1937)《クンドゥン》《めぐりあう時間たち》《あるスキャンダルの覚え書き》でアカデミー賞にノミネートされ、《トゥルーマン・ショー》でゴールデングローブ賞を、《めぐりあう時間たち》で英国アカデミー賞（BAFTA）を受けた。[（Wise Music Classical）](https://wisemusicclassical.com/composer/short-bio/540)
 
 ## 受容と演奏史
 

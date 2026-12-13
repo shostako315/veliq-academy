@@ -2,7 +2,7 @@
 title: エリック・サティ
 slug: satie
 section: composers
-summary: 1866年5月17日にオンフルールで生まれ、1925年7月1日に没したフランスの作曲家。モンマルトルのキャバレー「シャ・ノワール」でピアニストとして働き、《ジムノペディ》（1888年）、《グノシエンヌ》（1890年）を書いた。1917年にバレエ・リュスのバレエ《パラード》、1924年にバレエ・スエドワのバレエ《本日休演（ルラーシュ）》を書いた。
+summary: 1866年5月17日にオンフルールで生まれ、1925年7月1日にパリで没したフランスの作曲家。モンマルトルのキャバレー「シャ・ノワール」でピアニストとして働き、《ジムノペディ》（1888年）、《グノシエンヌ》（1890年）を書いた。1917年にバレエ・リュスのバレエ《パラード》、1924年にバレエ・スエドワのバレエ《本日休演（ルラーシュ）》を書いた。
 updated: 2026-11-07
 sources:
   - "Encyclopædia Britannica「Erik Satie」（本名、生没年月日と場所、パリ音楽院を中退、カフェのピアニスト、1890年頃の薔薇十字、1893年のヴァラドン、1898年アルクイユ、1905年から3年間のスコラ・カントルムとダンディ・ルーセル、ドビュッシーとの約30年の親交、1887年《サラバンド》・1888年《ジムノペディ》・1890年《グノシエンヌ》の小節線と調号、1895年《貧者のミサ》、1903年《梨の形をした3つの小品》、1913年《ひからびた胎児》、《パラード》の振付・台本・美術と騒音の楽器、アポリネールの「シュルレアリスム」、1918年《ソクラート》、1919年《夜想曲》、1924年《本日休演》と《幕間》、「家具の音楽」、1917年頃の六人組、アルクイユ派、作風）. https://www.britannica.com/biography/Erik-Satie（閲覧日 2026-11-07）"
@@ -16,7 +16,7 @@ sources:
 ---
 
 > 要点
-> - **1866年5月17日オンフルール生まれ、1925年7月1日没**。1879年にパリ音楽院に入ったが、卒業しなかった。
+> - **1866年5月17日オンフルール生まれ、1925年7月1日パリ没**。1879年にパリ音楽院に入ったが、卒業しなかった。
 > - モンマルトルのキャバレー「シャ・ノワール」でピアニストとして働き、《ジムノペディ》（1888年）、《グノシエンヌ》（1890年）を書いた。1898年にアルクイユへ移った。
 > - 1905年から40歳近くでスコラ・カントルムに入り、ダンディとルーセルに学んだ。1911年にドビュッシーとラヴェルが作品を演奏し、名が知られた。
 > - バレエ《パラード》（1917年、コクトー、ピカソ、マシーン）、《ソクラート》（1918年）、バレエ《本日休演》（1924年、ピカビア、映画《幕間》はルネ・クレール）を書いた。
@@ -51,7 +51,7 @@ sources:
 | 1920 | 《家具の音楽》 |
 | 1923 | 周りの若い作曲家がアルクイユ派を名乗る |
 | 1924 | 12月、バレエ《本日休演》がシャンゼリゼ劇場で初演される（バレエ・スエドワ）。《メルキュール》 |
-| 1925 | 7月1日に没する |
+| 1925 | 7月1日、パリで没する |
 
 ### オンフルールと音楽院（1866〜1886年）
 
@@ -77,7 +77,7 @@ sources:
 
 1918年にプラトンの対話篇による《ソクラート》を書いた。[（Britannica）](https://www.britannica.com/biography/Erik-Satie)1923年には、アンリ・ソーゲ（Henri Sauguet）らがサティを囲んでアルクイユ派を名乗った。[（Schott）](https://www.schott-music.com/en/person/erik-satie)
 
-1924年、ロルフ・ド・マレ（Rolf de Maré）のバレエ・スエドワのために、フランシス・ピカビア（Francis Picabia）と組んでバレエ《本日休演》（Relâche）を書いた。サティとピカビアは幕間に観客を客席から外へ出すための映画を求め、ルネ・クレール（René Clair）に《幕間》（Entr'acte）を撮らせた。[（Centre Pompidou）](https://www.centrepompidou.fr/en/ressources/oeuvre/cByj8A)プロローグにはサティとピカビアが劇場の屋上に姿を見せる。[（Il Cinema Ritrovato）](https://festival.ilcinemaritrovato.it/en/film/entracte-1924)《本日休演》が最後の舞台作品となった。[（MusicWeb International）](https://musicweb.expert.services/classrev/2008/Apr08/Satie_corp_CDH55176.htm)サティは1925年7月1日に没した。
+1924年、ロルフ・ド・マレ（Rolf de Maré）のバレエ・スエドワのために、フランシス・ピカビア（Francis Picabia）と組んでバレエ《本日休演》（Relâche）を書いた。サティとピカビアは幕間に観客を客席から外へ出すための映画を求め、ルネ・クレール（René Clair）に《幕間》（Entr'acte）を撮らせた。[（Centre Pompidou）](https://www.centrepompidou.fr/en/ressources/oeuvre/cByj8A)プロローグにはサティとピカビアが劇場の屋上に姿を見せる。[（Il Cinema Ritrovato）](https://festival.ilcinemaritrovato.it/en/film/entracte-1924)《本日休演》が最後の舞台作品となった。[（MusicWeb International）](https://musicweb.expert.services/classrev/2008/Apr08/Satie_corp_CDH55176.htm)サティは1925年7月1日にパリで没した。
 
 ## 作風
 
@@ -158,8 +158,6 @@ sources:
 
 ## もっと深く
 
-- **没した場所**：ブリタニカはパリ[（Britannica）](https://www.britannica.com/biography/Erik-Satie)、Repertoire Explorer の序文はアルクイユとする。[（Repertoire Explorer）](https://repertoire-explorer.musikmph.de/wp-content/uploads/vorworte_prefaces/1899.html)本稿の年表では場所を書かなかった。
-- **《本日休演》の初演日**：ポンピドゥー・センターは《幕間》が上映された公演を1924年12月4日[（Centre Pompidou）](https://www.centrepompidou.fr/en/ressources/oeuvre/cByj8A)、イル・シネマ・リトロヴァートは初演を12月5日とする。[（Il Cinema Ritrovato）](https://festival.ilcinemaritrovato.it/en/film/entracte-1924)
 - **《ソクラート》の編成**：ブリタニカは4人のソプラノ、ショットは「声」とし、ピアノ伴奏版と室内管弦楽版を挙げる。
 - **スコラ・カントルムの期間**：ショットは1905〜1908年、ブリタニカは1905年から3年とする。
 - **《梨の形をした3つの小品》の年**：ブリタニカは1903年、ショットは1890〜1903年とする。

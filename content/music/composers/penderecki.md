@@ -48,10 +48,10 @@ sources:
 | 1984 | 9月、シュトゥットガルトで《ポーランド・レクイエム》をロストロポーヴィチが指揮 |
 | 1986 | ザルツブルク音楽祭でオペラ《黒い仮面》初演 |
 | 1987〜90 | クラクフ・フィルハーモニーの芸術監督 |
+| 1988 | チェロ協奏曲第2番でグラミー賞 |
 | 1991 | ミュンヘンでオペラ《ウブ王》初演 |
 | 1992 | 交響曲第4番でグロウメイヤー賞 |
-| 1996 | 交響曲第7番《エルサレムの七つの門》をエルサレム3000年祭で演奏 |
-| 1998 | チェロ協奏曲第2番でグラミー賞 |
+| 1996 | 交響曲第7番《エルサレムの七つの門》を作曲（1997年1月、エルサレム3000年祭で初演） |
 | 2004 | 高松宮殿下記念世界文化賞 |
 | 2013 | 5月21日、ルスワヴィツェのペンデレツキ・ヨーロッパ音楽センター開所 |
 | 2020 | 3月29日、クラクフの自宅で没する |
@@ -78,7 +78,7 @@ sources:
 
 1979〜80年に交響曲第2番《クリスマス》と《テ・デウム》を書いた。《ポーランド・レクイエム》は、1980年に独立自主管理労働組合「連帯」の委嘱で、1970年に射殺された労働者のグダニスクの記念碑の除幕のために書いた《ラクリモーサ》から始まった。《アニュス・デイ》は1981年のヴィシンスキ（Stefan Wyszyński）枢機卿の死の夜に書かれ、《レコルダーレ》はアウシュヴィッツで死んだコルベ（Maximilian Kolbe）に捧げられた。1984年9月、シュトゥットガルトでロストロポーヴィチ（Mstislav Rostropovich）がシュトゥットガルト放送交響楽団を指揮して演奏した。[（The Christian Science Monitor）](https://www.csmonitor.com/1984/1005/100553.html)のちに1993年と2005年に改訂された。[（IRCAM）](https://brahms-old.ircam.fr/en/krzysztof-penderecki)
 
-1982年から1987年までクラクフ音楽アカデミーの学長、1987年から1990年までクラクフ・フィルハーモニーの芸術監督を務めた。[（USC Polish Music Center）](https://polishmusic.usc.edu/?p=292)オペラ《黒い仮面》（ハウプトマン原作）は1986年にザルツブルク音楽祭で、《ウブ王》（ジャリ原作）は1991年にミュンヘンで初演された。[（IRCAM）](https://brahms-old.ircam.fr/en/krzysztof-penderecki)交響曲第7番《エルサレムの七つの門》はエルサレム市の委嘱で書かれ、1996年に「エルサレム3000年」の祝典で演奏された。[（USC Polish Music Center）](https://polishmusic.usc.edu/?p=292)
+1982年から1987年までクラクフ音楽アカデミーの学長、1987年から1990年までクラクフ・フィルハーモニーの芸術監督を務めた。[（USC Polish Music Center）](https://polishmusic.usc.edu/?p=292)オペラ《黒い仮面》（ハウプトマン原作）は1986年にザルツブルク音楽祭で、《ウブ王》（ジャリ原作）は1991年にミュンヘンで初演された。[（IRCAM）](https://brahms-old.ircam.fr/en/krzysztof-penderecki)交響曲第7番《エルサレムの七つの門》はエルサレム市の委嘱で書かれ、1997年1月に「エルサレム3000年」の祝典で初演された。[（USC Polish Music Center）](https://polishmusic.usc.edu/?p=292)
 
 1970年代からルスワヴィツェの館に住んで仕事をした。ここに設けられたペンデレツキ・ヨーロッパ音楽センターは2005年に設立され、2013年5月21日に開所した。[（Penderecki Centre）](https://penderecki-center.pl/en/about)2020年3月29日、長い病気ののちクラクフの自宅で没した。[（The Hollywood Reporter）](https://www.hollywoodreporter.com/news/krzysztof-penderecki-dead-composer-exorcist-shining-dies-at-86-1287334)
 
@@ -118,7 +118,7 @@ sources:
 |---|---|
 | チェロ協奏曲第1番 | 1967、改訂1972 |
 | ヴァイオリン協奏曲第1番 | 1976〜77 |
-| チェロ協奏曲第2番 | 1982。1998年グラミー賞 |
+| チェロ協奏曲第2番 | 1982。1988年グラミー賞 |
 | ヴィオラ協奏曲（チェロまたはクラリネットでも可） | 1983 |
 | ヴァイオリン協奏曲第2番《メタモルフォーゼン》 | 1992〜95 |
 | ピアノ協奏曲《復活》 | 2001、改訂2007 |
@@ -163,11 +163,11 @@ sources:
 
 ## 受容と演奏史
 
-《ルカ受難曲》のポーランド初演は、1999年4月22日にクラクフ・フィルハーモニーで、同年9月24日にワルシャワの秋で、いずれもチシュの指揮で行われた。[（Culture.pl）](https://culture.pl/en/work/st-lukes-passion-krzysztof-penderecki)録音には、ヴィト（Antoni Wit）指揮ワルシャワ国立フィルハーモニー管弦楽団・合唱団、ワルシャワ少年合唱団による2002年8〜9月の録音（Naxos 8.557149）がある。[（MusicWeb International）](https://musicweb-international.com/classrev/2004/Jan04/Penderecki_Luke.htm)ナガノ（Kent Nagano）指揮モントリオール交響楽団、クラクフ・フィルハーモニー合唱団、ワルシャワ少年合唱団による録音は BIS から出た（BIS2287）。グラモフォン誌の評は、この作品が《哀歌》を除くペンデレツキのどの作品よりも人々の記憶に残ってきたと記している。[（Gramophone）](https://gramophone.co.uk/review/penderecki-st-luke-passion-nagano)
+《ルカ受難曲》のポーランド初演は、1966年4月22日にクラクフ・フィルハーモニーで、同年9月24日にワルシャワの秋で、いずれもチシュの指揮で行われた。[（Culture.pl）](https://culture.pl/en/work/st-lukes-passion-krzysztof-penderecki)録音には、ヴィト（Antoni Wit）指揮ワルシャワ国立フィルハーモニー管弦楽団・合唱団、ワルシャワ少年合唱団による2002年8〜9月の録音（Naxos 8.557149）がある。[（MusicWeb International）](https://musicweb-international.com/classrev/2004/Jan04/Penderecki_Luke.htm)ナガノ（Kent Nagano）指揮モントリオール交響楽団、クラクフ・フィルハーモニー合唱団、ワルシャワ少年合唱団による録音は BIS から出た（BIS2287）。グラモフォン誌の評は、この作品が《哀歌》を除くペンデレツキのどの作品よりも人々の記憶に残ってきたと記している。[（Gramophone）](https://gramophone.co.uk/review/penderecki-st-luke-passion-nagano)
 
 ペンデレツキの音楽は映画にも用いられた。フリードキン（William Friedkin）は《エクソシスト》に《ルダンの悪魔》を含む4曲を使い、キューブリック（Stanley Kubrick）は《シャイニング》（1980年）に多くの作品を使った。リンチ（David Lynch）の《ワイルド・アット・ハート》（1990年）と《インランド・エンパイア》（2006年）、キュアロン（Alfonso Cuarón）の《トゥモロー・ワールド》（2006年）にも用いられた。[（The Hollywood Reporter）](https://www.hollywoodreporter.com/news/krzysztof-penderecki-dead-composer-exorcist-shining-dies-at-86-1287334)
 
-受賞は、1992年のグロウメイヤー賞（交響曲第4番）、1998年のグラミー賞（チェロ協奏曲第2番）、2004年の高松宮殿下記念世界文化賞などに及ぶ。[（Britannica）](https://www.britannica.com/biography/Krzysztof-Penderecki)グラミー賞は生涯に4回受け、最後は2016年の最優秀合唱演奏賞だった。[（The Hollywood Reporter）](https://www.hollywoodreporter.com/news/krzysztof-penderecki-dead-composer-exorcist-shining-dies-at-86-1287334)2006年にはポーランドの白鷲勲章を受けた。[（Schott）](https://www.schott-music.com/en/person/krzysztof-penderecki)
+受賞は、1988年のグラミー賞（チェロ協奏曲第2番）、1992年のグロウメイヤー賞（交響曲第4番）、2004年の高松宮殿下記念世界文化賞などに及ぶ。[（Britannica）](https://www.britannica.com/biography/Krzysztof-Penderecki)グラミー賞は生涯に4回受け、最後は2016年の最優秀合唱演奏賞だった。[（The Hollywood Reporter）](https://www.hollywoodreporter.com/news/krzysztof-penderecki-dead-composer-exorcist-shining-dies-at-86-1287334)2006年にはポーランドの白鷲勲章を受けた。[（Schott）](https://www.schott-music.com/en/person/krzysztof-penderecki)
 
 ## もっと深く
 

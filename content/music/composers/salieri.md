@@ -122,7 +122,7 @@ NDB は、ベートーヴェンとシューベルトがイタリア語の歌詞�
 
 ### モーツァルトをめぐる話
 
-Baker's 人名事典は、サリエリがモーツァルトを毒殺したという話を根拠のない作り話とし、それがプーシキン（Alexander Pushkin）の劇《モーツァルトとサリエリ》と、それに基づくリムスキー＝コルサコフ（Nikolai Rimsky-Korsakov）のオペラを生んだと記す。[（Encyclopedia.com）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/salien-antonio)ADB（1890年）も、サリエリが陰謀でモーツァルトの成功を妨げたという噂を取り上げ、毒殺説を証明されていないとして退けている。[（Deutsche Biographie）](https://www.deutsche-biographie.de/sfz77609.html)Hyperion の解説は、プーシキンの劇（1826年）の描き方がリムスキー＝コルサコフとシェーファー（Peter Shaffer）の《アマデウス》に受け継がれたと記す。[（Hyperion）](https://hyperion-records.co.uk/c.asp?c=C517)
+Baker's 人名事典は、サリエリがモーツァルトを毒殺したという話を根拠のない作り話とし、それがプーシキン（Alexander Pushkin）の劇《モーツァルトとサリエリ》と、それに基づくリムスキー＝コルサコフ（Nikolai Rimsky-Korsakov）のオペラを生んだと記す。[（Encyclopedia.com）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/salien-antonio)ADB（1890年）も、サリエリが陰謀でモーツァルトの成功を妨げたという噂を取り上げ、毒殺説を証明されていないとして退けている。[（Deutsche Biographie）](https://www.deutsche-biographie.de/sfz77609.html)Hyperion の解説は、プーシキンの劇（1830年）の描き方がリムスキー＝コルサコフとシェーファー（Peter Shaffer）の《アマデウス》に受け継がれたと記す。[（Hyperion）](https://hyperion-records.co.uk/c.asp?c=C517)
 
 ### 伝記と研究
 
