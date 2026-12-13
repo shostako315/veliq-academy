@@ -117,13 +117,11 @@ sources:
 
 > 要点
 >
-> - ==「<span lang="en">How can I go to the hall?</span>」ではなく「<span lang="en">How do I get to the hall?</span>」==
 > - 「<span lang="en">It's five minutes walk.</span>」ではなく「<span lang="en">It's a five-minute walk.</span>」
 > - 「<span lang="en">I'm losing.</span>」ではなく「<span lang="en">I'm lost.</span>」
 
 | 誤 | 正 | 理由 |
 |---|---|---|
-| <span lang="en">How can I go to the hall?</span> | <span lang="en">How do I get to the hall?</span> | 通じますが、<span lang="en">how do I get to</span> が自然です。 |
 | <span lang="en">It's five minutes walk.</span> | <span lang="en">It's a five-minute walk.</span> | <span lang="en">a five-minute walk</span> の形で言います。 |
 | <span lang="en">I'm losing.</span> | <span lang="en">I'm lost.</span> | 「迷った」は <span lang="en">I'm lost</span> です。 |
 
@@ -140,7 +138,3 @@ sources:
 ### 「道案内の命令文」では、何を押さえればよいですか
 
 道案内は <span lang="en">Go</span> 〜. / <span lang="en">Turn</span> 〜. / <span lang="en">Take</span> 〜. のように動詞で始まる命令文で返ってきます。失礼な言い方ではなく、案内の決まった形です。
-
-### 「<span lang="en">How can I go to the hall?</span>」はなぜ間違いですか
-
-正しくは「<span lang="en">How do I get to the hall?</span>」です。通じますが、<span lang="en">how do I get to</span> が自然です。
