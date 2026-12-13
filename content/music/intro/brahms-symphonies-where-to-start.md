@@ -6,6 +6,8 @@ order: 9
 summary: ブラームスの交響曲は4曲で、どれも4楽章、演奏時間は35〜45分である。ベートーヴェンの第九を知っているなら第1番、明るい調の曲からなら第2番、短い曲からなら第3番、変奏曲の終楽章を聴くなら第4番が入口になる。
 aliases: ["ブラームスの交響曲", "ブラームス 交響曲 おすすめ"]
 composer: brahms
+image: /assets/illust/a5-brahms4.webp
+image_alt: 机に並んだ4冊の楽譜と鉛筆、コーヒーの線画
 updated: 2026-12-13
 sources:
   - 'Robert Pascall, Preface. In: Johannes Brahms, Symphonie Nr. 1 c-moll op. 68, Studien-Edition HN 9851, G. Henle Verlag（1862年の第1楽章、1868年のアルペンホルンの旋律、1876年11月4日の初演、初演時の演奏時間） https://www.henle.de/media/97/5d/49/1690899702/9851-1690899702-sync.pdf 閲覧日 2026-10-29'

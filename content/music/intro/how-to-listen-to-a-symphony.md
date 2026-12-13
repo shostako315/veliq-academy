@@ -5,6 +5,8 @@ section: intro
 order: 8
 summary: 交響曲はふつう4つの楽章からなり、速い・遅い・舞曲風・速いの順に並ぶ。第1楽章の初めに出る2つの主題を覚え、それが形を変えて戻ってくるのを追うと、30〜45分の曲の現在地が分かる。
 aliases: ["交響曲の聴き方", "クラシックの聴き方"]
+image: /assets/illust/a4-kikikata.webp
+image_alt: 客席でオーケストラを聴く人の線画
 updated: 2026-12-13
 sources:
   - "Encyclopædia Britannica「Symphony summary」（定義、1750年ごろのメヌエットの楽章、4楽章の形） https://www.britannica.com/summary/symphony-music 閲覧日 2026-11-10"

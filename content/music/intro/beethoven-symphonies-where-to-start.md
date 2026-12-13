@@ -7,6 +7,8 @@ summary: ベートーヴェンの交響曲は9曲で、演奏時間は約26分�
 aliases: ["ベートーヴェンの交響曲", "ベートーヴェン 交響曲 おすすめ"]
 composer: beethoven
 concert: vo-vol3-2027-03
+image: /assets/illust/a6-beethoven9.webp
+image_alt: 棚に並んだ9冊の楽譜の線画
 updated: 2026-12-13
 sources:
   - 'Beethoven-Haus Bonn, Digital Archive「Sinfonie Nr. 1 (C-Dur) op. 21」（1800年4月2日の初演と曲目） https://www.beethoven.de/en/work/view/6058229033336832 閲覧日 2026-10-29'

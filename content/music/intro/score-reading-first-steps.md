@@ -5,6 +5,8 @@ section: intro
 order: 13
 summary: スコア（総譜）は、すべての楽器のパートを縦にそろえて書いた楽譜である。最初は旋律を受け持つ1段、多くは第1ヴァイオリンの段だけを目で追えば、録音についていける。
 aliases: ["スコアの読み方", "楽譜の読み方", "総譜の読み方"]
+image: /assets/illust/a9-score.webp
+image_alt: 譜面台のスコアと指揮棒の線画
 updated: 2026-12-13
 sources:
   - 'London College of Music Examinations（University of West London）「Theory of Music Information Booklet」2015年（スコアの段の並び、ホルンをトランペットの上に書くこと、独奏楽器と合唱の位置） https://lcme.uwl.ac.uk/media/pkqaf3bh/theory-of-music-information-booklet.pdf 閲覧日 2026-10-29'

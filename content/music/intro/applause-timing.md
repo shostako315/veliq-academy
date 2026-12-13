@@ -5,6 +5,8 @@ section: intro
 order: 7
 summary: クラシックの演奏会では、曲全体が終わり、指揮者が腕を下ろしてから拍手をする。楽章と楽章の間ではしないのが今の習慣で、最後の音が消える前に手を叩くのも避ける。
 aliases: ["拍手のタイミング", "楽章間の拍手", "カーテンコール", "アンコール"]
+image: /assets/illust/a3-hakushu.webp
+image_alt: 演奏を終えて礼をする奏者と拍手する客席の線画
 updated: 2026-12-13
 sources:
   - 'サントリーホール「コンサートマナー」（拍手とブラボーは指揮者がタクトをおろすまで控える、カーテンコールの撮影は公演ごとの掲示） https://www.suntory.co.jp/suntoryhall/etiquette/ 閲覧日 2026-12-13'

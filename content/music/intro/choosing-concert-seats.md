@@ -6,6 +6,8 @@ order: 12
 summary: オーケストラ全体の響きを聴くなら1階の後ろ寄りか2階の正面、奏者の近くで聴くなら1階の前方、ピアノの独奏者の手元を見るなら舞台に向かって左側の席を選ぶ。上の階ほど、楽器の並びが見渡せる。
 aliases: ["席の選び方", "座席の選び方", "コンサートホールの席"]
 concert: vo-vol3-2027-03
+image: /assets/illust/a8-seki.webp
+image_alt: 2階席から見下ろしたコンサートホールの線画
 updated: 2026-12-13
 sources:
   - 'Utah Symphony, Collette Cook「Where Should I Sit at Abravanel Hall?」2021年3月（響きがよいのは2階・3階の後方か1階の前から4分の3あたり、1階前方は指揮者とコンサートマスターの表情が見えるが見上げる形になる、ピアノの手元は左側の階上席、3階は全体が見渡せる） https://usuo.org/explore/2021/03/where-should-i-sit-at-abravanel-hall/ 閲覧日 2026-12-13'

@@ -5,6 +5,8 @@ section: intro
 order: 5
 summary: ベートーヴェンの交響曲第9番の第4楽章は、シラーの詩「歓喜に寄す」から選んだ6つの節に、ベートーヴェン自身の3行を足した歌詞を、4人の独唱と合唱が歌う。喜びが人を結び合わせ、すべての人が兄弟になるという内容である。
 aliases: ["第九の歌詞", "歓喜の歌", "歓喜に寄す", "An die Freude"]
+image: /assets/illust/a1-daiku.webp
+image_alt: 第九の合唱とオーケストラの線画
 updated: 2026-12-13
 sources:
   - 'IMSLP「Symphony No.9, Op.125 (Beethoven, Ludwig van)」（総譜。ショット社の初版〔1826年〕、ブライトコップフ・ウント・ヘルテルの旧全集版。第4楽章の歌詞、速度の指示、声部の割り当て） https://imslp.org/wiki/Symphony_No.9,_Op.125_(Beethoven,_Ludwig_van) 閲覧日 2026-12-13'
