@@ -182,7 +182,7 @@ sources:
 
 拍の分割を長短交互に動かす「ノート・イネガル」は、17・18世紀のフランスとドイツの慣習である。不均等の度合いは奏者の判断に任され、今日のバロック音楽の演奏でこれをどう用いるかには議論がある。[（The Concise Oxford Dictionary of Music）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/notes-inegales)
 
-古典派以降のテンポについては、作曲者自身のメトロノーム表示が手がかりになる。ベーテーヴェン・ハウスは、メルツェル（Johann Nepomuk Mälzel）がメトロノームを開発したのを1815年とし、ベートーヴェンが1818年にサリエリと連名で『一般音楽新聞』にメトロノームを推す広告を出したことを記している。ベートーヴェンの表示は今日しばしば速すぎると見られている。[（Beethoven-Haus Bonn）](https://www.beethoven.de/en/glossar_archiv/view/6222527068110848/Metronom)1817年12月17日の同紙には、交響曲第1〜8番の全楽章のテンポを作曲者がメトロノームで定めた表が載った。[（Henle 序文）](https://www.henle.de/media/59/80/94/1697725884/9802-1697725884-sync.pdf)
+古典派以降のテンポについては、作曲者自身のメトロノーム表示が手がかりになる。ベートーヴェン・ハウスは、メルツェル（Johann Nepomuk Mälzel）がメトロノームを開発したのを1815年とし、ベートーヴェンが1818年にサリエリと連名で『一般音楽新聞』にメトロノームを推す広告を出したことを記している。ベートーヴェンの表示は今日しばしば速すぎると見られている。[（Beethoven-Haus Bonn）](https://www.beethoven.de/en/glossar_archiv/view/6222527068110848/Metronom)1817年12月17日の同紙には、交響曲第1〜8番の全楽章のテンポを作曲者がメトロノームで定めた表が載った。[（Henle 序文）](https://www.henle.de/media/59/80/94/1697725884/9802-1697725884-sync.pdf)
 
 ### 通奏低音の編成
 

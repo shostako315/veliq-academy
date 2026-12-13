@@ -54,7 +54,7 @@ sources:
 
 メンデルスゾーンは指揮者としてバッハの音楽の復興に取り組んだ。[（Britannica）](https://www.britannica.com/art/conductor-music)
 
-パリでは、アブネック（François-Antoine Habeneck, 1781–1849）が1829年にパリ音楽院演奏協会（Société des concerts du Conservatoire）を創設した。ベートーヴェンの作品がフランスに紹介されたのは、主にアブネックの働きによる。アブネックはパリ・オペラ座で22年にわたって指揮し、ロッシーニ、マイアベーア、アレヴィ、ベルリオーズの作品を初演した。[（Britannica）](https://www.britannica.com/biography/Francois-Antoine-Habeneck)
+パリでは、アブネック（François-Antoine Habeneck, 1781–1849）が1828年にパリ音楽院演奏協会（Société des concerts du Conservatoire）を創設した。ベートーヴェンの作品がフランスに紹介されたのは、主にアブネックの働きによる。アブネックはパリ・オペラ座で22年にわたって指揮し、ロッシーニ、マイアベーア、アレヴィ、ベルリオーズの作品を初演した。[（Britannica）](https://www.britannica.com/biography/Francois-Antoine-Habeneck)
 
 ## 指揮の理論化——ベルリオーズとワーグナー
 
