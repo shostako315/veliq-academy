@@ -105,3 +105,18 @@
   - schiele-self-portrait-lantern：美術アカデミー在学「1907年から1909年」（入学を1906年とする資料が多い。ブリタニカの記述のまま）
   - vangogh-starry-night-rhone：MoMA の《星月夜》を「数か月後」とする（1888年9月→1889年6月で約9か月）
   - 展覧会の案内（会期・料金・休館日：hiroshige／leonardo-belle-ferronniere／millet／turner-avalanche／vangogh-starry-night-rhone／vangogh-undergrowth）は主催者の頁と照合していない
+
+## 語学（34本すべて読んだ：イタリア語17本・英語17本）
+
+例文・訳・文法の説明・カタカナの読み・誤答例を1行ずつ読んだ。例文の文法と綴り（アクセント記号、アポストロフィ、性数の一致、前置詞と冠詞の結合）、文化メモの事実（緊急番号、ボローニャのポルティコの世界遺産登録2021年、イギリスのグラスワイン125ml、サービス料12.5%など）に誤りは見つからなかった。
+
+### it/it-mercato
+- 直した：「Me ne dia tre.」の説明で ne を「それを」としていたのを「そのうち（を）」に（ne は「そのうちのいくつ」を受ける語。「それを」は lo／la）【知識】
+
+### そのほか33本（it：it-bar／it-chiacchiere／it-farmacia／it-hotel／it-museo／it-strada／it-teatro／it-telefono／it-treno／it-vino／trattoria／u0-numeri／u0-ore／u0-presentarsi／u0-saluti／u0-suono。en：cafe／concert／en-chat／en-museum／en-pharmacy／en-phone／en-shop／en-train／en-way／en-wine／hotel／restaurant／u0-greet／u0-num／u0-self／u0-sound／u0-time）
+- 直した点なし
+- 残した（誤りではないが、言い方として気になった所）：
+  - it/it-telefono「Avete posto più presto?」（通じるが、ふつうは prima を使う）
+  - it/it-museo「Si possono fotografare?」を誤りとする行（目的語が複数なら成り立つ形。単独の問いとしては si può が正しいので、そのまま）
+  - en/en-train「How long does it take to Oxford?」（to get to Oxford のほうが自然）
+  - en/cafe「I like it hot.」を誤答とする行（文としては正しい英語。注文の場面では不適、という趣旨）
