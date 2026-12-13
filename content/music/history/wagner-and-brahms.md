@@ -80,7 +80,7 @@ sources:
 | リヒャルト・ワーグナー（Richard Wagner） | — | バイロイト | 楽劇 |
 | ヨハネス・ブラームス（Johannes Brahms） | 1833年5月7日 ハンブルク — 1897年4月3日 ウィーン | ウィーン | 交響曲、協奏曲、室内楽、合唱曲 |
 
-==ブラームスは1896年5月のクララ・シューマンの死のあと《4つの厳粛な歌》を書き上げ、翌1897年4月にウィーンで没した。==[（Britannica）](https://www.britannica.com/biography/Johannes-Brahms/Maturity-and-fame)
+==ブラームスは1896年5月、クララ・シューマンの死の少し前に《4つの厳粛な歌》を書き上げ、翌1897年4月にウィーンで没した。==[（Britannica）](https://www.britannica.com/biography/Johannes-Brahms/Maturity-and-fame)
 
 ## 5. 作品
 

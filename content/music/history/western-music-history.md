@@ -154,7 +154,7 @@ sources:
 
 ## 初期の多声音楽とノートルダム楽派
 
-9世紀後半の理論書『ムジカ・エンキリアディス』（Musica enchiriadis）は、聖歌の旋律を4度か5度下で平行に歌う声部（オルガヌム声部）を付ける方法を述べる。フクバルト（Hucbald）の作とされることが多いが、「偽フクバルト」と呼ばれる別の人物とする研究者もいる。[（Britannica）](https://www.britannica.com/topic/Musica-enchiriadis)
+9世紀後半の理論書『ムジカ・エンキリアディス』（Musica enchiriadis）は、聖歌の旋律を4度か5度下で平行に歌う声部（オルガヌム声部）を付ける方法を述べる。かつてはフクバルト（Hucbald）の作とされたが、今日では作者不詳とされる。[（Britannica）](https://www.britannica.com/topic/Musica-enchiriadis)
 
 12世紀後半から13世紀前半（1175年頃–1225年頃）のパリのノートルダム大聖堂を中心とする作曲家群をノートルダム楽派という。[（Britannica）](https://www.britannica.com/art/Notre-Dame-school)
 
@@ -316,7 +316,7 @@ sources:
 
 19世紀には、自国の言語・歴史・民謡を題材とする音楽が各地で書かれた。
 
-- **ロシア**：グリンカ（Mikhail Glinka）のオペラ《皇帝に捧げた命》は1836年にサンクトペテルブルクで初演され、のちに《イワン・スサーニン》と改題された。今もレパートリーに残る最も古いロシアのオペラの一つである。[（Britannica）](https://www.britannica.com/topic/A-Life-for-the-Tsar)批評家スターソフ（Vladimir Stasov）は1867年5月24日にモスクワで開かれた演奏会の評で、出演したロシアの作曲家たちを「小さいがすでに力強い一団」と呼んだ。[（BBC Music Magazine）](https://www.classical-music.com/features/composers/mighty-handful-five-composers)これが、バラキレフ（Mily Balakirev）、キュイ（César Cui）、ムソルグスキー（Modest Mussorgsky）、リムスキー＝コルサコフ（Nikolai Rimsky-Korsakov）、ボロディン（Alexander Borodin）の5人の呼び名「力強い一団」になった。[（Britannica）](https://www.britannica.com/topic/The-Five)
+- **ロシア**：グリンカ（Mikhail Glinka）のオペラ《皇帝に捧げた命》は1836年にサンクトペテルブルクで初演され、のちに《イワン・スサーニン》と改題された。今もレパートリーに残る最も古いロシアのオペラの一つである。[（Britannica）](https://www.britannica.com/topic/A-Life-for-the-Tsar)批評家スターソフ（Vladimir Stasov）は1867年5月24日に開かれた演奏会の評で、出演したロシアの作曲家たちを「小さいがすでに力強い一団」と呼んだ。[（BBC Music Magazine）](https://www.classical-music.com/features/composers/mighty-handful-five-composers)これが、バラキレフ（Mily Balakirev）、キュイ（César Cui）、ムソルグスキー（Modest Mussorgsky）、リムスキー＝コルサコフ（Nikolai Rimsky-Korsakov）、ボロディン（Alexander Borodin）の5人の呼び名「力強い一団」になった。[（Britannica）](https://www.britannica.com/topic/The-Five)
 - **チェコ**：スメタナ（Bedřich Smetana）の連作交響詩《わが祖国》（Má vlast）は1874〜79年に書かれ、《ヴィシェフラド》《ヴルタヴァ（モルダウ）》《シャールカ》《ボヘミアの森と草原から》《ターボル》《ブラニーク》の6曲からなる。スメタナは作曲中に聴力を失った。全曲の初演は1882年11月5日、プラハで行われた。[（Boston Symphony Orchestra）](https://www.bso.org/works/smetana-vysehrad-moldau-ma-vlast)ドヴォルザーク（Antonín Dvořák）は1892〜95年にニューヨークのナショナル音楽院の院長を務め、交響曲第9番 ホ短調《新世界より》作品95を書いた。初演は1893年12月16日、カーネギー・ホールでザイドル（Anton Seidl）指揮ニューヨーク・フィルハーモニックによる。[（Adelaide Symphony Orchestra）](https://www.aso.com.au/?p=7304)ドヴォルザークは1893年5月、アメリカの作曲家は黒人の旋律を土台にすべきだという考えをニューヨークの新聞で公にした。[（Boston Symphony Orchestra）](https://www.bso.org/works/dvorak-symphony-no-9-from-the-new-world)
 - **フィンランド**：シベリウス（Jean Sibelius）の《フィンランディア》作品26は、ロシア帝国の2月の詔書に抗して1899年に開かれた報道の祭典のための曲を、1900年に改訂して初演したものである。[（Sibelius, Finnish Club of Helsinki）](https://www.sibelius.klubi.fi/english/musiikki/ork_finlandia.htm)
 
