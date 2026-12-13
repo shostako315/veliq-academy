@@ -1,5 +1,6 @@
 ---
 title: "ホテルにチェックイン（英語）——ロンドンのホテルで、チェックインと質問"
+seo_title: "ホテルにチェックイン（英語）｜フレーズと単語"
 slug: hotel
 section: en
 summary: "チェックインでは、予約の名前と泊数を伝えたあと、朝食や部屋のことを尋ねます。Is there 〜? と What time is 〜? が使えれば、たいていのことは聞けます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」英語・ホテルにチェックイン（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==予約は <span lang="en">I have a reservation under Tanaka for three nights.</span>==

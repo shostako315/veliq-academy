@@ -1,5 +1,7 @@
 ---
 title: 西洋音楽史の通史——古代ギリシャの音律論から20世紀後半まで
+seo_title: "西洋音楽史の通史｜古代ギリシャから20世紀後半まで"
+description: "古代ギリシャの音程比、グレゴリオ聖歌、ノートルダム楽派、ルネサンスのポリフォニー、オペラの誕生、バッハとヘンデル、古典派、標題音楽と国民楽派、十二音技法、戦後の音楽までを時代順にたどり、各時代の代表作を挙げる。"
 slug: western-music-history
 section: history
 summary: 古代ギリシャの音程比とテトラコルド、ボエティウス、グレゴリオ聖歌、ネウマとグイード、ノートルダム楽派、アルス・ノーヴァ、ルネサンスのポリフォニー、カメラータとオペラの誕生、バッハとヘンデル、古典派、標題音楽と国民楽派、十二音技法と新古典主義、戦後の偶然性と音群、ミニマル・ミュージック、スペクトル楽派までを時代順にたどり、各時代の代表作を挙げる。
@@ -112,7 +114,6 @@ sources:
   - 'Gramophone「A guide to Gérard Grisey''s music」（《パルシエル》1975年、《音響空間》の第3曲、トロンボーンの低いE） https://gramophone.co.uk/features/article/a-guide-to-gerard-grisey-s-music 閲覧日 2026-11-04'
   - 'Encyclopædia Britannica「Arvo Pärt」（ティンティナブリ様式、《アリーナのために》） https://www.britannica.com/biography/Arvo-Part 閲覧日 2026-11-03'
 ---
-
 ## 古代ギリシャの音楽理論
 
 古代ギリシャでは、音程を数の比で捉える考えと、耳で判断する考えが並び立った。ピュタゴラス音律は完全5度をすべて3:2の純正な比にとり、その結果、全音はすべて9:8（204セント）になる。[（Britannica）](https://www.britannica.com/art/tuning-and-temperament/Classic-tuning-systems)

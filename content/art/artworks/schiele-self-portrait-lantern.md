@@ -1,5 +1,7 @@
 ---
 title: 《ほおずきの実のある自画像》——シーレが1912年に描いた代表作
+seo_title: "シーレ《ほおずきの実のある自画像》｜レオポルト美術館"
+description: "エゴン・シーレの《ほおずきの実のある自画像》（1912年、ウィーン、レオポルト美術館）。頭と体を画面の縁が切り、ほおずきの赤が暗い部分に対する、板に油彩の小さな自画像（32.2×39.8cm）。"
 slug: schiele-self-portrait-lantern
 section: artworks
 summary: エゴン・シーレの《ほおずきの実のある自画像》（1912年、ウィーン、レオポルト美術館）。頭と体を画面の縁が切り、ほおずきの赤が暗い部分に対する、板に油彩の小さな自画像（32.2×39.8cm）。対になる《ヴァリー・ノイツィルの肖像》と見どころをまとめる。
@@ -19,7 +21,6 @@ sources:
   - 'Leopold Museum「Self-Portrait with Chinese Lantern Plant」Inv. 454 https://onlinecollection.leopoldmuseum.org/en/object/528-self-portrait-with-chinese-lantern-plant/ 閲覧日 2026-11-18'
   - 'Encyclopaedia Britannica「Egon Schiele」 https://www.britannica.com/biography/Egon-Schiele 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

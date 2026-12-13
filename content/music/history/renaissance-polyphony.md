@@ -1,5 +1,7 @@
 ---
 title: ルネサンスの声楽——ミサ曲、モテット、マドリガーレ
+seo_title: "ルネサンスの声楽｜ミサ曲・モテット・マドリガーレ"
+description: "15世紀のデュファイから16世紀末のラッスス、ビクトリア、ジェズアルドまで、無伴奏の多声の声楽を、ミサ曲・モテット・マドリガーレの3つのジャンルと、3つのミサの作り方に分けて、作曲家と作品の表で整理する。"
 slug: renaissance-polyphony
 section: history
 summary: 15世紀のデュファイから16世紀末のラッスス、ビクトリア、ジェズアルドまで、無伴奏の多声の声楽を、ミサ曲・モテット・マドリガーレの3つのジャンルと、定旋律・パラフレーズ・パロディの3つのミサの作り方に分け、宮廷と教会と印刷所という場、作曲家と作品の表で整理する。
@@ -25,7 +27,6 @@ sources:
   - 'Larousse, Dictionnaire de la musique「madrigal」（フロットラからの成立、1530年の最初の曲集、世代、ローレ） https://www.larousse.fr/encyclopedie/musdico/madrigal/168913 閲覧日 2026-10-30'
   - 'IMSLP「Musica Transalpina, Book 1 (Yonge, Nicholas)」（1588年の英語のマドリガーレ集） https://imslp.org/wiki/Musica_Transalpina,_Book_1_(Yonge,_Nicholas) 閲覧日 2026-10-30'
 ---
-
 ## 要点
 
 - ルネサンスの声楽は、典礼のための**ミサ曲**、ラテン語の宗教的な歌詞による**モテット**、各国語の世俗の歌である**シャンソン**と**マドリガーレ**に分けられる。

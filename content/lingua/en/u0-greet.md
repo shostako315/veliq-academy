@@ -1,5 +1,6 @@
 ---
 title: "あいさつ（英語）——会ったとき、別れるとき、お礼とおわび"
+seo_title: "あいさつ（英語）｜フレーズと単語"
 slug: u0-greet
 section: en
 summary: "英語のあいさつは、言葉をひとつ返すだけでなく、相手にも尋ね返すのが基本です。店に入ったとき、人に会ったとき、別れるときの決まった言い方をそろえます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」英語・あいさつ（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==<span lang="en">How are you?</span> には <span lang="en">Fine, thanks. And you?</span> と答えて尋ね返す==

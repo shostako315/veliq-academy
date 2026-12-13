@@ -1,5 +1,6 @@
 ---
 title: "演奏会のチケットと座席（英語）——ロンドンのロイヤル・アルバート・ホールで、チケットの受け取りから休憩まで"
+seo_title: "演奏会のチケットと座席（英語）｜フレーズと単語"
 slug: concert
 section: en
 summary: "演奏会では、窓口でのチケットの受け取り、クローク、座席、休憩中の会話までが一続きです。劇場ならではの言葉（stalls、interval、programme）を覚えます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」英語・演奏会のチケットと座席（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==予約したチケットの受け取りは <span lang="en">I'd like to pick up my tickets.</span>==

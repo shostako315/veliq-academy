@@ -1,5 +1,7 @@
 ---
 title: 《ブロードウェイ・ブギウギ》——モンドリアンがニューヨークで音楽のリズムを描いた絵
+seo_title: "モンドリアン《ブロードウェイ・ブギウギ》"
+description: "ピート・モンドリアンの《ブロードウェイ・ブギウギ》（1942〜43年、ニューヨーク近代美術館）。1940年に戦争を逃れてニューヨークに移った画家が、ブギウギの音楽のリズムを取り入れた127×127cmの油彩画。"
 slug: mondrian-broadway
 section: artworks
 summary: ピート・モンドリアンの《ブロードウェイ・ブギウギ》（1942〜43年、ニューヨーク近代美術館）。1940年に戦争を逃れてニューヨークに移った画家が、ブギウギの音楽のリズムを取り入れた127×127cmの油彩画。黒い線をやめて色の帯を細かい区画に分けた変化をまとめる。
@@ -19,7 +21,6 @@ sources:
   - 'The Museum of Modern Art「Broadway Boogie Woogie」73.1943 https://www.moma.org/collection/works/78682 閲覧日 2026-11-18'
   - 'Encyclopaedia Britannica「Piet Mondrian」 https://www.britannica.com/biography/Piet-Mondrian 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

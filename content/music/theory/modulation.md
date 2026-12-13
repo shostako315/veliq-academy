@@ -1,5 +1,6 @@
 ---
 title: 転調
+seo_title: "転調とは｜曲の途中で別の調に移るしくみ"
 slug: modulation
 section: theory
 order: 11
@@ -10,7 +11,6 @@ sources:
   - 'Open Music Theory 第1版（LibreTexts）「Key Signatures」 https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_1e_(Wharton_and_Shaffer_Eds)/01%3A_Fundamentals/1.10%3A_Key_Signatures 閲覧日 2026-12-08'
   - 'Steinberg Media Technologies「Bravura」（SMuFL 準拠の楽譜用フォント、SIL Open Font License 1.1） https://github.com/steinbergmedia/bravura 閲覧日 2026-12-08'
 ---
-
 曲の途中で主音が別の音に移り、新しい調が定まることを転調（modulation）という。転調した先の調で全終止などの終止が置かれると、新しい調が確かになる。短い間だけほかの調の和音を借りてすぐ戻るものは、転調と区別して一時的な転調（tonicization）と呼ぶ。
 
 ## 要点

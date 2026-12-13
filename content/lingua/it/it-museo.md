@@ -1,5 +1,6 @@
 ---
 title: "美術館で（イタリア語）——フィレンツェのウフィツィ美術館で、入館と館内のこと"
+seo_title: "美術館で（イタリア語）｜フレーズと単語"
 slug: it-museo
 section: it
 summary: "美術館では、予約の確認、荷物、撮影の可否、作品の場所を尋ねます。si può（〜してよいか）が使えると、たいていの確認ができます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」イタリア語・美術館で（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==予約した人は <span lang="it">Ho prenotato online.</span>、当日なら <span lang="it">Un biglietto intero, per favore.</span>==

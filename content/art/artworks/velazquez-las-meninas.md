@@ -1,5 +1,7 @@
 ---
 title: 《ラス・メニーナス》——ベラスケスが王女と侍女と自分を描いた宮廷の一室
+seo_title: "ベラスケス《ラス・メニーナス》｜プラド美術館"
+description: "ディエゴ・ベラスケスの《ラス・メニーナス（女官たち）》（1656年、プラド美術館）。マドリードの王宮アルカサルの「王子の間」で、マルガリータ王女と侍女たち、画家自身を描き、奥の鏡に国王夫妻が映る縦318cm・横276cmの油彩画。"
 slug: velazquez-las-meninas
 section: artworks
 summary: ディエゴ・ベラスケスの《ラス・メニーナス（女官たち）》（1656年、プラド美術館）。マドリードの王宮アルカサルの「王子の間」で、マルガリータ王女と侍女たち、画家自身を描き、奥の鏡に国王夫妻が映る縦318cm・横276cmの油彩画。人物と見どころをまとめる。
@@ -20,7 +22,6 @@ updated: 2026-11-18
 sources:
   - 'Museo Nacional del Prado「Las Meninas」 https://www.museodelprado.es/en/the-collection/art-work/las-meninas/9fdc7800-9ade-48b0-ab8b-edee94ea877f 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

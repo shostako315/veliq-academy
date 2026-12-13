@@ -850,6 +850,19 @@ def seo_of(a, title, desc):
     return str(a.get("seo_title") or title), str(a.get("description") or desc)
 
 
+def index_desc(n, arts):
+    """分野の一覧の説明：本数に続けて、収まる範囲（120字）で記事の題を並べる"""
+    d, names = f"{n}の記事{len(arts)}本。", []
+    for x in arts:
+        t = re.split(r"——", x["title"])[0].strip()
+        if len(d + "、".join(names + [t])) > (110 if len(names) + 1 < len(arts) else 119):
+            break
+        names.append(t)
+    if not names:
+        return d
+    return d + "、".join(names) + ("ほか。" if len(names) < len(arts) else "。")
+
+
 def app_href(cur=""):
     """「Veliq アプリで学ぶ」の行き先。音楽の頁は field=music、美術の頁は field=art を付ける（語学とトップは付けない）"""
     f = "music" if cur == "concerts" else fac_of(cur)
@@ -1681,7 +1694,7 @@ def build_indexes(S):
         ordered = any(x.get("order") for x in arts)
         if ordered:
             arts = sorted(arts, key=lambda x: (int(x.get("order") or 999),))
-        page(S, path, INDEX_TITLE.get(("music", s), n), f"{n}の記事{len(arts)}本。", bc + f'<header class="va-hd"><h1>{esc(n)}</h1><p class="va-lede">記事 {len(arts)}本。{"読む順。" if ordered else "新しい順。"}</p></header>' +
+        page(S, path, INDEX_TITLE.get(("music", s), n), index_desc(n, arts), bc + f'<header class="va-hd"><h1>{esc(n)}</h1><p class="va-lede">記事 {len(arts)}本。{"読む順。" if ordered else "新しい順。"}</p></header>' +
              rows([(a["path"], a["title"], a.get("summary")) for a in arts]), [bld], s,
              max(str(a.get("updated", "")) for a in arts) or None)
 
@@ -1714,7 +1727,7 @@ def build_art(S):
         ordered = any(x.get("order") for x in arts)
         if ordered:
             arts = sorted(arts, key=lambda x: (int(x.get("order") or 999),))
-        page(S, path, INDEX_TITLE.get(("art", s), n), f"{n}の記事{len(arts)}本。", bc + f'<header class="va-hd"><h1>{esc(n)}</h1><p class="va-lede">記事 {len(arts)}本。{"読む順。" if ordered else "新しい順。"}</p></header>' +
+        page(S, path, INDEX_TITLE.get(("art", s), n), index_desc(n, arts), bc + f'<header class="va-hd"><h1>{esc(n)}</h1><p class="va-lede">記事 {len(arts)}本。{"読む順。" if ordered else "新しい順。"}</p></header>' +
              rows([(a["path"], a["title"], a.get("summary")) for a in arts]), [bld], s,
              max(str(a.get("updated", "")) for a in arts) or None)
     path = "/art/"

@@ -1,5 +1,7 @@
 ---
 title: ロマン派の幕開け——シューベルト、メンデルスゾーン、シューマン、ベルリオーズ
+seo_title: "初期ロマン派｜シューベルト・メンデルスゾーン・シューマン"
+description: "1820年代から1840年代に、シューベルトのウィーン、メンデルスゾーンとシューマンのライプツィヒ、ベルリオーズのパリで何が書かれ、どこで演奏されたかを、4人の作曲家と代表作の表でまとめる。"
 slug: early-romantics
 section: history
 summary: 1820年代から1840年代に、シューベルトのウィーン、メンデルスゾーンとシューマンのライプツィヒ、ベルリオーズのパリで何が書かれ、どこで演奏されたかを、家庭とサロン・演奏会・批評・教育の4つの場に分けて整理し、4人の作曲家と代表作を表にまとめる。
@@ -15,7 +17,6 @@ sources:
   - "Encyclopædia Britannica「Symphonie fantastique, Op. 14」（1830年12月5日パリ初演、副題、5楽章、固定楽想、スミスソン）. https://www.britannica.com/topic/Symphonie-fantastique-Op-14（閲覧日 2026-11-03）"
   - "The Cleveland Orchestra, Prometheus Project「Symphony No. 5」（E. T. A. ホフマンの1810年の評論）. https://clevelandorchestra.com/archival-fed/prometheus-project/symphony-5（閲覧日 2026-11-03）"
 ---
-
 ## 要点
 
 - ロマン派の初期を担ったのは、**シューベルト**（1797–1828）、**メンデルスゾーン**（1809–1847）、**シューマン**（1810–1856）、**ベルリオーズ**（1803–1869）の4人である。

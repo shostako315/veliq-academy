@@ -1,5 +1,6 @@
 ---
 title: 《夏秋草図屏風》——酒井抱一が光琳の《風神雷神図屏風》の裏に描いた草花
+seo_title: "酒井抱一《夏秋草図屏風》｜東京国立博物館"
 slug: hoitsu-natsuaki-kusa
 section: artworks
 summary: 酒井抱一の《夏秋草図屏風》（東京国立博物館、重要文化財）。尾形光琳の《風神雷神図屏風》の裏に、銀地で夏と秋の草を描いた2曲1双。雷神の裏に雨に打たれる夏草、風神の裏に風になびく秋草を置いた組み立て、どこを見るかをまとめる。
@@ -22,7 +23,6 @@ sources:
   - '文化遺産オンライン「風神雷神図屏風」（尾形光琳筆） https://online.bunka.go.jp/heritages/detail/538828 閲覧日 2026-11-18'
   - '東京国立博物館「Flowering Plants of Summer and Autumn」A-11189 https://www.tnm.jp/modules/r_collection/index.php?controller=dtl&colid=A11189.2 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

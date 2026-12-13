@@ -1,5 +1,6 @@
 ---
 title: "時間と曜日（英語）——時刻、曜日、開いている時間"
+seo_title: "時間と曜日（英語）｜フレーズと単語"
 slug: u0-time
 section: en
 summary: "開館時間や開演時間、列車の時刻。時間のやりとりは旅のあらゆる場面に出てきます。時刻の言い方と、at・on・in の使い分けを押さえます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」英語・時間と曜日（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==時刻は <span lang="en">at ten</span>、曜日は <span lang="en">on Monday</span>、月や年は <span lang="en">in May</span> と前置詞が変わる==

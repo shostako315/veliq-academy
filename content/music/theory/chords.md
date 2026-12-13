@@ -1,5 +1,6 @@
 ---
 title: 和音
+seo_title: "和音とは｜三和音・七の和音・転回形・和音記号"
 slug: chords
 section: theory
 order: 8
@@ -10,7 +11,6 @@ sources:
   - 'Open Music Theory「Introduction to Harmony, Cadences, and Phrase Endings」 https://viva.pressbooks.pub/openmusictheory/chapter/intro-to-harmony/ 閲覧日 2026-12-08'
   - 'Steinberg Media Technologies「Bravura」（SMuFL 準拠の楽譜用フォント、SIL Open Font License 1.1） https://github.com/steinbergmedia/bravura 閲覧日 2026-12-08'
 ---
-
 高さの違う3つ以上の音を同時に鳴らしたものを和音（chord）という。西洋の和声では、3度ずつ積み重ねた和音を基本にする。
 
 ## 要点

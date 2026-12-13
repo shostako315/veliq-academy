@@ -1,5 +1,7 @@
 ---
 title: 《ゲルニカ》——ピカソが1937年のパリ万博スペイン館のために描いた大作
+seo_title: "ピカソ《ゲルニカ》｜ソフィア王妃芸術センター"
+description: "パブロ・ピカソの《ゲルニカ》（1937年、マドリード、ソフィア王妃芸術センター）。ドイツ空軍によるバスクの町への爆撃の報道を受け、1937年5月1日から6月4日にパリで描いた縦349.3cm・横776.6cmの油彩画。"
 slug: picasso-guernica
 section: artworks
 summary: パブロ・ピカソの《ゲルニカ》（1937年、マドリード、ソフィア王妃芸術センター）。ドイツ空軍によるバスクの町への爆撃の報道を受け、1937年5月1日から6月4日にパリで描いた縦349.3cm・横776.6cmの油彩画。第二次大戦中から1981年までニューヨーク近代美術館にあった経緯と見どころをまとめる。
@@ -20,7 +22,6 @@ sources:
   - 'Museo Nacional Centro de Arte Reina Sofía「Guernica」DE00050 https://www.museoreinasofia.es/en/collections/artwork/guernica-0/ 閲覧日 2026-11-18'
   - 'Encyclopaedia Britannica「Pablo Picasso」（summary） https://www.britannica.com/summary/Pablo-Picasso 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

@@ -1,5 +1,6 @@
 ---
 title: ヘンデルとヴィヴァルディ
+seo_title: "ヘンデルとヴィヴァルディ｜《メサイア》と《四季》の時代"
 slug: handel-and-vivaldi
 section: history
 summary: 同じ時代のヘンデルはロンドンの王室と劇場で《水上の音楽》や《メサイア》を、ヴィヴァルディはヴェネツィアの慈善院ピエタで《四季》などの協奏曲を書いた。
@@ -18,7 +19,6 @@ sources:
   - "Hollywood Bowl「The Four Seasons」（1725年の作品8、12曲、写本での流布、ソネット、「吠える犬」、標題音楽） https://www.hollywoodbowl.com/musicdb/pieces/735/the-four-seasons 閲覧日 2026-11-04"
   - "Boston Baroque, program notes（《調和の霊感》作品3とバッハの編曲、《アグリッピーナ》の上演）. Veliq Academy「バロックの音楽」の記事で確認. https://veliq-academy.com/music/history/baroque-music/（閲覧日 2026-10-30）"
 ---
-
 ## 1. 要点
 
 > 要点

@@ -1,5 +1,6 @@
 ---
 title: 日本の近代洋画——明治・大正の油絵
+seo_title: "日本の近代洋画｜高橋由一・黒田清輝と明治の油絵"
 slug: modern-yoga
 section: japan
 summary: 幕末から明治初めに高橋由一らが手探りで油絵の技法を学び、パリでコランに学んだ黒田清輝が1896年に白馬会を作って、明るい外光の表現を広めた。
@@ -17,7 +18,6 @@ sources:
   - 'e国宝「麗子微笑」（東京国立博物館 A-10568） https://emuseum.nich.go.jp/detail?langId=ja&content_base_id=100293&content_part_id=000&content_pict_id=0 閲覧日 2026-11-03'
   - '文化遺産オンライン「麗子微笑」（東京国立博物館） https://online.bunka.go.jp/heritages/detail/430284 閲覧日 2026-11-03'
 ---
-
 ## 要点
 
 - **高橋由一**（1828–1894）が明治8〜12年（1875〜79年）の間に描いた《鮭》（重要文化財）は、**東京藝術大学**が所蔵する

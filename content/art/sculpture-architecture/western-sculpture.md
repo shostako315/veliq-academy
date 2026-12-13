@@ -1,5 +1,6 @@
 ---
 title: 西洋の彫刻——ベルニーニからロダンへ
+seo_title: "西洋の彫刻｜ベルニーニとロダンの代表作"
 slug: western-sculpture
 section: sculpture-architecture
 summary: 17世紀ローマのベルニーニの《アポロンとダフネ》《聖テレジアの法悦》と、19世紀パリのロダンの《考える人》《カレーの市民》は、西洋の彫刻を代表する作品である。
@@ -19,7 +20,6 @@ sources:
   - 'コトバンク「ブールデル」（日本大百科全書ほか） https://kotobank.jp/word/%E3%83%96%E3%83%BC%E3%83%AB%E3%83%87%E3%83%AB-127330 閲覧日 2026-11-03'
   - 'Musée Bourdelle「Hercules the Archer – second version known as the Large Study with bas-reliefs」 https://www.bourdelle.paris.fr/en/sculptures/hercules-archer-second-version-known-large-study-bas-reliefs-herakles-grand-premiere-grande-etude 閲覧日 2026-11-03'
 ---
-
 ## 要点
 
 - **ベルニーニ**（1598–1680）の《アポロンとダフネ》（1622–24年）はローマの**ボルゲーゼ美術館**に、《聖テレジアの法悦》（1645/47–52年）は**サンタ・マリア・デッラ・ヴィットーリア聖堂**のコルナーロ礼拝堂にある

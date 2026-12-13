@@ -1,5 +1,6 @@
 ---
 title: "時間と曜日（イタリア語）——時刻、曜日、開いている時間"
+seo_title: "時間と曜日（イタリア語）｜フレーズと単語"
 slug: u0-ore
 section: it
 summary: "開館時間、開演時間、列車の時刻。時間のやりとりは旅のあらゆる場面に出てきます。時刻の言い方と「〜時に」の alle を押さえます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」イタリア語・時間と曜日（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==時刻は <span lang="it">Che ore sono?</span> → <span lang="it">Sono le tre.</span>（1時だけ <span lang="it">È l'una.</span>）==

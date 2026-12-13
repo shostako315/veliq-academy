@@ -1,5 +1,6 @@
 ---
 title: 日本の洋楽受容
+seo_title: "日本の洋楽受容｜軍楽隊・唱歌から交響楽団まで"
 slug: japanese-reception-of-western-music
 section: history
 summary: 明治の軍楽隊と学校唱歌から、昭和の交響楽団まで。西洋の音楽が日本に入ってきた経緯。
@@ -19,7 +20,6 @@ sources:
   - '文春オンライン（N響の成り立ちについての記事） https://bunshun.jp/articles/-/93231 閲覧日 2026-12-08'
   - '国立国会図書館典拠データ「日本交響楽團」 https://id.ndl.go.jp/auth/ndlna/031530172 閲覧日 2026-12-08'
 ---
-
 日本で西洋の音楽（洋楽）が制度として取り入れられたのは、明治維新の前後からである。軍楽隊・宮中の儀礼・学校の唱歌・官立の音楽学校・職業の交響楽団という順に、受け入れの場が広がった。日本の作曲家と作品については[日本の作曲家たち](/music/history/japanese-composers/)にある。
 
 ## 要点

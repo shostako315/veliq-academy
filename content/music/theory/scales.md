@@ -1,5 +1,6 @@
 ---
 title: 音階
+seo_title: "音階とは｜長音階・3つの短音階・教会旋法"
 slug: scales
 section: theory
 order: 6
@@ -11,7 +12,6 @@ sources:
   - 'Yale University Library, Music Library exhibit「Glarean, Dodekachordon」 https://musiclib-exhibits.library.yale.edu/exhibits/histories/dodekachordon.html 閲覧日 2026-11-04'
   - 'Steinberg Media Technologies「Bravura」（SMuFL 準拠の楽譜用フォント、SIL Open Font License 1.1） https://github.com/steinbergmedia/bravura 閲覧日 2026-12-08'
 ---
-
 音を高さの順に並べ、1オクターヴの中での隣り合う音の間隔（全音か半音か）の並び方を決めたものを音階（scale）という。並び方が同じなら、どの音から始めても同じ種類の音階になる。
 
 ## 要点

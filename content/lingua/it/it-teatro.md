@@ -1,5 +1,6 @@
 ---
 title: "演奏会のチケットと座席（イタリア語）——ボローニャの劇場で、オペラのチケットと座席"
+seo_title: "演奏会のチケットと座席（イタリア語）｜フレーズと単語"
 slug: it-teatro
 section: it
 summary: "イタリアの劇場では、窓口でのチケットの受け取り、座席の種類、休憩中の会話までが一続きです。劇場ならではの言葉（platea、palco、intervallo）を覚えます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」イタリア語・演奏会のチケットと座席（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==予約したチケットの受け取りは <span lang="it">Devo ritirare i biglietti.</span>==

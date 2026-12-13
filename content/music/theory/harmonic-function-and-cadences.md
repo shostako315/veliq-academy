@@ -1,5 +1,6 @@
 ---
 title: 和声の機能と終止
+seo_title: "和声の機能と終止（カデンツ）｜主・下属・属の働き"
 slug: harmonic-function-and-cadences
 section: theory
 order: 9
@@ -12,7 +13,6 @@ sources:
   - 'Encyclopædia Britannica「cadence (music)」 https://www.britannica.com/art/cadence-music 閲覧日 2026-10-29'
   - 'Steinberg Media Technologies「Bravura」（SMuFL 準拠の楽譜用フォント、SIL Open Font License 1.1） https://github.com/steinbergmedia/bravura 閲覧日 2026-12-08'
 ---
-
 調の中の和音は、主和音（I）を中心に、それぞれ決まった働きを持つ。この働きを和声の機能（function）という。フレーズの区切りで和音が決まった型で進むところを終止（cadence）といい、終わり方の強さで種類を分ける。
 
 ## 要点

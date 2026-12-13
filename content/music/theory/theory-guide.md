@@ -1,5 +1,6 @@
 ---
 title: 楽典の目次
+seo_title: "楽典の目次｜楽譜の読み方を13の頁で順に"
 slug: theory-guide
 section: theory
 order: 1
@@ -11,7 +12,6 @@ sources:
   - 'Open Music Theory「Introduction to Harmony, Cadences, and Phrase Endings」 https://viva.pressbooks.pub/openmusictheory/chapter/intro-to-harmony/ 閲覧日 2026-12-08'
   - 'Steinberg Media Technologies「Bravura」（SMuFL 準拠の楽譜用フォント、SIL Open Font License 1.1） https://github.com/steinbergmedia/bravura 閲覧日 2026-12-08'
 ---
-
 楽典（がくてん）は、楽譜を読み書きするための約束ごとと、音の組み立ての基礎をまとめたものをいう。下の13の頁は、前から順に読むと、前の頁で出てきた語だけで次の頁が読めるように並べてある。
 
 ## 要点

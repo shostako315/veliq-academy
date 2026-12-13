@@ -1,5 +1,7 @@
 ---
 title: シェーンベルクとバルトーク——ウィーンの無調とハンガリーの民謡
+seo_title: "シェーンベルクとバルトーク｜無調と民謡"
+description: "1874年ウィーン生まれのシェーンベルクと1881年ハンガリー生まれのバルトークが、調性の外へ出る道と、農村の民謡を集めて書く道をどう進み、ともにアメリカで生涯を終えたかを、年表と作品の成り立ちで整理する。"
 slug: schoenberg-and-bartok
 section: history
 summary: 1874年ウィーン生まれのシェーンベルクと1881年ハンガリー生まれのバルトークが、調性の外へ出る道と、農村の民謡を集めて書く道をそれぞれどう進み、ともにアメリカで生涯を終えたかを、年表、作曲家の表、《月に憑かれたピエロ》《弦楽器、打楽器とチェレスタのための音楽》《管弦楽のための協奏曲》の成り立ちで整理する。
@@ -23,7 +25,6 @@ sources:
   - 'Boston Symphony Orchestra「Concerto for Orchestra」（委嘱、作曲の日付、初演、楽章、ショスタコーヴィチの引用） https://www.bso.org/works/concerto-for-orchestra 閲覧日 2026-11-04'
   - 'Minnesota Orchestra「Extended Program Note: Bartók Concerto for Orchestra」（病院への訪問、題の理由、5楽章、《メリー・ウィドウ》の旋律） https://www.minnesotaorchestra.org/stories/extended-program-note-bartok-concerto-for-orchestra 閲覧日 2026-11-04'
 ---
-
 ## 要点
 
 - **シェーンベルク**（1874–1951）は調性に頼らない音楽（**無調**）を書き、1924年に**十二音技法**を確立した。弟子の**ベルク**と**ウェーベルン**とともに、ウィーンで一つの流れをつくった。

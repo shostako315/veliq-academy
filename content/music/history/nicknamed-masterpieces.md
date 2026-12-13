@@ -1,5 +1,6 @@
 ---
 title: 通称で知る名曲
+seo_title: "通称で知る名曲｜《運命》《月光》《皇帝》の名の由来"
 slug: nicknamed-masterpieces
 section: history
 summary: 《英雄》《田園》は作曲者自身の題だが、《運命》《月光》《皇帝》などの通称は、出版者・批評家・興行主が後から付けた。
@@ -21,7 +22,6 @@ sources:
   - "Carnegie Hall「Carnegie Hall Premieres: Dvořák’s Symphony No. 9, ‘From the New World’」（1893年12月16日の初演、ナショナル音楽院、霊歌、「Goin' Home」）. https://carnegiehall.org/Explore/Articles/2020/09/21/Carnegie-Hall-Premieres-Dvoraks-New-World-Symphony（閲覧日 2026-11-03）"
   - "Gustav Mahler Foundation「Emil Gutmann (1877-1938)」（1910年9月12日ミュンヘン初演、「千人の交響曲」の命名とマーラーの不満）. https://mahlerfoundation.org/mahler/contemporaries/emil-gutmann/（閲覧日 2026-11-03）"
 ---
-
 ## 1. 要点
 
 > 要点

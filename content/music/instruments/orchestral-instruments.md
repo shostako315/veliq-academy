@@ -1,5 +1,7 @@
 ---
 title: オーケストラの楽器——起源・構造・音域・移調・ピッチ
+seo_title: "オーケストラの楽器｜起源・構造・音域・移調楽器"
+description: "弦・木管・金管・打楽器の各楽器について、起源、構造上の改良、移調楽器の仕組み、ナチュラル・ホルンからバルブへの移行、ピッチの違いを含むピリオド楽器と現代楽器の差、オーケストラでの役割の変化を記す。"
 slug: orchestral-instruments
 section: instruments
 summary: 弦・木管・金管・打楽器の各楽器について、起源、構造上の改良、移調楽器の仕組み、ナチュラル・ホルン／トランペットからバルブへの移行、A=415／430／440 などピッチの違いを含むピリオド楽器と現代楽器の差、オーケストラでの役割の変化を記す。
@@ -36,7 +38,6 @@ sources:
   - 'Tchaikovsky Research, „The Voyevoda (symphonic ballad)“（チェレスタの入手と使用、初演 1891年11月6/18日）. https://en.tchaikovsky-research.net/pages/The_Voyevoda_(symphonic_ballad)（閲覧日 2026-10-29）'
   - 'Michael E. Ruhling (ed.), Beethoven Symphony Basics, Eastman School of Music「Symphony No. 5」（第4楽章の編成、ピッコロ・コントラファゴット・トロンボーン） https://www.esm.rochester.edu/beethoven/symphony-no-5/ 閲覧日 2026-10-29'
 ---
-
 ## 現在のオーケストラの楽器
 
 現在のオーケストラは、弦楽器（ヴァイオリン、ヴィオラ、チェロ、コントラバス。ハープを加える）、木管楽器（フルート、オーボエ、クラリネット、ファゴットとその仲間）、金管楽器（ホルン、トランペット、トロンボーン、テューバ）、打楽器（ティンパニほか）から成る。

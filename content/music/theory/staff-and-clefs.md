@@ -1,5 +1,6 @@
 ---
 title: 五線と音部記号
+seo_title: "五線と音部記号｜ト音記号・ヘ音記号・ハ音記号"
 slug: staff-and-clefs
 section: theory
 order: 3
@@ -9,7 +10,6 @@ sources:
   - 'Open Music Theory「Clefs」 https://viva.pressbooks.pub/openmusictheory/chapter/clefs/ 閲覧日 2026-12-08'
   - 'Steinberg Media Technologies「Bravura」（SMuFL 準拠の楽譜用フォント、SIL Open Font License 1.1） https://github.com/steinbergmedia/bravura 閲覧日 2026-12-08'
 ---
-
 西洋音楽の楽譜は、5本の平行線（五線）の上下の位置で音の高さを、音符の形で長さを表す。五線だけでは高さが決まらず、行頭の音部記号（clef）がどの線を何の音にするかを決める。
 
 ## 要点

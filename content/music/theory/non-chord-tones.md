@@ -1,5 +1,6 @@
 ---
 title: 非和声音
+seo_title: "非和声音とは｜和音に含まれない音の7種類"
 slug: non-chord-tones
 section: theory
 order: 10
@@ -9,7 +10,6 @@ sources:
   - 'Open Music Theory「Embellishing Tones」 https://viva.pressbooks.pub/openmusictheory/chapter/embellishing-tones/ 閲覧日 2026-12-08'
   - 'Steinberg Media Technologies「Bravura」（SMuFL 準拠の楽譜用フォント、SIL Open Font License 1.1） https://github.com/steinbergmedia/bravura 閲覧日 2026-12-08'
 ---
-
 旋律の音のうち、そのとき鳴っている和音の構成音でない音を非和声音（英米の教科書では embellishing tone、non-chord tone）という。非和声音は、入り方（前の音からどう来るか）と出方（次の音へどう進むか）、拍の強弱で種類を分ける。
 
 ## 要点

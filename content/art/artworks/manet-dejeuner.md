@@ -1,5 +1,6 @@
 ---
 title: 《草上の昼食》——マネが1863年の落選展で騒ぎを起こした大作
+seo_title: "マネ《草上の昼食》｜オルセー美術館"
 slug: manet-dejeuner
 section: artworks
 summary: エドゥアール・マネの《草上の昼食》（1863年、オルセー美術館）。服を着た男性二人と裸の女性を森に置いた縦207cm・横265cmの油彩画で、サロンに落選し落選展で嘲笑と非難を浴びた。下敷きにした古い作品、描き方の新しさ、来歴をまとめる。
@@ -20,7 +21,6 @@ sources:
   - 'Musée d''Orsay「Le Déjeuner sur l''herbe」RF 1668 https://www.musee-orsay.fr/fr/oeuvres/le-dejeuner-sur-lherbe-904 閲覧日 2026-11-18'
   - 'Encyclopaedia Britannica「Édouard Manet」（summary） https://www.britannica.com/summary/Edouard-Manet 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

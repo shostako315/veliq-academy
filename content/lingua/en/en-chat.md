@@ -1,5 +1,6 @@
 ---
 title: "雑談（天気・音楽）（英語）——演奏会のあと、バーで天気と音楽の話をする"
+seo_title: "雑談（天気・音楽）（英語）｜フレーズと単語"
 slug: en-chat
 section: en
 summary: "雑談は天気から始まり、そこから相手の好きなものへ広がります。付加疑問（isn't it?）で相づちを求める言い方と、好きなものを尋ねる言い方を覚えます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」英語・雑談（天気・音楽）（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==天気の話は <span lang="en">Lovely day, isn't it?</span> のように付加疑問で始めると自然==

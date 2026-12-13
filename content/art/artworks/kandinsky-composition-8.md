@@ -1,5 +1,7 @@
 ---
 title: 《コンポジション8》——カンディンスキーがバウハウス時代に描いた幾何学的な抽象画
+seo_title: "カンディンスキー《コンポジション8》"
+description: "ワシリー・カンディンスキーの《コンポジション8》（1923年7月、ニューヨーク、ソロモン・R・グッゲンハイム美術館）。ワイマールのバウハウスで教えていた時期の、縦140.3cm・横200.7cmの油彩画。"
 slug: kandinsky-composition-8
 section: artworks
 summary: ワシリー・カンディンスキーの《コンポジション8》（1923年7月、ニューヨーク、ソロモン・R・グッゲンハイム美術館）。ワイマールのバウハウスで教えていた時期の、縦140.3cm・横200.7cmの油彩画。1930年にソロモン・R・グッゲンハイムが画家本人から買った経緯をまとめる。
@@ -22,7 +24,6 @@ sources:
   - 'Encyclopaedia Britannica「Wassily Kandinsky: Paris period」 https://www.britannica.com/biography/Wassily-Kandinsky/Paris-period 閲覧日 2026-11-18'
   - 'Centre Pompidou「Vassily Kandinsky」 https://www.centrepompidou.fr/en/offre-aux-professionnels/enseignants/dossiers-ressources-sur-lart/naissance-de-lart-abstrait/vassily-kandinsky 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

@@ -1,5 +1,6 @@
 ---
 title: "予約の電話（英語）——ロンドンのレストランに、電話で席を予約する"
+seo_title: "予約の電話（英語）｜フレーズと単語"
 slug: en-phone
 section: en
 summary: "電話は顔が見えないぶん、決まった言い方に頼るのがいちばん確実です。人数・日時・名前・連絡先の順に伝え、聞き取れないときは遠慮なく聞き返します。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」英語・予約の電話（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==予約は <span lang="en">I'd like to book a table for two at eight tonight.</span>==

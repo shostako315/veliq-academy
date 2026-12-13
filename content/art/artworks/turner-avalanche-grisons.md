@@ -1,5 +1,7 @@
 ---
 title: 《グリゾン州の雪崩》——ターナーが自分の画廊で発表した、見たことのない雪崩
+seo_title: "ターナー《グリゾン州の雪崩》｜テート"
+description: "J. M. W. ターナーの《グリゾン州の雪崩》（1810年、テート）。1808年12月にスイスで25人が亡くなった雪崩の報道をきっかけに描かれた油彩画（90.2×120.0cm）。"
 slug: turner-avalanche-grisons
 section: artworks
 summary: J. M. W. ターナーの《グリゾン州の雪崩》（1810年、テート）。1808年12月にスイスで25人が亡くなった雪崩の報道をきっかけに描かれた油彩画（90.2×120.0cm）。自分の画廊での発表、添えられた詩、パレットナイフ、「崇高」の風景、東京での展示（国立西洋美術館、2027年2月21日まで）をまとめる。
@@ -31,7 +33,6 @@ sources:
   - 'PR TIMES（音声ガイドのお知らせ） https://prtimes.jp/main/html/rd/p/000000004.000189320.html 閲覧日 2026-11-24'
   - 'Have a Good Holiday（チケット情報） https://www.haveagood-holiday.com/en/articles/artsticker-tate-turner-exhibition-tickets-ueno 閲覧日 2026-11-24'
 ---
-
 ## 要点
 
 > 要点

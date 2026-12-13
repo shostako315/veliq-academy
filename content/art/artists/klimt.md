@@ -1,5 +1,6 @@
 ---
 title: グスタフ・クリムト——ウィーン分離派の初代会長と「黄金の時代」
+description: "クリムト（1862–1918）の生涯を年表で追い、1897年のウィーン分離派の結成、ウィーン大学の天井画をめぐる批判、《ベートーヴェン・フリーズ》、金箔を使った「黄金の時代」と《接吻》、作品を見られる場所をまとめる。"
 slug: klimt
 section: artists
 summary: クリムト（1862–1918）の生涯を年表で追い、工芸学校と弟エルンスト、フランツ・マッチュとの装飾の仕事、1897年のウィーン分離派の結成、ウィーン大学の天井画をめぐる批判、《ベートーヴェン・フリーズ》、金箔を使った「黄金の時代」と《接吻》、ウィーンで作品を見られる場所をまとめる。
@@ -16,7 +17,6 @@ sources:
   - 'Belvedere「Klimt Collection Belvedere」 https://www.belvedere.at/en/press/klimt-collection-belvedere.md 閲覧日 2026-11-18'
   - 'Encyclopaedia Britannica「Gustav Klimt」 https://www.britannica.com/biography/Gustav-Klimt 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

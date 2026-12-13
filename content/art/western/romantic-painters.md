@@ -1,5 +1,6 @@
 ---
 title: ロマン主義の画家たち
+seo_title: "ロマン主義の画家｜ドラクロワ・ターナー・フリードリヒ"
 slug: romantic-painters
 section: western
 summary: 19世紀前半のジェリコー、ドラクロワ、ターナー、フリードリヒは、遭難や革命といった同時代の事件と、人の力の及ばない自然を、大きな画面に描いた。
@@ -16,7 +17,6 @@ sources:
   - 'Hamburger Kunsthalle「Caspar David Friedrich. Kunst für eine neue Zeit」展覧会リーフレット（ハンブルク大学図書館所蔵） https://epub.sub.uni-hamburg.de/epub/volltexte/2024/163879/pdf/caspar_david_friedrich_flyer.pdf 閲覧日 2026-11-03'
   - 'コトバンク「フリードリヒ」（日本大百科全書ほか） https://kotobank.jp/word/%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%AA%E3%83%92-126900 閲覧日 2026-11-03'
 ---
-
 ## 要点
 
 - ジェリコー《メデューズ号の筏》（1818–19年）は1816年のメデューズ号の遭難を描き、1824年の画家の死後に**ルーヴル**が購入した

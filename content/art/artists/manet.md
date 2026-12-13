@@ -1,5 +1,6 @@
 ---
 title: エドゥアール・マネ——《草上の昼食》《オランピア》でサロンを揺らした画家
+description: "マネ（1832–1883）の生涯を年表で追い、1861年のサロン入選、1863年の落選展での《草上の昼食》、《オランピア》、印象派の画家たちとの関わり、《フォリー＝ベルジェールのバー》をまとめる。"
 slug: manet
 section: artists
 summary: マネ（1832–1883）の生涯を年表で追い、海軍の道をあきらめてクチュールの画室に入った経緯、1861年のサロン入選、1863年の落選展での《草上の昼食》、《オランピア》、印象派の画家たちとの関わり、《フォリー＝ベルジェールのバー》をまとめる。
@@ -15,7 +16,6 @@ sources:
   - 'Encyclopaedia Britannica「Édouard Manet」（summary） https://www.britannica.com/summary/Edouard-Manet 閲覧日 2026-11-18'
   - 'Musée d''Orsay「Le Déjeuner sur l''herbe」RF 1668 https://www.musee-orsay.fr/fr/oeuvres/le-dejeuner-sur-lherbe-904 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

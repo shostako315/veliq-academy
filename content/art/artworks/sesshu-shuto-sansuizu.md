@@ -1,5 +1,6 @@
 ---
 title: 《秋冬山水図》——雪舟が秋と冬の山水を2幅に描いた国宝
+seo_title: "雪舟《秋冬山水図》｜東京国立博物館"
 slug: sesshu-shuto-sansuizu
 section: artworks
 summary: 雪舟の《秋冬山水図》（東京国立博物館、国宝）。紙に墨だけで描いた縦47.7cmの2幅で、秋は川沿いの道と遠くの楼閣、冬は画面の中央を走る崖を描く。何が描かれているか、どこを見るか、どこで見られるかをまとめる。
@@ -22,7 +23,6 @@ sources:
   - '東京国立博物館「Autumn and Winter Landscapes」A-1398 https://www.tnm.jp/modules/r_collection/index.php?controller=dtl&colid=A1398 閲覧日 2026-11-18'
   - 'コトバンク「雪舟」（日本大百科全書） https://kotobank.jp/word/%E9%9B%AA%E8%88%9F-87263 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

@@ -1,5 +1,6 @@
 ---
 title: 《檜図屏風》——狩野永徳が最晩年に描いた金地の大きな檜
+seo_title: "狩野永徳《檜図屏風》｜東京国立博物館"
 slug: eitoku-hinoki
 section: artworks
 summary: 狩野永徳の《檜図屏風》（東京国立博物館、国宝）。1590年、八条宮の邸の襖絵として描かれたとされる、金地に檜の巨木を描いた4曲1双の屏風。何が描かれているか、永徳の生涯のどこに位置するか、どこを見るかをまとめる。
@@ -22,7 +23,6 @@ sources:
   - '東京国立博物館「Cypress Trees」A-1069 https://www.tnm.jp/modules/r_collection/index.php?controller=dtl&colid=A1069 閲覧日 2026-11-18'
   - 'コトバンク「狩野永徳」（日本大百科全書・ブリタニカ国際大百科事典） https://kotobank.jp/word/%E7%8B%A9%E9%87%8E%E6%B0%B8%E5%BE%B3-15797 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

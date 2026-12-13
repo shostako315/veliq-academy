@@ -1,5 +1,6 @@
 ---
 title: 雪舟と水墨画——墨の濃淡を見る
+seo_title: "雪舟と水墨画｜墨の濃淡の見方"
 slug: sesshu-and-ink-painting
 section: japan
 summary: 室町時代の画僧雪舟（1420–1506頃）は、京都の相国寺で絵を学び、1467年に遣明船で明へ渡って中国の絵を直接見たのち、国宝6件を含む山水画を残した。
@@ -16,7 +17,6 @@ sources:
   - '京都国立博物館 名品紹介「慧可断臂図」 https://www.kyohaku.go.jp/jp/collection/meihin/suibokuga/item06/ 閲覧日 2026-11-03'
   - '文化遺産オンライン「紙本墨画淡彩慧可断臂図〈雪舟筆/七十七歳の款記がある〉」 https://online.bunka.go.jp/db/heritages/detail/207600 閲覧日 2026-11-03'
 ---
-
 ## 要点
 
 - **雪舟**（1420年–1506年頃）は備中国赤浜（岡山県総社市）に生まれ、幼くして京都の**相国寺**に入って春林周藤に禅を、周文に絵を学んだ

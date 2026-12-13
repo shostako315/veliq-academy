@@ -1,5 +1,6 @@
 ---
 title: 音価と拍子
+seo_title: "音価と拍子｜音符の長さと拍子記号の読み方"
 slug: note-values-and-meter
 section: theory
 order: 4
@@ -10,7 +11,6 @@ sources:
   - 'Open Music Theory「Compound Meters and Time Signatures」 https://viva.pressbooks.pub/openmusictheory/chapter/compound-meters-and-time-signatures/ 閲覧日 2026-12-08'
   - 'Steinberg Media Technologies「Bravura」（SMuFL 準拠の楽譜用フォント、SIL Open Font License 1.1） https://github.com/steinbergmedia/bravura 閲覧日 2026-12-08'
 ---
-
 音符の形は音の長さの比（音価、note value）を表す。何分音符が何拍になるかは、拍子記号（time signature）が決める。
 
 ## 要点

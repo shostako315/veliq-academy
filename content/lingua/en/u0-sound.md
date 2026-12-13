@@ -1,5 +1,6 @@
 ---
 title: "発音と文字（英語）——強く読む音節、弱く読む語、th・r・l"
+seo_title: "発音と文字（英語）｜フレーズと単語"
 slug: u0-sound
 section: en
 summary: "英語は、どこを強く読むかで伝わり方が変わります。強く読む音節と軽く流す小さな語の区別、日本語にない th・r・l の音を先に押さえます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」英語・発音と文字（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==単語には強く読む音節が一つあります（<span lang="en">ho-TEL</span>、<span lang="en">mu-SE-um</span>）。カタカナ語と位置が違うことが多い==

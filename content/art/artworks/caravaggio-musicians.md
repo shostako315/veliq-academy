@@ -1,5 +1,7 @@
 ---
 title: 《音楽家たち》——カラヴァッジョがデル・モンテ枢機卿の家で描いた初期の作品
+seo_title: "カラヴァッジョ《音楽家たち》｜メトロポリタン美術館"
+description: "カラヴァッジョの《音楽家たち》（1597年、メトロポリタン美術館）。キューピッドが加わる音楽の寓意で、右から2番目の少年が画家の自画像とされる油彩画（92.1×118.4cm）。"
 slug: caravaggio-musicians
 section: artworks
 summary: カラヴァッジョの《音楽家たち》（1597年、メトロポリタン美術館）。キューピッドが加わる音楽の寓意で、右から2番目の少年が画家の自画像とされる油彩画（92.1×118.4cm）。最初の大きなパトロン、デル・モンテ枢機卿との関わりと見どころをまとめる。
@@ -19,7 +21,6 @@ sources:
   - 'The Metropolitan Museum of Art「The Musicians」52.81 https://www.metmuseum.org/art/collection/search/435844 閲覧日 2026-11-18'
   - 'Encyclopaedia Britannica「Caravaggio: The patronage of Cardinal del Monte」 https://www.britannica.com/biography/Caravaggio/The-patronage-of-Cardinal-del-Monte 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

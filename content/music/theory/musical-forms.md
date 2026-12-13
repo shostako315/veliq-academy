@@ -1,5 +1,6 @@
 ---
 title: 楽曲の形式
+seo_title: "楽曲の形式｜二部・三部・ロンド・ソナタ・変奏・フーガ"
 slug: musical-forms
 section: theory
 order: 12
@@ -12,7 +13,6 @@ sources:
   - 'Encyclopædia Britannica「Fugue: Elements of the fugue」 https://britannica.com/art/fugue/Elements-of-the-fugue 閲覧日 2026-11-04'
   - 'James Hepokoski and Warren Darcy『Elements of Sonata Theory』Oxford University Press, 2006, 第2章「Sonata Form as a Whole」 https://www.some.ox.ac.uk/wp-content/uploads/2020/08/31.-Hepokoski-and-Darcy-2006-Sonata-form-as-a-whole.pdf 閲覧日 2026-11-04'
 ---
-
 楽曲の部分をどう並べ、どの部分が戻ってくるかの型を形式（form）という。形式は、旋律の素材（主題）がどこで繰り返され、調がどう移るかで見分ける。図では、同じ記号は同じ素材、′（ダッシュ）は少し変えた再現を表す。
 
 ## 要点

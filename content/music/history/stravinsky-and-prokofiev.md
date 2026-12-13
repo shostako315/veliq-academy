@@ -1,5 +1,7 @@
 ---
 title: ストラヴィンスキーとプロコフィエフ——バレエ・リュスからソ連まで
+seo_title: "ストラヴィンスキーとプロコフィエフ｜亡命と帰国"
+description: "サンクトペテルブルクで学んだ2人のロシアの作曲家が、バレエ・リュスのパリ公演、革命後の亡命、ソ連への帰国でそれぞれ何を書いたかを、年表、3つのバレエと《ロメオとジュリエット》の初演記録で整理する。"
 slug: stravinsky-and-prokofiev
 section: history
 summary: サンクトペテルブルクで学んだ2人のロシアの作曲家が、ディアギレフのバレエ・リュスのパリ公演、革命後の亡命、パリとアメリカ、ソ連への帰国でそれぞれ何を書いたかを、生涯の年表、3つのバレエと《ロメオとジュリエット》の初演記録、作風の時期区分で整理する。
@@ -18,7 +20,6 @@ sources:
   - 'Boston Symphony Orchestra「Prokofiev: Symphony No. 1, Classical」（作曲、初演、ハイドンを手本にしたこと、ガヴォット） https://www.bso.org/works/prokofiev-symphony-no-1-classical 閲覧日 2026-11-03'
   - 'Pacific Symphony, Program Notes「Romeo and Juliet」（ボリショイ劇場、幸福な結末、上演の遅れ、ブルノ初演、キーロフ劇場、ウラノワ） https://pacificsymphony.org/storage/program_notes_pdf/pacificsymphony/1673810637pdf_22-23_Romeo_and_Juliet.pdf 閲覧日 2026-11-04'
 ---
-
 ## 要点
 
 - **ストラヴィンスキー**（1882–1971）は、ディアギレフのバレエ・リュスのために《**火の鳥**》（1910年）、《**ペトルーシュカ**》（1911年）、《**春の祭典**》（1913年）をパリで初演し、のちにフランス、次いでアメリカの市民になった。

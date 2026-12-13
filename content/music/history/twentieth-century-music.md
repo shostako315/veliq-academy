@@ -1,5 +1,7 @@
 ---
 title: 20世紀の音楽——調性の崩壊、新ウィーン楽派、新古典主義、戦後前衛、ミニマル、録音
+seo_title: "20世紀音楽の歴史｜無調・十二音技法・戦後前衛・ミニマル"
+description: "シェーンベルクの『和声学』と十二音技法、ベルクとウェーベルン、ストラヴィンスキーと六人組、ブーレーズ、具体音楽と電子音楽、ケージ、ライヒ、そしてエジソンからグールドまでの録音の歴史を時代順にたどる。"
 slug: twentieth-century-music
 section: history
 summary: シュトラウスとスクリャービンの和声、シェーンベルクの『和声学』と1913年の「スキャンダル演奏会」、私的演奏協会、十二音技法についてのシェーンベルク自身の説明、ベルクの《抒情組曲》・ヴァイオリン協奏曲・《ルル》、シェーンベルクの亡命とウェーベルンの死、ストラヴィンスキーの《八重奏曲》と六人組、ブーレーズ、具体音楽とケルンの電子音楽、ケージのダルムシュタット講演、ライヒの「漸進的過程」、そしてエジソンからグールドまでの録音の歴史を、研究機関・楽団・出版社の資料にもとづいて時代順にたどる。
@@ -41,9 +43,6 @@ sources:
   - 'Arnold Schönberg Center（年譜） https://www.schoenberg.at/ 閲覧日 2026-10-30'
   - 'Daniel Leech-Wilkinson, The Changing Sound of Music: Approaches to Studying Recorded Musical Performances（CHARM, 2009）ch. 4 https://charm-os.kdl.kcl.ac.uk/studies/chapters/chap4.html 閲覧日 2026-10-30'
 ---
-
-
-
 ## 調性の拡張——シュトラウスとスクリャービン
 
 ### ドレスデンのシュトラウス初演

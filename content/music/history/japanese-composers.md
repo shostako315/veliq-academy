@@ -1,5 +1,6 @@
 ---
 title: 日本の作曲家たち
+seo_title: "日本の作曲家｜瀧廉太郎から細川俊夫まで"
 slug: japanese-composers
 section: history
 summary: 明治の瀧廉太郎から現代の細川俊夫まで、日本の作曲家は留学と東京の音楽学校を足場に、歌曲・管弦楽・映画音楽・海外の委嘱作を書いてきた。
@@ -15,7 +16,6 @@ sources:
   - "コトバンク「ノベンバー・ステップス」（初演の日付と演奏者、委嘱、11の段、当初の題『水の輪』、《エクリプス》との関係）. https://kotobank.jp/word/%E3%81%AE%E3%81%B9%E3%82%93%E3%81%B0%E3%83%BC%E3%81%99%E3%81%A6%E3%81%A4%E3%81%B7%E3%81%99-1194346（閲覧日 2026-11-03）"
   - "IRCAM, Brahms – base de documentation sur la musique contemporaine「Toshio Hosokawa」（生年月日と出生地、ベルリンでの尹伊桑、フライブルクでのフーバーとファーニホウ、秋吉台の音楽祭、武生国際音楽祭、《松風》2011年モネ劇場、《海、静かな海》2016年ハンブルク、受賞）. https://brahms.ircam.fr/en/toshio-hosokawa（閲覧日 2026-11-03）"
 ---
-
 ## 1. 要点
 
 > 要点

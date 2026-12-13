@@ -1,5 +1,6 @@
 ---
 title: ポスト印象派
+seo_title: "ポスト印象派とは｜ゴッホ・セザンヌ・ゴーギャン・スーラ"
 slug: post-impressionism
 section: western
 summary: 印象派展が終わる1886年前後から、ゴッホ、セザンヌ、ゴーギャン、スーラは、印象派から出発してそれぞれ別の方向へ進んだ。
@@ -17,7 +18,6 @@ sources:
   - 'Encyclopædia Britannica「Paul Cézanne summary」 https://www.britannica.com/summary/Paul-Cezanne 閲覧日 2026-11-03'
   - 'コトバンク「ゴーギャン」（日本大百科全書・マイペディアほか） https://kotobank.jp/word/%E3%82%B4%E3%83%BC%E3%82%AE%E3%83%A3%E3%83%B3-3152649 閲覧日 2026-11-03'
 ---
-
 ## 要点
 
 - **SOMPO美術館**（東京・新宿）のゴッホ《ひまわり》は1888年11月末から12月初めに描かれたとみられ、ロンドンにある1888年8月の作をもとにした1点で、1987年に収蔵された

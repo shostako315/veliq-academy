@@ -1,5 +1,6 @@
 ---
 title: "体調が悪いとき（英語）——ロンドンの薬局で、症状を伝える"
+seo_title: "体調が悪いとき（英語）｜フレーズと単語"
 slug: en-pharmacy
 section: en
 summary: "旅先で体調を崩したら、まず薬局で症状を伝えます。I have a 〜.（headache など）の形と、いつからかを言えれば、薬剤師が適した薬を選んでくれます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」英語・体調が悪いとき（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==症状は <span lang="en">I have a headache.</span> / <span lang="en">I have a sore throat.</span> のように <span lang="en">I have</span> で言う==

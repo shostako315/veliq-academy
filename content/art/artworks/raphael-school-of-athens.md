@@ -1,5 +1,6 @@
 ---
 title: 《アテネの学堂》——ラファエロがヴァチカン宮殿「署名の間」に描いたフレスコ
+seo_title: "ラファエロ《アテネの学堂》｜ヴァチカン美術館"
 slug: raphael-school-of-athens
 section: artworks
 summary: ラファエロの《アテネの学堂》（ヴァチカン美術館、署名の間）。1508〜11年の署名の間の装飾の一つで、プラトンとアリストテレスを中心に古代の哲学者を描くフレスコ。誰が誰か、ミケランジェロの肖像とラファエロの自画像、部屋の役割をまとめる。
@@ -20,7 +21,6 @@ sources:
   - 'Musei Vaticani「Room of the Segnatura」 https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/stanza-della-segnatura.html 閲覧日 2026-11-18'
   - 'Encyclopaedia Britannica「Raphael」（summary） https://www.britannica.com/summary/Raphael-Italian-painter-and-architect 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

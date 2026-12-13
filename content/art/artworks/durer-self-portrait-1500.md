@@ -1,5 +1,6 @@
 ---
 title: 《1500年の自画像》——デューラーが28歳の自分を正面から描いた板絵
+seo_title: "デューラー《1500年の自画像》｜アルテ・ピナコテーク"
 slug: durer-self-portrait-1500
 section: artworks
 summary: アルブレヒト・デューラーの《毛皮のコートの自画像》（1500年、ミュンヘン、アルテ・ピナコテーク）。救世主キリストのイコンにならって真正面から描いた、菩提樹の板の自画像（67.1×48.9cm）。ラテン語の銘、見どころ、展示室をまとめる。
@@ -20,7 +21,6 @@ sources:
   - 'Bayerische Staatsgemäldesammlungen「Selbstbildnis im Pelzrock」Inv. 537 https://www.sammlung.pinakothek.de/en/artwork/Qlx2QpQ4Xq/albrecht-duerer/selbstbildnis-im-pelzrock 閲覧日 2026-11-18'
   - 'Encyclopaedia Britannica「Albrecht Dürer」 https://www.britannica.com/biography/Albrecht-Durer-German-artist 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

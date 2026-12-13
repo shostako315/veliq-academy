@@ -1,5 +1,6 @@
 ---
 title: "カフェで注文（英語）——ロンドンのカフェで、コーヒーを頼む"
+seo_title: "カフェで注文（英語）｜フレーズと単語"
 slug: cafe
 section: en
 summary: "カフェの注文は、何を・温かいか冷たいか・店内か持ち帰りか・支払い、の四つで終わります。Could I have 〜, please? ひとつで、ほとんどの注文ができます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」英語・カフェで注文（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==注文は <span lang="en">Could I have</span> 〜, <span lang="en">please?</span> が丁寧で、どこでも使える==

@@ -1,5 +1,6 @@
 ---
 title: "駅・切符（イタリア語）——ボローニャ中央駅で、フィレンツェ行きの切符を買う"
+seo_title: "駅・切符（イタリア語）｜フレーズと単語"
 slug: it-treno
 section: it
 summary: "切符売り場では、行き先・片道か往復か・何時の列車かを伝えます。番線と乗り換え、刻印の決まりを知っていれば、一人で移動できます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」イタリア語・駅・切符（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==切符は <span lang="it">Un biglietto per Firenze, per favore.</span>（往復は <span lang="it">andata e ritorno</span>）==

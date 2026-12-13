@@ -1,5 +1,6 @@
 ---
 title: "発音と文字（イタリア語）——母音、c・g の読み分け、gli・gn、アクセント"
+seo_title: "発音と文字（イタリア語）｜フレーズと単語"
 slug: u0-suono
 section: it
 summary: "イタリア語は、ほぼ書いてあるとおりに読める言語です。母音はア・エ・イ・オ・ウの5つで日本人に発音しやすく、c と g の読み分けと、gli・gn の音にだけ決まりがあります。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」イタリア語・発音と文字（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==<span lang="it">c</span>・<span lang="it">g</span> は後ろが <span lang="it">e</span>・<span lang="it">i</span> なら「チ・ジ」、<span lang="it">a</span>・<span lang="it">o</span>・<span lang="it">u</span> なら「カ・ガ」。<span lang="it">ch</span>・<span lang="it">gh</span> は「キ・ギ」（<span lang="it">che</span>＝ケ、<span lang="it">spaghetti</span>＝スパゲッティ）==

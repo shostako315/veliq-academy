@@ -1,5 +1,7 @@
 ---
 title: 《モナ・リザ》——レオナルドが死ぬまで手元に置いたリザ・ゲラルディーニの肖像
+seo_title: "レオナルド・ダ・ヴィンチ《モナ・リザ》｜ルーヴル美術館"
+description: "レオナルド・ダ・ヴィンチの《モナ・リザ》（ルーヴル美術館）。1503年ごろフィレンツェの商人フランチェスコ・デル・ジョコンドのために描き始め、未完のまま死まで手元に置いた、ポプラ板に油彩の肖像（79.4×53.4cm）。"
 slug: leonardo-mona-lisa
 section: artworks
 summary: レオナルド・ダ・ヴィンチの《モナ・リザ》（ルーヴル美術館）。1503年ごろフィレンツェの商人フランチェスコ・デル・ジョコンドのために描き始め、未完のまま死まで手元に置いた、ポプラ板に油彩の肖像（79.4×53.4cm）。フランス王の手に渡った経緯、展示室、見どころをまとめる。
@@ -21,7 +23,6 @@ sources:
   - 'Musée du Louvre「Portrait de Lisa Gherardini, épouse de Francesco del Giocondo, dit La Joconde ou Monna Lisa」INV 779 https://collections.louvre.fr/en/ark:/53355/cl010062370 閲覧日 2026-11-18'
   - 'Encyclopaedia Britannica「Leonardo da Vinci」（summary） https://www.britannica.com/summary/Leonardo-da-Vinci 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

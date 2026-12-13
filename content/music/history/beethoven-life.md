@@ -1,5 +1,6 @@
 ---
 title: ベートーヴェンの生涯
+seo_title: "ベートーヴェンの生涯と代表作｜最初に聴く3曲"
 slug: beethoven-life
 section: history
 summary: ベートーヴェン（1770–1827）はボンに生まれて1792年にウィーンへ移り、30歳になる前から進んだ難聴の中で、《英雄》から第九までを書いた。
@@ -19,7 +20,6 @@ sources:
   - "John Henken, Symphony No. 7 in A major, Op. 92, Los Angeles Philharmonic（1813年12月の慈善演奏会）. https://www.hollywoodbowl.com/musicdb/pieces/4038/symphony-no-7-in-a-major-op-92（閲覧日 2026-11-03）"
   - "Gesellschaft der Musikfreunde in Wien「How the sparks of the gods came into music」（第9番の初演の会場）. https://www.musikverein.at/en/200-years-of-beethovens-ninth-2023-24/（閲覧日 2026-11-03）"
 ---
-
 ## 1. 要点
 
 > 要点

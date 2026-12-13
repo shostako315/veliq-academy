@@ -1,5 +1,6 @@
 ---
 title: ワーグナーとブラームス
+seo_title: "ワーグナーとブラームス｜19世紀後半のドイツの論争"
 slug: wagner-and-brahms
 section: history
 summary: 19世紀後半のドイツ語圏では、楽劇の改革を進めたワーグナーと、古典派の形式で交響曲を書いたブラームスの支持者が論争した。
@@ -13,7 +14,6 @@ sources:
   - "Encyclopædia Britannica「Johannes Brahms summary」（生没、1853年のシューマン夫妻との出会い、1863年のウィーン移住、4つの交響曲の年）. https://www.britannica.com/summary/Johannes-Brahms（閲覧日 2026-11-03）"
   - "Encyclopædia Britannica「Johannes Brahms – Maturity and fame」（《ハイドンの主題による変奏曲》、4つの交響曲、第4番の終楽章、「3つのB」、リストとワーグナーの支持者からの評価、1875年の楽友協会の辞任、死）. https://www.britannica.com/biography/Johannes-Brahms/Maturity-and-fame（閲覧日 2026-11-03）"
 ---
-
 ## 1. 要点
 
 > 要点

@@ -1,5 +1,6 @@
 ---
 title: 速度・強弱・発想の用語
+seo_title: "速度・強弱・発想の用語｜楽譜のイタリア語の読み方"
 slug: tempo-dynamics-expression
 section: theory
 order: 13
@@ -13,7 +14,6 @@ sources:
   - 'Classic FM「Musical terms: A glossary of useful terminology」 https://www.classicfm.com/discover-music/musical-italian-terms/ 閲覧日 2026-10-29'
   - 'Steinberg Media Technologies「Bravura」（SMuFL 準拠の楽譜用フォント、SIL Open Font License 1.1） https://github.com/steinbergmedia/bravura 閲覧日 2026-12-08'
 ---
-
 楽譜には音符のほかに、速さ・強さ・表情を指示する語や記号が書かれる。17世紀以降、これらの語はイタリア語で書く習慣が広まり、ほかの国の作曲家もイタリア語を使った。[（BBC Music Magazine）](https://www.classical-music.com/apple-news-ingest/what-does-allegro-mean-in-music) [（Britannica）](https://www.britannica.com/art/tempo-music)
 
 ## 要点

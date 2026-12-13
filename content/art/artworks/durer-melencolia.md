@@ -1,5 +1,7 @@
 ---
 title: 《メレンコリアI》——デューラーの三大銅版画の一つ
+seo_title: "デューラー《メレンコリアI》｜メトロポリタン美術館"
+description: "アルブレヒト・デューラーの銅版画《メレンコリアI》（1514年）。翼のある「メランコリー」が頬杖をつき、コンパスと幾何学の道具に囲まれる。"
 slug: durer-melencolia
 section: artworks
 summary: アルブレヒト・デューラーの銅版画《メレンコリアI》（1514年）。翼のある「メランコリー」が頬杖をつき、コンパスと幾何学の道具に囲まれる。1513〜14年の三大銅版画（マイスターシュティッヒ）の一つで、メトロポリタン美術館の所蔵品（24.1×18.7cm）を例に、主題と見どころをまとめる。
@@ -19,7 +21,6 @@ updated: 2026-11-18
 sources:
   - 'The Metropolitan Museum of Art「Melencolia I」43.106.1 https://www.metmuseum.org/art/collection/search/336228 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

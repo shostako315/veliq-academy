@@ -1,5 +1,6 @@
 ---
 title: 移調楽器とスコアの読み方
+seo_title: "移調楽器とスコア（総譜）の読み方"
 slug: score-reading-and-transposing-instruments
 section: theory
 order: 14
@@ -11,7 +12,6 @@ sources:
   - 'Open Music Theory「Clefs」 https://viva.pressbooks.pub/openmusictheory/chapter/clefs/ 閲覧日 2026-12-08'
   - 'Steinberg Media Technologies「Bravura」（SMuFL 準拠の楽譜用フォント、SIL Open Font License 1.1） https://github.com/steinbergmedia/bravura 閲覧日 2026-12-08'
 ---
-
 管弦楽の総譜（スコア、score）は、すべての楽器のパートを縦にそろえて書いた楽譜である。スコアを読むには、段の並び方と、楽譜に書かれた音と実際に鳴る音が違う楽器（移調楽器）の扱いを知る必要がある。
 
 ## 要点

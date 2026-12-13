@@ -1,5 +1,6 @@
 ---
 title: "美術館で（英語）——ロンドンの美術館で、入館と館内のこと"
+seo_title: "美術館で（英語）｜フレーズと単語"
 slug: en-museum
 section: en
 summary: "美術館では、入館料・特別展・荷物・撮影の可否などを尋ねます。Can I 〜? と Is it OK to 〜? で、たいていの確認ができます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」英語・美術館で（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==許可は <span lang="en">Can I take photos?</span> / <span lang="en">Is it OK to</span> 〜? で聞く==

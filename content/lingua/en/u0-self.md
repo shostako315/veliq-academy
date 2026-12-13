@@ -1,5 +1,6 @@
 ---
 title: "自己紹介（英語）——名前、出身、仕事、趣味"
+seo_title: "自己紹介（英語）｜フレーズと単語"
 slug: u0-self
 section: en
 summary: "自己紹介は、名前・出身・仕事・好きなことの四つを短く言えれば十分です。そのうえで相手にも尋ねると、会話が自然に続きます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」英語・自己紹介（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==名前は <span lang="en">I'm</span> 〜.、出身は <span lang="en">I'm from</span> 〜. で言える==

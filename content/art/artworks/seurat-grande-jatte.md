@@ -1,5 +1,7 @@
 ---
 title: 《グランド・ジャット島の日曜日の午後》——スーラが約2年かけた点描の大作
+seo_title: "スーラ《グランド・ジャット島の日曜日の午後》"
+description: "ジョルジュ・スーラの《グランド・ジャット島の日曜日の午後》（1884〜86年、縁取り1888〜89年、シカゴ美術館）。セーヌ川の中州で休日を過ごす人々を、補色の点と短い筆触で描いた縦207.5cm・横308.1cmの油彩画。"
 slug: seurat-grande-jatte
 section: artworks
 summary: ジョルジュ・スーラの《グランド・ジャット島の日曜日の午後》（1884〜86年、縁取り1888〜89年、シカゴ美術館）。セーヌ川の中州で休日を過ごす人々を、補色の点と短い筆触で描いた縦207.5cm・横308.1cmの油彩画。描き方と見どころをまとめる。
@@ -19,7 +21,6 @@ updated: 2026-11-18
 sources:
   - 'Art Institute of Chicago「A Sunday on La Grande Jatte — 1884」1926.224 https://www.artic.edu/artworks/27992/a-sunday-on-la-grande-jatte-1884 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

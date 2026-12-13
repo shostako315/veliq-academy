@@ -1,5 +1,6 @@
 ---
 title: 楽器・印刷・オペラ
+seo_title: "楽器・楽譜の印刷・オペラの誕生｜1600年前後の変化"
 slug: instruments-printing-and-early-opera
 section: history
 summary: 1600年をはさむ時期に、リュートの流行、1501年に始まる楽譜の印刷、フィレンツェでのオペラの誕生が、ルネサンスからバロックへの移り変わりをつくった。
@@ -12,7 +13,6 @@ sources:
   - "Encyclopædia Britannica「Ottaviano dei Petrucci」（生没、ヴェネツィアでの独占権、フォッソンブローネ、61点の出版物、1507年のリュート曲集）. https://www.britannica.com/biography/Ottaviano-dei-Petrucci（閲覧日 2026-11-03）"
   - "Encyclopædia Britannica「Harmonice Musices Odhecaton A」（1501年、可動活字で印刷された最初の多声音楽）. https://www.britannica.com/topic/Harmonice-Musices-Odhecaton-A（閲覧日 2026-11-03）"
 ---
-
 ## 1. 要点
 
 > 要点

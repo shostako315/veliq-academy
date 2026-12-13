@@ -1,5 +1,7 @@
 ---
 title: 指揮者の歴史と役割——タクトゥスから音楽監督まで
+seo_title: "指揮者の歴史と役割｜拍打ちから音楽監督まで"
+description: "ルネサンスの拍打ち（タクトゥス）から、鍵盤奏者・コンサートマスターによる統率、19世紀の指揮専業化、ベルリオーズとワーグナーの指揮論、トスカニーニ、フルトヴェングラー、カラヤン、斎藤秀雄の指揮法までを時代順にたどる。"
 slug: history-of-conducting
 section: conductors
 summary: ルネサンスの拍打ち（タクトゥス）から、鍵盤奏者・コンサートマスターによる統率、19世紀の指揮専業化、ベルリオーズとワーグナーの指揮論、トスカニーニ、フルトヴェングラー、カラヤン、ピリオド楽器運動、斎藤秀雄の指揮法、楽団の長の呼び名までを時代順にたどる。
@@ -26,7 +28,6 @@ sources:
   - 'Residenz Verlag, Infoblatt「Musik als Klangrede」（初版1982年） https://www.residenzverlag.com/infoblatt/musik-als-klangrede-1.pdf 閲覧日 2026-10-29'
   - 'The Strad「Obituary: Roger Norrington (1934–2025)」 https://www.thestrad.com/news/obituary-roger-norrington-1934-2025/19940.article 閲覧日 2026-10-29'
 ---
-
 ## 拍を示す手——ルネサンスのタクトゥス
 
 演奏の時間を一人が手で示す習慣は、ルネサンスの多声音楽の理論書に記録がある。15〜16世紀の理論家は、拍（ラテン語 tactus、イタリア語 battuta）を手の上げ下げとして説明した。

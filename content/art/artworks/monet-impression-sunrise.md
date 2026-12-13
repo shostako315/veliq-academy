@@ -1,5 +1,7 @@
 ---
 title: 《印象、日の出》——「印象派」の名のもとになったモネのル・アーヴルの朝
+seo_title: "モネ《印象、日の出》｜マルモッタン・モネ美術館"
+description: "クロード・モネの《印象、日の出》（1872年、マルモッタン・モネ美術館）。ル・アーヴルのホテルの窓から外港の夜明けを描いた油彩画（50×65cm）。"
 slug: monet-impression-sunrise
 section: artworks
 summary: クロード・モネの《印象、日の出》（1872年、マルモッタン・モネ美術館）。ル・アーヴルのホテルの窓から外港の夜明けを描いた油彩画（50×65cm）。1874年の第1回展での出品と、批評家ルロワの記事から「印象派」の名が生まれた経緯をまとめる。
@@ -20,7 +22,6 @@ updated: 2026-11-18
 sources:
   - 'Musée Marmottan Monet「Impression, soleil levant」inv. 4014 https://www.marmottan.fr/en/notice/4014/ 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

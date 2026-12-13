@@ -1,5 +1,6 @@
 ---
 title: ワシリー・カンディンスキー——抽象絵画を切り開いたモスクワ生まれの画家
+description: "カンディンスキー（1866–1944）の生涯を年表で追い、30歳でミュンヘンに出た経緯、「青騎士」と『芸術における精神的なもの』、バウハウスでの教職、パリ近郊での晩年、《コンポジション8》をまとめる。"
 slug: kandinsky
 section: artists
 summary: カンディンスキー（1866–1944）の生涯を年表で追い、モスクワ大学で法律と経済を学んだあと30歳でミュンヘンに出た経緯、「青騎士」と『芸術における精神的なもの』、ロシアでの7年、バウハウスでの教職、パリ近郊での晩年、《コンポジション8》をまとめる。
@@ -19,7 +20,6 @@ sources:
   - 'Encyclopaedia Britannica「What was Wassily Kandinsky known for?」 https://www.britannica.com/question/What-was-Wassily-Kandinsky-known-for 閲覧日 2026-11-18'
   - 'Solomon R. Guggenheim Museum「Composition 8」 https://www.guggenheim.org/artwork/1924 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

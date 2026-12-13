@@ -1,5 +1,6 @@
 ---
 title: モーツァルトの生涯
+seo_title: "モーツァルトの生涯と代表作｜最初に聴く3曲"
 slug: mozart-life
 section: history
 summary: モーツァルト（1756–1791）はザルツブルクに生まれ、1781年からウィーンでオペラ・協奏曲・交響曲を書き、35歳で没した。
@@ -14,7 +15,6 @@ sources:
   - "Encyclopædia Britannica「Franz Xaver Süssmayr」（生没年、1788年ウィーン、モーツァルトとの関わり）. https://www.britannica.com/biography/Franz-Xaver-Sussmayr（閲覧日 2026-11-03）"
   - "Harald Hodeige, Programme notes「Mozart: Symphony No. 41 ‘Jupiter’」, Berliner Philharmoniker（1788年8月の完成、終楽章の5つの主題）. https://www.berliner-philharmoniker.de/en/programme-notes/wolfgang-amadeus-mozart-symphony-no-41-in-c-major-k-551-jupiter（閲覧日 2026-11-03）"
 ---
-
 ## 1. 要点
 
 > 要点

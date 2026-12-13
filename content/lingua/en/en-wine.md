@@ -1,5 +1,6 @@
 ---
 title: "ワインを選ぶ（英語）——ロンドンのワインバーで、グラスを選ぶ"
+seo_title: "ワインを選ぶ（英語）｜フレーズと単語"
 slug: en-wine
 section: en
 summary: "ワインバーでは、色・味わい・グラスの大きさを伝えれば、あとは店の人が選んでくれます。好みを形容詞で言う練習をします。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」英語・ワインを選ぶ（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==好みは <span lang="en">something dry</span> / <span lang="en">something light</span> のように <span lang="en">something</span> ＋形容詞で伝える==

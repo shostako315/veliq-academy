@@ -1,5 +1,6 @@
 ---
 title: ショスタコーヴィチ
+seo_title: "ショスタコーヴィチの生涯と代表作｜最初に聴く3曲"
 slug: shostakovich
 section: history
 summary: ショスタコーヴィチ（1906–1975）はソ連で15の交響曲と15の弦楽四重奏曲を書き、1936年と1948年の2度、共産党の批判を受けた。
@@ -16,7 +17,6 @@ sources:
   - "Southern Illinois University Edwardsville, Kevin Aho「The Legend of the Eighth Quartet」（レベジンスキーの証言） https://www.siue.edu/~aho/musov/8qt/8qt.html 閲覧日 2026-11-04"
   - "Bach Cantatas Website「Yevgeny Mravinsky」（生没、レニングラード・フィル首席指揮者1938〜88年、初演した交響曲、第8番の献呈、第13番の辞退） https://bach-cantatas.com/Bio/Mravinsky-Yevgeny.htm 閲覧日 2026-11-04"
 ---
-
 ## 1. 要点
 
 > 要点

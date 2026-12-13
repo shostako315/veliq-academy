@@ -1,5 +1,6 @@
 ---
 title: バッハを知る
+seo_title: "バッハの生涯と代表作｜最初に聴く3曲"
 slug: bach-life-and-works
 section: history
 summary: バッハ（1685–1750）は、1723年からライプツィヒの聖トーマス教会のカントルを務め、《平均律クラヴィーア曲集》や《マタイ受難曲》を書いた。
@@ -14,7 +15,6 @@ sources:
   - "Encyclopædia Britannica「Johann Sebastian Bach summary」（《平均律クラヴィーア曲集》1722年・1742年）. https://www.britannica.com/summary/Johann-Sebastian-Bach（閲覧日 2026-11-03）"
   - "G. Henle Verlag「The Well-Tempered Clavier Part I BWV 846-869」（HN 1014）商品頁（第1巻1722年、全長調・短調の前奏曲とフーガ、第2巻 BWV 870–893）. https://www.henle.de/The-Well-Tempered-Clavier-Part-I-BWV-846-869/HN-1014（閲覧日 2026-11-03）"
 ---
-
 ## 1. 要点
 
 > 要点
