@@ -98,7 +98,7 @@ sources:
 | 《ウィーン気質》 | Op.354 | 1871（AEIOU は1872年頃） |
 | 《南国のばら》 | — | 1880 |
 | 《春の声》 | — | 1883 |
-| 《皇帝円舞曲》 | Op.437 | 1888（AEIOU は1889年） |
+| 《皇帝円舞曲》 | Op.437 | 1889（ブリタニカは1888年） |
 | 《抱き合え、もろびとよ》 | Op.443 | — |
 
 作品番号は NDB、年はブリタニカと AEIOU による。[（Britannica）](https://www.britannica.com/biography/Johann-Strauss-II)[（AEIOU）](https://austria-forum.org/af/AEIOU/Strauß,_Johann,_Sohn)
