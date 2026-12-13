@@ -10,6 +10,7 @@ sources:
   - "Robert Eitner「Lanner, Joseph Franz Karl」Allgemeine Deutsche Biographie 17 (1883), S. 698–699（生没日の別の記述）. https://www.deutsche-biographie.de/sfz48169.html（閲覧日 2026-11-18）"
   - "Österreich-Lexikon（AEIOU）「Lanner, Josef」austria-forum.org（生没日、1824年の楽団、1829年の宮廷舞踏会の音楽監督、作品208曲、クレムザーの全集1888〜89年）. https://austria-forum.org/af/AEIOU/Lanner%2C_Josef/Lanner%2C_Josef_english（閲覧日 2026-11-18）"
   - "EBSCO Research Starters「Spread of the Waltz」（ワルツの語と舞踊、1790年代の楽譜、1800年代のウィーンの舞踏場とアポロザール、ランナーとシュトラウス1世が1825年まで同じ楽団、シュトラウス1世を「ワルツの創始者」とする記述、ヨハン2世の兄弟ヨーゼフとエドゥアルトも指揮者）. https://www.ebsco.com/research-starters/history/spread-waltz/（閲覧日 2026-12-08）"
+  - "Baker's Biographical Dictionary of Musicians「Lanner, August (Joseph)」, Encyclopedia.com（息子アウグストの名）. https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/lanner-august-joseph（閲覧日 2026-12-13）"
 ---
 
 > 要点
@@ -25,7 +26,7 @@ sources:
 | 1801 | 4月12日、ウィーンに生まれる |
 | 1811 | ミヒャエル・パーマーの楽団の手伝いになる |
 | 1813 | パーマーの楽団でヴァイオリンを弾く |
-| 1819 | ドラハネク兄弟と3人の合奏団を作る。ヨハン・シュトラウス1世がヴィオラで加わる |
+| 1819 | ドラハネク兄弟と3人の合奏団を作る。まもなくヨハン・シュトラウス1世がヴィオラで加わる |
 | 1824 | 弦楽オーケストラを組む |
 | 1825 | 楽団を2つに分け、一方をシュトラウスに任せる。9月に2人は決裂する |
 | 1829 | 宮廷のレドゥーテンザールの音楽監督になる |
@@ -38,7 +39,7 @@ sources:
 
 ヨーゼフ・ランナー（Joseph Lanner）は、手袋職人マルティン・ランナーの子として生まれた。彫金の職人になる予定だったが、ヴァイオリンを習い、理論と管弦楽法は独学した。1811年からミヒャエル・パーマー（Michael Pamer）の楽団を手伝い、1813年にその楽団のヴァイオリン奏者になった。[（NDB）](https://www.deutsche-biographie.de/sfz48169.html)
 
-1819年、ランナーはアロイス・ドラハネクとカール・ドラハネクの兄弟と、ヴァイオリン2とギターの合奏団を作った。そこにヨハン・シュトラウス1世（Johann Strauss I）がヴィオラ奏者として加わり、1820年には五重奏になって居酒屋「レープフーン」で演奏した。[（NDB）](https://www.deutsche-biographie.de/sfz48169.html)
+1819年、ランナーはアロイス・ドラハネクとカール・ドラハネクの兄弟と、ヴァイオリン2とギターの合奏団を作った。そこにまもなくヨハン・シュトラウス1世（Johann Strauss I）がヴィオラ奏者として加わり、1820年には五重奏になって居酒屋「レープフーン」で演奏した。[（NDB）](https://www.deutsche-biographie.de/sfz48169.html)
 
 ### 楽団の指揮者として（1824〜1843年）
 
@@ -61,7 +62,7 @@ AEIOU は、ランナーとシュトラウス1世を、ウィーンのワルツ�
 
 ## 家族
 
-1828年、手袋製造業者の娘フランツィスカ・ヤーンスと結婚した。子のうち、ヨーゼフ（1835〜55年）は舞曲の作曲家・ヴァイオリン奏者に、カタリーナ（1829〜1908年）は舞踊家になった。[（NDB）](https://www.deutsche-biographie.de/sfz48169.html)
+1828年、手袋製造業者の娘フランツィスカ・ヤーンスと結婚した。子のうち、アウグスト（August Joseph Lanner、1835〜55年。NDB はヨーゼフと記す）は舞曲の作曲家・ヴァイオリン奏者に、カタリーナ（1829〜1908年）は舞踊家になった。[（NDB）](https://www.deutsche-biographie.de/sfz48169.html)[（Baker's）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/lanner-august-joseph)
 
 ## ウィーンのワルツの中で
 

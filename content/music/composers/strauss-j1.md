@@ -12,6 +12,7 @@ sources:
   - "Norbert Rubey「The Origins of the Radetzky-March」Wiener Institut für Strauss-Forschung（初演の日と場所、催しの目的、主題の出どころ）. https://www.johann-strauss.at/en/forschung/forschungssplitter/radetzky-marsch-entstehung/（閲覧日 2026-11-18）"
   - "EBSCO Research Starters「Spread of the Waltz」（ワルツの語と舞踊、1790年代の楽譜、1800年代のウィーンの舞踏場とアポロザール、ランナーとシュトラウス1世が1825年まで同じ楽団、シュトラウス1世を「ワルツの創始者」とする記述、ヨハン2世の兄弟ヨーゼフとエドゥアルトも指揮者）. https://www.ebsco.com/research-starters/history/spread-waltz/（閲覧日 2026-12-08）"
   - "EBSCO Research Starters「Johann Strauss」（1842年に家族を離れたシュトラウス1世と1849年の猩紅熱による死、ヨハン2世の1844年10月15日の最初の演奏会と1849年の父の楽団の継承、技師であった弟ヨーゼフが1853年頃に指揮者に駆り出されたこと、エドゥアルトが兄の勧めで指揮者になったこと）. https://www.ebsco.com/research-starters/history/johann-strauss/（閲覧日 2026-12-08）"
+  - "Wien Geschichte Wiki「Johann Strauss (Vater)」（1825年当時ランナーの楽団のヴィオラ奏者、1827年から自分の楽団で出演）. https://www.geschichtewiki.wien.gv.at/Johann_Strauss_(Vater)（閲覧日 2026-12-13）"
 ---
 
 > 要点
@@ -28,7 +29,7 @@ sources:
 | 1817 | 製本職人の修業を始める（1822年に職人試験に合格） |
 | 1823 | ヨーゼフ・ランナーの四重奏団でヴィオラを弾く |
 | 1825 | 長男ヨハン（2世）が生まれる。ランナーと決裂する |
-| 1827 | 自分の12人の楽団を作る（NDB による） |
+| 1827 | 自分の12人の楽団を作る |
 | 1838 | ロンドンでヴィクトリア女王の前で演奏する |
 | 1846 | 宮廷舞踏会音楽監督の称号を受ける |
 | 1848 | 8月31日、《ラデツキー行進曲》作品228を初演する |
@@ -38,11 +39,11 @@ sources:
 
 ヨハン・シュトラウス1世（Johann Strauss I）は、居酒屋の主人フランツ・ボルギアス・シュトラウスの子として生まれた。1817年から製本職人の修業をし、1822年に職人試験に合格した。並行してヴァイオリンをヨハン・ポリシャンスキー（Johann Pollischansky）に習った。[（NDB）](https://www.deutsche-biographie.de/118619098.html)
 
-ミヒャエル・パーマー（Michael Pamer）の楽団でヴァイオリンを弾き、1823年からヨーゼフ・ランナー（Joseph Lanner）の四重奏団でヴィオラを弾いた。[（NDB）](https://www.deutsche-biographie.de/118619098.html)ランナーの項の NDB は、シュトラウスの参加を1819年の合奏団のときとし、1825年にランナーが楽団を2つに分けて一方をシュトラウスに任せ、同年9月に2人が決裂したと書いている。[（NDB ランナーの項）](https://www.deutsche-biographie.de/sfz48169.html)
+ミヒャエル・パーマー（Michael Pamer）の楽団でヴァイオリンを弾き、1823年からヨーゼフ・ランナー（Joseph Lanner）の四重奏団でヴィオラを弾いた。[（NDB）](https://www.deutsche-biographie.de/118619098.html)ランナーの項の NDB は、1825年にランナーが楽団を2つに分けて一方をシュトラウスに任せ、同年9月に2人が決裂したと書いている。[（NDB ランナーの項）](https://www.deutsche-biographie.de/sfz48169.html)
 
 ### 自分の楽団（1827〜1849年）
 
-NDB は、シュトラウスが12人の自分の楽団を作った年を1827年とし、ADB は1825年としている。[（NDB／ADB）](https://www.deutsche-biographie.de/118619098.html)楽団を率いてドイツ、パリ、イギリスに演奏旅行し、1838年にはロンドンでヴィクトリア女王の前で演奏した。1846年に宮廷舞踏会音楽監督（k. k. Hof-Ball-Musik-Direktor）の称号を受けた。[（NDB）](https://www.deutsche-biographie.de/118619098.html)
+1827年、シュトラウスは12人の自分の楽団を作った。[（NDB）](https://www.deutsche-biographie.de/118619098.html)[（Wien Geschichte Wiki）](https://www.geschichtewiki.wien.gv.at/Johann_Strauss_(Vater))楽団を率いてドイツ、パリ、イギリスに演奏旅行し、1838年にはロンドンでヴィクトリア女王の前で演奏した。1846年に宮廷舞踏会音楽監督（k. k. Hof-Ball-Musik-Direktor）の称号を受けた。[（NDB）](https://www.deutsche-biographie.de/118619098.html)
 
 ### 1848年と《ラデツキー行進曲》
 
@@ -79,7 +80,6 @@ NDB は器楽作品を300曲以上、うちワルツを150曲以上としてい�
 
 ## もっと深く
 
-- **楽団の設立年**：NDB（2013年）は1827年、ADB（1893年）は1825年としている。ランナーとの決裂が1825年9月であることは、ランナーの項の NDB に書かれている。
 
 ## 関連記事
 

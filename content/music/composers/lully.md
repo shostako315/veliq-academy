@@ -13,6 +13,7 @@ sources:
   - "Universität des Saarlandes, Musikwissenschaft「Jean-Baptiste Lully: Gesamtausgabe」（オルムス社の批判校訂版全39巻・解説2巻、部門ごとの巻数、2001年初めの第1巻、フランス文化省とムジカ・ガリカ、15曲のトラジェディ・アン・ミュジーク）. https://www.uni-saarland.de/en/fachrichtung/musikwissenschaft/forschung/lully.html（閲覧日 2026-11-07）"
   - "Richard Lawrence「LULLY Atys (Rousset)」, Gramophone, 2024年4月号（1676年1月サン＝ジェルマン＝アン＝レーでの初演と4月のパリ・オペラ座、「王のオペラ」、キノーとの4作目、オウィディウス、1987年のクリスティ盤と没後300年、ルセ指揮レ・タラン・リリク CVS126）. https://gramophone.co.uk/review/lully-atys-rousset（閲覧日 2026-11-07）"
   - "Gramophone「Philanthropic revival for Villégier's 1987 Atys」（1987年のレザール・フロリサンの上演、ロナルド・P・スタントンの出資による再演、ヴィレジエ演出、FRA Productions FRA006、配役）. https://gramophone.co.uk/review/lully-atys（閲覧日 2026-11-07）"
+  - "Opéra de Lille「Thésée」公演資料（1675年1月11日、サン＝ジェルマン＝アン＝レーで国王の前で上演）. https://opera-lille.fr/wp-content/uploads/2022/01/media_fichier_fr_dp.thesee.pdf（閲覧日 2026-12-13）"
 ---
 
 > 要点
@@ -92,7 +93,7 @@ sources:
 | 《愛とバッカスの祭典》 | | 1672年11月15日 |
 | 《カドミュスとエルミオーヌ》 | キノー | 1673年4月27日 |
 | 《アルセスト》 | キノー | 1674年1月19日 |
-| 《テゼ》 | キノー | 1675年1月12日 |
+| 《テゼ》 | キノー | 1675年1月11日 |
 | 《アティス》 | キノー | 1676年1月10日（サン＝ジェルマン＝アン＝レー） |
 | 《イシス》 | キノー | 1677年1月5日 |
 | 《プシシェ》 | キノー以外 | 1678年4月19日 |

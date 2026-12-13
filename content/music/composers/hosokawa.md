@@ -13,6 +13,8 @@ sources:
   - "国際交流基金 wochikochi「Japan Foundation Award 2018」記念講演の報告（2018年11月29日、《松風》準備中の2011年3月11日、オペラの成立、鈴木忠志、三島由紀夫、平田オリザ、《隅田川》、《地震・夢》2018年7月シュトゥットガルト、マルセル・バイヤー、本人の言葉）. https://www.wochikochi.jp/english/foreign/2019/06/award2018-hosokawa-repo-en.php（閲覧日 2026-11-07）"
   - "UC Berkeley Institute of East Asian Studies「Announcing 2023 Berkeley Japan Prize Recipient」（第6回バークレー日本賞、2001年からの武生国際音楽祭、東京音楽大学、《松風》の塩田千春の美術、書と余白・沈黙についての本人の言葉）. https://ieas.berkeley.edu/node/1174（閲覧日 2026-11-07）"
   - "Goethe-Institut「Toshio Hosokawa」（2021年ゲーテ・メダル、2001年からの武生国際音楽祭、2004年からの東京音楽大学客員教授、横浜在住、《クラーゲ》2013年、《ジェネシス》2021年5月エルプフィルハーモニー）. https://www.goethe.de/de/kul/pre/gme/prt/tos.html（閲覧日 2026-11-07）"
+  - "Schott Music「Lotus under the moonlight」（2006年4月7日ハンブルク、ライスハレでの初演：児玉桃、準・メルクル指揮NDR交響楽団。NDRの委嘱）. https://www.schott-music.com/en/lotus-under-the-moonlight-no249988.html（閲覧日 2026-12-13）"
+  - "Schott Music blog「Elbphilharmonie Hamburg: Online Première of Toshio Hosokawa’s new Violin Concerto」（《Genesis》の初演：2021年5月19日、エルプフィルハーモニー、エーベルレ、ナガノ指揮）. https://www.schott-music.com/en/blog/tag/Veronika+Eberle（閲覧日 2026-12-13）"
 ---
 
 > 要点
@@ -119,7 +121,7 @@ IRCAM の伝記は、遅さを重んじる書法と、「Sen」「Ferne Landscha
 | ピアノ協奏曲《Ans Meer》 | 1999年 | |
 | クラリネット協奏曲《メタモルフォーシス》 | 2000年 | |
 | 《循環する海》 | 2005年 | ウィーン・フィルハーモニー、ザルツブルク音楽祭 |
-| 《Lotus under the Moonlight》 | 2006年 | ピアノと管弦楽。モーツァルトへのオマージュ。NDR交響楽団、小澤征爾 |
+| 《Lotus under the Moonlight》 | 2006年 | ピアノと管弦楽。モーツァルトへのオマージュ。2006年4月7日ハンブルク初演（児玉桃、準・メルクル指揮NDR交響楽団） |
 | 《夢を織る》 | 2010年 | クリーヴランド管弦楽団、ルツェルン音楽祭。2013年英国作曲家賞 |
 | 《ホルン協奏曲─開花の時─》 | 2011年 | ドール、ベルリン・フィルハーモニー |
 | 《Meditation》 | 2012年 | 津波の犠牲者に捧げる |
@@ -162,7 +164,7 @@ IRCAM の伝記は、遅さを重んじる書法と、「Sen」「Ferne Landscha
 
 - **《松風》の年**：国際交流基金の報告は作曲を2010年、初演予定を2011年5月とし、他の資料は初演年の2011年で示す。
 - **《班女》の初演地**：ショット・ミュージック（日本）はエクサンプロヴァンス音楽祭の委嘱とし、Münchner Philharmoniker はモネ劇場とエクサンプロヴァンスを並べる。
-- **《Genesis》の初演**：Münchner Philharmoniker はグラーフェネック、ゲーテ・インスティトゥートは2021年5月にハンブルクのエルプフィルハーモニーでケント・ナガノ指揮ハンブルク・フィルハーモニーが初演したとする。[（Goethe-Institut）](https://www.goethe.de/de/kul/pre/gme/prt/tos.html)
+- **《Genesis》の初演**：2021年5月19日、ハンブルクのエルプフィルハーモニーで、ヴェロニカ・エーベルレの独奏、ケント・ナガノ指揮ハンブルク・フィルハーモニー国立管弦楽団により初演された。[（Schott Music）](https://www.schott-music.com/en/blog/tag/Veronika+Eberle)
 - **アリオン音楽賞の年**：IRCAM は1985年、Schott のブログは1984年とする。
 - **武生国際音楽祭での職名**：ショット・ミュージック（日本）は音楽監督、ゲーテ・インスティトゥートと UC Berkeley は芸術監督（2001年から）とする。
 - **書と沈黙の発言の出所**：UC Berkeley の発表は The New York Times のインタビューとするが、英語版と日本語版で年の記載が異なる。[（UC Berkeley IEAS）](https://ieas.berkeley.edu/node/1174)

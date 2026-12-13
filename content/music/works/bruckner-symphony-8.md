@@ -12,13 +12,15 @@ duration: 約75〜87分
 updated: 2026-11-07
 sources:
   - "Clemens Matuschek, programme note „Anton Bruckner: Symphony No. 8 in C minor (2nd version from 1890)“, Berliner Philharmoniker（作曲期間、レーヴィへの期待と拒否、第2稿での木管3管・ワーグナー・チューバ・ハープ、ハープについての作曲者の言葉、第1楽章の結尾、皇帝への献呈と印刷費、初演と各楽章後の挨拶、ビューローの言葉、速度表示、演奏時間、ベルリン・フィル初演1906年10月29日）. https://www.berliner-philharmoniker.de/en/programme-notes/anton-bruckner-symphony-no-8-in-c-minor-2nd-version-from-1890（閲覧日 2026-11-07）"
-  - "Jack Diether, essay on Bruckner Symphony No. 8, abruckner.com（1884年9月4日以後の着手、1887年9月の完成と「ハレルヤ」、改訂1887〜90年、レーヴィとヴァインガルトナー、1891年3月のマンハイムでの稽古の中止、初演、1892年の出版と皇帝の補助、アメリカ初演1896年、ハース版1939年・ノヴァーク版1955年、約150小節の削除とハースによる48小節の復元、アダージョの調、第1楽章の結尾、標題的な言葉、編成）. https://www.abruckner.com/down/articles/articlesEnglish/dietherjackbruckne2/diether_bruckner_8.pdf（閲覧日 2026-11-07）"
+  - "Jack Diether, essay on Bruckner Symphony No. 8, abruckner.com（1884年9月4日以後の着手、1887年9月の完成と「ハレルヤ」、改訂1887〜90年、レーヴィとヴァインガルトナー、1891年3月のマンハイムでの稽古の中止、初演、1892年の出版と皇帝の補助、ハース版1939年・ノヴァーク版1955年、約150小節の削除とハースによる48小節の復元、アダージョの調、第1楽章の結尾、標題的な言葉、編成）. https://www.abruckner.com/down/articles/articlesEnglish/dietherjackbruckne2/diether_bruckner_8.pdf（閲覧日 2026-11-07）"
   - "Hans-Hubert Schönzeler, essay on Bruckner Symphony No. 8, abruckner.com, 1969（レーヴィ宛書簡の文言、ヴァインガルトナー宛書簡1891年1月27日、ハース版、フルトヴェングラーによるハース版の初演1939年7月5日ハンブルク、1944年の録音の改変、各楽章の主題と楽器）. https://www.abruckner.com/down/articles/articlesEnglish/schoenzelerhanshub3/schoenzeler_bruckner_8.pdf（閲覧日 2026-11-07）"
   - "Deryck Cooke, essay „Anton Bruckner / Symphony No. 8 in C“, abruckner.com（「芸術上の父」、ヨーゼフ・シャルクの関与、稿の違い、6か所60小節の削除、終楽章の練習記号 E–F と Nn–Oo、1892年初版でのシャルクの削除、ハース版とハイティンク、ノヴァーク版）. https://www.abruckner.com/down/articles/articlesEnglish/cookederyckessayon/cooke_bruckner_8.pdf（閲覧日 2026-11-07）"
   - "Richard E. Rodda, programme note, Pittsburgh Symphony Orchestra, 2017-04-30（レーヴィの拒否、新しいトリオ、約150小節の削除、ハースの混成版、編成、演奏時間約75分、ピッツバーグ響の初演奏1957年2月1日）. https://assets.culturaldistrict.org/culturaldistrict/system/assets/18234/original/April_30__2017.pdf（閲覧日 2026-11-07）"
   - "IMSLP „Symphony No.8 in C minor, WAB 108 (Bruckner, Anton)“（稿の年代、初版：ベルリン、シュレジンガー〔リーナウ〕1892年、版番号 S. 8288、彫版 C. G. レーダー、ハース版1939年、ノヴァーク版1955年・1972年）. https://cn.imslp.org/wiki/Symphony_No.8_in_C_minor_(Bruckner,_Anton)（閲覧日 2026-11-07）"
   - "Musikwissenschaftlicher Verlag Wien, „Symphony No. 8 in C minor“（新全集：ホークショー校訂の第1稿と1887〜1889年のアダージョ、ノヴァーク1972年版との違い）. https://www.mwv.at/en/content/show/120-SymphonyNo8inCminor/（閲覧日 2026-11-07）"
   - "Christian Hoskins, review „BRUCKNER Symphony No 8 (Thielemann)“, Gramophone, 2021年1月号（ティーレマン／ウィーン・フィル、ソニー、比較盤：アンドレーエ1953年、カラヤン／ウィーン・フィル1988年 DG）. https://gramophone.co.uk/review/bruckner-symphony-no-8-thielemann（閲覧日 2026-11-07）"
+  - "YourClassical, Composers Datebook「Bruckner in Boston」（交響曲第8番のアメリカ初演：1909年、フィードラー指揮ボストン交響楽団）. https://www.yourclassical.org/episode/2024/12/27/composers-datebook-anton-bruckner（閲覧日 2026-12-13）"
+  - "Carnegie Hall「Anton Bruckner’s Symphonies at Carnegie Hall」（第8番のニューヨーク初演：1909年3月18日、フィードラー指揮ボストン交響楽団）. https://carnegiehall.org/explore/articles/2021/08/03/anton-bruckners-symphonies-at-carnegie-hall（閲覧日 2026-12-13）"
 ---
 
 > **要点**
@@ -67,7 +69,7 @@ sources:
 
 初演は1892年12月18日、ウィーンのムジークフェラインザールで、ハンス・リヒター（Hans Richter）指揮ウィーン・フィルによって行われた。聴衆は熱狂し、ブルックナーは楽章が終わるたびに挨拶した。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/anton-bruckner-symphony-no-8-in-c-minor-2nd-version-from-1890)
 
-アメリカ初演は1896年、セオドア・トマス（Theodore Thomas）指揮シカゴ交響楽団による。[（Diether, abruckner.com）](https://www.abruckner.com/down/articles/articlesEnglish/dietherjackbruckne2/diether_bruckner_8.pdf)ベルリン・フィルは1906年10月29日、アルトゥール・ニキシュ（Arthur Nikisch）の指揮で初めて演奏した。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/anton-bruckner-symphony-no-8-in-c-minor-2nd-version-from-1890)ピッツバーグ交響楽団は1957年2月1日、ウィリアム・スタインバーグ（William Steinberg）の指揮でシリア・モスクで初めて演奏した。[（Pittsburgh Symphony Orchestra）](https://assets.culturaldistrict.org/culturaldistrict/system/assets/18234/original/April_30__2017.pdf)
+アメリカ初演は1909年、マックス・フィードラー（Max Fiedler）指揮ボストン交響楽団による。[（Composers Datebook）](https://www.yourclassical.org/episode/2024/12/27/composers-datebook-anton-bruckner)同じ顔ぶれによる1909年3月18日のカーネギー・ホールでの演奏が、ニューヨーク初演である。[（Carnegie Hall）](https://carnegiehall.org/explore/articles/2021/08/03/anton-bruckners-symphonies-at-carnegie-hall)ベルリン・フィルは1906年10月29日、アルトゥール・ニキシュ（Arthur Nikisch）の指揮で初めて演奏した。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/anton-bruckner-symphony-no-8-in-c-minor-2nd-version-from-1890)ピッツバーグ交響楽団は1957年2月1日、ウィリアム・スタインバーグ（William Steinberg）の指揮でシリア・モスクで初めて演奏した。[（Pittsburgh Symphony Orchestra）](https://assets.culturaldistrict.org/culturaldistrict/system/assets/18234/original/April_30__2017.pdf)
 
 ## 編成と演奏時間
 

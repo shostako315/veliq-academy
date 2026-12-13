@@ -35,7 +35,7 @@ sources:
 
 ### 作曲
 
-フェニーチェ劇場の解説は、作曲を1831年9月初めから11月末までの約4か月としている。[（Teatro La Fenice）](https://www.teatrolafenice.it/wp-content/uploads/2019/03/NORMA.pdf)ラン国立歌劇場の資料は1831年8月から11月とする。[（Opéra national du Rhin）](https://www.operanationaldurhin.eu/files/006a6baf/dossier_de_presse_norma.pdf)
+フェニーチェ劇場の解説は、作曲を1831年9月初めから11月末までとしている。[（Teatro La Fenice）](https://www.teatrolafenice.it/wp-content/uploads/2019/03/NORMA.pdf)
 
 ### 初演（1831年12月26日、ミラノ）
 

@@ -136,7 +136,6 @@ Andante―Allegretto と進む。[（Berliner Philharmoniker）](https://www.ber
 ## もっと深く
 
 - **作曲の時期**：ボストン交響楽団のノート、ベルリン・フィルのノート、IMSLP は1914〜16年とする。グラモフォン誌とデイトンのノートは1914〜17年としている。〈火星〉について、ボストン交響楽団とベルリン・フィルのノートは1914年夏、カナダ国立芸術センターのノートは1914年初めとしている。[（National Arts Centre Orchestra）](https://nac-cna.ca/en/event/notes/36095)
-- **公開での部分初演**：1919年の部分的な公開演奏について、Classic FM は2月のボールトによる5楽章の演奏を、ボストン交響楽団のノートは11月22日の作曲者による3楽章の演奏を挙げている。演奏した楽章の組み合わせは資料によって異なり、本稿では各資料の記述をそのまま記した。
 - **楽章の配列**：カナダ国立芸術センターのノートは、太陽からの距離の順なら最初に来るはずの〈水星〉ではなく〈火星〉が最初に置かれたことを指摘している。[（National Arts Centre Orchestra）](https://nac-cna.ca/en/event/notes/36095)
 - **冥王星**：冥王星の発見は1930年で、初演の12年後である。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/gustav-holst-the-planets/)
 - **校訂版**：自筆総譜のファクシミリ版が1979年にファーバー社とG・アンド・I・ホルスト社から出され、同じ1979年にイモージェン・ホルストとコリン・マシューズ（Colin Matthews）の校訂によるカーウェン版が出た。[（IMSLP）](https://imslp.org/wiki/The_Planets,_Op.32_(Holst,_Gustav))

@@ -10,6 +10,7 @@ sources:
   - "Gran Enciclopèdia Catalana「Manuel de Falla Matheu」（母がカタルーニャ系の家の出であったこと、ブロカ、トラゴ、ペドレル、1907〜14年のパリでの交友、1939年までのグラナダ、作風の2期、作品と年）. https://www.enciclopedia.cat/gran-enciclopedia-catalana/manuel-de-falla-matheu（閲覧日 2026-11-07）"
   - "Oxford Song「Manuel de Falla」（両親の名、オデロとブロカ、15歳での文芸誌、マドリードの王立音楽演劇院、1899年のピアノ・コンクール1位、1908年のアルフォンソ13世の奨学金、1921〜39年のグラナダ、1922年のカンテ・ホンド・コンクール、1939〜46年のアルゼンチン、1947年のカディス大聖堂への埋葬、1970年の100ペセタ紙幣、歌曲の一覧）. https://oxfordsong.org/composer/manuel-de-falla（閲覧日 2026-11-07）"
   - "Andalucía（アンダルシア州観光局）「Granada: Capital of the Memory of Manuel de Falla」（1922〜36年に住んだ家が現在の家博物館、1922年にロルカとアルハンブラのアルヒベス広場で開いたカンテ・ホンド・コンクール、マヌエル・デ・ファリャ公会堂にあるファリャ資料館）. https://andalucia.org/en/granada-capital-of-the-memory-of-manuel-de-falla（閲覧日 2026-11-07）"
+  - "Palau de la Música Catalana「Falla i Catalunya. Diàlegs musicals」展示資料（1926年11月5日、バルセロナでのチェンバロ協奏曲の初演。《三角帽子》の後にマドリードを離れてグラナダに移ったこと）. https://www.palaumusica.cat/falla-i-catalunya-dialegs-musicals-textos-en-castella_759321.pdf（閲覧日 2026-12-13）"
 ---
 
 > 要点
@@ -35,10 +36,10 @@ sources:
 | 1915 | 4月、《恋は魔術師》をマドリードで初演 |
 | 1916 | 4月9日、《スペインの庭の夜》をマドリードで初演 |
 | 1917 | 4月7日、パントマイム《代官と粉屋の女房》をマドリードで初演 |
-| 1919 | 7月22日、バレエ《三角帽子》をロンドンで初演。この頃からグラナダに住む |
+| 1919 | 7月22日、バレエ《三角帽子》をロンドンで初演。その後グラナダに移る |
 | 1922 | ロルカらとグラナダでカンテ・ホンド・コンクールを開く |
 | 1923 | 3月23日、《ペドロ親方の人形芝居》をセビーリャで演奏会形式初演。6月25日、パリで私的に舞台初演 |
-| 1926 | 11月4日、チェンバロ協奏曲をバルセロナで初演 |
+| 1926 | 11月5日、チェンバロ協奏曲をバルセロナで初演 |
 | 1938 | スペイン学士院の院長となる |
 | 1939 | アルゼンチンへ渡る。11月18日、《オメナヘス》全曲をブエノスアイレスで初演 |
 | 1946 | 11月14日、アルタ・グラシアで没する |
@@ -65,7 +66,7 @@ sources:
 
 帰国後、《7つのスペイン民謡》（1914〜15年）を書き、《恋は魔術師》を1915年4月に、ピアノと管弦楽のための《スペインの庭の夜》を1916年4月9日にマドリードで初演した。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/falla-y-matheu-manuel-maria-de)ディアギレフ（Sergei Diaghilev）は、1917年にマドリードで上演されたパントマイム《代官と粉屋の女房》を、レオニード・マシーン（Léonide Massine）振付のバレエのために書き直すようファリャに勧めた。これが《三角帽子》で、1919年にロンドンで初演された。[（Britannica）](https://www.britannica.com/print/article/200829)初演日は7月22日である。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/falla-y-matheu-manuel-maria-de)
 
-その後グラナダに移った。移住の年は資料により1919年、1921年とされ、アンダルシア州観光局は、現在の家博物館の家に1922〜36年に住んだとする。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/falla-y-matheu-manuel-maria-de)[（Oxford Song）](https://oxfordsong.org/composer/manuel-de-falla)[（Andalucía）](https://andalucia.org/en/granada-capital-of-the-memory-of-manuel-de-falla)1922年、詩人フェデリコ・ガルシア・ロルカ（Federico García Lorca）とともに、アルハンブラのアルヒベス広場でカンテ・ホンド・コンクールを開いた。1位はエル・テナサス（El Tenazas）であった。[（Andalucía）](https://andalucia.org/en/granada-capital-of-the-memory-of-manuel-de-falla)
+その後グラナダに移った。アンダルシア州観光局は、現在の家博物館の家に1922〜36年に住んだとする。[（Andalucía）](https://andalucia.org/en/granada-capital-of-the-memory-of-manuel-de-falla)1922年、詩人フェデリコ・ガルシア・ロルカ（Federico García Lorca）とともに、アルハンブラのアルヒベス広場でカンテ・ホンド・コンクールを開いた。1位はエル・テナサス（El Tenazas）であった。[（Andalucía）](https://andalucia.org/en/granada-capital-of-the-memory-of-manuel-de-falla)
 
 《ペドロ親方の人形芝居》は1923年3月23日にセビーリャで演奏会形式で、6月25日にパリで私的な舞台で、11月13日にパリで公開の舞台で初演された。チェンバロ（またはピアノ）、フルート、オーボエ、クラリネット、ヴァイオリン、チェロのための協奏曲は1923〜26年に書かれ、1926年11月4日にバルセロナで初演された。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/falla-y-matheu-manuel-maria-de)ブリタニカは、ファリャが1926年以後ほとんど作曲せず、まずマヨルカに住んだとする。[（Britannica）](https://www.britannica.com/print/article/200829)1938年にはスペイン学士院（Instituto de España）の院長となった。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/falla-y-matheu-manuel-maria-de)
 
@@ -131,5 +132,4 @@ sources:
 ## もっと深く
 
 - **《恋は魔術師》の初演日**：1915年4月15日、マドリードのララ劇場である。演奏会版は1916年に初演された。
-- **グラナダへの移住の年**：人名事典は1919年、Oxford Song は1921年、アンダルシア州観光局は家に住んだ期間を1922〜36年とする。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/falla-y-matheu-manuel-maria-de)[（Oxford Song）](https://oxfordsong.org/composer/manuel-de-falla)[（Andalucía）](https://andalucia.org/en/granada-capital-of-the-memory-of-manuel-de-falla)
 - **グラナダを離れた時期**：カタルーニャの百科事典は1939年までグラナダに住んだとし、ブリタニカは1926年以後まずマヨルカに住んだとする。[（Gran Enciclopèdia Catalana）](https://www.enciclopedia.cat/gran-enciclopedia-catalana/manuel-de-falla-matheu)[（Britannica）](https://www.britannica.com/print/article/200829)

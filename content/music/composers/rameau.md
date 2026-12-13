@@ -12,6 +12,7 @@ sources:
   - "Philharmonia Orchestra「Rameau」（50歳でオペラに着手、《サムソン》の放棄、1745年の宮廷の職と年金、ルソーとの論争の開始、サン＝トゥスタシュでの埋葬、サン＝サーンスとドビュッシー）. https://philharmonia.org/learn-and-listen/baroque-composers/rameau/（閲覧日 2026-11-07）"
   - "Bärenreiter「Jean-Philippe Rameau」（Opera omnia Rameau：1991年からCNRSでブイスーが編纂、初期はビヨド社、2003年からジャン＝フィリップ・ラモー協会が刊行しベーレンライターが頒布、6つのシリーズ、《レ・ボレアード》第IV系列第29巻 2024年）. https://emag.baerenreiter.com/en/?p=13456（閲覧日 2026-11-07）"
   - "Gramophone「Rameau Les Indes galantes」レビュー（レーヌ指揮ラ・サンフォニー・デュ・マレ、2013年1月ウィーン・コンツェルトハウスでのライヴ、削除箇所と原オーケストレーションを戻したレーヌとソーの新版、デュラン版）. https://gramophone.co.uk/review/rameau-les-indes-galantes-4（閲覧日 2026-11-07）"
+  - "[t]akte（Bärenreiter）「Rameaus „Les Paladins“」（1760年2月、王立音楽アカデミーでの初演）. https://www.takte-online.de/en/complete-ed/detail/artikel/versoehnt-franzoesischer-und-italienischer-stil-rameaus-les-paladins/index.htm（閲覧日 2026-12-13）"
 ---
 
 > 要点
@@ -43,7 +44,7 @@ sources:
 | 1741 | 《コンセールによるクラヴサン曲集》を出版 |
 | 1745 | 3月31日、ヴェルサイユで《プラテ》を1回上演。5月4日、国王の室内楽作曲家に任命 |
 | 1749 | 12月5日、《ゾロアストル》初演 |
-| 1760 | 2月10日、《レ・パラダン》初演 |
+| 1760 | 2月、《レ・パラダン》初演 |
 | 1764 | 9月12日、パリで没する |
 | 1982 | 7月21日、《レ・ボレアード》がエクス＝アン＝プロヴァンス音楽祭で舞台初演 |
 
@@ -69,7 +70,7 @@ sources:
 
 1745年、ヴォルテールとの共作で《ナヴァールの王女》と《栄光の殿堂》を書いた。[（Britannica）](https://www.britannica.com/print/article/490604)《ナヴァールの王女》は王太子とスペイン王女マリア・テレサの婚礼のためのコメディ＝バレである。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/jean-philippe-rameau)同年3月31日には《プラテ》がヴェルサイユでルイ15世の臨席のもと1回だけ上演され、5月4日にラモーは「国王の室内楽作曲家」（compositeur de la musique de la chambre du roy）に任命された。[（Universalis）](https://www.universalis.fr/encyclopedie/rameau-reperes-chronologiques/)国王は《ナヴァールの王女》を理由に終身の年金を与えた。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/jean-philippe-rameau)《ナヴァールの王女》はルソー（Jean-Jacques Rousseau）によって《ラミールの祭典》（1745年）に縮められた。[（Britannica）](https://www.britannica.com/print/article/490604)フィルハーモニアの解説は、ルソーとの長い論争の始まりをこの1745年に置く。[（Philharmonia）](https://philharmonia.org/learn-and-listen/baroque-composers/rameau/)
 
-1749年12月5日に《ゾロアストル》、1760年2月10日に喜劇《レ・パラダン》を初演した。[（Universalis）](https://www.universalis.fr/encyclopedie/rameau-reperes-chronologiques/)ラ・プープリニエール家での職は1753年まで続いた。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/jean-philippe-rameau)1750年代半ばまでに、ルソー、ダランベール（Jean Le Rond d'Alembert）ら『百科全書』の執筆者たちはイタリア音楽を支持してラモーから離れた。[（Britannica）](https://www.britannica.com/print/article/490604)ラモーは1764年9月12日にパリで没し、サン＝トゥスタシュ教会に葬られた。[（Philharmonia）](https://philharmonia.org/learn-and-listen/baroque-composers/rameau/)最後の抒情悲劇《レ・ボレアード》は生前に上演されなかった。[（Universalis）](https://www.universalis.fr/encyclopedie/rameau-reperes-chronologiques/)
+1749年12月5日に《ゾロアストル》、1760年2月に喜劇《レ・パラダン》を初演した。[（Bärenreiter）](https://www.takte-online.de/en/complete-ed/detail/artikel/versoehnt-franzoesischer-und-italienischer-stil-rameaus-les-paladins/index.htm)ラ・プープリニエール家での職は1753年まで続いた。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/jean-philippe-rameau)1750年代半ばまでに、ルソー、ダランベール（Jean Le Rond d'Alembert）ら『百科全書』の執筆者たちはイタリア音楽を支持してラモーから離れた。[（Britannica）](https://www.britannica.com/print/article/490604)ラモーは1764年9月12日にパリで没し、サン＝トゥスタシュ教会に葬られた。[（Philharmonia）](https://philharmonia.org/learn-and-listen/baroque-composers/rameau/)最後の抒情悲劇《レ・ボレアード》は生前に上演されなかった。[（Universalis）](https://www.universalis.fr/encyclopedie/rameau-reperes-chronologiques/)
 
 ## 作風
 
@@ -109,7 +110,7 @@ sources:
 | 《ゾロアストル》 | 1749年12月5日 | 1756年 |
 | 《オシリスの誕生》 | 1754年 | — |
 | 《アナクレオン》 | 1757年 | — |
-| 《レ・パラダン》 | 1760年2月10日 | — |
+| 《レ・パラダン》 | 1760年2月 | — |
 | 《レ・ボレアード》（《アバリス》） | 1982年7月21日（舞台初演） | — |
 
 ### カンタータ・宗教曲

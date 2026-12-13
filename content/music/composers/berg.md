@@ -11,6 +11,7 @@ sources:
   - "Robert Kirzinger, „Wozzeck“, Boston Symphony Orchestra（1914年5月の上演の観劇、ビューヒナー、作曲1914〜22年、兵役、3幕15場と各幕の形式、編成と舞台上の楽隊、1925年12月14日ベルリン国立歌劇場、クライバー、シュッツェンドルフとヨハンソン、10回の上演、ストコフスキーによる米国初演、19歳からのシェーンベルクへの師事、初期作品、《アルテンベルク歌曲集》の初演）. https://www.bso.org/works/wozzeck（閲覧日 2026-11-07）"
   - "Clemens Matuschek, Programme note「Alban Berg: Concerto for Violin and Orchestra „To the Memory of an Angel“」, Berliner Philharmoniker（クラスナーの委嘱、三和音を重ねた音列、マノン・グロピウスの1935年4月22日の死、1935年8月31日の総譜の完成、2楽章各2部と速度表示、約25分、バッハのコラール《Es ist genug》と全音の関係、1936年4月19日バルセロナ、シェルヘンとパウ・カザルス管弦楽団、ベルリン・フィルの1951年3月25日初演、ナチスによる禁止）. https://www.berliner-philharmoniker.de/en/programme-notes/alban-berg-concerto-for-violin-and-orchestra-to-the-memory-of-an-angel（閲覧日 2026-11-07）"
   - "Arnold Schönberg Center「Gershwin and the Viennese School」（1928年ウィーンでコーリッシュ四重奏団が《抒情組曲》を演奏した演奏会でガーシュウィンがベルクと知り合ったこと、ガーシュウィンの発言）. https://schoenberg.at/en/events/pastevents/3412/gershwin-and-the-viennese-school（閲覧日 2026-11-07）"
+  - "Universal Edition「Alban Berg: Kammerkonzert」（1927年3月19日ベルリン、シェルヘン指揮の初演、3月31日のウィーン初演）. https://universaledition.com/en/Kammerkonzert/P0116528（閲覧日 2026-12-13）"
 ---
 
 > 要点
@@ -39,7 +40,7 @@ sources:
 | 1923 | ウニヴェルザール出版社と出版契約を結ぶ |
 | 1924 | 6月11日、《ヴォツェック》からの3つの断章がフランクフルトで演奏される |
 | 1925 | 12月14日、《ヴォツェック》がベルリン国立歌劇場で初演される |
-| 1927 | 1月8日、《抒情組曲》がコーリッシュ四重奏団により初演される。3月27日、室内協奏曲がベルリンで初演される |
+| 1927 | 1月8日、《抒情組曲》がコーリッシュ四重奏団により初演される。3月19日、室内協奏曲がベルリンで初演される |
 | 1928 | ウィーンでガーシュウィンと知り合う |
 | 1930 | プロイセン芸術アカデミーの会員となる。6月4日、演奏会用アリア《ぶどう酒》がケーニヒスベルクで初演される |
 | 1934 | 11月30日、《ルル》からの交響的小品が初演される |
@@ -68,7 +69,7 @@ sources:
 
 1924年6月11日、《ヴォツェック》からの3つの断章がフランクフルトで演奏された。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/alban-berg)オペラ全曲は1925年12月14日、ベルリン国立歌劇場でエーリヒ・クライバー（Erich Kleiber）の指揮により初演された。ヴォツェックをレオ・シュッツェンドルフ（Leo Schützendorf）、マリーをジグリッド・ヨハンソン（Sigrid Johanson）が歌い、10回上演された。[（Boston Symphony Orchestra）](https://www.bso.org/works/wozzeck)1925年、ベルクは国際現代音楽協会に加わった。1926年11月11日にはプラハで上演された。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/alban-berg)
 
-室内協奏曲（1923〜25年）は1927年3月27日にベルリンでヘルマン・シェルヘン（Hermann Scherchen）の指揮により初演された。弦楽四重奏のための《抒情組曲》（1925〜26年）は1927年1月8日にウィーンでコーリッシュ四重奏団（Kolisch Quartett）が初演した。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/alban-berg)1928年、ベルクは《抒情組曲》の第2〜4楽章を弦楽合奏用に編曲した。[（Universal Edition）](https://www.universaledition.com/alban-berg-51/works)
+室内協奏曲（1923〜25年）は1927年3月19日にベルリンでヘルマン・シェルヘン（Hermann Scherchen）の指揮により初演された。[（Universal Edition）](https://universaledition.com/en/Kammerkonzert/P0116528)弦楽四重奏のための《抒情組曲》（1925〜26年）は1927年1月8日にウィーンでコーリッシュ四重奏団（Kolisch Quartett）が初演した。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/alban-berg)1928年、ベルクは《抒情組曲》の第2〜4楽章を弦楽合奏用に編曲した。[（Universal Edition）](https://www.universaledition.com/alban-berg-51/works)
 
 1928年、ウィーンでコーリッシュ四重奏団が《抒情組曲》を演奏した演奏会で、ジョージ・ガーシュウィン（George Gershwin）がベルクと知り合った。ガーシュウィンは帰国後、「旅の山場の一つはアルバン・ベルクに会ったことだ」と語った。[（Arnold Schönberg Center）](https://schoenberg.at/en/events/pastevents/3412/gershwin-and-the-viennese-school)
 
@@ -105,7 +106,7 @@ sources:
 | 作品 | 作曲 | 初演 |
 |---|---|---|
 | 管弦楽のための3つの小品 作品6 | 1913〜15年（1929年改訂） | 全曲：1930年4月14日オルデンブルク |
-| 室内協奏曲 | 1923〜25年 | 1927年3月27日ベルリン、シェルヘン |
+| 室内協奏曲 | 1923〜25年 | 1927年3月19日ベルリン、シェルヘン |
 | 《ルル》交響的小品 | 1934年 | 1934年11月30日 |
 | ヴァイオリン協奏曲《ある天使の思い出に》 | 1935年 | 1936年4月19日バルセロナ、クラスナー、シェルヘン |
 

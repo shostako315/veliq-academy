@@ -13,6 +13,7 @@ sources:
   - "John W. Barker「Rossini's The Barber of Seville Debuts」, EBSCO Research Starters, 2023（ガルシアの一座による1825年のニューヨーク上演、テノールのアリアの《チェネレントラ》への転用）. https://ebsco.com/research-starters/history/rossinis-barber-seville-debuts（閲覧日 2026-11-07）"
   - "Bärenreiter「Overture to Il barbiere di Siviglia, full score」（《パルミラのアウレリアーノ》の序曲の転用、『Works of Gioachino Rossini』BA 10506）. https://barenreiter.co.uk/overture-to-il-barbiere-di-siviglia-the-barber-of-seville-full-score.html（閲覧日 2026-11-07）"
   - "Richard Osborne, Review: Rossini Il barbiere di Siviglia（DG 435 763-2GH2、アバド）, Gramophone, 1992年12月（ゼッダの批判校訂版を最初に用いたアバドの旧録音）. https://gramophone.co.uk/review/rossini-il-barbiere-di-siviglia-5（閲覧日 2026-11-07）"
+  - "Rossini Opera Festival「La donna del lago」（1819年10月24日、ナポリのサン・カルロ劇場での初演）. https://www.rossinioperafestival.it/en/stories/la-donna-del-lago/（閲覧日 2026-12-13）"
 ---
 
 > 要点
@@ -35,7 +36,7 @@ sources:
 | 1816 | 2月20日、《セビリャの理髪師》（初演時の題は《アルマヴィーヴァ》）ローマで初演。12月4日、《オテロ》ナポリで初演 |
 | 1817 | 1月25日《チェネレントラ》ローマ、5月31日《泥棒かささぎ》ミラノで初演 |
 | 1818 | 3月5日、《エジプトのモーゼ》サン・カルロ劇場で初演 |
-| 1819 | 9月24日、《湖上の美人》サン・カルロ劇場で初演 |
+| 1819 | 10月24日、《湖上の美人》サン・カルロ劇場で初演 |
 | 1822 | 3月16日、イザベラ・コルブランと結婚。ウィーンで作品の上演が続き、ベートーヴェンに会う |
 | 1823 | 2月3日、《セミラーミデ》フェニーチェ劇場で初演。年末にロンドンへ |
 | 1824 | パリのテアトル・イタリアンの監督となる |
@@ -121,7 +122,7 @@ sources:
 | 《泥棒かささぎ》 | 1817年5月31日 | ミラノ、スカラ座 |
 | 《アルミーダ》 | 1817年11月11日 | ナポリ、サン・カルロ劇場 |
 | 《エジプトのモーゼ》 | 1818年3月5日 | ナポリ、サン・カルロ劇場 |
-| 《湖上の美人》 | 1819年9月24日 | ナポリ、サン・カルロ劇場 |
+| 《湖上の美人》 | 1819年10月24日 | ナポリ、サン・カルロ劇場 |
 | 《マオメット2世》 | 1820年12月3日 | ナポリ、サン・カルロ劇場 |
 | 《セミラーミデ》 | 1823年2月3日 | ヴェネツィア、フェニーチェ劇場 |
 | 《ランスへの旅》 | 1825年6月19日 | パリ、テアトル・イタリアン |

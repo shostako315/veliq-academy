@@ -2,16 +2,16 @@
 title: メシアン 世の終わりのための四重奏曲
 slug: messiaen-quartet
 section: works
-summary: 1940年5月にドイツ軍の捕虜となったメシアンが、ゲルリッツの捕虜収容所シュタラークVIII-Aで仕上げた、クラリネット、ヴァイオリン、チェロ、ピアノのための8楽章の作品。1941年1月15日に収容所内で初演され、同年6月24日にパリのマテュラン劇場で公開初演された。
+summary: 1940年にドイツ軍の捕虜となったメシアンが、ゲルリッツの捕虜収容所シュタラークVIII-Aで仕上げた、クラリネット、ヴァイオリン、チェロ、ピアノのための8楽章の作品。1941年1月15日に収容所内で初演され、同年6月24日にパリのマテュラン劇場で公開初演された。
 composer: messiaen
 year: 1940-1941
 scoring: クラリネット, ヴァイオリン, チェロ, ピアノ
 duration: 約50分
 updated: 2026-11-07
 sources:
-  - "Paul Griffiths, programme note「Messiaen: Quartet for the End of Time」, Chamber Music Society of Lincoln Center（1940年5月の捕虜、初演の状況とメシアンの言葉、各楽章の内容と調・発想表示、ヨハネの黙示録の引用、1956年の最初の録音、リシンの著書）. https://www.chambermusicsociety.org/about-the-music/compositions/messiaen-quartet-for-the-end-of-time（閲覧日 2026-11-07）"
+  - "Paul Griffiths, programme note「Messiaen: Quartet for the End of Time」, Chamber Music Society of Lincoln Center（1940年の捕虜、初演の状況とメシアンの言葉、各楽章の内容と調・発想表示、ヨハネの黙示録の引用、1956年の最初の録音、リシンの著書）. https://www.chambermusicsociety.org/about-the-music/compositions/messiaen-quartet-for-the-end-of-time（閲覧日 2026-11-07）"
   - "IRCAM, B.R.A.H.M.S.「Quatuor pour la fin du temps (1940)」（作曲年、出版社デュランと版番号、収容所での初演と演奏者、1941年6月24日のパリ公開初演と演奏者、楽章名、演奏時間）. https://brahms.ircam.fr/en/works/work/10612（閲覧日 2026-11-07）"
-  - "Encyclopædia Britannica「Quartet for the End of Time」（1940年5月の捕虜、編成の理由、献辞、素数にもとづくリズム、4人がそろって弾く箇所が少ないこと）. https://www.britannica.com/print/article/1945836（閲覧日 2026-11-07）"
+  - "Encyclopædia Britannica「Quartet for the End of Time」（1940年の捕虜、編成の理由、献辞、素数にもとづくリズム、4人がそろって弾く箇所が少ないこと）. https://www.britannica.com/print/article/1945836（閲覧日 2026-11-07）"
   - "YourClassical, Composers Datebook「A Messiaen premiere in a German prisoner of war camp」2014年1月15日（ヴェルダンでの捕虜、ナンシー近くの野営地、クラリネット独奏曲の成り立ち、パスキエの証言）. https://yourclassical.org/episode/2014/01/15/a-messiaen-premiere-in-a-german-prisoner-of-war-camp（閲覧日 2026-11-07）"
   - "Wiener Symphoniker, Opus「Quatuor pour la fin du temps」（初演日・初演地・初演者、演奏時間49分）. https://www.wienersymphoniker.at/en/opus/quatuor-pour-la-fin-du-temps-quartet-end-time-clarinet-violin-cello-and-piano（閲覧日 2026-11-07）"
   - "Michael Scott Cuthbert, 21M.262 Modern Music: 1900–1960, lecture outline 11/09, MIT OpenCourseWare, Fall 2006（等リズム、ピアノの17の音価と29の和音、チェロの15音の旋律、移調の限られた旋法、逆行不能リズム、第5・第8楽章の原曲、聴衆の人数、ヒンデミットの同編成の作品）. https://ocw.mit.edu/courses/21m-262-modern-music-1900-1960-fall-2006/ea6fa941ea4cdd547f0582e692c31381_lec_outline_1109.pdf（閲覧日 2026-11-07）"
@@ -24,7 +24,7 @@ sources:
 ---
 
 > 要点
-> - **1940年5月にドイツ軍の捕虜**となったメシアンが、ゲルリッツの捕虜収容所シュタラークVIII-Aで仕上げた。編成は収容所にいた奏者と楽器に合わせて決まった。
+> - **1940年にドイツ軍の捕虜**となったメシアンが、ゲルリッツの捕虜収容所シュタラークVIII-Aで仕上げた。編成は収容所にいた奏者と楽器に合わせて決まった。
 > - **1941年1月15日、収容所内で初演**された。演奏はアンリ・アコカ（クラリネット）、ジャン・ル・ブーレール（ヴァイオリン）、エティエンヌ・パスキエ（チェロ）、メシアン（ピアノ）。
 > - **8楽章**。題はヨハネの黙示録による。4人がそろって弾くのは一部の楽章だけで、第3楽章はクラリネット独奏、第5楽章はチェロとピアノ、第8楽章はヴァイオリンとピアノで演奏される。
 > - 1941年6月24日にパリのマテュラン劇場で公開初演。楽譜はデュラン社から出版された。
@@ -33,7 +33,7 @@ sources:
 
 ### 捕虜となるまで
 
-オリヴィエ・メシアン（Olivier Messiaen）はフランス軍に召集され、1940年5月、クラリネット奏者アンリ・アコカ（Henri Akoka）、チェロ奏者エティエンヌ・パスキエ（Étienne Pasquier）とともにドイツ軍の捕虜となった。[（Chamber Music Society of Lincoln Center）](https://www.chambermusicsociety.org/about-the-music/compositions/messiaen-quartet-for-the-end-of-time)パスキエは「私たちはヴェルダンで捕らえられた」と語っている。捕虜はまずナンシー近くの広い野原に集められた。[（Composers Datebook）](https://yourclassical.org/episode/2014/01/15/a-messiaen-premiere-in-a-german-prisoner-of-war-camp)
+オリヴィエ・メシアン（Olivier Messiaen）はフランス軍に召集され、1940年、クラリネット奏者アンリ・アコカ（Henri Akoka）、チェロ奏者エティエンヌ・パスキエ（Étienne Pasquier）とともにドイツ軍の捕虜となった。[（Chamber Music Society of Lincoln Center）](https://www.chambermusicsociety.org/about-the-music/compositions/messiaen-quartet-for-the-end-of-time)パスキエは「私たちはヴェルダンで捕らえられた」と語っている。捕虜はまずナンシー近くの広い野原に集められた。[（Composers Datebook）](https://yourclassical.org/episode/2014/01/15/a-messiaen-premiere-in-a-german-prisoner-of-war-camp)
 
 ### 第3楽章の先行
 

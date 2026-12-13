@@ -15,13 +15,14 @@ sources:
   - "Nonesuch Records「Steve Reich Awarded Pulitzer Prize」2009年4月20日（2007年10月完成、2008年4月17日カーネギー・ホールのザンケル・ホールでニューヨーク初演、1984年にノンサッチが最初に契約した作曲家、《ダニエル変奏曲》）. https://www.nonesuch.com/journal/steve-reich-awarded-pulitzer-prize-2009-04-20（閲覧日 2026-11-07）"
   - "stevereich.com「Different Trains (1988)」（弦楽四重奏とテープ、27分、1988年11月2日ロンドンのクイーン・エリザベス・ホールでクロノス・カルテットが初演、1歳での両親の別居、1939〜42年のニューヨークとロサンゼルスの間の列車の旅と家庭教師ヴァージニア、プルマン寝台車の元ポーター、ホロコーストの生還者、話し言葉の旋律、3つの楽章）. https://stevereich.com/composition/different-trains/（閲覧日 2026-11-07）"
   - "Paul Sacher Stiftung「Steve Reich Collection」（1936年10月3日ニューヨーク生、所蔵資料の区分：楽譜の自筆譜・スケッチ、書簡、録音、楽器など）. https://psacher.mironet.ch/en/archive/p-t/reich-en-basic-220515.html（閲覧日 2026-11-07）"
+  - "Recording Academy, GRAMMY.com「Steve Reich」（第32回・1990年《ディファレント・トレインズ》、第41回・1999年《18人の音楽家のための音楽》）. https://www.grammy.com/artists/steve-reich/15206（閲覧日 2026-12-13）"
 ---
 
 > 要点
 > - **1936年10月3日ニューヨーク生まれ**。コーネル大学で哲学を学び（1957年卒業）、ジュリアード音楽院（1958〜61年）とミルズ・カレッジ（1963年修士）で作曲を学んだ。ミルズではミヨーとベリオに師事した。
 > - 1965年の《雨が降りそうだ》で、録音したテープのループを少しずつずらしていく手法を用いた。1966年にニューヨークで自らの演奏団体「スティーヴ・ライヒ・アンド・ミュージシャンズ」を作った。
 > - 1970年にガーナでアフリカの打楽器を、1973〜74年にバリのガムランを、1976〜77年にヘブライ語の聖典の朗誦を学んだ。
-> - 《ディファレント・トレインズ》（1988年）で1989年のグラミー賞、《ダブル・セクステット》（2007年）で2009年のピュリツァー賞を受けた。
+> - 《ディファレント・トレインズ》（1988年）で1990年のグラミー賞、《ダブル・セクステット》（2007年）で2009年のピュリツァー賞を受けた。
 
 ## 生涯
 
@@ -45,7 +46,7 @@ sources:
 | 1981 | 《テヒリーム》 |
 | 1984 | 《砂漠の音楽》。ノンサッチ・レコードと契約 |
 | 1988 | 11月2日、《ディファレント・トレインズ》をクロノス・カルテットがロンドンで初演 |
-| 1989 | 《ディファレント・トレインズ》でグラミー賞 |
+| 1990 | 《ディファレント・トレインズ》でグラミー賞 |
 | 1993 | ベリル・コロトとのビデオ・オペラ《洞窟》 |
 | 2002 | ビデオ・オペラ《3つの物語》 |
 | 2006 | 高松宮殿下記念世界文化賞 |
@@ -146,7 +147,7 @@ sources:
 
 『現代作家事典』によれば、ライヒの演奏団体をめぐる論争はカーネギー・ホールでの最初の公演に始まり、1970年代半ばには熱心な聴衆を得た。ボストン交響楽団、サンフランシスコ交響楽団、南ドイツ放送交響楽団、ニューヨーク・フィルハーモニックがライヒの作品を演奏している[（Encyclopedia.com）](https://www.encyclopedia.com/arts/educational-magazines/reich-steve-1936)。ブージー・アンド・ホークスの頁は、アンヌ・テレサ・ドゥ・ケースマイケル、イリ・キリアン、ジェローム・ロビンズらの振付家がライヒの音楽を用いたと記している[（Boosey & Hawkes）](https://boosey.com/composer/Steve+Reich)。
 
-グラミー賞は1989年に《ディファレント・トレインズ》（最優秀現代作曲）で、1998年に《18人の音楽家のための音楽》の録音で受けた[（Encyclopedia.com）](https://www.encyclopedia.com/arts/educational-magazines/reich-steve-1936)。ほかに、2006年の高松宮殿下記念世界文化賞[（Britannica）](https://www.britannica.com:443/print/article/496350)、2007年のポーラー音楽賞、2012年のアメリカ芸術文学アカデミーの音楽部門金メダル[（IRCAM）](https://brahms.ircam.fr/steve-reich)、2014年のヴェネツィア・ビエンナーレ音楽部門の金獅子賞（生涯業績）がある[（Britannica）](https://www.britannica.com:443/print/article/496350)。ピュリツァー賞の授賞理由は、《ダブル・セクステット》を、最初の勢いを大規模な音楽へと導く力を示す作品とした[（The Pulitzer Prizes）](https://www.pulitzer.org/winners/steve-reich)。
+グラミー賞は1990年（第32回）に《ディファレント・トレインズ》（最優秀現代作曲）で、1999年（第41回）に《18人の音楽家のための音楽》の録音で受けた[（GRAMMY.com）](https://www.grammy.com/artists/steve-reich/15206)[（Encyclopedia.com）](https://www.encyclopedia.com/arts/educational-magazines/reich-steve-1936)。ほかに、2006年の高松宮殿下記念世界文化賞[（Britannica）](https://www.britannica.com:443/print/article/496350)、2007年のポーラー音楽賞、2012年のアメリカ芸術文学アカデミーの音楽部門金メダル[（IRCAM）](https://brahms.ircam.fr/steve-reich)、2014年のヴェネツィア・ビエンナーレ音楽部門の金獅子賞（生涯業績）がある[（Britannica）](https://www.britannica.com:443/print/article/496350)。ピュリツァー賞の授賞理由は、《ダブル・セクステット》を、最初の勢いを大規模な音楽へと導く力を示す作品とした[（The Pulitzer Prizes）](https://www.pulitzer.org/winners/steve-reich)。
 
 『ヴィレッジ・ヴォイス』はライヒを「アメリカの最も偉大な存命の作曲家」と呼んだ[（Encyclopedia.com）](https://www.encyclopedia.com/arts/educational-magazines/reich-steve-1936)。ノンサッチの2009年の記事は、《18人の音楽家のための音楽》《ドラミング》《ディファレント・トレインズ》が書かれた当時よりも多く演奏されるようになったとしている[（Nonesuch）](https://www.nonesuch.com/journal/steve-reich-awarded-pulitzer-prize-2009-04-20)。
 

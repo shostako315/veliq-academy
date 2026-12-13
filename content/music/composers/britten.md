@@ -18,6 +18,7 @@ sources:
   - "„The Gramophone Collection: Britten's Peter Grimes“, Gramophone（初演指揮グッドール、1948年の抜粋録音、1958年のブリテン指揮デッカ盤、1969年のテレビ映画、デイヴィス盤）. https://gramophone.co.uk/articles/the-gramophone-collection-britten-s-peter-grimes（閲覧日 2026-11-07）"
   - "Britten Pears Arts「Benjamin Britten, Curlew River and Sumidagawa」（1955〜56年の東方旅行、1956年の日本で能《隅田川》を2回観劇、1958年の日本向け放送、1964年の教会寓話《カーリュー・リヴァー》）. https://www.brittenpearsarts.org/news/benjamin-britten-curlew-river-and-sumidagawa（閲覧日 2026-11-07）"
   - "在英国日本国大使館「Sumidagawa / Curlew River」（1956年の来日と《隅田川》の観劇）. https://www.uk.emb-japan.go.jp/japanuk150/events/theatre/Sumidagawa_CurlewRiver.html（閲覧日 2026-11-07）"
+  - "IRCAM, B.R.A.H.M.S.「Variations on a Theme of Frank Bridge (1937)」（1937年8月27日、ザルツブルク音楽祭、ボイド・ニール管弦楽団による初演）. https://brahms.ircam.fr/en/works/work/22686（閲覧日 2026-12-13）"
 ---
 
 > 要点
@@ -35,7 +36,7 @@ sources:
 | 1930 | 奨学生として王立音楽大学に入学。アイアランドとベンジャミンに学ぶ。作品1の《シンフォニエッタ》を書く |
 | 1933 | 合唱曲《少年が生まれた》（1955年改訂） |
 | 1935 | 郵政省（GPO）の記録映画の音楽を書き始める。オーデンが詞を書いた《炭坑》（1935年）、《夜行郵便》（1936年） |
-| 1937 | 弦楽合奏のための《フランク・ブリッジの主題による変奏曲》、ボイド・ニール管弦楽団がオランダで初演 |
+| 1937 | 弦楽合奏のための《フランク・ブリッジの主題による変奏曲》、ボイド・ニール管弦楽団が8月27日にザルツブルク音楽祭で初演 |
 | 1939 | ピアーズとともに米国へ渡る。《イリュミナシオン》 |
 | 1941 | 3月、ニューヨークで《シンフォニア・ダ・レクイエム》初演（バルビローリ指揮）。オペレッタ《ポール・バニヤン》 |
 | 1942 | 春、英国に帰る。《聖チェチーリア讃歌》《キャロルの祭典》 |

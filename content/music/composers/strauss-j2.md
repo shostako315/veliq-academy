@@ -16,6 +16,7 @@ sources:
   - "Wienbibliothek im Rathaus「Strauss-Sammlung」UNESCO Memory of the World Österreich 推薦書（2018）（所蔵品の内容、シュトラウス＝マイスナー・コレクションとシュトラウス＝ジモン・コレクション、ナチス時代の収奪と返還・購入、エドゥアルトによる楽団の楽譜の廃棄）. https://www.unesco.at/fileadmin/Redaktion/Kommunikation/MoW_Austria/MoW-DB/files/2018_Nominierungsformular.pdf（閲覧日 2026-11-07）"
   - "Wiener Institut für Strauss-Forschung（WISF）「An der schönen blauen Donau」（1865年のパヴロフスクとの契約、合唱版と管弦楽版の初演）. https://www.johann-strauss.at/en/forschung/forschungssplitter/an-der-schoenen-blauen-donau/（閲覧日 2026-11-07）"
   - "Wiener Philharmoniker, Konzertarchiv「Neujahrskonzert, 1. Januar 1971」（ボスコフスキー指揮、曲目）. https://www.wienerphilharmoniker.at/en/konzerte/neujahrskonzert/7039/（閲覧日 2026-11-07）"
+  - "Neue Deutsche Biographie「Strauß, Johann」（弟エドゥアルトの参加、1870年のヨーゼフの死でエドゥアルトが楽団の単独の指揮者となったこと）. https://www.deutsche-biographie.de/11861908X.html（閲覧日 2026-12-13）"
 ---
 
 > 要点
@@ -38,7 +39,7 @@ sources:
 | 1863 | 宮廷舞踏会音楽監督の称号を受ける |
 | 1867 | 2月15日、合唱付きワルツ《美しく青きドナウ》作品314が初演される |
 | 1869 | 再びパヴロフスクで指揮。ヨーゼフと《ピツィカート・ポルカ》を書く |
-| 1870 | 楽団の指揮を弟のヨーゼフとエドゥアルトに任せる |
+| 1870 | 弟ヨーゼフが没し、楽団は末弟エドゥアルトがひとりで率いることになる |
 | 1871 | 2月10日、最初のオペレッタ《インディゴと40人の盗賊》がアン・デア・ウィーン劇場で初演される |
 | 1872 | アメリカに渡り、ボストンとニューヨークで指揮する |
 | 1874 | オペレッタ《こうもり》 |
@@ -65,7 +66,7 @@ sources:
 
 1862年、歌手イェッティ・トレフツ（Henriette „Jetty“ Treffz、1818〜78）と結婚した。1863年、父も受けていた宮廷舞踏会音楽監督（k. k. Hofball-Musikdirektor）の称号を受けた。[（Neue Deutsche Biographie）](https://www.deutsche-biographie.de/11861908X.html)オーストリア百科事典 AEIOU は、革命運動への関わりのために称号を得るのが1863年まで遅れたとし、のちにエドゥアルトがこの職を継いだと記す。[（AEIOU）](https://austria-forum.org/af/AEIOU/Strauß,_Johann,_Sohn)
 
-1867年2月15日、ウィーン男声合唱協会の謝肉祭の催しで、合唱付きのワルツ《美しく青きドナウ》作品314が初演された。[（WISF）](https://www.johann-strauss.at/en/forschung/forschungssplitter/an-der-schoenen-blauen-donau/)1870年、シュトラウスは楽団の指揮を弟たちに任せ、作曲に重心を移した。[（Britannica）](https://www.britannica.com/biography/Johann-Strauss-II)
+1867年2月15日、ウィーン男声合唱協会の謝肉祭の催しで、合唱付きのワルツ《美しく青きドナウ》作品314が初演された。[（WISF）](https://www.johann-strauss.at/en/forschung/forschungssplitter/an-der-schoenen-blauen-donau/)1870年に弟ヨーゼフが没し、楽団は末弟エドゥアルトがひとりで率いることになった。[（NDB）](https://www.deutsche-biographie.de/11861908X.html)
 
 ### オペレッタの時代（1871〜1899年）
 

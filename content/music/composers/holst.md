@@ -72,7 +72,7 @@ sources:
 
 兵役に適さないとされたホルストは、1918年に YMCA から近東の部隊で音楽を組織する職を提示され、サロニカとコンスタンティノープルに赴いた。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/gustav-holst)YMCA の教育部門に加わったのを機に、国籍を疑われないよう姓から「フォン」を外した。[（Holst Victorian House）](https://holstvictorianhouse.org.uk/?p=21803)
 
-1918年9月29日、作曲家バルフォア・ガーディナー（Balfour Gardiner）の支援で、エイドリアン・ボールト（Adrian Boult）指揮クイーンズ・ホール管弦楽団が《惑星》を非公開で演奏した。1919年11月22日には作曲者の指揮で3曲が公開で演奏され、全曲の公開初演は1920年11月15日にロンドンでアルバート・コーツ（Albert Coates）の指揮で行われた。[（Boston Symphony Orchestra）](https://www.bso.org/works/the-planets)作品の詳細は作品記事「組曲《惑星》」を参照。
+1918年9月29日、作曲家バルフォア・ガーディナー（Balfour Gardiner）の支援で、エイドリアン・ボールト（Adrian Boult）指揮クイーンズ・ホール管弦楽団が《惑星》を非公開で演奏した。[（Boston Symphony Orchestra）](https://www.bso.org/works/the-planets)1919年2月にはボールトが7曲のうち5曲を公開で演奏した。[（Classic FM）](https://classicfm.com/composers/holst/guides/holst-facts/adrian-boult-13)1919年11月22日には作曲者の指揮で3曲が公開で演奏され、全曲の公開初演は1920年11月15日にロンドンでアルバート・コーツ（Albert Coates）の指揮で行われた。[（Boston Symphony Orchestra）](https://www.bso.org/works/the-planets)作品の詳細は作品記事「組曲《惑星》」を参照。
 
 ### 晩年（1919〜1934年）
 
@@ -145,7 +145,6 @@ sources:
 ## もっと深く
 
 - **「フォン」の名**：ボストン交響楽団の解説は、ホルストが若い頃グスターヴ・フォン・ホルストと名乗ったが、父や祖父と同じくイギリスで育ったと記す。[（Boston Symphony Orchestra）](https://www.bso.org/works/the-planets)生家の記念館は、一家にはそもそもこの称号を名乗る資格がなかったとしている。[（Holst Victorian House）](https://holstvictorianhouse.org.uk/?p=21803)
-- **《惑星》の最初の公開演奏**：オックスフォードの事典は最初の公開演奏を1919年とし、ボストン交響楽団の解説は1919年11月22日の3曲の演奏と、1920年11月15日の全曲の公開初演を分けて記している。
 - **サックステッドの所在**：ボストン交響楽団の解説はサックステッドをサフォークとしているが[（Boston Symphony Orchestra）](https://www.bso.org/works/the-planets)、人名事典はエセックスとする。[（Encyclopedia.com）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/gustav-holst)本稿はエセックスをとった。
 - **教職の期間**：ブリタニカはセント・ポール女学校とモーリー・カレッジの両方を没するまで続けたと書くが[（Britannica）](https://www.britannica.com/biography/Gustav-Theodore-Holst)、オックスフォードの事典はモーリー・カレッジを1907〜24年としている。
 - **《死への頌歌》の年**：作品38は1919年に作曲され、1922年に初演された。

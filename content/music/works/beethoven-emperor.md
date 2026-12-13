@@ -67,7 +67,7 @@ sources:
 
 ### 《皇帝》の名
 
-《皇帝》（Emperor）の名はベートーヴェンによるものではない。ツィビンスキは、イギリスの著述家ジョージ・グローヴ（George Grove）が1879年にこの名を与え、ドナルド・フランシス・トーヴィー（Donald Francis Tovey）がこれを俗だと退けたこと、それでもこの名が英語圏を中心に定着したことを書いている。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-concerto-for-piano-and-orchestra-in-e-flat-major-op-73/)ベートーヴェン・ハウスの作品頁はこの呼び名に触れていない。
+《皇帝》（Emperor）の名はベートーヴェンによるものではない。誰が名づけたかは分かっていない。この名は英語圏を中心に定着した。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-concerto-for-piano-and-orchestra-in-e-flat-major-op-73/)ベートーヴェン・ハウスの作品頁はこの呼び名に触れていない。[（Beethoven-Haus Bonn）](https://www.beethoven.de/en/work/view/5723434050912256)
 
 ## 編成と演奏時間
 

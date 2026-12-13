@@ -10,7 +10,7 @@ scoring: S, A, T, B 独唱, 混声合唱, 2ob, 2fg, 2tp, timp, 弦楽, 通奏低
 updated: 2026-11-07
 sources:
   - "British Library, Archives and Manuscripts, „George Frideric Handel: Messiah, HWV 56. Autograph manuscript“, R.M.20.f.2（自筆譜に記された1741年8月22日と9月14日、i＋140葉、訂正、ff. 100–106 の〈ハレルヤ〉、書き込み「Mrs Savage」「Mr Beard」、関連写本、刊行・複製）. https://searcharchives.bl.uk/catalog/040-001948673（閲覧日 2026-11-07）"
-  - "David Vickers, „The story behind the triumphant premiere of Handel’s Messiah“, Gramophone, 10 April 2015（初出 2004年12月号）（ジェネンズのホールズワース宛書簡、デヴォンシャー公の招き、4月12日の公開リハーサル、収容人数、フープとサーベルの広告、チバーとデラニー、『ダブリン・ジャーナル』の評、録音）. https://gramophone.co.uk/feature/the-story-behind-the-triumphant-premiere-of-handels-messiah（閲覧日 2026-11-07）"
+  - "David Vickers, „The story behind the triumphant premiere of Handel’s Messiah“, Gramophone, 10 April 2015（初出 2004年12月号）（ジェネンズのホールズワース宛書簡、デヴォンシャー公の招き、有料の公開リハーサル、収容人数、フープとサーベルの広告、チバーとデラニー、『ダブリン・ジャーナル』の評、録音）. https://gramophone.co.uk/feature/the-story-behind-the-triumphant-premiere-of-handels-messiah（閲覧日 2026-11-07）"
   - "Saskatoon Symphony Orchestra, „Handel’s Messiah Premiere“（初演の延期、独唱者アヴォリオとチバー、2つの大聖堂の合唱、収益と3つの慈善団体、6月3日の再演、作曲の日程、ロンドン初演の独唱者と上演回数、1745年の再演、1754年と1755年のファウンドリング病院、1759年4月6日の最後の上演、起立の習慣と1756年の書簡）. https://saskatoonsymphony.org/handels-messiah-premiere/（閲覧日 2026-11-07）"
   - "Bruce Lamott, „Messiah and London’s Foundling Hospital“, Philharmonia Baroque Orchestra & Chorale, program note（3つの慈善団体、1745年・1749年・1750年の上演、1749年5月27日の礼拝堂の演奏会、1750年5月1日、1751年、1754年のフラージとパッセリーニ、グァダーニのためのアリア、1777年までの慈善演奏会、遺贈）. https://philharmonia.org/learn-and-listen/program-notes/messiah-with-mcgegan/（閲覧日 2026-11-07）"
   - "The Foundling Museum, „Handel’s Will“（1757年8月4日の第3補遺の文言、1750年の遺言、1759年4月11日の最後の補遺、1750年5月1日の最初の演奏）. https://foundlingmuseum.org.uk/object/belongings-handels-will/（閲覧日 2026-11-07）"
@@ -48,7 +48,7 @@ sources:
 
 ### 初演
 
-初演は4月12日の予定であったが、有力な後援者の求めで1日延ばされ、1742年4月13日にフィシャンブル通りの大音楽堂（Great Music Hall）で行われた。[（Saskatoon Symphony Orchestra）](https://saskatoonsymphony.org/handels-messiah-premiere/)前日の4月12日には有料の公開リハーサルがあった。[（Gramophone）](https://gramophone.co.uk/feature/the-story-behind-the-triumphant-premiere-of-handels-messiah)
+初演は4月12日の予定であったが、有力な後援者の求めで1日延ばされ、1742年4月13日にフィシャンブル通りの大音楽堂（Great Music Hall）で行われた。[（Saskatoon Symphony Orchestra）](https://saskatoonsymphony.org/handels-messiah-premiere/)初演の前には有料の公開リハーサルがあった。[（Gramophone）](https://gramophone.co.uk/feature/the-story-behind-the-triumphant-premiere-of-handels-messiah)
 
 収益は、債務で収監された人々の救済協会、慈善診療所、マーサーズ病院の3団体に寄付された。[（Philharmonia Baroque）](https://philharmonia.org/learn-and-listen/program-notes/messiah-with-mcgegan/)収益は約400ポンドで、各団体に約127ポンドが渡り、142人の債務者が釈放された。[（Saskatoon Symphony Orchestra）](https://saskatoonsymphony.org/handels-messiah-premiere/)
 

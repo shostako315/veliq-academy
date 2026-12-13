@@ -52,7 +52,7 @@ sources:
 
 演奏会は支配人ヒュー・アーンスト（Hugh Ernst）のあいさつで始まり、アーンストとギルバート・セルデス（Gilbert Seldes）による解説が配られた。曲目は《リヴァリー・ステーブル・ブルース》からエルガーの《威風堂々》、ヴィクター・ハーバートのセレナードまでにわたった。[（EBSCO）](https://ebsco.com/research-starters/music/gershwins-rhapsody-blue-premieres-new-york)バーレンライター版の序文によれば、演奏会は26曲からなり、《ラプソディ・イン・ブルー》は最後から2番目に置かれた。会場の換気装置は故障していた。ガーシュウィンの手元には楽団用の譜しかなく、楽団には作曲者の合図を待つよう指示が書かれていた。[（Bärenreiter 序文）](https://www.barenreiter.co.uk/prefaces/9790006543724.pdf)
 
-聴衆にはストラヴィンスキー（Igor Stravinsky）、ラフマニノフ（Sergei Rachmaninoff）、レオポルド・ストコフスキー（Leopold Stokowski）、ヤッシャ・ハイフェッツ（Jascha Heifetz）、フリッツ・クライスラー（Fritz Kreisler）がいた。[（Bärenreiter 序文）](https://www.barenreiter.co.uk/prefaces/9790006543724.pdf)
+聴衆にはラフマニノフ（Sergei Rachmaninoff）、レオポルド・ストコフスキー（Leopold Stokowski）、ヤッシャ・ハイフェッツ（Jascha Heifetz）、フリッツ・クライスラー（Fritz Kreisler）がいた。[（Bärenreiter 序文）](https://www.barenreiter.co.uk/prefaces/9790006543724.pdf)
 
 ### 出版
 

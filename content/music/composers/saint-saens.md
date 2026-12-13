@@ -16,6 +16,8 @@ sources:
   - "TU Dortmund, Forschungsstelle Camille Saint-Saëns「Editorial project」（Œuvres instrumentales complètes、ベーレンライター、シュテーゲマン、39巻、2016〜2040年ごろ、約360曲、1839年3月22日のピアノ曲、1921年12月13日の《気だるいワルツ》管弦楽版）. https://musik.kmst.tu-dortmund.de/en/research-teaching/historical-musicology/research-projects/research-unit-camille-saint-saens/editorial-project/（閲覧日 2026-11-07）"
   - "MusicWeb International, Review: Saint-Saëns Symphony No. 3, Jansons, BR Klassik 900178, March 2020（2019年3月11〜15日の録音、比較盤のミュンシュ1959年とネゼ＝セガン2014年）. https://www.musicweb-international.com/classrev/2020/Mar/Saint-Saens_sy3_900178.htm（閲覧日 2026-11-07）"
   - "Hi-Fi News「Saint-Saëns: Symphony No 3 'Organ' Essential Recordings」（推薦盤の演奏者とレーベル）. https://hifinews.com/content/saint-sa%C3%ABns-symphony-no-3-organ-essential-recordings-0（閲覧日 2026-11-07）"
+  - "G. Henle Verlag, Preface. Saint-Saëns, Piano Concerto no. 2 op. 22（HN 1355）（初演は1868年5月6日、サル・プレイエル。5月13日とする記述はボヌロの伝記の誤りによる）. https://www.henle.de/media/36/8e/b5/1697725821/1355-1697725821-sync.pdf（閲覧日 2026-12-13）"
+  - "Boston Symphony Orchestra「Piano Concerto No. 5, Egyptian」（初演は1896年6月2日、サル・プレイエル、タファネル指揮）. https://www.bso.org/works/piano-concerto-no-5-egyptian（閲覧日 2026-12-13）"
 ---
 
 > **要点**
@@ -117,7 +119,7 @@ sources:
 | ピアノ協奏曲第2番 作品22 | | 1868年5月6日、パリ |
 | ピアノ協奏曲第3番 作品29 | | 1869年11月25日、ライプツィヒ |
 | ピアノ協奏曲第4番 作品44 | | 1875年10月31日、パリ |
-| ピアノ協奏曲第5番《エジプト風》作品103 | | 1896年6月3日、パリ |
+| ピアノ協奏曲第5番《エジプト風》作品103 | | 1896年6月2日、パリ |
 | ヴァイオリン協奏曲第1番 作品20 | 1859年 | 1867年4月4日、パリ |
 | ヴァイオリン協奏曲第2番 作品58 | 1858年 | 1880年2月13日、パリ |
 | ヴァイオリン協奏曲第3番 作品61 | 1880年 | 1881年1月2日、パリ |
