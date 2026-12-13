@@ -45,7 +45,7 @@ sources:
 
 同じ1791年4月、モーツァルトは病気のレオポルト・ホフマン（Leopold Hofmann）に代わる者としてシュテファン大聖堂に職を願い出て認められていたが、その職に就く前に亡くなった。[（Köchel-Verzeichnis, KV 626 (2)）](https://kv.mozarteum.at/en/work/requiem-mozarts-fragment-sequence-with-the-registered-additions-in-the-autograph-by-joseph-eybler-7388)
 
-『魔笛』でタミーノを歌ったベネディクト・シャック（Benedikt Schack）の回想によれば、モーツァルトが亡くなる前日の午後、未完の楽譜が枕元に運ばれ、声部が歌われた。モーツァルトはアルトを歌ったが、「ラクリモサ」に来たところで泣き出した。[（Boston Baroque）](https://baroque.boston/mozart-626)モーツァルトは1791年12月5日の夜に35歳で没した。
+『魔笛』でタミーノを歌ったベネディクト・シャック（Benedikt Schack）の回想によれば、モーツァルトが亡くなる前日の午後、未完の楽譜が枕元に運ばれ、声部が歌われた。モーツァルトはアルトを歌ったが、「ラクリモサ」に来たところで泣き出した。[（Boston Baroque）](https://baroque.boston/mozart-626)モーツァルトは1791年12月5日の未明に35歳で没した。
 
 ### モーツァルトが残したもの
 

@@ -2,7 +2,7 @@
 title: バッハ マタイ受難曲 BWV244
 slug: bach-matthaus
 section: works
-summary: ピカンダーの自由詩とマタイによる福音書による2部の受難曲。1727年4月11日（聖金曜日）にライプツィヒの聖トーマス教会で初演されたとされ（1729年初演とする見方もある）、1736年に改訂された。2組の合唱と2組の管弦楽のために書かれ、1829年3月11日にメンデルスゾーンがベルリンで再演した。
+summary: ピカンダーの自由詩とマタイによる福音書による2部の受難曲。1727年4月11日（聖金曜日）にライプツィヒの聖トーマス教会で初演されたとされ、1736年に改訂された。2組の合唱と2組の管弦楽のために書かれ、1829年3月11日にメンデルスゾーンがベルリンで再演した。
 composer: bach-js
 year: 1727-1736
 catalog: BWV 244
@@ -21,7 +21,7 @@ sources:
 ---
 
 > 要点
-> - 1727年4月11日（聖金曜日）、ライプツィヒの聖トーマス教会の晩課で初演されたとされる。1729年を初演とする見方もある。
+> - 1727年4月11日（聖金曜日）、ライプツィヒの聖トーマス教会の晩課で初演されたとされる。
 > - 現在演奏されるのは1736年の改訂稿で、バッハの自筆総譜（ベルリン国立図書館 P 25）はこの稿だけを伝える。
 > - 2組の合唱と2組の管弦楽を用い、新バッハ全集の番号で第1部が第1〜29曲、第2部が第30〜68曲である。
 > - 1829年3月11日、20歳のメンデルスゾーンがベルリン・ジングアカデミーで短縮版を上演した。
@@ -84,7 +84,7 @@ NBA の番号では、続けて歌われる聖書の本文（レチタティー�
 - **第6曲（アルトのアリア）**：フルートの旋律で始まり、アルトが入った後もフルートが前に出る。
 - **第13曲（ソプラノのアリア）**：ソプラノを1本ではなく2本のオーボエと組み合わせる[（Britannica）](https://www.britannica.com/topic/St-Matthew-Passion-BWV-244)。
 - **テノールのレチタティーヴォ〈おお痛み〉（O Schmerz）**：独唱の句の一つ一つに、合唱IIが四声のコラールの一句で答える[（Boston Baroque）](https://baroque.boston/js-bach-st-matthew-passion)。
-- **第27曲a・b**：イエスの捕縛の場面。アリア（27a）にソプラノ・イン・リピエーノが加わり、続く2組の合唱による〈稲妻よ、雷よ〉（Sind Blitze, sind Donner、27b）に移る[（Netherlands Bach Society）](https://bachvereniging.nl/en/bwv/bwv-244)。
+- **第27曲a・b**：イエスの捕縛の場面。ソプラノとアルトの二重唱（27a）に合唱IIが加わり、続く2組の合唱による〈稲妻よ、雷よ〉（Sind Blitze, sind Donner、27b）に移る[（Netherlands Bach Society）](https://bachvereniging.nl/en/bwv/bwv-244)。
 - **第29曲〈おお人よ、汝の大いなる罪を嘆け〉**：1736年の改訂で置かれたコラール・ファンタジア。ソプラノの声部がコラールの旋律を歌う[（Boston Baroque）](https://baroque.boston/js-bach-st-matthew-passion)。
 
 ### 第2部（第30〜68曲）
@@ -110,7 +110,7 @@ NBA の番号では、続けて歌われる聖書の本文（レチタティー�
 
 フェリックス・メンデルスゾーン（Felix Mendelssohn）は1824年、15歳のときに祖母から楽譜の写しを贈られた。バリトン歌手エドゥアルト・デフリーント（Eduard Devrient）とともにツェルターに働きかけ、ジングアカデミーの合唱団と会堂を借りた。1829年3月11日に上演し、10日後の3月21日（バッハの誕生日）に再演、4月17日の聖金曜日にはツェルターの指揮で3回目が行われた。合唱は158人で、メンデルスゾーンはピアノから指揮した。アリア10曲とコラール6曲を削り、長さはおよそ半分になった。聴衆にはプロイセン王、ハインリヒ・ハイネ、ヘーゲルがいた[（BBC Music Magazine）](https://www.classical-music.com/features/composers/how-mendelssohn-helped-bring-bachs-st-matthew-passion-back-to-life)。
 
-ブリタニカは合唱の人数を400人としており[（Britannica）](https://www.britannica.com/topic/St-Matthew-Passion-BWV-244)、資料によって数が異なる。ベルリン・ドイツ・オペラの解説は、削られたアリアの中に〈わが心よ、おのれを清めよ〉（Mache dich, mein Herze, rein）と〈愛ゆえに〉が含まれていたと書く[（Deutsche Oper Berlin）](https://deutscheoperberlin.de/en_EN/die-matthaeus-passion-im-19-jahrhundert)。
+ベルリン・ドイツ・オペラの解説は、削られたアリアの中に〈わが心よ、おのれを清めよ〉（Mache dich, mein Herze, rein）と〈愛ゆえに〉が含まれていたと書く[（Deutsche Oper Berlin）](https://deutscheoperberlin.de/en_EN/die-matthaeus-passion-im-19-jahrhundert)。
 
 メンデルスゾーンは1841年、ライプツィヒの聖トーマス教会でもこの曲を指揮し、1829年に削った部分の一部を戻した[（BBC Music Magazine）](https://www.classical-music.com/features/composers/how-mendelssohn-helped-bring-bachs-st-matthew-passion-back-to-life)。
 

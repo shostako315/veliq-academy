@@ -37,7 +37,7 @@ sources:
 
 ### 完成と初演
 
-モーツァルトは1785年2月10日にこの協奏曲を完成させ、翌日のメールグルーベでの初演で自ら独奏した。[（Boston Symphony）](https://www.bso.org/works/piano-concerto-no-20-in-d-minor-k-466)ハーバート・グラス（Herbert Glass）も、初演の前日に完成したとし、初演は成功したと書いている。[（LA Phil）](https://www.hollywoodbowl.com/musicdb/pieces/2759/piano-concerto-no-20-in-d-minor-k-466)なお、ベルリン・フィルハーモニーの解説は初演を2月10日としている。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/wolfgang-amadeus-mozart-concerto-for-piano-and-orchestra-no-20-in-d-minor-k-466/)
+モーツァルトは1785年2月10日にこの協奏曲を完成させ、翌日のメールグルーベでの初演で自ら独奏した。[（Boston Symphony）](https://www.bso.org/works/piano-concerto-no-20-in-d-minor-k-466)ハーバート・グラス（Herbert Glass）も、初演の前日に完成したとし、初演は成功したと書いている。[（LA Phil）](https://www.hollywoodbowl.com/musicdb/pieces/2759/piano-concerto-no-20-in-d-minor-k-466)
 
 ### レオポルトの書簡
 
@@ -113,7 +113,7 @@ sources:
 
 ## もっと深く
 
-- **初演の日付**：完成を2月10日、初演を翌2月11日とする資料（ボストン交響楽団、ブライトコップフ版の序文、LAフィル）と、初演を2月10日とする資料（ベルリン・フィルハーモニー）がある。ブライトコップフ版の序文は、レオポルトの書簡の「同じ金曜日の晩」を2月11日と注記している。
+- **初演の日付**：完成は2月10日、初演は翌2月11日である。ブライトコップフ版の序文は、レオポルトの書簡の「同じ金曜日の晩」を2月11日と注記している。
 - **写譜と準備**：レオポルトの書簡によれば、初演の時点で写譜が終わっておらず、ロンドは通して弾かれないまま本番を迎えた。書簡は書簡全集（Bauer/Deutsch）第3巻847番に収められている。[（Breitkopf & Härtel 序文）](https://breitkopf.com/assets/pdf/PB15106_Vw.pdf)
 - **ロマンスの速度**：第2楽章には速度表示がなく、中間部を含めたテンポの取り方は演奏者に任される。
 - **カデンツァの不在**：モーツァルト自身のカデンツァが見つかっていないため、演奏者はベートーヴェンのものを使うか、他の作曲家のものや自作を使う。

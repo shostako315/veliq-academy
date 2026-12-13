@@ -168,7 +168,6 @@ BBCミュージック・マガジンは、ガーディナーの2015年の録音�
 
 ## もっと深く
 
-- **クレドの成立年**：1742〜45年とする説と、1733年のミサより前で1732年に初演されたとする説がある[（Choirs.org.uk）](https://www.choirs.org.uk/prognotes/Bach%20B%20minor%20mass.htm)。
-- **拡大の時期**：カールス版は1748年頃の着手とし[（Carus 序文）](https://www.musikhug.ch/OERP_media/649/100/1100649/1100649_L_0001.pdf)、ラルース百科事典は1747〜49年とする[（Larousse）](https://www.larousse.fr/encyclopedie/oeuvre/Messe_en_si_mineur/183438)。
+- **拡大の時期**：カールス版は1748年頃の着手としている[（Carus 序文）](https://www.musikhug.ch/OERP_media/649/100/1100649/1100649_L_0001.pdf)。
 - **ルター派とカトリック**：ラルース百科事典は、ミサとサンクトゥスにルター派の、通常文5部の構成にカトリックの特徴があるとし、ドレスデンの宮廷にカトリックとルター派の両方の礼拝堂があったことを挙げる[（Larousse）](https://www.larousse.fr/encyclopedie/oeuvre/Messe_en_si_mineur/183438)。オストマンは、当時のライプツィヒでは通常文全体のミサに用途がなかったと書いている[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/johann-sebastian-bach-mass-in-b-minor-bwv-232)。
 - **呼び名**：自筆総譜の第1部の表題は「No. 1. Missa a 5 Voci」で始まる[（Deutsche Digitale Bibliothek）](https://www.deutsche-digitale-bibliothek.de/item/7CSCCCVJSXWQ22RICBBIPA777ABYCAVM?lang=en)。1790年のエマヌエルの遺産目録では「大カトリック・ミサ」[（Gardiner）](https://bach-cantatas.com/~bachcant/Pic-Rec-BIG/MBM-Gardiner-R02c[SDG-2CD-booklet].pdf)、1845年の初版では『ロ短調の大ミサ曲』と呼ばれている[（The Morgan）](https://www.themorgan.org/music-manuscripts-and-printed-music/114099)。

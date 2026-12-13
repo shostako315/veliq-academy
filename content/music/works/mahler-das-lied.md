@@ -113,7 +113,7 @@ sources:
 ### 初演後の演奏
 
 - ベルリン・フィルハーモニー管弦楽団の初演は1912年10月18日、オスカー・フリート（Oskar Fried）の指揮、独唱はシャルル＝カイエとパウル・ザイドラー（Paul Seidler）。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/gustav-mahler-das-lied-von-der-erde/)
-- ロンドン初演は1913年1月、クイーンズ・ホールで、ヘンリー・ウッド（Henry Wood）の指揮、独唱はジャーヴァス・エルウィス（Gervase Elwes）とドリス・ウッドール（Doris Woodall）。ウッドは「過度に現代的だが、非常に美しい」と評したと伝えられる。[（Mahler Foundation）](https://mahlerfoundation.org/?p=256)
+- ロンドン初演は1914年1月、クイーンズ・ホールで、ヘンリー・ウッド（Henry Wood）の指揮、独唱はジャーヴァス・エルウィス（Gervase Elwes）とドリス・ウッドール（Doris Woodall）。ウッドは「過度に現代的だが、非常に美しい」と評したと伝えられる。[（Mahler Foundation）](https://mahlerfoundation.org/?p=256)
 - アムステルダムでは1913年、ウィレム・メンゲルベルク（Willem Mengelberg）がコンセルトヘボウ管弦楽団を指揮し、シャルル＝カイエ（4月24日と10月2日）、オットー・ヴォルフ（Otto Wolf、10月2日）が歌った。メンゲルベルクの書き込みによれば、マーラー自身はこの曲を演奏が最も難しい作品と考えていた。[（Mahler Foundation）](https://mahlerfoundation.org/?p=256)
 
 ワルターはこの曲を「歌による交響曲」と呼んだ。[（Keeping Score）](https://keepingscore.org/interactive/gustav-mahler/farewell/time-place)ベンジャミン・ブリテン（Benjamin Britten）は、この曲の「孤独と苦痛の美しさ」を賞賛した。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/gustav-mahler-das-lied-von-der-erde/)

@@ -142,7 +142,7 @@ sources:
 | 演奏者 | 楽器 | 録音年 | レーベル |
 |---|---|---|---|
 | エドヴィン・フィッシャー（Edwin Fischer） | ピアノ | 1933〜36年 | 最初の全曲録音[（BBC Music Magazine）](https://www.classical-music.com/features/recordings/best-recordings-js-bachs-well-tempered-clavier) |
-| グスタフ・レオンハルト（Gustav Leonhardt） | チェンバロ（リュッカース） | 1989年 | ドイツ・ハルモニア・ムンディ |
+| グスタフ・レオンハルト（Gustav Leonhardt） | チェンバロ（リュッカース） | 1972〜73年 | ドイツ・ハルモニア・ムンディ |
 | アンジェラ・ヒューイット | ピアノ | 1997年6月・12月（ハノーファー、ベートーヴェンザール） | ハイペリオン[（MusicWeb International）](https://musicweb-international.com/classrev/2001/Oct01/Bach_WellT_Hewitt.htm) |
 | アンジェラ・ヒューイット | ピアノ（ファツィオリ） | 2008年 | ハイペリオン |
 | アンドラーシュ・シフ | ピアノ | 2012年 | ECM |

@@ -12,11 +12,11 @@ duration: 約40分
 updated: 2026-11-07
 sources:
   - "Wiltrud Haug-Freienstein, Vorwort / Preface. In: Schubert, Quintet A major op. post. 114 D 667 „Trout Quintet“, HN 463, München: G. Henle, 1991（作曲時期、パウムガルトナーへの献呈、シュタードラー筆写のパート譜と所在、自筆譜の消失、1829年チェルニー初版、歌曲D550）. https://www.henle.de/media/24/77/b7/1690886058/0463-1690886058-sync.pdf（閲覧日 2026-11-07）"
-  - "Arnold Feil, Vorwort / Preface. In: Schubert, Quintet in A major op. post. 114 D 667 „Trout“, BA 5608, Kassel: Bärenreiter（シュタードラーの1858年の覚え書き、パウムガルトナー、ヒンメルの七重奏曲作品74の編成、初版、自筆譜の消失）. https://www.barenreiter.co.uk/prefaces/9790006472741_Innenansicht.pdf（閲覧日 2026-11-07）"
+  - "Arnold Feil, Vorwort / Preface. In: Schubert, Quintet in A major op. post. 114 D 667 „Trout“, BA 5608, Kassel: Bärenreiter（シュタードラーの1858年の覚え書き、パウムガルトナー、フンメルの七重奏曲作品74の編成、初版、自筆譜の消失）. https://www.barenreiter.co.uk/prefaces/9790006472741_Innenansicht.pdf（閲覧日 2026-11-07）"
   - "G. Henle Verlag, 作品ページ „Quintet A major op. post. 114 D 667 (Trout Quintet)“ HN 463（校訂者、初版と筆写譜の扱い）. https://www.henle.de/cn/Quintet-A-major-op.-post.-114-D-667-for-Piano-Violin-Viola-Violoncello-and-Double-Bass-Trout-Quintet/HN-463（閲覧日 2026-11-07）"
   - "Betsy Schwarm, „Trout Quintet“, Encyclopædia Britannica（1819年夏のシュタイアー訪問、パウムガルトナー、編成、5楽章の構成、第4楽章の楽器の受け渡し）. https://www.britannica.com/topic/Trout-Quintet（閲覧日 2026-11-07）"
   - "Jessie Rothwell, „Piano Quintet, 'The Trout'“, LA Phil（フォーグルとの旅行、パウムガルトナーの希望、歌曲の出版年、第2楽章の3つの主題、変奏の扱い、第5楽章のハンガリー風）. https://www.laphil.com/works/piano-quintet-the-trout（閲覧日 2026-11-07）"
-  - "Chris Darwin, Programme note „Schubert: Piano Quintet in A, D.667 'The Trout'“, University of Sussex（冒頭の三連符アルペジョとヒンメルの類似、第3・第4変奏と最終変奏の楽器）. https://users.sussex.ac.uk/~cjd/WebProgNotes/pdfs/SchubertTrout.pdf（閲覧日 2026-11-07）"
+  - "Chris Darwin, Programme note „Schubert: Piano Quintet in A, D.667 'The Trout'“, University of Sussex（冒頭の三連符アルペジョとフンメルの類似、第3・第4変奏と最終変奏の楽器）. https://users.sussex.ac.uk/~cjd/WebProgNotes/pdfs/SchubertTrout.pdf（閲覧日 2026-11-07）"
   - "Music in the Round, „SCHUBERT Franz, Piano Quintet in A major D667, 'The Trout'“（シュタイアー訪問の年、変奏の扱い、最終変奏の伴奏音型）. https://musicintheround.co.uk/programmes/schubert-franz-piano-quintet-in-a-major-d667-the-trout/（閲覧日 2026-11-07）"
   - "West Cork Chamber Music Festival, „Piano Quintet in A major D.667 'The Trout'“（パウムガルトナーの職、第1楽章の形式、第2楽章の嬰ヘ短調、トリオの記譜、各変奏の楽器、第5楽章の二部構成）. https://www.westcorkmusic.ie/listen-back/piano-quintet-in-a-major-d-667-the-trout-2/（閲覧日 2026-11-07）"
   - "earsense, „Franz Schubert: Quintet in A major, Op. 114, D. 667 'The Trout'“（楽章の表示、演奏時間の目安、出版年、献呈）. https://www.earsense.org/chamber-music/Franz-Schubert-Quintet-in-A-major-Op-114-D-667-The-Trout/（閲覧日 2026-11-07）"
@@ -44,7 +44,7 @@ sources:
 
 ### 編成の手本
 
-ピアノとヴァイオリン、ヴィオラ、チェロ、コントラバスという編成は、ファイルによれば、フリードリヒ・ハインリヒ・ヒンメル（Friedrich Heinrich Himmel）の七重奏曲作品74（フルート、オーボエ、ホルン、ヴィオラ、チェロ、コントラバス、ピアノ）に倣ったものである。ヒンメルの七重奏曲は1816年に出版され、同じ年に五重奏の版も出た。[（Bärenreiter 序文）](https://www.barenreiter.co.uk/prefaces/9790006472741_Innenansicht.pdf)この五重奏版がパウムガルトナーの集まりで演奏されていたことが、同じ編成での新作につながった。[（Chris Darwin）](https://users.sussex.ac.uk/~cjd/WebProgNotes/pdfs/SchubertTrout.pdf)
+ピアノとヴァイオリン、ヴィオラ、チェロ、コントラバスという編成は、ファイルによれば、ヨハン・ネポムク・フンメル（Johann Nepomuk Hummel）の七重奏曲作品74（フルート、オーボエ、ホルン、ヴィオラ、チェロ、コントラバス、ピアノ）に倣ったものである。フンメルの七重奏曲は1816年に出版され、同じ年に五重奏の版も出た。[（Bärenreiter 序文）](https://www.barenreiter.co.uk/prefaces/9790006472741_Innenansicht.pdf)この五重奏版がパウムガルトナーの集まりで演奏されていたことが、同じ編成での新作につながった。[（Chris Darwin）](https://users.sussex.ac.uk/~cjd/WebProgNotes/pdfs/SchubertTrout.pdf)
 
 ### 初演
 
@@ -78,7 +78,7 @@ sources:
 
 ### 第1楽章 Allegro vivace
 
-ピアノの上行する三連符のアルペジョで始まり、この音型が他の楽器に受け渡される。[（Britannica）](https://www.britannica.com/topic/Trout-Quintet)クリス・ダーウィン（Chris Darwin）は、この冒頭がヒンメルの五重奏曲第2楽章の冒頭の三連符アルペジョと似ていると指摘している。[（Chris Darwin）](https://users.sussex.ac.uk/~cjd/WebProgNotes/pdfs/SchubertTrout.pdf)
+ピアノの上行する三連符のアルペジョで始まり、この音型が他の楽器に受け渡される。[（Britannica）](https://www.britannica.com/topic/Trout-Quintet)クリス・ダーウィン（Chris Darwin）は、この冒頭がフンメルの五重奏曲第2楽章の冒頭の三連符アルペジョと似ていると指摘している。[（Chris Darwin）](https://users.sussex.ac.uk/~cjd/WebProgNotes/pdfs/SchubertTrout.pdf)
 
 提示部に反復のあるソナタ形式である。展開部は弦楽器だけのピアニッシモで始まる。再現部は提示部を移調して繰り返すもので、2か所が省かれている。[（West Cork Chamber Music Festival）](https://www.westcorkmusic.ie/listen-back/piano-quintet-in-a-major-d-667-the-trout-2/)
 
@@ -114,7 +114,7 @@ sources:
 
 ## もっと深く
 
-- **編成の手本をめぐる記述の違い**：ファイルはヒンメルの七重奏曲作品74の五重奏版を手本とし、ダーウィンはヒンメルが1802年にこの編成のピアノ五重奏曲を書いていたことを挙げる。[（Chris Darwin）](https://users.sussex.ac.uk/~cjd/WebProgNotes/pdfs/SchubertTrout.pdf)一方、ブリタニカはフンメル（Johann Nepomuk Hummel）の五重奏曲作品87と同じ編成であると説明し、パウムガルトナーがフンメルの五重奏曲を演奏したのが依頼のきっかけだとする解説もある。[（Britannica）](https://www.britannica.com/topic/Trout-Quintet)[（Music in the Round）](https://musicintheround.co.uk/programmes/schubert-franz-piano-quintet-in-a-major-d667-the-trout/)ヒンメル（Himmel）とフンメル（Hummel）は別人である。
+- **編成の手本**：ファイルはフンメルの七重奏曲作品74の五重奏版を手本とし、ダーウィンはフンメルが1802年にこの編成のピアノ五重奏曲を書いていたことを挙げる。[（Chris Darwin）](https://users.sussex.ac.uk/~cjd/WebProgNotes/pdfs/SchubertTrout.pdf)ブリタニカはフンメルの五重奏曲作品87と同じ編成であると説明し、パウムガルトナーがフンメルの五重奏曲を演奏したのが依頼のきっかけだとする解説もある。[（Britannica）](https://www.britannica.com/topic/Trout-Quintet)[（Music in the Round）](https://musicintheround.co.uk/programmes/schubert-franz-piano-quintet-in-a-major-d667-the-trout/)
 - **唯一の成立資料**：作曲の経緯はシュタードラーが1858年に書いた覚え書きだけに拠っており、作曲から約40年後の回想である。[（Bärenreiter 序文）](https://www.barenreiter.co.uk/prefaces/9790006472741_Innenansicht.pdf)
 - **作品番号**：「作品114」は作曲者の付けた番号ではなく、1829年の初版の表紙に記されたものである。[（Henle 序文）](https://www.henle.de/media/24/77/b7/1690886058/0463-1690886058-sync.pdf)
 - **急いで書かれた跡**：シュタードラーの回想では、シューベルトは曲を「すぐに完成させた」とされる。[（Bärenreiter 序文）](https://www.barenreiter.co.uk/prefaces/9790006472741_Innenansicht.pdf)第1楽章の再現部が提示部の移調反復であることを、急いで書かれた跡とみる解説がある。[（West Cork Chamber Music Festival）](https://www.westcorkmusic.ie/listen-back/piano-quintet-in-a-major-d-667-the-trout-2/)

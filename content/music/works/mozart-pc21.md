@@ -96,7 +96,7 @@ sources:
 ## もっと深く
 
 - **2つの日付**：自作目録の3月9日と、自筆譜の「1785年2月」は一致しない。モーガン・ライブラリーは、一般には目録に従って3月9日とされると記している。[（The Morgan Library & Museum）](https://www.themorgan.org/exhibitions/online/mozart/422)
-- **初演の日**：ピッツバーグ交響楽団の解説は初演を3月9日としているが、ビラ、ゲルチュの序文、モーガン・ライブラリーはいずれも3月10日とする。この記事は3月10日をとった。
+- **初演の日**：ビラ、ゲルチュの序文、モーガン・ライブラリーはいずれも3月10日とする。
 - **ペダル付きのピアノ**：1785年3月10日のビラは、モーツァルトが即興のために大きなペダルを使うと告げている。[（Bärenreiter 序文、BA 5337）](https://www.barenreiter.co.uk/prefaces/9790006522545_Innenansicht.pdf)
 - **底本の選択**：没後の2つの初版はモーツァルトの校正を経ていないため、現代の校訂は自筆総譜を主な資料とする。[（Breitkopf & Härtel 序文）](https://breitkopf.com/assets/pdf/PB15106_Vw.pdf)
 - **カデンツァ**：モーツァルトは協奏曲のカデンツァをふつう即興で弾き、書き残さなかった。[（Encyclopædia Britannica）](https://www.britannica.com/topic/Elvira-Madigan-by-Mozart)この曲のカデンツァは残っていない。

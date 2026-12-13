@@ -139,7 +139,7 @@ sources:
 
 ### 代表的な録音
 
-BBCミュージック・マガジンの録音ガイド（2024年）は、定評ある録音として次の6つを挙げる。オットー・クレンペラー（Otto Klemperer）指揮（EMI、1964年）、フェレンツ・フリッチャイ（Ferenc Fricsay）指揮（ドイツ・グラモフォン、1955年）、カール・ベーム（Karl Böhm）指揮（ドイツ・グラモフォン、1964年）、ウィリアム・クリスティ（William Christie）指揮（エラート、1990年）、アーノルド・エストマン（Arnold Östman）指揮（ロワゾー・リール、1993年）、ジョン・エリオット・ガーディナー（John Eliot Gardiner）指揮（アルヒーフ、1996年）。[（Classical Music）](https://www.classical-music.com/features/recordings/best-recordings-mozart-magic-flute)
+BBCミュージック・マガジンの録音ガイド（2024年）は、定評ある録音として次の6つを挙げる。オットー・クレンペラー（Otto Klemperer）指揮（EMI、1964年）、フェレンツ・フリッチャイ（Ferenc Fricsay）指揮（ドイツ・グラモフォン、1955年）、カール・ベーム（Karl Böhm）指揮（ドイツ・グラモフォン、1964年）、ウィリアム・クリスティ（William Christie）指揮（エラート、1996年）、アーノルド・エストマン（Arnold Östman）指揮（ロワゾー・リール、1993年）、ジョン・エリオット・ガーディナー（John Eliot Gardiner）指揮（アルヒーフ、1996年）。[（Classical Music）](https://www.classical-music.com/features/recordings/best-recordings-mozart-magic-flute)
 
 同じガイドが推薦する全曲盤は次のとおりである。[（Classical Music）](https://www.classical-music.com/features/recordings/best-recordings-mozart-magic-flute)
 
