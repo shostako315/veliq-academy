@@ -90,7 +90,7 @@ sources:
 
 ### 管弦楽曲とピアノ曲
 
-《アルルの女》第1組曲はビゼー自身が編み、第2組曲は没後にギローが編んだ。第2組曲には《美しきパースの娘》からの曲が含まれ、〈行進曲〉は両方の組曲に入っている。[（MusicWeb International）](https://www.musicweb-international.com/classrev/2000/apr00/bizetbeecham.htm)ピアノ連弾のための《子供の遊び》のほか、ピアノ曲は約150曲ある。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/bizet-georges-baptismal-names-alexandre-cesar-leopold)
+《アルルの女》第1組曲はビゼー自身が編み、第2組曲は没後にギローが編んだ。第2組曲には《美しきパースの娘》からの曲が含まれ、〈王の行進〉の旋律は、第1組曲の〈前奏曲〉と第2組曲の〈ファランドール〉の両方に現れる。[（MusicWeb International）](https://www.musicweb-international.com/classrev/2000/apr00/bizetbeecham.htm)ピアノ連弾のための《子供の遊び》のほか、ピアノ曲は約150曲ある。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/bizet-georges-baptismal-names-alexandre-cesar-leopold)
 
 ## 主な作品
 
