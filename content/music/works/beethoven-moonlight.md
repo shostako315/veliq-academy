@@ -38,7 +38,7 @@ sources:
 
 ベートーヴェン・ハウスの2003年の特別展「ベートーヴェンの《月光ソナタ》」の案内によれば、現存するスケッチは5葉で、いずれも第3楽章に関するものである。最も早いものは、1801年の春から秋にかけて使われた「ザウアー・スケッチ帳」に含まれる。[（Beethoven-Haus Bonn 特別展）](https://internet.beethoven.de/pdf-sonderausstellung/Beethovens-Mondschein-Sonate-Kurzfuehrer.pdf)ヘンレ版の校訂者は、終楽章のスケッチとしてケンブリッジのフィッツウィリアム博物館と東京の武蔵野音楽大学が所蔵する2葉を挙げている。[（Henle 序文）](https://www.henle.de/media/ca/21/5b/1697725842/1062-1697725842-sync.pdf)
 
-ヘンレ版の校訂者ノルベルト・ゲルチュ（Norbert Gertsch）とマリー・ペライア（Murray Perahia）は、ベートーヴェン（Ludwig van Beethoven）が同じ1801年にエオリアン・ハープに関心を示していたことを指摘する。ダールベルク（Johann Friedrich Hugo von Dalberg）の『エオリアン・ハープ』（エアフルト、1801年）が『一般音楽新聞』の1801年4月号で紹介されており、校訂者はこの楽器の響きが第1楽章の着想に関わった可能性を述べている。[（Henle 序文）](https://www.henle.de/media/ca/21/5b/1697725842/1062-1697725842-sync.pdf)
+ヘンレ版の校訂者ノルベルト・ゲルチュ（Norbert Gertsch）とマレイ・ペライア（Murray Perahia）は、ベートーヴェン（Ludwig van Beethoven）が同じ1801年にエオリアン・ハープに関心を示していたことを指摘する。ダールベルク（Johann Friedrich Hugo von Dalberg）の『エオリアン・ハープ』（エアフルト、1801年）が『一般音楽新聞』の1801年4月号で紹介されており、校訂者はこの楽器の響きが第1楽章の着想に関わった可能性を述べている。[（Henle 序文）](https://www.henle.de/media/ca/21/5b/1697725842/1062-1697725842-sync.pdf)
 
 ### 自筆譜
 
@@ -58,7 +58,7 @@ sources:
 
 ### 同時代の評
 
-『一般音楽新聞』は1802年6月20日号（第15巻第12号、652欄）でこの作品を評し、全体の統一と、楽章を切れ目なくつなぐアタッカの指示に注目した。この評は、第1楽章に付されたベートーヴェンの指示「Si deve suonare tutto questo pezzo delicatissimamente e senza sordino（この曲全体をきわめて繊細に、ダンパーなしで弾くこと）」を引いている。[（Henle 序文）](https://www.henle.de/media/ca/21/5b/1697725842/1062-1697725842-sync.pdf)
+『一般音楽新聞』は1802年6月30日号（652欄）でこの作品を評し、全体の統一と、楽章を切れ目なくつなぐアタッカの指示に注目した。この評は、第1楽章に付されたベートーヴェンの指示「Si deve suonare tutto questo pezzo delicatissimamente e senza sordino（この曲全体をきわめて繊細に、ダンパーなしで弾くこと）」を引いている。[（Henle 序文）](https://www.henle.de/media/ca/21/5b/1697725842/1062-1697725842-sync.pdf)
 
 ## 編成と演奏時間
 

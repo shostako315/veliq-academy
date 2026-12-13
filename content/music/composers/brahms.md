@@ -39,14 +39,13 @@ sources:
 | 1872 | 父が没する。ウィーンに定住し、楽友協会の芸術監督となる（〜1875年） |
 | 1876 | 交響曲第1番をカールスルーエで初演（デッソフ指揮） |
 | 1877 | 交響曲第2番をウィーンで初演（リヒター指揮） |
-| 1878 | ブレスラウ大学の名誉博士 |
-| 1879 | ヴァイオリン協奏曲をライプツィヒで初演（ヨアヒム独奏） |
+| 1879 | 1月、ヴァイオリン協奏曲をライプツィヒで初演（ヨアヒム独奏）。3月、ブレスラウ大学の名誉博士 |
 | 1881 | ピアノ協奏曲第2番をブダペストで初演（自身の独奏） |
 | 1883 | 交響曲第3番をウィーンで初演（リヒター指揮） |
-| 1885 | 交響曲第4番をマイニンゲンで初演（ビューロー指揮） |
+| 1885 | 交響曲第4番をマイニンゲンで初演（作曲者指揮） |
 | 1887 | 二重協奏曲をケルンで初演。プール・ル・メリット勲章 |
 | 1889 | ハンブルクの名誉市民 |
-| 1891〜93 | クラリネット奏者ミュールフェルトのために作品114、115、120を書く |
+| 1891〜94 | クラリネット奏者ミュールフェルトのために作品114、115、120を書く |
 | 1896 | 5月、《4つの厳粛な歌》作品121。クララ・シューマンが没する |
 | 1897 | 4月3日、ウィーンで没する。ウィーン中央墓地に葬られる |
 
@@ -64,7 +63,7 @@ sources:
 
 ### デトモルトとハンブルク（1857〜1862年）
 
-1857年にデトモルトへ移り、宮廷で合唱を指揮しピアノを教えた。[（DHM）](https://www.dhm.de/lemo/biografie/johannes-brahms.html)オックスフォード音楽辞典はこの職を1857〜60年としている。[（Encyclopedia.com／Oxford）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/brahms-johannes)1858/59年にアガーテ・フォン・ジーボルト（Agathe von Siebold）と短期間婚約し、解消した。ピアノ協奏曲第1番は1857年から書かれ、1859年1月にハノーファーで初演された。同年ハンブルクの女声合唱団の指揮者となった。[（DHM）](https://www.dhm.de/lemo/biografie/johannes-brahms.html)協奏曲は1859年にヨアヒムの指揮でハノーファー、ライプツィヒ、ハンブルクで演奏され、好評を得たのはハンブルクだけであった。女声合唱団のためには《マリアの歌》を書いた。[（Encyclopedia.com／UXL）](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/brahms-johannes)
+1857年にデトモルトへ移り、宮廷で合唱を指揮しピアノを教えた。[（DHM）](https://www.dhm.de/lemo/biografie/johannes-brahms.html)オックスフォード音楽辞典はこの職を1857〜60年としている。[（Encyclopedia.com／Oxford）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/brahms-johannes)1858/59年にアガーテ・フォン・ジーボルト（Agathe von Siebold）と短期間婚約し、解消した。ピアノ協奏曲第1番は1859年1月にハノーファーで初演された。同年ハンブルクの女声合唱団の指揮者となった。[（DHM）](https://www.dhm.de/lemo/biografie/johannes-brahms.html)協奏曲は1859年にヨアヒムの指揮でハノーファー、ライプツィヒ、ハンブルクで演奏され、好評を得たのはハンブルクだけであった。女声合唱団のためには《マリアの歌》を書いた。[（Encyclopedia.com／UXL）](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/brahms-johannes)
 
 1860年、ブラームスはヨアヒムらとともに「新ドイツ派」に反対する声明に署名した。この声明はリストとワーグナーに向けたものと受け取られ、ブラームスはのちに反ワーグナー派の筆頭とみなされるようになった。[（Deutsche Biographie）](https://www.deutsche-biographie.de/gnd118514253.html)同じ1860年に出版者ジムロック（Fritz Simrock）を知った。[（DHM）](https://www.dhm.de/lemo/biografie/johannes-brahms.html)
 
@@ -74,7 +73,7 @@ sources:
 
 1865年に母が没し、ブラームスは1866年に《ドイツ・レクイエム》の作曲を進めた。[（Encyclopedia.com／UXL）](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/brahms-johannes)初演は1868年4月10日、ブレーメン大聖堂で行われた。1872年にはヴィルヘルム1世に献呈した《勝利の歌》がカールスルーエで初演された。[（DHM）](https://www.dhm.de/lemo/biografie/johannes-brahms.html)1876年に交響曲第1番を完成させ、以後10年ほどの間に交響曲第2〜4番、ヴァイオリン協奏曲、ピアノ協奏曲第2番、二重協奏曲を書いた。ビューロー（Hans von Bülow）はブラームスの管弦楽曲を多く指揮した。[（Encyclopedia.com／UXL）](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/brahms-johannes)
 
-1878年にブレスラウ大学の名誉博士号、1886年にウィーン音楽家協会の名誉会長、1887年にプール・ル・メリット勲章、1889年にハンブルクの名誉市民権を受けた。[（DHM）](https://www.dhm.de/lemo/biografie/johannes-brahms.html)1891〜93年にはマイニンゲン宮廷楽団のクラリネット奏者ミュールフェルト（Richard Mühlfeld）のためにクラリネット三重奏曲作品114、クラリネット五重奏曲作品115、2曲のクラリネット・ソナタ作品120を書いた。1896年5月に《4つの厳粛な歌》作品121を書いた。[（Deutsche Biographie）](https://www.deutsche-biographie.de/gnd118514253.html)同年のクララ・シューマンの死の後に体調を崩した。[（Encyclopedia.com／UXL）](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/brahms-johannes)1897年4月3日にウィーンで没し、数日後にウィーン中央墓地に葬られた。[（DHM）](https://www.dhm.de/lemo/biografie/johannes-brahms.html)
+1879年にブレスラウ大学の名誉博士号、1886年にウィーン音楽家協会の名誉会長、1887年にプール・ル・メリット勲章、1889年にハンブルクの名誉市民権を受けた。[（DHM）](https://www.dhm.de/lemo/biografie/johannes-brahms.html)1891〜94年にはマイニンゲン宮廷楽団のクラリネット奏者ミュールフェルト（Richard Mühlfeld）のためにクラリネット三重奏曲作品114、クラリネット五重奏曲作品115、2曲のクラリネット・ソナタ作品120を書いた。1896年5月に《4つの厳粛な歌》作品121を書いた。[（Deutsche Biographie）](https://www.deutsche-biographie.de/gnd118514253.html)同年のクララ・シューマンの死の後に体調を崩した。[（Encyclopedia.com／UXL）](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/brahms-johannes)1897年4月3日にウィーンで没し、数日後にウィーン中央墓地に葬られた。[（DHM）](https://www.dhm.de/lemo/biografie/johannes-brahms.html)
 
 ## 作風
 
@@ -84,7 +83,7 @@ sources:
 
 ### 古楽・民謡・ハンガリーの要素
 
-ブラームスは古い音楽と民謡を研究し、古いドイツ語の歌詞を古風な書法で作曲した（作品43の3、作品48の6はハスラーに基づく）。ハンガリーやロマの音楽の要素は複数の作品に現れる。[（Deutsche Biographie）](https://www.deutsche-biographie.de/gnd118514253.html)4手ピアノのための《ハンガリー舞曲》21曲は1852〜69年に書かれた。[（Encyclopedia.com／Oxford）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/brahms-johannes)レメーニは1850年にブラームスにロマの舞曲を紹介した。[（Encyclopedia.com／UXL）](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/brahms-johannes)
+ブラームスは古い音楽と民謡を研究し、古いドイツ語の歌詞を古風な書法で作曲した（作品43の3、作品48の6はハスラーに基づく）。ハンガリーやロマの音楽の要素は複数の作品に現れる。[（Deutsche Biographie）](https://www.deutsche-biographie.de/gnd118514253.html)4手ピアノのための《ハンガリー舞曲》21曲は1869年と1880年に出版された。[（Encyclopedia.com／Oxford）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/brahms-johannes)レメーニは1850年にブラームスにロマの舞曲を紹介した。[（Encyclopedia.com／UXL）](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/brahms-johannes)
 
 ### 対位法と後期の室内楽
 
@@ -101,7 +100,7 @@ NDB は、後期の室内楽で多声的な書法が強まったこと、弦楽�
 | 交響曲第1番 ハ短調 作品68 | 1855〜76年 | 1876年、カールスルーエ、デッソフ（Otto Dessoff）指揮 |
 | 交響曲第2番 ニ長調 作品73 | 1877年 | 1877年、ウィーン、リヒター（Hans Richter）指揮 |
 | 交響曲第3番 ヘ長調 作品90 | 1883年 | 1883年、ウィーン、リヒター指揮 |
-| 交響曲第4番 ホ短調 作品98 | 1884〜85年 | 1885年、マイニンゲン、ビューロー指揮 |
+| 交響曲第4番 ホ短調 作品98 | 1884〜85年 | 1885年、マイニンゲン、作曲者指揮 |
 
 [（Encyclopedia.com／Oxford）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/brahms-johannes)サイトには[交響曲第1番](/music/works/brahms-sym1/)と[交響曲第4番](/music/works/brahms-symphony-4/)の作品ページがある。
 
@@ -160,7 +159,7 @@ Gramophone 誌が2023年に選んだ50枚には、クレンペラー（Otto Klem
 
 - **「新しい道」の日付**：DHM は1853年10月25日、オックスフォード音楽辞典は10月28日、ADB は10月23日とする。NDB は1854年としている。本記事は「1853年10月」と書いた。
 - **デトモルトの在任期間**：DHM は1857年の移住を記し、オックスフォード音楽辞典は1857〜60年、NDB は3年、ADB は2年とする。
-- **ブレスラウの名誉博士号**：DHM は1878年、UXL 百科事典は1880年とし、UXL は返礼に2つの演奏会用管弦楽曲を書いたと記す。オックスフォード音楽辞典は《大学祝典序曲》と《悲劇的序曲》をともに1880年とする。
+- **ブレスラウの名誉博士号**：授与は1879年3月11日である。DHM は1878年、UXL 百科事典は1880年とし、UXL は返礼に2つの演奏会用管弦楽曲を書いたと記す。オックスフォード音楽辞典は《大学祝典序曲》と《悲劇的序曲》をともに1880年とする。
 - **死因**：NDB と UXL 百科事典は肝臓癌、DHM は膵臓癌とする。NDB は家系の癌の素因に触れている。
 - **1860年の声明**：DHM は声明が計画されたことを記し、オックスフォード音楽辞典と NDB は署名したとする。
 - **ピアノ協奏曲第1番の初演地**：DHM は1859年1月のハノーファー、オックスフォード音楽辞典は1859年のライプツィヒ（作曲者の独奏）とする。

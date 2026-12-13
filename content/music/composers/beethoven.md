@@ -69,7 +69,7 @@ sources:
 
 1792年11月にウィーンへ移ってハイドンに学び、のちにアルブレヒツベルガー（Johann Georg Albrechtsberger）とサリエリ（Antonio Salieri）にも学んだ。[（Beethoven-Haus Bonn）](https://www.beethoven.de/en/g/zeittafel-beethoven-in-bonn)ショット社によれば、アルブレヒツベルガーには理論を、サリエリにはイタリア語の声楽作曲を学んだ。[（Schott Music）](https://www.schott-music.co.uk/shop/artists/87/ludwig-van-beethoven.html)
 
-1795年3月29日、ハイドンが催した演奏会でピアノ協奏曲を弾き、ウィーンで初めて公開の演奏会に出た。同じ年の7月、作品1のピアノ三重奏曲が予約募集で出版された。1796年2月から7月まで、プラハ、ドレスデン、ライプツィヒを経てベルリンまで、生涯で最も長い演奏旅行をした。1800年4月2日、ウィーンで最初の自主演奏会を開き、交響曲第1番を初演した。[（Beethoven-Haus Bonn）](https://www.beethoven.de/en/g/zeittafel-beethoven-in-wien)リヒノフスキー侯（Karl Lichnowsky）は年600フローリンの手当を出していた。[（Britannica）](https://www.britannica.com/biography/Ludwig-van-Beethoven/Approaching-deafness)
+1795年3月29日、ブルク劇場で開かれたトーンキュンストラー協会の演奏会でピアノ協奏曲を弾き、ウィーンで初めて公開の演奏会に出た。同じ年の7月、作品1のピアノ三重奏曲が予約募集で出版された。1796年2月から7月まで、プラハ、ドレスデン、ライプツィヒを経てベルリンまで、生涯で最も長い演奏旅行をした。1800年4月2日、ウィーンで最初の自主演奏会を開き、交響曲第1番を初演した。[（Beethoven-Haus Bonn）](https://www.beethoven.de/en/g/zeittafel-beethoven-in-wien)リヒノフスキー侯（Karl Lichnowsky）は年600フローリンの手当を出していた。[（Britannica）](https://www.britannica.com/biography/Ludwig-van-Beethoven/Approaching-deafness)
 
 ### 難聴と「英雄的」な時期（1802〜1812年）
 

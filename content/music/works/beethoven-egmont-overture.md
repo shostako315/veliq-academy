@@ -34,7 +34,7 @@ sources:
 
 ### 劇場からの依頼
 
-ゲーテ（Johann Wolfgang von Goethe）の悲劇《エグモント》は1788年の作品である。16世紀のネーデルラントの貴族ラモラール・エグモント伯（Lamoral, Graf von Egmont、1522–1568）を主人公とし、スペインの支配に抵抗したエグモントが捕らえられ、処刑されるまでを描く。史実のエグモント伯はアルバ公に捕らえられ、1568年6月4日にブリュッセルで処刑された。ゲーテは中年の既婚者だった史実の伯爵を、若い恋人クレールヒェンを持つ独身の人物に描き替えている。[（Aspen Music Festival）](https://www.aspenmusicfestival.com/program_notes/view/ludwig-van-beethoven-overture-to-iegmont-op.-84)
+ゲーテ（Johann Wolfgang von Goethe）の悲劇《エグモント》は1788年の作品である。16世紀のネーデルラントの貴族ラモラール・エグモント伯（Lamoral, Graf von Egmont、1522–1568）を主人公とし、スペインの支配に抵抗したエグモントが捕らえられ、処刑されるまでを描く。史実のエグモント伯はアルバ公に捕らえられ、1568年6月5日にブリュッセルで処刑された。ゲーテは中年の既婚者だった史実の伯爵を、若い恋人クレールヒェンを持つ独身の人物に描き替えている。[（Aspen Music Festival）](https://www.aspenmusicfestival.com/program_notes/view/ludwig-van-beethoven-overture-to-iegmont-op.-84)
 
 ウィーンのブルク劇場（宮廷劇場）は1810年春にこの劇を上演する計画を立て、ベートーヴェン（Ludwig van Beethoven）に付随音楽を依頼した。ボンのベートーヴェン・ハウスによれば、依頼したのは宮廷劇場の監督ヨーゼフ・ハルトル（Joseph Hartl）で、時期は1809年秋である。ヘンレ版の序文を書いたエルンスト・ヘルトリヒ（Ernst Herttrich）は、依頼の正確な日付は分からないとしている。1809年のウィーンはフランス軍の占領下にあり、ベートーヴェン・ハウスは、圧政からの解放という劇の主題がベートーヴェンの関心を引いたと記している。[（Beethoven-Haus Bonn）](https://www.beethoven.de/en/work/view/6262639948726272)
 
