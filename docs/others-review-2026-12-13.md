@@ -168,3 +168,23 @@
   - seurat：死因「急性のジフテリアとされる」（髄膜炎などとする資料もある）
   - mondrian：1911年のアンデパンダン展の出品作を「抽象的な作品」とする言い方
   - schiele：美術アカデミー在学「1907〜09年」（名品の頁と同じ。入学を1906年とする資料が多い）
+
+## 音楽史（前の担当が読んだかどうか分からなかった10本）
+
+読んだ頁：baroque-forms／cage-and-sound-experiments／chopin-and-liszt／debussy-and-ravel／handel-and-vivaldi／instruments-printing-and-early-opera／italian-opera／japanese-composers／late-romantic-music／mahler-and-strauss
+
+### mahler-and-strauss
+- 直した（3か所）：「第二次世界大戦中もオーストリアにとどまってドイツ政府の音楽の職に就き」→「1933年から1935年まで帝国音楽院の総裁を務め」。職に就いていたのは戦前の1933〜35年で、戦時中ではない【整合：作曲家の頁 strauss-r／知識】
+- 残した：マーラーの受洗の教会「ハンブルクの聖ミヒャエル教会」（小ミヒャエル教会とする資料が多い）
+
+### instruments-printing-and-early-opera
+- 直した：年表の《ダフネ》「（1597年とする資料もある）」の並記を外し、1598年だけに（同じ頁の表はどちらも1598年）
+- 残した：時代の頁 eras/baroque の「《ダフネ》の年：1597年とする説と1598年とする説がある」（前の担当が読んだ頁。並記の形のまま）
+
+### そのほか8本
+- 直した点なし
+- 残した：
+  - chopin-and-liszt：《超絶技巧練習曲》（1837年）、《パガニーニ練習曲》（1839年）。ブリタニカの要約と作曲家の頁に合っているが、いま弾かれる版はどちらも1851年の改訂。要点の「ショパンの誕生日は3月1日とされるが、教区の記録は2月22日」は並記の形（作曲家の頁も同じ扱い）。リストの生地の書き方が年表「ドボルヤーン（現ライディング）」と表「ハンガリー王国ライディング」で違う
+  - cage-and-sound-experiments：オンド・マルトノの初公開「1928年4月20日」（5月3日とする資料が多い。出所の 120years.net は4月20日）。ケージのシアトル移住「1937年」（1938年とする資料が多い）。「チューダー」の表記（twentieth-century-music は「テューダー」）
+  - japanese-composers：山田耕筰の日本交響楽協会の設立「1924年」（1925年とする資料がある）、伊福部昭の東京音楽大学教授「1973年」（1974年とする資料がある）。どちらもコトバンクの記載どおり
+  - italian-opera／japanese-composers／late-romantic-music／baroque-forms／debussy-and-ravel／handel-and-vivaldi：初演日・生没年は知識と突き合わせて食い違いなし【知識】
