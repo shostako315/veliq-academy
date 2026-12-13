@@ -140,7 +140,7 @@ sources:
 
 ## もっと深く
 
-- **初演の会場**：ベイカーの人名事典、ラルフ・ムーア、ルイヴィル管弦楽団の解説はいずれもサン・マルコ教会とする。[（Encyclopedia.com）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/verdi-giuseppe-fortunino-francesco-0)[（MusicWeb International）](https://musicweb.expert.services/classrev/2017/Oct/Verdi_requiem_survey.pdf)YourClassical の番組解説はミラノ大聖堂と書いているが、本記事はサン・マルコ教会とした。[（YourClassical）](https://www.yourclassical.org/episode/2014/05/22/verdis-tribute-to-a-great-italian-writer)
+- **初演の会場**：ベイカーの人名事典、ラルフ・ムーア、ルイヴィル管弦楽団の解説はいずれもサン・マルコ教会とする。[（Encyclopedia.com）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/verdi-giuseppe-fortunino-francesco-0)[（MusicWeb International）](https://musicweb.expert.services/classrev/2017/Oct/Verdi_requiem_survey.pdf)
 - **〈書き記された書物〉の改訂**：デイヴィッド・ローゼン（David Rosen）は、1874年4月の手紙に見える、フーガへの移り方に関する記述を手がかりに、改訂の背景を論じている。[（Cambridge University Press）](https://www.cambridge.org/core/books/verdi-requiem/two-revisions/545CE1ECE16CDDA00A6C6CB3ABF6F4F8)
 - **最初期の素材**：〈涙の日〉の主題は《ドン・カルロス》（1867年パリ初演）のために書かれ、上演で削られた音楽にさかのぼる。[（Oxford University Press）](https://academic.oup.com/book/49181/chapter/422033594)[（MusicWeb International）](https://musicweb.expert.services/classrev/2017/Oct/Verdi_requiem_survey.pdf)
 - **ロッシーニのための合作**：合作レクイエムの他の作曲家と、上演が実現しなかった経緯は、確かめた資料には書かれていなかった。

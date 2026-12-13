@@ -35,7 +35,7 @@ sources:
 
 ### マラルメの詩
 
-マラルメの詩《半獣神の午後》は1876年に書かれた。テオドール・ド・バンヴィル（Théodore de Banville）の牧歌劇《森のディアナ》に触発されたもので、半人半山羊の牧神が語る独白の形をとる。牧神は暑い午後に森の昼寝から目覚め、2人のニンフとの出会いが夢だったのか現実だったのかを思い出そうとし、やがて再び眠りに落ちる。[（LA Phil）](https://www.laphil.com/musicdb/pieces/577/prelude-to-the-afternoon-of-a-faun)マラルメ自身はこの詩の構想を「まったく演劇的なもの」と述べ、「劇場を必要とする」と語っていた。[（Boston Symphony）](https://bso.org/works/prelude-to-the-afternoon-of-a-faun)
+マラルメの詩《半獣神の午後》は1876年に刊行された。テオドール・ド・バンヴィル（Théodore de Banville）の牧歌劇《森のディアナ》に触発されたもので、半人半山羊の牧神が語る独白の形をとる。牧神は暑い午後に森の昼寝から目覚め、2人のニンフとの出会いが夢だったのか現実だったのかを思い出そうとし、やがて再び眠りに落ちる。[（LA Phil）](https://www.laphil.com/musicdb/pieces/577/prelude-to-the-afternoon-of-a-faun)マラルメ自身はこの詩の構想を「まったく演劇的なもの」と述べ、「劇場を必要とする」と語っていた。[（Boston Symphony）](https://bso.org/works/prelude-to-the-afternoon-of-a-faun)
 
 ### ドビュッシーとマラルメ
 

@@ -54,15 +54,15 @@ sources:
 
 ## 編成と演奏時間
 
-独奏ピアノ、ピッコロ、フルート、オーボエ、イングリッシュホルン、変ホ調クラリネット、変ロ調クラリネット、ファゴット2、ホルン2、トランペット、トロンボーン、ティンパニ、打楽器（トライアングル、小太鼓、シンバル、大太鼓、タムタム、ウッドブロック、鞭）、ハープ、弦五部。[（BSO）](https://www.bso.org/works/piano-concerto-in-g)タクソン交響楽団の解説は、持ち替えを含めて「フルート2、オーボエ2、クラリネット2」と数えている。
+独奏ピアノ、ピッコロ、フルート、オーボエ、イングリッシュホルン、変ホ調クラリネット、変ロ調クラリネット、ファゴット2、ホルン2、トランペット、トロンボーン、ティンパニ、打楽器（トライアングル、小太鼓、シンバル、大太鼓、タムタム、ウッドブロック、鞭）、ハープ、弦五部。[（BSO）](https://www.bso.org/works/piano-concerto-in-g)ツーソン交響楽団の解説は、持ち替えを含めて「フルート2、オーボエ2、クラリネット2」と数えている。
 
-演奏時間は IRCAM とベルリン・フィルの解説で約20分、ウィーン交響楽団の作品データベースで21分、タクソン響の解説で23分である。
+演奏時間は IRCAM とベルリン・フィルの解説で約20分、ウィーン交響楽団の作品データベースで21分、ツーソン響の解説で23分である。
 
 ## 楽章ごとの聴きどころ
 
 ### 第1楽章 Allegramente
 
-鞭の一打で始まり、ピッコロが第1主題を吹く。[（Tucson Symphony）](https://www.tucsonsymphony.org/program-notes/ravel/piano-concerto-in-g/)ハンセンは、ピッツィカートのヴァイオリン、トランペット、ティンパニ、シンバルの使用と、ブルースの色合いをもつ副次主題を挙げている。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/maurice-ravel-concerto-for-piano-and-orchestra-in-g-major)タクソン響の解説によれば、イングリッシュホルンがスペイン風の主題を導き、ピアノはギターをかき鳴らすような音型を弾く。第3の主題には、ラヴェルが1928年の北米演奏旅行で聴いたジャズの影響がある。展開部の後、カデンツァを経て再現部に入る。[（Tucson Symphony）](https://www.tucsonsymphony.org/program-notes/ravel/piano-concerto-in-g/)カデンツァはハープの独奏で導かれる。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/maurice-ravel-concerto-for-piano-and-orchestra-in-g-major)
+鞭の一打で始まり、ピッコロが第1主題を吹く。[（Tucson Symphony）](https://www.tucsonsymphony.org/program-notes/ravel/piano-concerto-in-g/)ハンセンは、ピッツィカートのヴァイオリン、トランペット、ティンパニ、シンバルの使用と、ブルースの色合いをもつ副次主題を挙げている。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/maurice-ravel-concerto-for-piano-and-orchestra-in-g-major)ツーソン響の解説によれば、イングリッシュホルンがスペイン風の主題を導き、ピアノはギターをかき鳴らすような音型を弾く。第3の主題には、ラヴェルが1928年の北米演奏旅行で聴いたジャズの影響がある。展開部の後、カデンツァを経て再現部に入る。[（Tucson Symphony）](https://www.tucsonsymphony.org/program-notes/ravel/piano-concerto-in-g/)カデンツァはハープの独奏で導かれる。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/maurice-ravel-concerto-for-piano-and-orchestra-in-g-major)
 
 ### 第2楽章 Adagio assai
 

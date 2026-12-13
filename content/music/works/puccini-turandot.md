@@ -102,7 +102,7 @@ sources:
 
 ### 第2幕
 
-2場からなる。第1場のピン、パン、ポンの場面は、1922年3月に間奏的な場として加えられたもので。[（Chandos）](https://www.chandos.net/chanimages/Booklets/CH3086.pdf)第2場の玉座の間の場面では、オルゴールから取った「皇帝の讃歌」が聞こえる。[（Metropolitan Opera）](https://www.metopera.org/link/19148f3915a24c8ca6006a666680698d.aspx)トゥーランドットはアリア〈この宮殿の中で〉を歌い、カラフは3つの謎に答える。カラフは、夜明けまでに自分の名前を知ることができれば自分は死ぬ、とトゥーランドットに持ちかける。[（Teatro La Fenice）](https://teatrolafenice.it/en/?p=13852)
+2場からなる。第1場のピン、パン、ポンの場面は、1922年3月に間奏的な場として加えられたものである。[（Chandos）](https://www.chandos.net/chanimages/Booklets/CH3086.pdf)第2場の玉座の間の場面では、オルゴールから取った「皇帝の讃歌」が聞こえる。[（Metropolitan Opera）](https://www.metopera.org/link/19148f3915a24c8ca6006a666680698d.aspx)トゥーランドットはアリア〈この宮殿の中で〉を歌い、カラフは3つの謎に答える。カラフは、夜明けまでに自分の名前を知ることができれば自分は死ぬ、とトゥーランドットに持ちかける。[（Teatro La Fenice）](https://teatrolafenice.it/en/?p=13852)
 
 ### 第3幕
 
