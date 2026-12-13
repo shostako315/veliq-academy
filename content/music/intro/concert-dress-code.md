@@ -5,8 +5,8 @@ section: intro
 order: 6
 summary: クラシックの演奏会に服装の決まりはなく、普段着で入れる。ホールが控えるよう求めているのは、音の出やすい素材の服や履き物、装飾品、強い香水、客席での帽子である。
 aliases: ["演奏会の服装", "コンサートの服装", "ドレスコード"]
-image: /assets/illust/a2-fukuso.webp
-image_alt: ホールの入口へ歩く二人の後ろ姿の線画
+image: /assets/illust/a2-cloak.webp
+image_alt: クロークでコートを預ける手元の線画
 updated: 2026-12-13
 sources:
   - 'サントリーホール「よくあるご質問」（服装は指定がある場合を除き特になし、音が出やすい素材の服装・履き物・装飾品と過度な香水は控える、クロークは無料、就学前の子どもは特別な公演を除き入場できない、のど飴） https://www.suntory.co.jp/suntoryhall/faq/ 閲覧日 2026-12-13'
