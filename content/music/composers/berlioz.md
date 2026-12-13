@@ -83,7 +83,7 @@ sources:
 
 ### 歌曲
 
-《夏の夜》はゴーティエ（Théophile Gautier）の詩による歌曲集で、もとはバリトンまたはメゾソプラノとピアノのために書かれ、のちにソプラノと管弦楽用に編まれた。[（BBC Music Magazine）](https://www.classical-music.com/features/articles/five-essential-works-berlioz/)
+《夏の夜》はゴーティエ（Théophile Gautier）の詩による歌曲集で、もとはメゾソプラノまたはテノールとピアノのために書かれ、のちにソプラノと管弦楽用に編まれた。[（BBC Music Magazine）](https://www.classical-music.com/features/articles/five-essential-works-berlioz/)
 
 ## 主な作品
 

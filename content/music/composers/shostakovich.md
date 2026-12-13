@@ -58,7 +58,7 @@ sources:
 
 1927年にワルシャワのショパン・コンクールで名誉賞を受けた。1927〜28年に風刺的なオペラ《鼻》、1930〜32年にオペラ《ムツェンスク郡のマクベス夫人》を書いた。1928年にスターリンの第1次五か年計画が始まり、1932年には前衛音楽とジャズが公式に禁じられた。[（Britannica）](https://www.britannica.com/biography/Dmitri-Shostakovich)《鼻》は1930年に初演された。交響曲第2番《十月革命に捧げる》（1927年）、第3番《メーデー》（1929年）もこの時期の作品である。[（Encyclopedia.com）](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/shostakovich-dmitri-1906-1975)
 
-《マクベス夫人》は1934年に初演され、2年間で100回を超えて上演された。1936年にスターリンが不快を示し、『プラウダ』は「音楽の代わりに混乱」と題する記事で同作を非難した。[（Schostakowitsch Tage）](https://www.schostakowitsch-tage.de/en/shostakovich/dmitri-shostakovich/)スターリン自身が上演を観たあとにこの社説が出た。[（Deutsche Grammophon）](https://www.deutschegrammophon.com/de/kuenstler/dmitri-shostakovich/biografie)1935年のバレエ《明るい小川》も撤回され、上演が禁じられた。1935〜36年に書いた交響曲第4番はリハーサル中に撤回され、30年間演奏されなかった。[（Encyclopedia.com）](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/shostakovich-dmitri-1906-1975)
+《マクベス夫人》は1934年に初演され、2年間で100回を超えて上演された。1936年にスターリンが不快を示し、『プラウダ』は「音楽の代わりに混乱」と題する記事で同作を非難した。[（Schostakowitsch Tage）](https://www.schostakowitsch-tage.de/en/shostakovich/dmitri-shostakovich/)スターリン自身が上演を観たあとにこの社説が出た。[（Deutsche Grammophon）](https://www.deutschegrammophon.com/de/kuenstler/dmitri-shostakovich/biografie)1935年のバレエ《明るい小川》も撤回され、上演が禁じられた。1935〜36年に書いた交響曲第4番はリハーサル中に撤回され、25年間演奏されなかった。[（Encyclopedia.com）](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/shostakovich-dmitri-1906-1975)
 
 ### 第5番から戦争の時代へ（1937〜1947年）
 
@@ -112,7 +112,7 @@ sources:
 
 ### 弦楽四重奏曲・室内楽
 
-弦楽四重奏曲は15曲。第4番（1949年）、第5番（1951年）、第8番 ハ短調 作品110（1960年。[作品記事](/music/works/shostakovich-sq8/)）、第15番（1974年）。ほかにチェロ・ソナタ（1934年）、ピアノ三重奏曲（1944年）がある。
+弦楽四重奏曲は15曲。第4番（1949年）、第5番（1952年）、第8番 ハ短調 作品110（1960年。[作品記事](/music/works/shostakovich-sq8/)）、第15番（1974年）。ほかにチェロ・ソナタ（1934年）、ピアノ三重奏曲（1944年）がある。
 
 ### 協奏曲
 
@@ -135,6 +135,6 @@ sources:
 ## もっと深く
 
 - **『証言』の真贋**：没後4年の1979年、ヴォルコフ（Solomon Volkov）がショスタコーヴィチの回想録とする『証言』をアメリカで出版した。[（Encyclopedia.com）](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/shostakovich-dmitri-1906-1975)1980年のローレル・フェイ（Laurel Fay）の研究は、同書の一部がソ連の新聞・雑誌の既出の文章に基づくことを示した。[（Encyclopedia.com）](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/shostakovich-dmitri-1906-1975)真贋は今も議論が続いている。[（Schostakowitsch Tage）](https://www.schostakowitsch-tage.de/en/shostakovich/dmitri-shostakovich/)
-- **交響曲第4番の空白**：1936年に撤回された第4番は30年間演奏されなかった。第5番以後の作風の変化を考えるとき、第4番が書かれた時点と初めて聴かれた時点の差が問題になる。
+- **交響曲第4番の空白**：1936年に撤回された第4番は1961年まで25年間演奏されなかった。第5番以後の作風の変化を考えるとき、第4番が書かれた時点と初めて聴かれた時点の差が問題になる。
 - **入党の年**：Encyclopedia.com は「最後の15年間」党員であったとし、ゴーリッシュの資料は作曲家同盟の議長に就くためとする。本稿は年を書かなかった。
 - **《マクベス夫人》の作曲年**：ブリタニカは1930〜32年、ブリタニカの要約は1932年とする。初演は1934年である。

@@ -55,7 +55,7 @@ sources:
 | 1936 | 11月6日、フィラデルフィアで交響曲第3番初演 |
 | 1939 | 8月11日、ルツェルン音楽祭に出演（ヨーロッパでの最後の出演）。以後は米国で過ごす |
 | 1941 | 1月3日、フィラデルフィアで《交響的舞曲》（1940年作曲）初演 |
-| 1943 | 2月15日、ノックスヴィルで最後の演奏。米国の市民権を得る。3月28日、ビヴァリーヒルズで没する |
+| 1943 | 2月17日、ノックスヴィルで最後の演奏。米国の市民権を得る。3月28日、ビヴァリーヒルズで没する |
 
 年表の出典：[（Britannica）](https://www.britannica.com/EBchecked/topic/488116)[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/rachmaninoff-sergei-vassilievich)
 
@@ -91,7 +91,7 @@ sources:
 
 ここで《パガニーニの主題による狂詩曲》作品43と交響曲第3番を書いた[（Lucerne Festival）](https://www.lucernefestival.ch/en/magazine/the-william-tell-of-villa-senar-sergei-rachmaninoff-in-lucerne/262)。狂詩曲は1934年7月1日から8月半ばまでの7週間で書かれ、11月7日、ボルティモアでレオポルド・ストコフスキー（Leopold Stokowski）指揮のフィラデルフィア管弦楽団と作曲者の独奏で初演された[（BSO）](https://bso.org/works/rhapsody-on-a-theme-of-paganini)。会場はリリック劇場である[（Rachmaninoff Performance Diary）](https://rachmaninoffdiary.com/node/852)。
 
-1939年8月11日、ルツェルン音楽祭でエルネスト・アンセルメ（Ernest Ansermet）の指揮のもと、ベートーヴェンのピアノ協奏曲第1番を独奏した。これがルツェルン音楽祭への唯一の出演で、ヨーロッパでの最後の出演になった[（Lucerne Festival）](https://www.lucernefestival.ch/en/magazine/the-william-tell-of-villa-senar-sergei-rachmaninoff-in-lucerne/262)。第二次世界大戦の始まった1939年以後は米国で過ごし、《交響的舞曲》作品45（1940年）は1941年1月3日にフィラデルフィアで初演された。1943年2月15日、テネシー州ノックスヴィルで最後の演奏会を開き、没する数週間前に米国の市民権を得た[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/rachmaninoff-sergei-vassilievich)。1943年3月28日、ビヴァリーヒルズで没した[（Britannica）](https://www.britannica.com/EBchecked/topic/488116)。
+1939年8月11日、ルツェルン音楽祭でエルネスト・アンセルメ（Ernest Ansermet）の指揮のもと、ベートーヴェンのピアノ協奏曲第1番を独奏した。これがルツェルン音楽祭への唯一の出演で、ヨーロッパでの最後の出演になった[（Lucerne Festival）](https://www.lucernefestival.ch/en/magazine/the-william-tell-of-villa-senar-sergei-rachmaninoff-in-lucerne/262)。第二次世界大戦の始まった1939年以後は米国で過ごし、《交響的舞曲》作品45（1940年）は1941年1月3日にフィラデルフィアで初演された。1943年2月17日、テネシー州ノックスヴィルで最後の演奏会を開き、没する数週間前に米国の市民権を得た[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/rachmaninoff-sergei-vassilievich)。1943年3月28日、ビヴァリーヒルズで没した[（Britannica）](https://www.britannica.com/EBchecked/topic/488116)。
 
 ## 作風
 

@@ -80,7 +80,7 @@ sources:
 
 ### 主題変容と交響詩
 
-ブリタニカは、リストが管弦楽の「交響詩」という種目を創始し、「主題変容」——1つか2つの主題が形を変えて作品全体を支える書き方——を発展させたとする。ワーグナーのライトモティーフはこの原理の上に築かれた。リストの作品の多くは題を持ち、自然の情景、詩的な観念、文学や美術の作品を描く。[（Britannica）](https://www.britannica.com/biography/Franz-Liszt/Legacy)交響詩は12曲あり、《タッソー》（1841〜45年）、《前奏曲》（1848年、1854年2月23日初演）、《プロメテウス》（1850年）、《マゼッパ》（1851年）、《オルフェウス》（1853〜54年）、《ハンガリア》（1854年）、《ハムレット》（1858年）などが含まれる。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/liszt-franz-actually-ferenc-baptized-franciscus)
+ブリタニカは、リストが管弦楽の「交響詩」という種目を創始し、「主題変容」——1つか2つの主題が形を変えて作品全体を支える書き方——を発展させたとする。ワーグナーのライトモティーフはこの原理の上に築かれた。リストの作品の多くは題を持ち、自然の情景、詩的な観念、文学や美術の作品を描く。[（Britannica）](https://www.britannica.com/biography/Franz-Liszt/Legacy)交響詩は13曲（うち12曲はヴァイマル時代）あり、《タッソー》（1849年）、《前奏曲》（1848年、1854年2月23日初演）、《プロメテウス》（1850年）、《マゼッパ》（1851年）、《オルフェウス》（1853〜54年）、《ハンガリア》（1854年）、《ハムレット》（1858年）などが含まれる。[（Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/liszt-franz-actually-ferenc-baptized-franciscus)
 
 ### 単一楽章の構成——ピアノ・ソナタ ロ短調
 
@@ -102,7 +102,7 @@ sources:
 
 | 作品 | 作曲 | 初演 |
 |---|---|---|
-| 交響詩《タッソー》 | 1841〜45年 | — |
+| 交響詩《タッソー》 | 1849年 | 1849年8月28日、ヴァイマル |
 | 交響詩《前奏曲》 | 1848年 | 1854年2月23日、ヴァイマル |
 | 交響詩《プロメテウス》 | 1850年 | — |
 | 交響詩《マゼッパ》 | 1851年 | — |
