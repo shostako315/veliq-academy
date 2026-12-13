@@ -24,7 +24,7 @@ sources:
 > 要点
 >
 > - ==「<span lang="it">Mezzo chilo di pomodori, per favore.</span>」数えるものは複数形 <span lang="it">pomodori</span> です。==
-> - 「<span lang="it">Me ne dia tre.</span>」<span lang="it">ne</span> は「それを」、<span lang="it">dia</span> は <span lang="it">Lei</span> に対する「ください」です。
+> - 「<span lang="it">Me ne dia tre.</span>」<span lang="it">ne</span> は「そのうち（を）」、<span lang="it">dia</span> は <span lang="it">Lei</span> に対する「ください」です。
 > - 「<span lang="it">Ha una busta di carta?</span>」<span lang="it">una busta</span> で「1枚の袋」です。
 
 | イタリア語 | 読み | 日本語 | 使う場面 |

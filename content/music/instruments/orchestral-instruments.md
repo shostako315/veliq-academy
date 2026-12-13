@@ -166,7 +166,7 @@ sources:
 
 ### チェレスタ
 
-チェレスタは1886年、オーギュスト・ミュステル（Auguste Mustel）が発明した。ミュステルは1866年にティポフォンも作っている。ショーソン（Ernest Chausson）の付随音楽《テンペスト》（1888年）は、チェレスタではなくティポフォンを使った可能性がある。チャイコフスキー（Pyotr Tchaikovsky）は1891年末の交響的バラード《地方長官》、1892年の《くるみ割り人形》でチェレスタを用いた。[（BBC Music Magazine）](https://www.classical-music.com/features/instruments/celesta)[（Tchaikovsky Research）](https://en.tchaikovsky-research.net/pages/The_Voyevoda_%28symphonic_ballad%29)
+チェレスタは1886年、オーギュスト・ミュステル（Auguste Mustel）が発明した。これに先立って、父のヴィクトール・ミュステル（Victor Mustel）が音叉を鳴らす鍵盤楽器ティポフォンを作っている。ショーソン（Ernest Chausson）の付随音楽《テンペスト》（1888年）は、チェレスタではなくティポフォンを使った可能性がある。チャイコフスキー（Pyotr Tchaikovsky）は1891年末の交響的バラード《地方長官》、1892年の《くるみ割り人形》でチェレスタを用いた。[（BBC Music Magazine）](https://www.classical-music.com/features/instruments/celesta)[（Tchaikovsky Research）](https://en.tchaikovsky-research.net/pages/The_Voyevoda_%28symphonic_ballad%29)
 
 ## ピリオド楽器と現代楽器の違い
 

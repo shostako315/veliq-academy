@@ -76,7 +76,7 @@ sources:
 
 ### 3-2. 表の補足——《ジュピター》《未完成》《新世界より》
 
-K. 551 は1788年8月に完成したモーツァルト最後の交響曲で、終楽章のフーガ風の頂点で5つの主題が組み合わされる。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/wolfgang-amadeus-mozart-symphony-no-41-in-c-major-k-551-jupiter)生前に演奏されたかは確かでない。[（Britannica）](https://www.britannica.com/print/article/308486)《未完成》の清書された2楽章の楽譜はアンゼルム・ヒュッテンブレンナー（Anselm Hüttenbrenner）とヨーゼフ・ヒュッテンブレンナーの兄弟の手に渡り、アンゼルムは数十年それを手元に置いた。初演は作曲から43年後の1865年12月17日、ウィーン楽友協会でヨハン・ヘルベック（Johann Herbeck）の指揮による。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/franz-schubert-symphony-no-7-in-b-minor-d-759-unfinished/)ドヴォルザークは《新世界より》でアフリカ系アメリカ人の霊歌から着想を得た。ラルゴの主題は弟子ウィリアム・アームズ・フィッシャー（William Arms Fisher）によって「Goin' Home」となった。[（Carnegie Hall）](https://carnegiehall.org/Explore/Articles/2020/09/21/Carnegie-Hall-Premieres-Dvoraks-New-World-Symphony)
+K. 551 は1788年8月に完成したモーツァルト最後の交響曲で、終楽章のフーガ風の頂点で5つの主題が組み合わされる。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/wolfgang-amadeus-mozart-symphony-no-41-in-c-major-k-551-jupiter)生前に演奏されたかは確かでない。[（Britannica）](https://www.britannica.com/print/article/308486)《未完成》の清書された2楽章の楽譜はアンゼルム・ヒュッテンブレンナー（Anselm Hüttenbrenner）とヨーゼフ・ヒュッテンブレンナーの兄弟の手に渡り、アンゼルムは数十年それを手元に置いた。初演は作曲から43年後の1865年12月17日、ウィーン楽友協会の演奏会でヨハン・ヘルベック（Johann Herbeck）の指揮による。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/franz-schubert-symphony-no-7-in-b-minor-d-759-unfinished/)ドヴォルザークは《新世界より》でアフリカ系アメリカ人の霊歌から着想を得た。ラルゴの主題は弟子ウィリアム・アームズ・フィッシャー（William Arms Fisher）によって「Goin' Home」となった。[（Carnegie Hall）](https://carnegiehall.org/Explore/Articles/2020/09/21/Carnegie-Hall-Premieres-Dvoraks-New-World-Symphony)
 
 ## 4. 聴き方
 

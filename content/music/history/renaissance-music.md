@@ -158,7 +158,7 @@ EBSCO の解説によると、1564年8月、教皇ピウス4世は公会議の�
 
 ### 伝説の形成
 
-ミサの名の由来である教皇マルチェルス2世（Marcello Cervini, 1501–1555）は、1555年に選出され、22日後に没した。[（EBSCO Research Starters）](https://www.ebsco.com/research-starters/music/pope-marcellus-mass/)このミサが多声音楽を「救った」という話は、1607年のアガッツァーリに始まり、1828年にバイニ（Giuseppe Baini）がパレストリーナの伝記で、試演のために委嘱された曲という筋書きに広げた。ハンス・プフィッツナー（Hans Pfitzner）のオペラ《パレストリーナ》（1917年初演）はこの伝説を舞台にした。現代の研究はこの伝説を大筋で退けている。[（EBSCO Research Starters）](https://www.ebsco.com/research-starters/music/pope-marcellus-mass/)
+ミサの名の由来である教皇マルチェルス2世（Marcello Cervini, 1501–1555）は、1555年に選出され、22日後に没した。[（EBSCO Research Starters）](https://www.ebsco.com/research-starters/music/pope-marcellus-mass/)このミサが多声音楽を「救った」という話は、1607年のアガッツァーリに始まり、1828年にバイーニ（Giuseppe Baini）がパレストリーナの伝記で、試演のために委嘱された曲という筋書きに広げた。ハンス・プフィッツナー（Hans Pfitzner）のオペラ《パレストリーナ》（1917年初演）はこの伝説を舞台にした。現代の研究はこの伝説を大筋で退けている。[（EBSCO Research Starters）](https://www.ebsco.com/research-starters/music/pope-marcellus-mass/)
 
 《教皇マルチェルスのミサ》は6声で、1567年の『ミサ曲集第2巻』の最後に収められ、スペインのフェリペ2世に献呈された。作曲年は1555〜67年のあいだで、システィーナ礼拝堂写本22には1565年の年記がある。[（Carus-Verlag Blog）](https://blog.carus-verlag.com/en/music-stories/the-missa-papae-marcelli-and-its-context/)パレストリーナの没後20年ほどして、弟子のフランチェスコ・ソリアーノ（Francesco Soriano）がこのミサを2群の合唱による12声に編曲した。[（EBSCO Research Starters）](https://www.ebsco.com/research-starters/music/pope-marcellus-mass/)
 

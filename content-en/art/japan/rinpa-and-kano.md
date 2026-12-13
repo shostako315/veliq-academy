@@ -57,7 +57,7 @@ Rinpa is the opposite. It began with Hon'ami Kōetsu and Tawaraya Sōtatsu in th
 | [Sakai Hōitsu](/en/art/artists/sakai-hoitsu/) | 1761–1829 | Rinpa | Revered Kōrin and established Rinpa in Edo |
 | Suzuki Kiitsu | — | Rinpa | Pupil of Hōitsu |
 
-**Eitoku**, grandson of Motonobu and son of Shōei, is recorded in the Chronicle of Lord Nobunaga as having painted the wall paintings of Azuchi Castle (from 1576). The castle burned and the paintings do not survive. In the 1580s he painted the wall paintings of Osaka Castle (given as 1583 or 1585) and the Jurakudai (1586 or 1587), and died in 1590. **Tan'yū**, Eitoku's grandson (son of Takanobu), became official painter to the Edo shogunate in 1617, and in 1621 received a residence outside the Kajibashi gate of Edo Castle and moved his base to Edo. His style was elegant, making use of empty space. The four oku-eshi houses of the Edo Kanō were Kajibashi, Kobikichō, Nakabashi and Hamachō. **Sanraku's** line is called Kyō-Kanō (Kyoto Kanō); **Sansetsu** belongs to it.
+**Eitoku**, grandson of Motonobu and son of Shōei, is recorded in the Chronicle of Lord Nobunaga as having painted the wall paintings of Azuchi Castle (from 1576). The castle burned and the paintings do not survive. In the 1580s he painted the wall paintings of Osaka Castle and the Jurakudai, and died in 1590. **Tan'yū**, Eitoku's grandson (son of Takanobu), became official painter to the Edo shogunate in 1617, and in 1621 received a residence outside the Kajibashi gate of Edo Castle and moved his base to Edo. His style was elegant, making use of empty space. The four oku-eshi houses of the Edo Kanō were Kajibashi, Kobikichō, Nakabashi and Hamachō. **Sanraku's** line is called Kyō-Kanō (Kyoto Kanō); **Sansetsu** belongs to it.
 
 ## Major works
 
