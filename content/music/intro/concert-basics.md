@@ -39,6 +39,8 @@ sources:
 | 2階・3階の正面 | 楽器の並びを上から見渡したい人 |
 | 舞台の左寄り | ヴァイオリン奏者や、ピアノの独奏者の手元を見たい人 |
 
+席の場所による音と見え方の違いは[ホールの席の選び方](/music/intro/choosing-concert-seats/)に、買い方から終演までの流れは[はじめての演奏会](/music/intro/first-concert-guide/)に詳しい。
+
 ### 服装
 
 **服装の決まりはない。** トロント交響楽団は、着心地のよいものでよいと案内している。[（Toronto Symphony Orchestra）](https://www.tso.ca/noteworthy/five-things-nobody-tells-you-about-going-to-the-symphony)避けたほうがよいもの、コートと荷物の扱いは[クラシックの演奏会に着ていく服](/music/intro/concert-dress-code/)にある。
