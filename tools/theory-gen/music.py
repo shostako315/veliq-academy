@@ -223,7 +223,8 @@ SP = 10.0  # 譜線の間隔（px）
 SC = SP / 250.0
 INK = "#1A1A1A"
 MUTE = "#8A8A8E"
-ACC = "#2A3D66"
+ACC = "#B08A3E"   # 強調（金）：音符・線・鍵盤の印。ブランド色
+ACCT = "#886A30"  # 強調の文字（白地で比 5.06）
 
 
 def glyph(name, x, y, color=INK, scale=1.0):

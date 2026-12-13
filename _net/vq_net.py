@@ -252,10 +252,10 @@ def fix_pr(t, site):
 
 
 def fix_gold(t):
-    t = re.sub(r'(fill|stroke)="#8A6A2A"', r'\1="#9A7B3A"', t, flags=re.I)
-    t = re.sub(r'background:#8A6A2A', 'background:#9A7B3A', t, flags=re.I)
-    t = re.sub(r"(fillStyle=|strokeStyle=|\?)'#8A6A2A'", r"\1'#9A7B3A'", t, flags=re.I)
-    return re.sub(r'--(gold|vq-gold|champ):#8A6A2A', r'--\1:#9A7B3A', t, flags=re.I)
+    t = re.sub(r'(fill|stroke)="#8A6A2A"', r'\1="#B08A3E"', t, flags=re.I)
+    t = re.sub(r'background:#8A6A2A', 'background:#B08A3E', t, flags=re.I)
+    t = re.sub(r"(fillStyle=|strokeStyle=|\?)'#8A6A2A'", r"\1'#B08A3E'", t, flags=re.I)
+    return re.sub(r'--(gold|vq-gold|champ):#8A6A2A', r'--\1:#B08A3E', t, flags=re.I)
 
 
 def asset_ver(t, root, rel):

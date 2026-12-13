@@ -1,7 +1,7 @@
 import os, sys
 from music import *
 
-OUT = os.environ.get("GK_OUT", "/home/claude/veliq-academy/content")
+OUT = os.environ.get("GK_OUT") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "content")
 UPD = "2026-12-08"
 VIEW = "閲覧日 2026-12-08"
 

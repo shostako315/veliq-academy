@@ -62,3 +62,9 @@ cd veliq-academy && python3 -m http.server 8080
 - `tools/vq_mobile_tables.py`（build.py・build_en.py が `_net/vq_net.py` の表の処理の後に通す）：3列以上の表を、390px の本文幅に表のまま収まるか文字数から見積もる。収まる表は `data-fit`（スマホでも表のまま、一番長い列だけ折り返す）、収まらない表は `data-stack`（1行を1段に。列名13pxを値16pxの上に1行で置き、値の短い列 `.s` は2つ横に並べる）
 - 見た目は `assets/vq-ui.css` の末尾「vq-mobile」。`dl.va-meta`・目録の `.wk dl`・基本情報の表 `.va-kv` はラベルの列を一番長いラベルの幅で1行にした。目次の番号（2-5 など）を折らない
 - `assets/vq-stack.js`（Worker が組む目録の頁の表など、ビルドを通らない表）も同じ段の形で、`data-fit` の表には触らない
+
+## 2026-12-13 の変更（色・字の大きさ・英語版の体裁・譜例の生成）
+- 色：白・墨・金＋グレーだけにした。金は `assets/vq-ui.css` の `--vq-gold`（#B08A3E。線・塗り・アイコン）と `--vq-gold-text`（#886A30。白地の上の金の文字と、白文字を載せる金の塗り。白との比 5.06）の2つで決める。サイト色 `--site` は藍をやめて墨（ヘッダーの現在地の下線は金、主ボタンとフッターは墨）。楽典の譜例の強調も金（`tools/theory-gen/music.py` の `ACC`／`ACCT`）
+- 字の大きさは5つ（`vq-ui.css` 末尾「vq-finish」の `--fs-*`）：13px 補助／16px 本文・一覧の題・ボタン・目次／18px H3・節の見出し／20px H2／24px H1。表のセルだけ15px（`tools/vq_mobile_tables.py` の幅の見積もりと対）。本文の終わりからフッターまでは56px、節の上は40px、押せる所は44px以上（セル・出典の中のリンクは行の組みを変えずに押せる範囲だけ広げる）
+- 英語版（`tools/build_en.py`）は日本語版と同じ部品（`.va-hd`・`.va-body`・`.va-sec`・`.va-list`・`.va-src`）で組む。目録の頁（Worker の `.wk`）も同じ字の大きさ・見出し・入力欄にそろえた
+- `tools/theory-gen`：`glyphs.json`（譜例に埋め込む Bravura の字形）が無くて動かなかったので、`make_glyphs.py` で作り直してリポジトリに入れた（フォントは npm の `@vexflow-fonts/bravura`、OFL-1.1。手順は `make_glyphs.py` の冒頭）。出力先は既定でこのリポジトリの `content/`（`GK_OUT` で変えられる）。生成した図の座標は今の原稿と一致するが、原稿は生成の後に題・要約・本文を手で直してあるので、`content/` へそのまま書き出すと手直しが消える。図だけ作り直すときは `GK_OUT` を別の場所にして `<figure>` の行だけ移す

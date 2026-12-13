@@ -67,7 +67,7 @@ def render(md):
     body = markdown.markdown(md, extensions=["tables", "sane_lists"])
     # 最初の「Key points」の章は要点の箱にする
     body = re.sub(r"<h2>Key points</h2>\s*(<ul>.*?</ul>)", r'<aside class="va-key"><p class="va-key-h">Key points</p>\1</aside>', body, count=1, flags=re.S)
-    body = re.sub(r"<table>", '<div class="va-tw"><table>', body).replace("</table>", "</table></div>")
+    body = re.sub(r"<table>", '<div class="va-tbl"><table>', body).replace("</table>", "</table></div>")
     return body
 
 
@@ -91,7 +91,7 @@ def shell(title, desc, path, ja, crumbs, body, lds):
 <link rel="canonical" href="{SITE}{path}">{alt}
 <meta property="og:type" content="article"><meta property="og:site_name" content="Veliq Academy"><meta property="og:title" content="{esc(title)} | Veliq Academy"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{SITE}{path}"><meta property="og:locale" content="en_US">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/veliq-mark.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/vq-ui.css?v=25">
+<link rel="stylesheet" href="/assets/vq-ui.css?v=26">
 <script type="application/ld+json">{json.dumps(bc_ld, ensure_ascii=False, separators=(",", ":"))}</script>{j}
 </head>
 <body>
@@ -99,15 +99,26 @@ def shell(title, desc, path, ja, crumbs, body, lds):
 <header class="gh"><div class="wrap gh-in"><a class="brand" href="/en/art/">Veliq <b>Academy</b></a><nav class="gnav" aria-label="Language">{lang}</nav></div></header>
 <main id="main" class="va-main"><div class="wrap">{bc}{body}</div></main>
 <footer class="gf"><div class="wrap"><div class="gf-brand">Veliq <b>Academy</b></div>
-<p class="nt"><a href="/en/art/">Japanese art</a>　<a href="/en/art/catalog/">Artist catalog</a></p>
-<p class="nt">Published by VariOrchestra, a general incorporated association in Musashino, Tokyo. Editor: Eigo Sato (conductor, music director of VariOrchestra). <a href="mailto:info@variorchestra.com">info@variorchestra.com</a></p></div></footer>
+<div class="gf-l"><a href="/en/art/">Japanese art</a><a href="/en/art/catalog/">Artist catalog</a></div>
+<p class="gf-line">Published by VariOrchestra, a general incorporated association in Musashino, Tokyo. Editor: Eigo Sato (conductor, music director of VariOrchestra). <a href="mailto:info@variorchestra.com">info@variorchestra.com</a></p></div></footer>
 </body>
 </html>
 """
 
 
 def meta_dl(rows):
-    return "<dl class=\"va-meta\">" + "".join(f"<dt>{esc(k)}</dt><dd>{v}</dd>" for k, v in rows if v) + "</dl>"
+    return "<dl class=\"va-meta\">" + "".join(f"<div><dt>{esc(k)}</dt><dd>{v}</dd></div>" for k, v in rows if v) + "</dl>"
+
+
+def sec(title, inner, id_=""):
+    """日本語版と同じ節の形（見出し18px＋一覧）"""
+    return f'<section class="va-sec"{f" id=\"{id_}\"" if id_ else ""}><h2>{esc(title)}</h2>{inner}</section>'
+
+
+def rows(items):
+    """押せる行の一覧（日本語版の .va-list と同じ形）。items は (href, 題, 補足)"""
+    return '<ul class="va-list">' + "".join(
+        f'<li><a href="{h}"><span><b>{t}</b>' + (f"<small>{s}</small>" if s else "") + "</span></a></li>" for h, t, s in items) + "</ul>"
 
 
 def build():
@@ -138,7 +149,7 @@ def build():
                 ("Collection", f'<a href="{esc(a["collection_url"])}" target="_blank" rel="noopener">{esc(a.get("collection"))}</a>' if a.get("collection_url") else esc(a.get("collection"))),
                 ("Designation", esc(a.get("designation")))])
             more = [x for x in works_by.get(a.get("artist"), []) if x["slug"] != slug]
-            rel = ("<h2>More by this artist</h2><ul>" + "".join(f'<li><a href="/en/art/artworks/{x["slug"]}/">{esc(x["short"])}</a></li>' for x in more) + "</ul>") if more else ""
+            rel = sec("More by this artist", rows([(f'/en/art/artworks/{x["slug"]}/', esc(x["short"]), "") for x in more])) if more else ""
             ce = cat.get(a.get("catalog") or "")
             ld = {"@context": "https://schema.org", "@type": "VisualArtwork", "name": a["short"], "alternateName": a.get("original"),
                   "description": a["summary"], "dateCreated": str(a.get("year") or ""), "artMedium": a.get("medium"), "inLanguage": "en", "url": SITE + path,
@@ -151,16 +162,17 @@ def build():
             head = meta_dl([("Japanese name", f'<span lang="ja">{esc(a.get("name_ja"))}</span>'), ("Dates", esc(a.get("dates"))),
                             ("Catalog entry", f'<a href="/en/art/catalog/{esc(a["catalog"])}/">Collections and works in museum open data</a>' if ce else "")])
             mine = works_by.get(slug, [])
-            rel = ("<h2>Masterpieces in Japanese museums</h2><ul>" + "".join(f'<li><a href="/en/art/artworks/{x["slug"]}/">{esc(x["short"])}</a> — {esc(x.get("collection"))}</li>' for x in mine) + "</ul>") if mine else ""
+            rel = sec("Masterpieces in Japanese museums", rows([(f'/en/art/artworks/{x["slug"]}/', esc(x["short"]), esc(x.get("collection"))) for x in mine])) if mine else ""
             sa = [u for u in [f"https://www.wikidata.org/wiki/{ce['wikidata']}" if ce and ce.get("wikidata") else "", f"http://vocab.getty.edu/page/ulan/{ce['ulan']}" if ce and ce.get("ulan") else ""] if u]
             ld = {"@context": "https://schema.org", "@type": "Person", "name": a["name"], "alternateName": a.get("name_ja"), "description": a["summary"],
                   "url": SITE + path, "inLanguage": "en", **({"sameAs": sa} if sa else {})}
         art_ld = {"@context": "https://schema.org", "@type": "Article", "headline": a["title"], "description": a["summary"], "inLanguage": "en",
                   "dateModified": str(a.get("updated") or ""), "mainEntityOfPage": SITE + path,
                   "author": {"@type": "Person", "name": "Eigo Sato"}, "publisher": {"@type": "Organization", "name": "VariOrchestra"}}
-        page = (f'<article class="va-art" lang="en"><h1>{esc(a["title"])}</h1><p class="va-lede">{esc(a["summary"])}</p>{head}{body}{rel}'
-                f'<h2>Sources</h2><ul class="src">{src}</ul>'
-                f'<p class="nt">Translated from the Japanese edition, which is compiled only from the sources above. <a href="{ja}" hreflang="ja" lang="ja">日本語版</a></p></article>')
+        page = (f'<article class="va-art" lang="en"><header class="va-hd"><h1>{esc(a["title"])}</h1><p class="va-lede">{esc(a["summary"])}</p></header>'
+                f'{head}<div class="va-body">{body}</div>{rel}'
+                + sec("Sources", f'<ol class="va-src">{src}</ol>') +
+                f'<p class="va-sup">Translated from the Japanese edition, which is compiled only from the sources above. <a href="{ja}" hreflang="ja" lang="ja">日本語版</a></p></article>')
         crumbs = [("Japanese art", "/en/art/"), (dict(SECTIONS)[s], f"/en/art/#{s}"), (a.get("short") or a["name"], "")]
         write(path, shell(a["title"], a["summary"], path, ja, crumbs, page, [x for x in (ld, art_ld) if x]))
         urls.append((path, ja, str(a.get("updated") or "")))
@@ -169,18 +181,17 @@ def build():
     def li(sec):
         xs = sorted([a for (s, _), a in arts.items() if s == sec], key=lambda a: a.get("sort") or a["slug"])
         if sec == "artworks":
-            return "".join(f'<a href="/en/art/artworks/{a["slug"]}/">{esc(a["short"])}<small>{esc(a.get("artist_name"))} · {esc(a.get("year"))} · {esc(a.get("collection"))}</small></a>' for a in xs)
+            return rows([(f'/en/art/artworks/{a["slug"]}/', esc(a["short"]), f'{esc(a.get("artist_name"))} · {esc(a.get("year"))} · {esc(a.get("collection"))}') for a in xs])
         if sec == "japan":
-            return "".join(f'<a href="/en/art/japan/{a["slug"]}/">{esc(a["short"])}<small>{esc(a["summary"][:90])}…</small></a>' for a in xs)
-        return "".join(f'<a href="/en/art/artists/{a["slug"]}/">{esc(a["name"])}<small><span lang="ja">{esc(a.get("name_ja"))}</span> · {esc(a.get("dates"))}</small></a>' for a in xs)
+            return rows([(f'/en/art/japan/{a["slug"]}/', esc(a["short"]), esc(a["summary"][:90]) + "…") for a in xs])
+        return rows([(f'/en/art/artists/{a["slug"]}/', esc(a["name"]), f'<span lang="ja">{esc(a.get("name_ja"))}</span> · {esc(a.get("dates"))}') for a in xs])
     n_w = sum(1 for (s, _) in arts if s == "artworks")
     n_a = sum(1 for (s, _) in arts if s == "artists")
     desc = f"Where to see Japanese art and Western masterpieces in Japanese museums: {n_w} works with collection, dimensions and what to look at, and {n_a} Japanese artists."
-    body = (f'<article class="va-art" lang="en"><h1>Japanese art</h1><p class="va-lede">{esc(desc)} Each page is translated from the Japanese edition and cites the museums\' own records.</p>'
-            f'<h2 id="artworks">{SECTIONS[0][1]}</h2><div class="rl">{li("artworks")}</div>'
-            f'<h2 id="artists">{SECTIONS[1][1]}</h2><div class="rl">{li("artists")}</div>'
-            + (f'<h2 id="japan">{SECTIONS[2][1]}</h2><div class="rl">{li("japan")}</div>' if any(s == "japan" for (s, _) in arts) else "") +
-            f'<h2>Artist catalog</h2><p><a href="/en/art/catalog/">300 artists</a> with dates, nationality and works held in public collections, from museum open data.</p></article>')
+    body = (f'<div lang="en"><header class="va-hd"><h1>Japanese art</h1><p class="va-lede">{esc(desc)} Each page is translated from the Japanese edition and cites the museums\' own records.</p></header>'
+            + sec(SECTIONS[0][1], li("artworks"), "artworks") + sec(SECTIONS[1][1], li("artists"), "artists")
+            + (sec(SECTIONS[2][1], li("japan"), "japan") if any(s == "japan" for (s, _) in arts) else "") +
+            sec("Artist catalog", '<p class="va-boxp"><a href="/en/art/catalog/">300 artists</a> with dates, nationality and works held in public collections, from museum open data.</p>') + '</div>')
     write("/en/art/", shell("Japanese art", desc, "/en/art/", "/art/", [("Japanese art", "")], body, []))
     urls.insert(0, ("/en/art/", "/art/", ""))
 

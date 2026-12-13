@@ -311,7 +311,7 @@ def bars(rows, cap, W=340):
     for row in rows:
         for (x, w, lab, sub, hl) in row:
             X, Wd = 10 + x * (W - 20), w * (W - 20)
-            out.append(f'<rect x="{X:.1f}" y="{y}" width="{Wd - 3:.1f}" height="34" fill="{"#EEF0F5" if hl else "#fff"}" stroke="{INK}" stroke-width="0.7"/>')
+            out.append(f'<rect x="{X:.1f}" y="{y}" width="{Wd - 3:.1f}" height="34" fill="{"#F0F0F0" if hl else "#fff"}" stroke="{INK}" stroke-width="0.7"/>')
             out.append(text(X + (Wd - 3) / 2, y + 22, lab, 13 if len(lab) <= 3 else 11, weight="600" if len(lab) <= 2 else "400"))
             if sub:
                 out.append(text(X + (Wd - 3) / 2, y + 50, sub, 10, color=MUTE))
@@ -333,7 +333,7 @@ def fugue_fig():
         i = lanes.index(v)
         y = 12 + i * 30
         x = 30 + k * seg
-        out.append(f'<rect x="{x:.1f}" y="{y + 2}" width="{seg - 3:.1f}" height="22" fill="#EEF0F5" stroke="{INK}" stroke-width="0.7"/>')
+        out.append(f'<rect x="{x:.1f}" y="{y + 2}" width="{seg - 3:.1f}" height="22" fill="#F0F0F0" stroke="{INK}" stroke-width="0.7"/>')
         out.append(text(x + seg / 2, y + 17, lab, 11))
         if k < 4:
             out.append(f'<rect x="{x + seg:.1f}" y="{y + 2}" width="{seg - 3:.1f}" height="22" fill="#fff" stroke="{INK}" stroke-width="0.7"/>')

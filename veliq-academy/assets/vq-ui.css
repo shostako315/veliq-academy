@@ -2,17 +2,17 @@
    Veliq Academy — 共通スタイル（Veliq Finance の ui.css と同じ設計値。全 HTML の </head> 直前で読み込み、旧スタイルを上書きする）
    設計値
    - 書体: SF / ヒラギノ(Apple端末)・Noto Sans JP(その他)。字間0、大見出しのみ-0.01em
-   - 色: 背景#FFF / 面#F5F5F7 / 線#D2D2D7 / 文字#1D1D1F / 補助#6E6E73 / アクセント#8A6A2A
+   - 色: 背景#FFF / 面#F5F5F7 / 線#D2D2D7 / 文字#1D1D1F / 補助#6E6E73 / アクセント＝金（--vq-gold／--vq-gold-text）
    - 角丸: 入力10 / カード18 / ボタン980(ピル)
    - 影: カード 0 2px 8px .04 + 0 12px 32px .06
    ---- 前半は Finance の ui.css の写し、後半（Academy 固有）が静的ページの部品 ----
    ========================================================= */
 :root{
   --paper:#FFFFFF; --paper-2:#F5F5F7; --ink:#1D1D1F; --ink-2:#424245; --ink-3:#6E6E73;
-  --line:#D2D2D7; --gold:#9A7B3A; --gold-deep:#8A6A2A; --alert:#C2410C;
+  --line:#D2D2D7; --gold:var(--vq-gold); --gold-deep:var(--vq-gold-text); --alert:#C2410C;
   --radius:12px; --shadow:0 2px 8px rgba(0,0,0,.04),0 12px 32px rgba(0,0,0,.06);
   --u-font:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif;
-  --u-accent:#8A6A2A; --u-accent-weak:#F5EFE3; --u-surface:#F5F5F7;
+  --u-accent:var(--vq-gold-text); --u-accent-weak:#F5EFE3; --u-surface:#F5F5F7;
 }
 
 /* ---------- 書体・字間 ---------- */
@@ -82,7 +82,7 @@ a{text-underline-offset:3px}
 .panel-head{border-bottom:1px solid rgba(0,0,0,.06)!important;background:transparent!important}
 /* 入力 */
 input[type=text],input[type=number],input[type=email],input[type=tel],select,textarea{border:1px solid var(--line)!important;border-radius:10px!important;background:#fff!important;color:var(--ink)!important;font-size:16px!important;box-shadow:none!important;transition:border-color .2s,box-shadow .2s}
-input[type=text]:focus,input[type=number]:focus,input[type=email]:focus,select:focus,textarea:focus{outline:0!important;border-color:var(--u-accent)!important;box-shadow:0 0 0 4px rgba(138,106,42,.15)!important}
+input[type=text]:focus,input[type=number]:focus,input[type=email]:focus,select:focus,textarea:focus{outline:0!important;border-color:var(--vq-gold)!important;box-shadow:0 0 0 4px rgba(var(--vq-gold-rgb),.15)!important}
 input[type=range]{-webkit-appearance:none;appearance:none;background:transparent!important;height:28px;cursor:pointer;accent-color:var(--u-accent)}
 input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(to right,var(--u-accent) var(--p,50%),#E5E5EA var(--p,50%))}
 input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:#E5E5EA}
@@ -110,7 +110,7 @@ details{border-radius:14px}
 .vdock a .ic{color:#fff!important}
 /* ガイドの装飾線(五線など) */
 .guil::before,.guil::after{display:none!important}
-::selection{background:rgba(138,106,42,.18)}
+::selection{background:rgba(var(--vq-gold-rgb),.18)}
 
 /* ---------- 個別部品の調整(v3.1) ---------- */
 .gh .brand{display:inline-block!important;gap:0!important}
@@ -154,12 +154,14 @@ p,li,dd{text-wrap:pretty}
 /* =========================================================
    Academy 固有（2026-11-03 の作り直し。スマホ 390px を基準に数値で決める）
    設計値
-   - 色：文字 #1A1A1A／補助 #6B6B6B／罫線 #E6E6E6／背景 #fff／アクセント #8A6A2A（金）の1色。影・飾りなし
+   - 色：文字 #1A1A1A／補助 #6B6B6B／罫線 #E6E6E6／背景 #fff／アクセントは金の1色（--vq-gold／--vq-gold-text）。影・飾りなし
    - 書体：Hiragino Sans → Noto Sans JP。本文 15px/1.9、H1 24px/1.35、H2 20px、H3 16px、タグ・パンくず・注 13px、図の説明 12px
    - 幅：本文は画面幅−20px×2（≤600px）。PC は 720px。表は .tbl の中で横に流し、ページ幅は広げない
    - 高さ：ヘッダー 56px、一覧の行 56px、フッターの行 44px、押せる所は 44px 以上
    ========================================================= */
-:root{--ink:#1A1A1A;--ink-2:#333333;--ink-3:#6B6B6B;--line:#E6E6E6;--u-accent:#8A6A2A;--u-accent-weak:#F4EEE2;--u-surface:#F6F6F6;--vlq-accent:#8A6A2A;
+/* 金（2026-12-13）：ブランド色 #B08A3E は線・塗り・アイコン。白地の上の金の文字と、白文字を載せる金の塗りは #886A30（白との比 5.06）。金はこの2つの変数だけで決める */
+:root{--vq-gold:#B08A3E;--vq-gold-text:#886A30;--vq-gold-rgb:176,138,62;
+  --ink:#1A1A1A;--ink-2:#333333;--ink-3:#6B6B6B;--line:#E6E6E6;--u-accent:var(--vq-gold-text);--u-accent-weak:#F4EEE2;--u-surface:#F6F6F6;--vlq-accent:var(--vq-gold-text);
   --u-font:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",-apple-system,BlinkMacSystemFont,"Yu Gothic UI",Meiryo,sans-serif}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
@@ -169,7 +171,7 @@ p,li,dd,dt,td,th,small,b{word-break:normal;overflow-wrap:anywhere;text-wrap:wrap
 h1,h2,h3,h4{overflow-wrap:anywhere;text-wrap:wrap;word-break:normal}
 .va-skip{position:absolute;left:-9999px;top:0}
 .va-skip:focus{left:16px;top:8px;z-index:100;background:#fff;padding:10px 16px;border:1px solid var(--line)}
-:focus-visible{outline:2px solid var(--u-accent);outline-offset:2px}
+:focus-visible{outline:2px solid var(--vq-gold);outline-offset:2px}
 
 /* ヘッダー 56px：左ワードマーク、中央に学科の文字タブ、右にメニュー */
 header.gh{position:sticky;top:0;z-index:50;background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none;border-bottom:1px solid var(--line)}
@@ -179,7 +181,7 @@ header.gh{position:sticky;top:0;z-index:50;background:#fff;-webkit-backdrop-filt
 .gh .brand b{color:var(--u-accent)}
 .gh .gnav{display:flex;align-items:center;gap:4px;margin:0 auto 0 8px;padding:0}
 .gh .gnav a{display:inline-flex;align-items:center;height:56px;padding:0 10px;font-size:15px;color:var(--ink-3);text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px}
-.gh .gnav a.on{color:var(--ink);font-weight:600;border-bottom-color:var(--u-accent)}
+.gh .gnav a.on{color:var(--ink);font-weight:600;border-bottom-color:var(--vq-gold)}
 .gh .burger{display:block;width:44px;height:44px;margin-right:-10px;background:none;border:0;cursor:pointer;position:relative}
 .gh .burger span{position:absolute;left:13px;width:18px;height:1.5px;background:var(--ink);transition:transform .2s,top .2s}
 .gh .burger span:nth-child(1){top:18px}.gh .burger span:nth-child(2){top:25px}
@@ -251,7 +253,7 @@ html body .va-home h1{font-size:32px!important}
 @media(min-width:601px){.va-hero{margin:8px 0 16px}.va-hero figcaption{padding:0}}
 
 /* 要点（左の細い罫線の箱） */
-.va-key,.va-key-sec{margin:20px 0 0;padding:4px 0 4px 14px;border-left:2px solid var(--u-accent)}
+.va-key,.va-key-sec{margin:20px 0 0;padding:4px 0 4px 14px;border-left:2px solid var(--vq-gold)}
 .va-key-h{margin:0 0 4px;font-size:13px;font-weight:600;color:var(--u-accent)}
 .va-key ul,.va-key-sec ul{margin:0;padding-left:1.2em}
 .va-key li,.va-key-sec li{margin:0 0 4px;font-size:15px;line-height:1.7;color:var(--ink)}
@@ -283,12 +285,12 @@ html body .va-body h3{font-size:16px!important;line-height:1.5;color:var(--ink);
 .va-body p{margin:0 0 1em}
 .va-body ul,.va-body ol{margin:0 0 1em;padding-left:1.4em}
 .va-body li{margin:0 0 .3em}
-.va-body a{color:var(--u-accent);text-decoration:underline;text-decoration-color:rgba(138,106,42,.4);text-underline-offset:3px}
+.va-body a{color:var(--u-accent);text-decoration:underline;text-decoration-color:rgba(var(--vq-gold-rgb),.4);text-underline-offset:3px}
 .va-body a[target="_blank"]::after{content:"↗";font-size:.8em;margin-left:2px}
 .va-body a.tl,.va-art a.tl{color:var(--vlq-accent);text-decoration:none;border-bottom:0}
 .va-body a.tl:hover{text-decoration:underline}
 .va-body strong{color:var(--ink);font-weight:700}
-.va-body mark.hl,.va-art mark.hl{background:linear-gradient(transparent 55%,rgba(138,106,42,.28) 55%);color:inherit;padding:0 1px}
+.va-body mark.hl,.va-art mark.hl{background:linear-gradient(transparent 55%,rgba(var(--vq-gold-rgb),.28) 55%);color:inherit;padding:0 1px}
 .va-body blockquote{margin:0 0 1em;padding:0 0 0 14px;border-left:2px solid var(--line);color:var(--ink-2)}
 .va-body blockquote p:last-child{margin:0}
 .va-body code{font-size:.92em;background:var(--u-surface);padding:1px 4px}
@@ -399,12 +401,12 @@ html body .va-sec>h2,html body .va-shd h2{font-size:17px!important;color:var(--i
 /* =========================================================
    Veliq ブランド層（2026-11-03）— 4サイト共通の写し。サイト固有は --site だけ
    - 印：Veliq の V マーク（/veliq-mark.svg）をワードマークの左に 28px
-   - 色：金 #8A6A2A＝ロゴとアクセント／サイト色（--site）＝リンク・主ボタン・見出しの小線・表の見出し行・フッター
+   - 色：金＝ロゴとアクセント／サイト色（--site。Academy は墨）＝リンク・主ボタン・フッター
    - 表：4列以上は表の中だけ横に送る（ページは広げない）。列は最小 7.5em、ラベル列は折り返さない
    - 文字：見出し 28/22/18・本文 16・注記 13。注記は左揃え
    - 押せる所：ヘッダー・フッター・ボタンは 44px 以上
    ========================================================= */
-:root{--site:#2A3D66;--site-deep:#18233D;--site-weak:#EDF0F6;--u-link:var(--site)}
+:root{--site:#1D1D1F;--site-deep:#1D1D1F;--site-weak:#F5F5F7;--u-link:var(--site)}
 
 /* ---------- 印（マーク＋ワードマーク） ---------- */
 .gh .brand{display:inline-flex!important;align-items:center;gap:10px;min-height:44px;line-height:1.2!important}
@@ -414,9 +416,9 @@ html body .va-sec>h2,html body .va-shd h2{font-size:17px!important;color:var(--i
 .gh .brand b{color:var(--u-accent)}
 
 /* ---------- ヘッダー ---------- */
-header.gh{border-top:3px solid var(--site)}
+header.gh{border-top:0}
 .gh .gnav a{display:inline-flex;align-items:center;min-height:44px}
-.gh .gnav a.on{color:var(--site)!important;box-shadow:inset 0 -2px 0 var(--site)}
+.gh .gnav a.on{color:var(--site)!important;box-shadow:inset 0 -2px 0 var(--vq-gold)}
 .gh .gnav a.pill{background:var(--site)!important;color:#fff!important;min-height:44px;padding:0 18px!important;box-shadow:none}
 .gh .gnav a.pill:hover{background:var(--site-deep)!important}
 .menu .ml a.on{color:var(--site)!important}
@@ -454,7 +456,7 @@ footer.gf,body>footer{background:var(--site-deep)!important;color:rgba(255,255,2
 footer.gf a,body>footer a{color:rgba(255,255,255,.88)!important}
 footer.gf a:hover,body>footer a:hover{color:#fff!important}
 footer.gf h4,body>footer h4,.gf .gf-brand,footer .logo{color:#fff!important}
-.gf .gf-brand b,footer .logo b{color:#D4B46A!important}
+.gf .gf-brand b,footer .logo b{color:var(--vq-gold)!important}
 .gf .gf-cols,.gf .gf-disc{border-color:rgba(255,255,255,.14)!important}
 footer.gf p,body>footer p,footer .minor{color:rgba(255,255,255,.66)!important}
 footer.gf .gf-cols a,body>footer .f-links a{display:flex!important;align-items:center;min-height:44px;padding:0!important}
@@ -467,7 +469,7 @@ footer.gf .gf-cols a,body>footer .f-links a{display:flex!important;align-items:c
 .vq-fam ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 20px}
 .vq-fam li{margin:0;padding:0}
 .vq-fam a{display:inline-flex!important;align-items:center;min-height:44px;padding:0!important;font-size:13px;color:rgba(255,255,255,.82)!important;text-decoration:none}
-.vq-fam a[aria-current]{color:#D4B46A!important;font-weight:600}
+.vq-fam a[aria-current]{color:var(--vq-gold)!important;font-weight:600}
 @media(max-width:640px){.vq-fam ul{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}}
 
 /* ---------- Academy 固有（2026-11-03） ---------- */
@@ -475,7 +477,7 @@ footer.gf .gf-cols a,body>footer .f-links a{display:flex!important;align-items:c
 .gh .brand::before{margin-right:10px}
 .gh .brand b{margin-left:.3em}
 .gf .gf-brand{gap:0!important}.gf .gf-brand::before{margin-right:10px}.gf .gf-brand b{margin-left:.3em}
-/* フッター（濃い藍）：折りたたみの線と文字 */
+/* フッター（墨）：折りたたみの線と文字 */
 footer.gf{margin-top:64px;padding:40px 0 48px}
 .gf .gf-s,.gf .gf-s:last-of-type{border-color:rgba(255,255,255,.14)!important}
 .gf summary{color:#fff!important}
@@ -490,12 +492,12 @@ footer.gf{margin-top:64px;padding:40px 0 48px}
   .va-kv th{min-width:6.5em}
 }
 /* 本文の大見出し：下線をサイト色に */
-.va-body>h2,.va-sec>h2{border-bottom-color:color-mix(in srgb,var(--site) 35%,transparent)!important}
-.va-btn:not(.ln){background:var(--site)}.va-btn:not(.ln):hover{background:var(--site-deep)}
+.va-body>h2,.va-sec>h2{border-bottom-color:var(--line)!important}
+.va-btn:not(.ln){background:var(--site)}.va-btn:not(.ln):hover{background:#000}
 /* 320px でヘッダーが収まるように（マークを足した分を詰める） */
 /* 375px 未満は「V マーク＋Academy」で示す（V が Veliq）*/
 @media(max-width:374px){.gh .brand{font-size:0!important}.gh .brand b{font-size:17px;margin-left:0}.gh .brand::before{width:26px;height:26px;margin-right:8px}.gh .gnav{gap:0!important;margin-left:2px!important}.gh .gnav a{padding:0 6px!important;font-size:14px!important}.gh-in{gap:6px!important}}
-.gh .gnav a.on{border-bottom-color:var(--site)!important;box-shadow:none!important}
+.gh .gnav a.on{color:var(--ink)!important;border-bottom-color:var(--vq-gold)!important;box-shadow:none!important}
 .gh .burger{flex:none}
 /* 数値セル・ボタン・見出しセルの1文字だけの行を防ぐ */
 @media(max-width:640px){main table:has(tr>:nth-child(4)) td.num{white-space:nowrap}main th{text-wrap:balance}}
@@ -654,3 +656,79 @@ table.vq-stk:not(#_) tr{padding:12px 0!important}table.vq-stk:not(#_) :is(th,td)
 /* 目次の番号（2-5・10-1）を途中で折らない */
 .va-toc .va-n{flex:none;white-space:nowrap}
 
+
+/* vq-finish（2026-12-13）全頁の仕上げ。この段が最後に勝つ
+   - 字の大きさは5つ：13px（補助：パンくず・タグ・ラベル・注・出典・図の説明）／16px（本文・一覧の題・ボタン・目次）／18px（H3・節の見出し）／20px（H2）／24px（H1）。
+     例外は表のセル15px（vq-mobile。幅の見積もりと対）と図の中の字だけ
+   - 行の高さ：本文1.85、要点・リード1.75〜1.8、一覧1.5
+   - 余白：節の上40px、本文の終わりからフッターまで56px（フッター側の余白は持たない）
+   - 押せる所は高さ44px以上（文中のリンクを除く）
+   - 色は白・墨・金＋グレー。金は --vq-gold（線・塗り）と --vq-gold-text（文字）だけ */
+:root{--fs-s:13px;--fs-m:16px;--fs-h3:18px;--fs-h2:20px;--fs-h1:24px}
+/* ヘッダー・メニュー・フッター */
+.gh .brand{font-size:var(--fs-m)}
+.gh .gnav a{font-size:var(--fs-m)}
+@media(max-width:420px){.gh .gnav a{padding:0 7px}}
+@media(max-width:374px){.gh .brand b{font-size:var(--fs-m)}.gh .gnav a{font-size:var(--fs-s)!important}}
+.menu .ml a,.menu .ml.ml2 a,.menu .mg>.mh{font-size:var(--fs-m)}
+.menu .msub,.menu .mfoot{font-size:var(--fs-s);letter-spacing:0}
+.va-main{padding-bottom:56px}
+footer.gf{margin-top:0}
+.gf .gf-brand,.gf summary,.gf .gf-l a{font-size:var(--fs-m)}
+.gf .gf-l a[href]{color:rgba(255,255,255,.88)}
+/* 題名・リード・本文 */
+.va-hd .va-lede{font-size:var(--fs-m);line-height:1.8}
+.va-body{font-size:var(--fs-m);line-height:1.85}
+html body .va-body h3{font-size:var(--fs-h3)!important;margin-top:28px}
+.va-body h4{font-size:var(--fs-m)}
+.va-body h2 .va-n{font-size:var(--fs-s)}
+html body .va-sec>h2,html body .va-shd h2{font-size:var(--fs-h3)!important}
+.va-sec{margin-top:40px}
+.va-key li,.va-key-sec li,.va-key-sec p{font-size:var(--fs-m);line-height:1.75}
+.va-body pre{font-size:var(--fs-s)}
+/* 図の説明：13px。原稿の図に付けた行内指定（12px）より優先する */
+html body figure figcaption{font-size:var(--fs-s)!important;line-height:1.6!important;color:var(--ink-3)!important;margin-top:8px!important}
+/* 目次：墨の字・下線なし。番号は13pxの灰色、子の項目は一段下げる */
+.va-toc li,.va-toc li.l3{font-size:var(--fs-m);line-height:1.5}
+.va-toc li.l3{padding-left:2em}
+html body .va-toc a{color:var(--ink);text-decoration:none;margin:-4px 0}
+html body .va-toc li.l3 a{color:var(--ink-2)}
+.va-toc .va-n{font-size:var(--fs-s);color:var(--ink-3)}
+/* 一覧・年表・囲み・ボタン */
+.va-list b{font-size:var(--fs-m)}
+.va-cnt .va-c{font-size:var(--fs-s)}
+.va-tl li{font-size:var(--fs-m);line-height:1.7}
+.va-tl small{font-size:var(--fs-s)}
+.va-box h3,.va-boxp,.va-meta dd{font-size:var(--fs-m)}
+.va-btn,.va-pill{font-size:var(--fs-m)}
+.va-body .va-tbl table,.va-tbl table{font-size:15px}
+/* 目録の頁（Worker が組む .wk）：字の大きさ・見出し・入力欄を記事の頁にそろえる */
+html body .wk h1{font-size:var(--fs-h1)!important;margin:8px 0 0}
+@media(min-width:601px){html body .wk h1{font-size:30px!important}}
+.wk .en{font-size:var(--fs-s);line-height:1.5;margin:6px 0 16px}
+html body .wk h2{font-size:var(--fs-h3)!important;margin:40px 0 10px}
+.wk>p{font-size:var(--fs-m);line-height:1.8}
+.wk .nt,.wk ul.src,.wk ul.mnr,.wk .pg span,.wk figure.awk figcaption{font-size:var(--fs-s)}
+.wk .nt{line-height:1.7}
+.wk ol.mv li,.wk .rl a{font-size:var(--fs-m);line-height:1.6}
+.wk .rl{border-top:1px solid var(--line)}
+.wk .rl a{display:flex;flex-direction:column;justify-content:center;min-height:56px;padding:8px 0;border-bottom-color:var(--line)}
+.wk .rl small{font-size:var(--fs-s);line-height:1.5;margin-top:2px}
+.wk form{align-items:stretch}
+.wk input,.wk select,.wk button{font-size:var(--fs-m);min-height:44px;border-radius:4px}
+.wk input{min-width:0}
+.wk button{flex:none;white-space:nowrap;cursor:pointer}
+.wk .pg{font-size:var(--fs-m)}
+.wk .pg a,.wk details summary{display:inline-flex;align-items:center;min-height:44px}
+.wk details summary{display:flex;font-size:var(--fs-s);margin:0}
+.wk .more a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:4px;font-size:var(--fs-m);font-weight:600}
+.wk figure.awk{border-radius:0}
+/* 表の列見出し・表題は13px、目録の表のセルは15px、固定ページの題は24px */
+html body main table:not(#_) tr:not(:has(>td))>th,html body main table:not(#_) caption{font-size:var(--fs-s)!important}
+.wk td,.wk th{font-size:15px}
+html body .va-doc .va-body h1{font-size:var(--fs-h1)!important}
+/* セル・項目の値・出典・注の中のリンク：行の組みは変えずに、押せる範囲だけ上下に広げて44pxにする */
+main td a,main dd a,.va-body li>a:only-child,.va-src a,.wk ul.src a,.va-sup a,.wk .nt a,.gf .gf-line a,.gf .nt a{padding-block:13px}
+/* 目次は左端から。目録の一覧の題は記事の一覧と同じ太さ */
+html body .va-toc ol{padding-left:0}
+.wk .rl a{font-weight:600}.wk .rl small{font-weight:400}

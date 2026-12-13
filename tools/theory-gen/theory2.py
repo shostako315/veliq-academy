@@ -13,7 +13,7 @@ def steps_fig(ps, cap, keysig=0, colors=None, clef="g", names=True):
         s = ps[i + 1].midi - ps[i].midi
         lab = {1: "半", 2: "全", 3: "増2"}[abs(s)]
         mx = (xs[i][1] + xs[i + 1][0]) / 2
-        add.append(text(mx + 2, ly, lab, 10, color=ACC if abs(s) != 2 else MUTE, weight="600" if abs(s) != 2 else "400"))
+        add.append(text(mx + 2, ly, lab, 10, color=ACCT if abs(s) != 2 else MUTE, weight="600" if abs(s) != 2 else "400"))
     # note_row が上へずらした場合に合わせる
     m = re.match(r'<g transform="translate\(0 ([\d.]+)\)">', b)
     shift = float(m.group(1)) if m else 0
@@ -160,7 +160,7 @@ def circle_of_fifths():
         sig = "/".join(("♯" if n > 0 else "♭") + str(abs(n)) if n else "0" for n in ns)
         out.append(text(cx + R1 * math.cos(a), cy + R1 * math.sin(a) + 5, majs, 14 if len(ns) == 1 else 11, weight="600"))
         out.append(text(cx + R2 * math.cos(a), cy + R2 * math.sin(a) + 4, mins, 12 if len(ns) == 1 else 10))
-        out.append(text(cx + R3 * math.cos(a), cy + R3 * math.sin(a) + 4, sig, 10, color=ACC))
+        out.append(text(cx + R3 * math.cos(a), cy + R3 * math.sin(a) + 4, sig, 10, color=ACCT))
     return svg(340, 340, "".join(out), "五度圏。外側が長調（大文字）、内側がその平行短調（小文字）、いちばん外の数字が調号の♯・♭の数。時計回りに完全5度ずつ上がる")
 
 
