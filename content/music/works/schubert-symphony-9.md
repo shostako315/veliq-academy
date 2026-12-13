@@ -23,7 +23,7 @@ sources:
 > **要点**
 > - 1825年に書き始められ、楽団の解説は1826年の完成とする。用紙の研究では本体は1825年夏の紙に書かれ、遅くとも1827年初めには現在の形になっていた。自筆総譜の第1頁には「März 1828」と書かれている。
 > - シューベルトの生前には公開の場で演奏されなかった。ウィーン楽友協会は総譜を受け取り試演したが、長さと難しさから演奏を見送った。
-> - 1838年1月にシューマンが兄フェルディナントのもとで筆写譜を見つけ、1839年3月21日にライプツィヒでメンデルスゾーン指揮ゲヴァントハウス管弦楽団が短縮した形で初演した。
+> - 1839年1月にシューマンが兄フェルディナントのもとで筆写譜を見つけ、1839年3月21日にライプツィヒでメンデルスゾーン指揮ゲヴァントハウス管弦楽団が短縮した形で初演した。
 > - 番号は長く第7番または第9番とされてきた。現在は第8番とされ、《グレート》の呼び名は同じハ長調の交響曲第6番と区別するためのものである。
 
 ## 成立
@@ -52,7 +52,7 @@ sources:
 
 ### シューマンの発見と初演
 
-1838年1月、ロベルト・シューマン（Robert Schumann）はウィーンでシューベルトの兄フェルディナント（Ferdinand Schubert）を訪ね、遺された楽譜の中からこの交響曲の筆写譜を見つけた。シューマンはそれをライプツィヒのメンデルスゾーン（Felix Mendelssohn Bartholdy）に送った。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/franz-schubert-symphony-no-8-in-c-major-d-944-great/)
+1839年1月、ロベルト・シューマン（Robert Schumann）はウィーンでシューベルトの兄フェルディナント（Ferdinand Schubert）を訪ね、遺された楽譜の中からこの交響曲の筆写譜を見つけた。シューマンはそれをライプツィヒのメンデルスゾーン（Felix Mendelssohn Bartholdy）に送った。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/franz-schubert-symphony-no-8-in-c-major-d-944-great/)
 
 初演は1839年3月21日、ライプツィヒで、メンデルスゾーン指揮のゲヴァントハウス管弦楽団による。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/franz-schubert-symphony-no-8-in-c-major-d-944-great/)スワフォードは、これが記録で確かめられる最初の演奏であり、大幅に短縮されたものだったとしている。[（Boston Symphony Orchestra）](https://www.bso.org/works/schubert-symphony-in-c-the-great)
 ### 出版
@@ -124,7 +124,7 @@ BBCミュージック・マガジンは次の録音を挙げている。[（BBC 
 
 - ギュンター・ヴァント（Günter Wand）指揮ベルリン・フィルハーモニー管弦楽団（1995年ライヴ、RCA）。同誌が第一に推す録音である。
 - クラウディオ・アバド（Claudio Abbado）指揮オーケストラ・モーツァルト（2011年ライヴ、DG）。繰り返しをすべて行っている。
-- ヴィルヘルム・フルトヴェングラー（Wilhelm Furtwängler）指揮ベルリン・フィルハーモニー管弦楽団（1952年、DG）。
+- ヴィルヘルム・フルトヴェングラー（Wilhelm Furtwängler）指揮ベルリン・フィルハーモニー管弦楽団（1951年、DG）。
 - ニコラウス・アーノンクール（Nikolaus Harnoncourt）指揮ロイヤル・コンセルトヘボウ管弦楽団（1992年、ワーナー）。同誌によれば、アーノンクールは手稿を調べ、200年の間に楽譜に入り込んだ演奏指示を改めた。
 
 ## もっと深く

@@ -49,7 +49,7 @@ sources:
 
 ### 初演
 
-初演は1937年6月8日、フランクフルト・アム・マインの歌劇場（市立劇場）で、舞台上演で行われた。指揮はベルティル・ヴェッツェルスベルガー（Bertil Wetzelsberger）、演出はオスカー・ヴェルターリン（Oskar Wälterlin）、衣装と装置はルートヴィヒ・ジーフェルト（Ludwig Sievert）が担当した。[（Schott）](https://www.schott-music.com/en/carmina-burana-no795023.html)ピッツバーグ交響楽団の解説は初演日を1937年12月8日としているが、ショットとザルツブルク市の調査はいずれも6月8日としている。
+初演は1937年6月8日、フランクフルト・アム・マインの歌劇場（市立劇場）で、舞台上演で行われた。指揮はベルティル・ヴェッツェルスベルガー（Bertil Wetzelsberger）、演出はオスカー・ヴェルターリン（Oskar Wälterlin）、衣装と装置はルートヴィヒ・ジーフェルト（Ludwig Sievert）が担当した。[（Schott）](https://www.schott-music.com/en/carmina-burana-no795023.html)
 
 初演のあと、オルフはそれ以前の作品の大部分を撤回した。[（NDB）](https://www.deutsche-biographie.de/sfz73750.html)ドイツ・グラモフォンの伝記によれば、オルフは出版社に「《カルミナ・ブラーナ》で私の作品集が始まる」と伝えた。[（Deutsche Grammophon）](https://www.deutschegrammophon.com/de/komponist-innen/carl-orff/biografie)
 
@@ -145,6 +145,7 @@ sources:
 ### 戦後の演奏
 
 米国の楽団では、ピッツバーグ交響楽団が1955年11月11日にウィリアム・スタインバーグ（William Steinberg）の指揮で[（Rodda）](https://assets.culturaldistrict.org/culturaldistrict/system/assets/7873/original/Orff.pdf)、ナッシュヴィル交響楽団が1957年4月9日にガイ・テイラー（Guy Taylor）の指揮で初めて演奏した。[（Nashville Symphony）](https://nashvillesymphony.org/classical-program-notes/carl-orff-carmina-burana)
+
 ### 代表的な録音
 
 - オイゲン・ヨッフム（Eugen Jochum）指揮バイエルン放送交響楽団（モノラル、グラモフォン誌1955年3月号で評）。

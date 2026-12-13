@@ -34,7 +34,7 @@ sources:
 
 メンデルスゾーン（Felix Mendelssohn Bartholdy）は1829年から31年にかけてヨーロッパを旅行し、1830〜31年をイタリアで過ごした。[（North Carolina Symphony）](https://audienceaccess.co/bio/NCS-60448)イタリア行きを勧めたのはゲーテ（Johann Wolfgang von Goethe）であった。[（Chattanooga Symphony & Opera）](https://audienceaccess.co/bio/CHATTSYMPHONY-66274)メンデルスゾーンは1830年11月1日、21歳でローマに着き、この交響曲をローマで書き始めた。[（Orchestre Métropolitain）](https://orchestremetropolitain.com/en/musical-work/symphony-no-4-italian/)セントポール室内管弦楽団の解説は、曲の一部が1830〜31年にイタリアでスケッチされたとする。[（The Saint Paul Chamber Orchestra）](https://content.thespco.org/music/compositions/symphony-no-4-italian-felix-mendelssohn)
 
-旅行中、メンデルスゾーンは水彩画とスケッチを描き、ローマでは教皇ピウス8世の戴冠式を見た。[（Los Angeles Philharmonic）](https://www.hollywoodbowl.com/musicdb/pieces/4000/symphony-no-4-italian)1831年、姉ファニー（Fanny Hensel）に宛てて「イタリア交響曲は大いにはかどっている。これまでに書いたうちで一番陽気な曲になるだろう。特に終楽章が」と書いている。[（North Carolina Symphony）](https://audienceaccess.co/bio/NCS-60448)ロサンゼルス・フィルの解説は、メンデルスゾーンがこの曲を「イ長調の青空」と言い表したと記す。[（Los Angeles Philharmonic）](https://www.hollywoodbowl.com/musicdb/pieces/4000/symphony-no-4-italian)
+旅行中、メンデルスゾーンは水彩画とスケッチを描き、ローマでは教皇グレゴリウス16世の戴冠式を見た。[（Los Angeles Philharmonic）](https://www.hollywoodbowl.com/musicdb/pieces/4000/symphony-no-4-italian)1831年、姉ファニー（Fanny Hensel）に宛てて「イタリア交響曲は大いにはかどっている。これまでに書いたうちで一番陽気な曲になるだろう。特に終楽章が」と書いている。[（North Carolina Symphony）](https://audienceaccess.co/bio/NCS-60448)ロサンゼルス・フィルの解説は、メンデルスゾーンがこの曲を「イ長調の青空」と言い表したと記す。[（Los Angeles Philharmonic）](https://www.hollywoodbowl.com/musicdb/pieces/4000/symphony-no-4-italian)
 
 この時期、メンデルスゾーンはイ短調の交響曲《スコットランド》（のちの第3番）にも並行して取り組んでいた。[（Los Angeles Philharmonic）](https://www.hollywoodbowl.com/musicdb/pieces/4000/symphony-no-4-italian)
 
@@ -100,8 +100,6 @@ sources:
 
 ## もっと深く
 
-- **改訂の時期**：デル・マー、ベーレンライター版、セントポール室内管弦楽団の解説は改訂を1834年の後半3楽章とする。ロサンゼルス・フィルの解説は、1837年と、1847年の死の前にも改訂したと記す。[（Los Angeles Philharmonic）](https://www.hollywoodbowl.com/musicdb/pieces/4000/symphony-no-4-italian)
-- **1851年の出版譜の稿**：デル・マーは1851年の出版が1833年稿によるとみる。ロサンゼルス・フィルの解説は「改訂稿が1851年に出版された」と書いており、記述が食い違う。
+- **改訂の時期**：デル・マー、ベーレンライター版、セントポール室内管弦楽団の解説は改訂を1834年の後半3楽章とする。
 - **第2楽章の行列**：ローマとする解説とナポリとする解説がある（上記）。
 - **番号**：「第4番」の番号は没後の出版による。作曲の順では、《スコットランド》（第3番、1842年初演）より先に完成している。
-- **編成**：ノースカロライナ交響楽団の解説はホルンを4本とするが[（North Carolina Symphony）](https://audienceaccess.co/bio/NCS-60448)、ロサンゼルス・フィルの解説は2本とする。この記事は後者に従った。

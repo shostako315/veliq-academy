@@ -2,7 +2,7 @@
 title: ドビュッシー 《ベルガマスク組曲》より第3曲〈月の光〉 変ニ長調
 slug: debussy-clair
 section: works
-summary: ピアノのための《ベルガマスク組曲》の第3曲。最初の形は1891年2月21日に出版社ショデに渡され、最終稿は1905年4月にフロモンに渡されて同年6月に出版された。当初の題は「感傷的な散歩」。変ニ長調、9/8拍子、Andante très expressif。
+summary: ピアノのための《ベルガマスク組曲》の第3曲。最初の形は1891年2月21日に出版社シューダンに渡され、最終稿は1905年4月にフロモンに渡されて同年6月に出版された。当初の題は「感傷的な散歩」。変ニ長調、9/8拍子、Andante très expressif。
 composer: debussy
 year: 1890-1905
 key: 変ニ長調
@@ -10,7 +10,7 @@ scoring: ピアノ独奏
 duration: 約4分30秒
 updated: 2026-11-07
 sources:
-  - "François Lesure, Preface. In: Debussy, Suite bergamasque, G. Henle Verlag HN 381（序文 Paris, autumn 1983。1890年の日付、ショデへの提出1891年2月21日、フロモンへの売却1902年7月5日、最終稿1905年4月・6月印刷、旧題「感傷的な散歩」「パヴァーヌ」、自筆譜所在不明、ジローの説）. https://henle.de/media/b8/d2/f2/1690886063/0381-1690886063-sync.pdf（閲覧日 2026-11-07）"
+  - "François Lesure, Preface. In: Debussy, Suite bergamasque, G. Henle Verlag HN 381（序文 Paris, autumn 1983。1890年の日付、シューダンへの提出1891年2月21日、フロモンへの売却1902年7月5日、最終稿1905年4月・6月印刷、旧題「感傷的な散歩」「パヴァーヌ」、自筆譜所在不明、ジローの説）. https://henle.de/media/b8/d2/f2/1690886063/0381-1690886063-sync.pdf（閲覧日 2026-11-07）"
   - "François Lesure, Preface. In: Debussy, Clair de lune, G. Henle Verlag HN 391（単独版の序文。上と同内容）. https://www.henle.de/media/89/c7/c1/1690886061/0391-1690886061-sync.pdf（閲覧日 2026-11-07）"
   - "和田真由子「ベルガマスク組曲 第3曲〈月の光〉」, ピティナ・ピアノ曲事典（PTNA）, 曲ID 22396（速度表示 Andante très expressif、9/8拍子、演奏時間4分30秒、ヴェルレーヌの詩との関係）. https://enc.piano.or.jp/en/musics/22396（閲覧日 2026-11-07）"
   - "Review of Gurminder Kaur Bhogal, Claude Debussy's Clair de lune (Oxford University Press, 2018), College Music Symposium vol. 59 no. 1（変ニ長調、三部形式、組曲で唯一の描写的な題、出版の経緯、ヴェルレーヌの詩への作曲、映画・広告・ゲームでの使用）. https://symposium.music.org/volume-59-no-1/book-reviews-1752877061/claude-debussy-s-clair-de-lune-by-gurminder-kaur-bhogal（閲覧日 2026-11-07）"
@@ -23,7 +23,7 @@ sources:
 
 > 要点
 > - **ピアノのための《ベルガマスク組曲》（前奏曲・メヌエット・月の光・パスピエ）の第3曲**。4曲のうち、描写的な題をもつのはこの曲だけである。
-> - 最初の形は**1891年2月21日に出版社ショデ（Choudens）に渡された**が出版されず、**最終稿が1905年4月にフロモン（Fromont）に渡され、同年6月に印刷**された。ドビュッシーは校正刷りに「1890」と書き入れた。
+> - 最初の形は**1891年2月21日に出版社シューダン（Choudens）に渡された**が出版されず、**最終稿が1905年4月にフロモン（Fromont）に渡され、同年6月に印刷**された。ドビュッシーは校正刷りに「1890」と書き入れた。
 > - 当初の題は**「感傷的な散歩（Promenade sentimentale）」**。「月の光」の題は、ヴェルレーヌの詩集「艶なる宴」の同名の詩によるとするのが伝統的な見方である。
 > - **変ニ長調、9/8拍子、Andante très expressif**。三部形式をとる。
 
@@ -33,7 +33,7 @@ sources:
 
 《ベルガマスク組曲》は1905年に出版されたが、成立はその15年ほど前にさかのぼる。ドビュッシー（Claude Debussy）は出版の際、若い頃の作品であることを示すために校正刷りに「1890」という日付を書き入れた。[（Henle 序文）](https://henle.de/media/b8/d2/f2/1690886063/0381-1690886063-sync.pdf)ブリタニカも、組曲を1890年に書き始められ、1905年に改訂・出版された4楽章のピアノ組曲としている。[（Britannica）](https://www.britannica.com/print/article/119596)
 
-最初の形は、1891年2月21日に出版社ショデに渡された。しかしこのときは出版されなかった。[（Henle 序文）](https://henle.de/media/b8/d2/f2/1690886063/0381-1690886063-sync.pdf)
+最初の形は、1891年2月21日に出版社シューダンに渡された。しかしこのときは出版されなかった。[（Henle 序文）](https://henle.de/media/b8/d2/f2/1690886063/0381-1690886063-sync.pdf)
 
 自筆譜の所在はわかっていない。[（Henle 序文）](https://henle.de/media/b8/d2/f2/1690886063/0381-1690886063-sync.pdf)1890年という年は、作曲者が出版時に書き入れた日付だけを根拠にしている。[（College Music Symposium）](https://symposium.music.org/volume-59-no-1/book-reviews-1752877061/claude-debussy-s-clair-de-lune-by-gurminder-kaur-bhogal)
 
@@ -113,7 +113,7 @@ sources:
 
 ## もっと深く
 
-- **1890年という日付**：自筆譜が残っていないため、作曲年は作曲者が1905年の校正刷りに書き入れた「1890」だけに拠っている。[（Henle 序文）](https://henle.de/media/b8/d2/f2/1690886063/0381-1690886063-sync.pdf)1891年2月21日にショデに渡された最初の形と、1905年の最終稿との違いは確かめられない。
+- **1890年という日付**：自筆譜が残っていないため、作曲年は作曲者が1905年の校正刷りに書き入れた「1890」だけに拠っている。[（Henle 序文）](https://henle.de/media/b8/d2/f2/1690886063/0381-1690886063-sync.pdf)1891年2月21日にシューダンに渡された最初の形と、1905年の最終稿との違いは確かめられない。
 - **題名の典拠**：ヴェルレーヌの「艶なる宴」に拠るとするのが伝統的な見方である。これに対し、アルベール・ジロー（Albert Giraud）の詩集「月に憑かれたピエロ（Pierrot lunaire）」（1884年）に拠るとする説がある。ルシュールは伝統的な見方のほうが説得力があるとしている。[（Henle 序文）](https://henle.de/media/b8/d2/f2/1690886063/0381-1690886063-sync.pdf)ブリタニカは、フランスのパントマイムで恋に悩むピエロの場面に添えられた民謡に題が由来するとしている。[（Britannica）](https://www.britannica.com/print/article/119596)ボーガルの本の書評は、詩とコンメディア・デッラルテ、および民謡「月の光に（Au clair de la lune）」との関係に触れている。[（College Music Symposium）](https://symposium.music.org/volume-59-no-1/book-reviews-1752877061/claude-debussy-s-clair-de-lune-by-gurminder-kaur-bhogal)
 - **出版の事情**：出版はドビュッシーの意向によるものではなく、アルトマンの相続人からフロモンへの権利の移転（1902年7月5日）による。[（Henle 序文）](https://henle.de/media/b8/d2/f2/1690886063/0381-1690886063-sync.pdf)
 - **研究書**：ボーガルの『Claude Debussy's Clair de lune』（オックスフォード大学出版局、2018年、148頁）は、この1曲だけを扱った案内書である。[（College Music Symposium）](https://symposium.music.org/volume-59-no-1/book-reviews-1752877061/claude-debussy-s-clair-de-lune-by-gurminder-kaur-bhogal)

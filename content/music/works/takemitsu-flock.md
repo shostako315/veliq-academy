@@ -95,5 +95,5 @@ IRCAM の記載では、フルート3、オーボエ3、クラリネット3、�
 ## もっと深く
 
 - **後期様式の起点**：ピーター・バート（Peter Burt）は『The Music of Tōru Takemitsu』（ケンブリッジ大学出版局、2001年）の第9章「Descent into the pentagonal garden」で、この1977年の作品を、武満の後期の様式上の関心がはじめてはっきり表れた曲と位置づけ、その「後期様式」の系譜をここからたどれるとしている。[（Cambridge University Press）](https://www.cambridge.org/core/product/identifier/CBO9780511518331A016/type/BOOK_PART)
-- **作曲者自身の解説**：作曲過程は1984年の講義をもとにした『夢と数』（1987年）で明かされている。[（神戸大学 博士論文）](https://da.lib.kobe-u.ac.jp/da/kernel/D1005565/D1005565.pdf)- **作曲年の表記**：資料の大半は1977年とするが、京都大学のリポジトリにある論文は題名の後に「(1978)」と書いている。[（京都大学 KURENAI）](https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/f8ad182a-b37f-4c8b-8c7e-a0997c984f97/content)初演が1977年11月30日であることは複数の資料で一致する。
+- **作曲者自身の解説**：作曲過程は1984年の講義をもとにした『夢と数』（1987年）で明かされている。[（神戸大学 博士論文）](https://da.lib.kobe-u.ac.jp/da/kernel/D1005565/D1005565.pdf)
 - **夢の情景と音楽**：夢の黒い鳥と黒鍵、星形と五音の対応は講義で語られた作曲上の手がかりである。ブローマンは、その情景自体は音楽から聴き取れないとしている。

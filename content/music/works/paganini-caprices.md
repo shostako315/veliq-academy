@@ -165,4 +165,3 @@ sources:
 - **献辞の綴り**：初版の表題頁は「Dedicati agli Artisti」と記す。[（Schubertiade）](https://www.schubertiademusic.com/products/11804-paganini-nicolo-1782-1840-24-capricci-per-violino-solo-dedicati-agli-artisti-op-ia-first-edition)ヘンレ版の序文は献辞を「alli Artisti」と引用している。[（Henle 序文）](https://www.henle.de/media/46/2e/5d/1690886055/0450-1690886055-sync.pdf)
 - **練習曲の歴史の中で**：ヘンレ版の序文は、この曲集がロマン派の演奏会用練習曲の基礎となり、その頂点がリストのピアノ曲であるとし、ショパンの練習曲との並行関係にも触れている。[（Henle 序文）](https://www.henle.de/media/46/2e/5d/1690886055/0450-1690886055-sync.pdf)
 - **ブラームスの変奏曲の初演**：ピティナ・ピアノ曲事典は、ブラームス自身が1865年11月にチューリヒで初演し、タウジヒが1867年3月にベルリンで弾いたとする。[（ピティナ・ピアノ曲事典）](https://enc.piano.or.jp/en/musics/212)オニキス盤の解説は、タウジヒがベルリンで初演したとし、1867年の手紙で「ひどく手こずった」と書いたことを伝えている。[（Onyx）](https://www.onyxclassics.com/wordpress/wp-content/uploads/2021/10/ONYX4236-Moog-Schumann-Brahms-ibook.pdf)
-- **年の食い違い**：シューベルティアーデはブラームスを1863年、シューマンを1831年としている。ピティナ・ピアノ曲事典はブラームスの作曲を1862年とし、オニキス盤の解説はシューマンの作品3の出版を1832年としている。

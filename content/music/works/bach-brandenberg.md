@@ -65,7 +65,7 @@ sources:
 | 番号 | 主な編成 |
 |---|---|
 | 第1番 | ホルン2、オーボエ3、ファゴット、ヴィオリーノ・ピッコロ、弦 |
-| 第2番 | トランペット、フルート、オーボエ、ヴァイオリン、弦 |
+| 第2番 | トランペット、リコーダー、オーボエ、ヴァイオリン、弦 |
 | 第3番 | ヴァイオリン3、ヴィオラ3、チェロ3、通奏低音 |
 | 第4番 | ヴァイオリン、「Fiauti d'Echo」2、弦 |
 | 第5番 | フルート、ヴァイオリン、チェンバロ、弦 |
@@ -107,7 +107,7 @@ sources:
 ## もっと深く
 
 - **BWV174への転用**：1729年、バッハは第1楽章を聖霊降臨祭のカンタータ《われは心を尽くして至高者を愛す（Ich liebe den Höchsten von ganzem Gemüte）》BWV174 のシンフォニアに、小節数を変えずに転用した。その際、コルノ・ダ・カッチャ2、オーボエ2とターユ、ファゴット、弦のリピエーノを加えて編成を大きくした。[（Bärenreiter 序文・Grüß）](https://www.barenreiter.co.uk/prefaces/9790006200085_Innenansicht.pdf)
-- **清書譜の性格**：献呈譜は清書総譜だが、第5番のチェンバロのカデンツァは清書の途中で18小節から67小節に拡大されている。[（Bärenreiter 序文・Grüß）](https://www.barenreiter.co.uk/prefaces/9790006200085_Innenansicht.pdf)
+- **清書譜の性格**：献呈譜は清書総譜だが、第5番のチェンバロのカデンツァは清書の途中で18小節から65小節に拡大されている。[（Bärenreiter 序文・Grüß）](https://www.barenreiter.co.uk/prefaces/9790006200085_Innenansicht.pdf)
 - **速度表示**：グリュースは、6曲でアッラ・ブレーヴェの記号がおおむねAllegroを意味し、バッハが「Presto」と書き加えたのは第4番の第3楽章だけだとしている。[（Bärenreiter 序文・Grüß）](https://www.barenreiter.co.uk/prefaces/9790006200085_Innenansicht.pdf)
 - **シュピッタの評**：シュピッタは6曲を「最高の天才と熟練による芸術上の成果（Kunstleistung höchster Genialität und Meisterschaft）」と書いた。[（Bärenreiter 序文・Grüß）](https://www.barenreiter.co.uk/prefaces/9790006200085_Innenansicht.pdf)
 - **自筆譜の複製**：献呈譜の複製版は1996年にライプツィヒで出版された（170ページ）。[（OMI）](https://www.omifacsimiles.com/brochures/bach_brand.html)

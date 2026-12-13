@@ -79,6 +79,7 @@ David P. アップルビー（David P. Appleby）は、ヴィラ＝ロボスの�
 ### 版と編成の選択
 
 演奏では、チェロ8人による原編成のほか、チェロを倍にした編成、作曲者による声とギターの版、声とピアノの版が用いられる。[（Wise Music Classical）](https://www.wisemusicclassical.com/work/34170/Bachianas-Brasileiras-No-5--Heitor-Villa-Lobos/)[（villalobos.ca）](https://www.villalobos.ca/bb05)
+
 ### 代表的な録音
 
 - ビクトリア・デ・ロス・アンヘレス（Victoria de los Ángeles）、フランス国立放送管弦楽団のチェロ奏者8人、作曲者の指揮。1957年のモノラル録音で、2楽章を収める。のちに Classics for Pleasure から再発売された。[（MusicWeb International）](https://musicweb-international.com/classRev/2009/Feb09/Villa_Lobos_228376.htm)

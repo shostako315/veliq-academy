@@ -108,7 +108,6 @@ sources:
 
 ## もっと深く
 
-- **作曲年**：多くの資料は作曲を1847年、出版を1851年とする。[（BHSO）](https://www.bhso.org.uk/work/liszt-hungarian-rhapsody-no-2/)ブリタニカの項目は、作曲を1851年としている。[（Britannica）](https://www.britannica.com/print/article/2091817)
 - **自筆譜**：ヘンレ社によれば、長く閲覧できなかった自筆譜が再び参照できるようになり、それに基づいてヘンレ原典版が改訂された（HN 1586、校訂ペーター・ヨスト〔Peter Jost〕、序文マーリア・エックハルト〔Mária Eckhardt〕）。[（Henle）](https://www.henle.de/us/Hungarian-Rhapsody-no.-2/HN-1586)
 - **「ジプシー音楽」か「マジャール音楽」か**：リスト自身を含め多くの人がこの音楽の源をロマ（ジプシー）の音楽とみたが、ランヤンは、マジャールの要素もロマの要素と同じだけあると論じている。[（Runyan Program Notes）](https://www.runyanprogramnotes.com/program_note/hungarian-rhapsody-no-2-c-minor-s-359/)
 - **管弦楽版の番号**：管弦楽版は最初「第4番」として出版された。ピアノ版と番号がずれるため、資料によって S.359/4 と S.359/2 の表記が混在する。[（IMSLP）](https://imslp.org/wiki/Hungarian_Rhapsody_No.2,_S.244/2_(Liszt,_Franz))[（Runyan Program Notes）](https://www.runyanprogramnotes.com/program_note/hungarian-rhapsody-no-2-c-minor-s-359/)

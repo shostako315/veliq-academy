@@ -33,7 +33,7 @@ sources:
 
 ドビュッシー（Claude Debussy）は1903年8月にこの曲に着手し、1905年3月5日に完成した[（Bärenreiter 序文）](https://www.barenreiter.co.uk/prefaces/9790006529438.pdf)。自筆譜には3月5日の日付がある[（IMSLP）](https://imslp.org/wiki/La_mer,_CD_111_(Debussy,_Claude))。
 
-着手したのは1903年夏、ブルゴーニュのぶどう酒の産地に家を借りて滞在していたときである。ドビュッシーはアンドレ・メサジェ（André Messager）宛ての手紙で、「ブルゴーニュの丘は海に洗われていないと言うでしょう」と書き、自分の記憶は「本物よりも価値がある」と続けている[（Minnesota Orchestra）](https://res.cloudinary.com/minnesota-orchestral/image/upload/v1679461082/Uploads/PDF/Program-Notes/2022-23/004_April_2023_Afkham_Conducts_La_Mer.pdf)。作曲はその後、英仏海峡のジャージー島とディエップで続けられた[（Gramophone）](https://gramophone.co.uk/articles/debussy-s-la-mer-a-complete-guide-to-the-best-recordings)。なお、グラモフォン誌のこの記事はブルゴーニュでの着手を1904年としており、ベーレンライター版の序文とボストン交響楽団の作品解説（いずれも1903年）と食い違う。
+着手したのは1903年夏、ブルゴーニュのぶどう酒の産地に家を借りて滞在していたときである。ドビュッシーはアンドレ・メサジェ（André Messager）宛ての手紙で、「ブルゴーニュの丘は海に洗われていないと言うでしょう」と書き、自分の記憶は「本物よりも価値がある」と続けている[（Minnesota Orchestra）](https://res.cloudinary.com/minnesota-orchestral/image/upload/v1679461082/Uploads/PDF/Program-Notes/2022-23/004_April_2023_Afkham_Conducts_La_Mer.pdf)。作曲はその後、英仏海峡のジャージー島とディエップで続けられた[（Gramophone）](https://gramophone.co.uk/articles/debussy-s-la-mer-a-complete-guide-to-the-best-recordings)。
 
 批評家ピエール・ラロ（Pierre Lalo）に宛てた手紙で、ドビュッシーは「私は海を愛し、海にふさわしい情熱的な敬意をもって耳を傾けてきた」と書いている[（BSO）](https://bso.org/works/la-mer)。出版者ジャック・デュラン（Jacques Durand）への手紙には「海はいつも果てしなく美しい」とある[（Indianapolis Symphony）](https://www.indianapolissymphony.org/backstage/program-notes/debussy-la-mer/)。
 
@@ -133,7 +133,6 @@ sources:
 
 ## もっと深く
 
-- **着手の年**：ベーレンライター版の序文とボストン交響楽団は1903年（8月、夏）とし、グラモフォン誌の記事はブルゴーニュでの着手を1904年としている。
 - **作曲の場所と海**：ドビュッシーはブルゴーニュで書き始め、ジャージー島、ディエップで書き継ぎ、イーストボーンで校正した。メサジェ宛ての手紙は、海から離れた土地で書き始めたことを本人が述べたものである。
 - **2つの版**：1905年版と1909年版の違いとして最もよく知られるのは、第3楽章の金管のファンファーレの有無である。版番号は1905年版が D. & F. 6532、1909年版が 6532・6838。
 - **北斎の図**：初版の表紙に使われた図は《神奈川沖浪裏》に基づく。インディアナポリス交響楽団の解説は、ドビュッシーが海への関心を船乗りだった父の話と視覚芸術から得たと記している[（Indianapolis Symphony）](https://www.indianapolissymphony.org/backstage/program-notes/debussy-la-mer/)。

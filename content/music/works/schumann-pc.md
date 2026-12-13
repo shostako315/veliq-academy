@@ -140,8 +140,6 @@ A–B–Aの三部形式。冒頭の主題はピアノが弦楽器と対話し�
 
 ## もっと深く
 
-- **1841年の試演の日付と指揮者**：ヨストは1841年8月13日、ダーフィトの指揮とする。[（Henle 序文）](https://www.henle.de/media/85/c7/c0/1690886066/0660-1690886066-sync.pdf)ブリタニカは同じ8月13日をメンデルスゾーンの指揮とし、[（Britannica）](https://www.britannica.com/print/article/1932493)ボストン交響楽団の解説は8月8日、メンデルスゾーンの指揮としている。[（Boston Symphony Orchestra）](https://bso.org/works/schumann-piano-concerto-in-a-minor-opus-54)
-- **ライプツィヒ公演の指揮者**：1846年1月1日の指揮を、ヨストはおそらくゲーゼとし、ヒンケはメンデルスゾーンとしている。[（Henle 序文）](https://www.henle.de/media/85/c7/c0/1690886066/0660-1690886066-sync.pdf)[（harmonia mundi, Hinke）](https://eclassical.textalk.se/shop/17115/art35/4951435-277090-3149020219829_01.pdf)
 - **主題とクララの名**：第1楽章の主題の最初の4音（ハ、ロ、イ、イ）を、クララのイタリア語形「キアーラ（Chiara）」の綴りと読む説がある。[（Boston Symphony Orchestra）](https://bso.org/works/schumann-piano-concerto-in-a-minor-opus-54)ヒンケは、主題の旋律線と《フィデリオ》やシューベルトのハ長調交響曲との関係づけとあわせ、これを推測の域にある結びつけとして紹介している。[（harmonia mundi, Hinke）](https://eclassical.textalk.se/shop/17115/art35/4951435-277090-3149020219829_01.pdf)
 - **幻想曲の復元**：ブライトコップフは1841年の稿はもはや復元できないとしている。[（Breitkopf & Härtel）](https://www.breitkopf.com/work/8763/klavierkonzert-a-moll-op-54)第1楽章の自筆譜が幻想曲の独奏パートを土台にしていることは分かっているが、改訂の範囲は確定していない。
 - **楽章の題**：第2楽章の「間奏曲」の題と、終楽章の「ロンド」の題の削除は、いずれも1845年の作業の中で決まった。

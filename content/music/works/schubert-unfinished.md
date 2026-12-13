@@ -95,7 +95,7 @@ sources:
 
 ### 初演以後
 
-ウィーン初演のあと、ロンドン初演が1881年2月5日に行われた。[（Cohrs, Repertoire Explorer）](https://repertoire-explorer.musikmph.de/wp-content/uploads/vorworte_prefaces/884.html)ベルリン・フィルハーモニー管弦楽団は1884年2月8日、ヨーゼフ・ヨアヒム（Joseph Joachim）の指揮で初めてこの曲を演奏した。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/franz-schubert-symphony-no-7-in-b-minor-d-759-unfinished/)
+ベルリン・フィルハーモニー管弦楽団は1884年2月8日、ヨーゼフ・ヨアヒム（Joseph Joachim）の指揮で初めてこの曲を演奏した。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/franz-schubert-symphony-no-7-in-b-minor-d-759-unfinished/)
 
 ### 番号
 

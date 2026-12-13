@@ -54,8 +54,6 @@ sources:
 
 6声部の合唱のために書かれている。[（EBSCO）](https://www.ebsco.com/research-starters/music/pope-marcellus-mass/)第2アニュス・デイは7声になる。[（Gramophone）](https://www.gramophone.co.uk/review/palestrina-choral-works-1)録音には少年聖歌隊を含む聖歌隊による演奏もある。[（Gramophone）](https://www.gramophone.co.uk/review/palestrina-choral-works-1)
 
-演奏時間を記した資料は今回確かめられなかった。
-
 ## 構成と聴きどころ
 
 ミサ通常文の5つの部分、キリエ、グローリア、クレド、サンクトゥス（ベネディクトゥスを含む）、アニュス・デイからなる。アニュス・デイは2つに分かれる。[（Gramophone）](https://www.gramophone.co.uk/review/palestrina-choral-works-1)
@@ -71,10 +69,6 @@ sources:
 ### クレド
 
 アンドルー・グリフィス（Andrew Griffiths）のプログラムノートは、クレドを6声の書法とし、とくに句の始まりで声部が同じ歌詞を一緒に歌うことを指摘する。終わりのアーメンは、この曲の中で響きそのものを広げる唯一の箇所とされる。[（Keble College）](https://www.keble.ox.ac.uk/wp-content/uploads/Stile-Antico-DRAFT.pdf)
-
-### サンクトゥスとベネディクトゥス
-
-今回確かめた資料には、この部分の声部数や書法についての記述がなかった。
 
 ### アニュス・デイ
 
@@ -116,4 +110,3 @@ sources:
 - **1565年の試演**：マクギアリーは、1565年にヴィテッロッツォ・ヴィテッリ（Vitellozzo Vitelli）枢機卿のもとで行われた、歌詞が聴き取れるかどうかの試演でこの曲が歌われた可能性を挙げる。[（EBSCO）](https://www.ebsco.com/research-starters/history/giovanni-pierluigi-da-palestrina)
 - **写本の所在**：マクギアリーはサンタ・マリア・マッジョーレの聖歌隊用写本、サッジョはシスティーナ礼拝堂の写本22を挙げる。
 - **伝説とイエズス会**：サッジョは、ローマをカトリックの規範として示そうとしたイエズス会の動きとこの伝説を結びつける研究として、ピエール・ガイヤール（Pierre Gaillard）とクリスティアン・トマス・ライトマイア（Christian Thomas Leitmeir）を挙げる。[（Carus）](https://blog.carus-verlag.com/en/music-stories/the-missa-papae-marcelli-and-its-context/)
-- **教皇礼拝堂入りの月**：Hyperion は1555年1月、サッジョは1555年4月とする。解任も Hyperion は9月、サッジョは7月とする。

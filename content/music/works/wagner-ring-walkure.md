@@ -110,6 +110,5 @@ sources:
 ## もっと深く
 
 - **作曲者の反対**：ワーグナーは単独演奏に反対し、《ワルキューレ》のミュンヘン初演そのものにも反対した。単独出版（1870年代初め）と演奏会用版の作成（1876年以後）の時期は、カウンツの解説による。[（Utah Symphony）](https://usuo.org/explore/2011/10/wagner-ride-of-the-valkyries-from-die-walkure/)
-- **トマスの手稿の入手経路**：ビューローが渡したとする説と、リストが渡したとする説がある。[（YourClassical）](https://www.yourclassical.org/episode/2006/09/17/wagner-gets-a-ride-in-new-york)
 - **1862年の抜粋演奏**：全曲の初演の8年前に、作曲者自身がウィーンで第1幕と第3幕の抜粋を指揮している。[（All Classical Research）](https://research.allclassical.org/?p=2101)
 - **動機の呼び名**：ヘンケンは、金管がユニゾンで吹く動機を「ブリュンヒルデに結びつく動機」と書いている。[（Los Angeles Philharmonic）](https://www.laphil.com/works/die-walkuere-act-iii-ride-of-the-valkyries)

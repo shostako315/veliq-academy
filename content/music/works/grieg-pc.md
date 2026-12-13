@@ -44,7 +44,7 @@ sources:
 
 ### 初演
 
-初演は1869年4月3日、コペンハーゲンで行われた。独奏はノルウェーのピアニスト、エドムンド・ノイペルト（Edmund Neupert）、指揮はホルガー・シモン・パウリ（Holger Simon Paulli）である。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/edvard-grieg-concerto-for-piano-and-orchestra-in-a-minor-op-16/)会場は資料によって異なり、グラモフォン誌はカジノ劇場、ボストン交響楽団は王立劇場、ベルリン・フィルはティヴォリとしている。演奏会ではデンマークを演奏旅行中だったアントン・ルビンシテイン（Anton Rubinstein）が自分のグランド・ピアノを貸した。[（Interlude）](https://interlude.hk/on-this-day-3-april-grieg-piano-concerto-was-premiered/)
+初演は1869年4月3日、コペンハーゲンで行われた。独奏はノルウェーのピアニスト、エドムンド・ノイペルト（Edmund Neupert）、指揮はホルガー・シモン・パウリ（Holger Simon Paulli）である。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/edvard-grieg-concerto-for-piano-and-orchestra-in-a-minor-op-16/)会場はカジノ劇場である。演奏会ではデンマークを演奏旅行中だったアントン・ルビンシテイン（Anton Rubinstein）が自分のグランド・ピアノを貸した。[（Interlude）](https://interlude.hk/on-this-day-3-april-grieg-piano-concerto-was-premiered/)
 
 ノルウェーの新聞の批評の一つは、この曲が「無限の多様さと統一のうちにあるノルウェーのすべて」を示すと書いた。[（Fort Worth Symphony Orchestra）](https://fwsymphony.org/program-notes/grieg-edvard-piano-concerto-in-a-minor-opus-16)
 
@@ -125,8 +125,7 @@ sources:
 
 ## もっと深く
 
-- **初演会場の食い違い**：コペンハーゲンの初演会場は、グラモフォン誌がカジノ劇場、ボストン交響楽団が王立劇場、ベルリン・フィルがティヴォリとし、資料により異なる。
-- **第2主題の楽器**：グラモフォン誌は、第1楽章の第2主題がもとはトランペットに与えられ、のちにチェロに移されたとする。これに対しインタールードの記事は、リストとの面会後にチェロから独奏トランペットに移したと、逆の向きに書いている。現行の版ではチェロが奏する。
+- **第2主題の楽器**：グラモフォン誌は、第1楽章の第2主題がもとはトランペットに与えられ、のちにチェロに移されたとする。現行の版ではチェロが奏する。
 - **献呈**：アスペン音楽祭の解説は、初版がノルドローク、第2版がノイペルトに献呈されたとする。ノルドロークは1866年に没している。
 - **第2の協奏曲**：ベルゲン公共図書館のグリーグ・アーカイヴには、ロ短調のピアノ協奏曲第2番のスケッチが残る。[（Bergen Public Library）](https://bergenbibliotek.no/grieg/english/griegintro-eng)グラモフォン誌はこれを1883年としている。
 - **録音の蓄積**：グリーグ・アーカイヴは、この協奏曲の100を超える録音を所蔵している。[（Bergen Public Library）](https://bergenbibliotek.no/grieg/english/griegintro-eng)

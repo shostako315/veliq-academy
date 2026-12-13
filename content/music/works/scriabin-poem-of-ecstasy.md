@@ -100,9 +100,5 @@ sources:
 
 ## もっと深く
 
-- **完成の年**：IMSLP と Baker's 系の事典は作曲を1905〜08年とし[（IMSLP）](https://imslp.org/wiki/Symphony_No.4,_Op.54_(Scriabin,_Aleksandr))、クリーヴランド管弦楽団の解説は1908年初めの完成とする。[（Cleveland Orchestra）](https://www.clevelandorchestra.com/works/the-poem-of-ecstasy)BIS の解説書は1907年に完成したと書いている。[（BIS-2362 解説書）](https://eclassical.textalk.se/shop/17115/art18/5090618-579612-BIS-2362_booklet.pdf)
-- **ロシア初演の日付**：Baker's 系の事典はロシア初演をペテルブルクの1909年2月1日とする。[（Encyclopedia.com）](https://Encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/scriabin-alexander-nikolaievich)エンゲリの伝記は、宮廷管弦楽団とヴァールリヒの演奏を日付なしで挙げ、ブルーメンフェリト指揮のベリャーエフ演奏会を1909年1月31日としている。[（Engel 1915）](https://scriabin-association.com/vii-back-in-russia)旧暦と新暦の換算の違いが含まれる可能性があり、本稿ではどちらとも決めない。
-- **モスクワの演奏会の月**：エンゲリはモスクワの演奏会を1909年2月21日とし、ロサンゼルス・フィルの解説はその解説文を「1909年3月のモスクワの演奏会」のものとしている。クリーヴランド管弦楽団の解説は、モスクワでの演奏をニューヨーク初演の約2か月後としている。
-- **サフォーノフの拒否と初演の時期**：ロサンゼルス・フィルの解説は、サフォーノフが指揮を断ったのちアルトシューラーが「2年後」にニューヨークで演奏したと書く。[（Hollywood Bowl / LA Phil）](https://www.hollywoodbowl.com/musicdb/pieces/569/poem-of-ecstasy-op-54)初演の1908年12月10日は IMSLP と Baker's 系の事典で一致しているが、拒否の時期は今回の資料では確かめられなかった。
 - **「交響曲第4番」**：IMSLP とナクソスの解説書は別名として「交響曲第4番」を挙げる。[（IMSLP）](https://imslp.org/wiki/Symphony_No.4,_Op.54_(Scriabin,_Aleksandr))出版された題は《Le Poème de l'Extase》である。
 - **詩とピアノ・ソナタ第5番**：同じ詩がピアノ・ソナタ第5番の着想となった。[（Cleveland Orchestra）](https://www.clevelandorchestra.com/works/the-poem-of-ecstasy)1909年1月31日のペテルブルクの演奏会では、この管弦楽曲とソナタ第5番が同じ演奏会で演奏された。[（Engel 1915）](https://scriabin-association.com/vii-back-in-russia)

@@ -45,7 +45,7 @@ sources:
 
 1887年10月24日（新暦11月5日）、リムスキー＝コルサコフの指揮によるボロディンの追悼演奏会で、《イーゴリ公》の抜粋が演奏された。[（Tchaikovsky Research）](https://en.tchaikovsky-research.net/pages/Borodin)
 
-オペラの初演は1890年、サンクトペテルブルクのマリインスキー劇場で、エドゥアルド・ナプラヴニーク（Eduard Nápravník）が指揮した。サンフランシスコ交響楽団とボストン交響楽団の解説は初演日を1890年11月16日とし[（San Francisco Symphony）](https://www.sfsymphony.org/Data/Event-Data/Program-Notes/B/Borodin-Polovtsian-Dances-from-Prince-Igor)、チャイコフスキー研究の頁は1890年10月23日（新暦11月4日）としている。[（Tchaikovsky Research）](https://en.tchaikovsky-research.net/pages/Borodin)
+オペラの初演は1890年、サンクトペテルブルクのマリインスキー劇場で、エドゥアルド・ナプラヴニーク（Eduard Nápravník）が指揮した。初演日は1890年10月23日（新暦11月4日）である。[（Tchaikovsky Research）](https://en.tchaikovsky-research.net/pages/Borodin)
 
 ## 編成と演奏時間
 
@@ -101,6 +101,5 @@ sources:
 ## もっと深く
 
 - **作曲の時期**：〈ポロヴェツ人の踊り〉だけの作曲年を記した資料は確かめられなかった。1879〜80年のシーズンに演奏されたことから、それまでに書かれていたことになる。[（Tchaikovsky Research）](https://en.tchaikovsky-research.net/pages/Borodin)プリンストン交響楽団のプログラムは「1890年作曲」と記すが、これはオペラの完成・初演の年である。
-- **初演日**：オペラの初演日は、1890年11月16日（サンフランシスコ響、ボストン響）と、10月23日（新暦11月4日）（チャイコフスキー研究）の2通りが資料にある。
 - **管弦楽化の分担**：サンフランシスコ響の解説は冒頭をリムスキー＝コルサコフ、残りをボロディンとし、1879〜80年の先行演奏ではリムスキー＝コルサコフが手を貸した。セロツキーは、終結部をリムスキー＝コルサコフの手になるとみる見方を紹介している。[（MusicWeb International）](https://musicweb-international.com/programme_notes/borodin_polotdan.htm)
 - **幕の順序**：《イーゴリ公》の幕の順序には議論があり、上演や録音によって異なる。[（MusicWeb International）](https://musicweb-international.com/programme_notes/borodin_polotdan.htm)

@@ -114,6 +114,5 @@ RISM によれば、185人の予約者が206部を注文した。[（RISM）](ht
 
 ## もっと深く
 
-- **予約者の数**：RISM は185人が206部を注文したとし、[（RISM）](https://rism.info/rism_a_z/2020/10/29/georg-philipp-telemann-as-the-publisher-of-his-own-compositions.html)アーノンクール盤の解説は予約者を206人としている。[（Teldec 解説）](https://www.heinrichvontrotta.eu/Harnoncourt/Teldec/1989-6.35670-HD-Telemann-Tafelmusik.html)206は部数で、予約者の数とは一致しない。
 - **ヘンデルの借用**：ジョン・H・ロバーツ（John H. Roberts）は1984年の論文「ヘンデルのテレマンからの借用：目録」（『ゲッティンゲン・ヘンデル論集』第1巻、147〜171頁）で、テレマンの《調和のとれた礼拝》《ミュジック・ド・ターブル》《無伴奏ソナタ集》からの借用を含む128項目を挙げている。[（Indiana University）](https://chmtl.indiana.edu/borrowing/records/1400)ムジカ・アンフィオン盤の評者は、第1プロダクションの独奏ソナタと第2プロダクションの組曲の一部がヘンデルのオルガン協奏曲に似ていると指摘している。[（MusicWeb International）](https://www.musicweb-international.com/classrev/2004/May04/telemann_tafelmusic.htm)
 - **原題**：曲集の題はフランス語の《ミュジック・ド・ターブル》で、「ターフェルムジーク」はそのドイツ語訳である。[（OMI）](https://www.omifacsimiles.com/brochures/telemann_mdt.html)

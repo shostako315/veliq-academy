@@ -125,7 +125,7 @@ sources:
 
 ## もっと深く
 
-- **完成の地**：ヒュースとジャクソンヴィル響の解説はブルターニュ（サン＝ブルヴァン＝レ＝パン）とする。[（BIS, Huth）](https://www.eclassical.com/shop/art53/BIS-1820-SA_booklet.pdf-0ce5e0.pdf)[（Jacksonville Symphony）](https://www.jaxsymphony.org/conrad-tao-plays-prokofiev/)一方、ロードアイランド・フィルの解説はノルマンディーのエトルタ（Étretat）とし、グラモフォン誌は「フランスの英仏海峡沿岸」としている。[（Rhode Island Philharmonic）](https://www.riphil.org/blog/the-story-behind-prokofiev-s-piano-concerto-no-3)[（Gramophone）](https://gramophone.co.uk/articles/prokofiev-s-third-piano-concerto-a-century-of-recordings-from-the-composer-to-contemporary-mavericks)
+- **完成の地**：ヒュースとジャクソンヴィル響の解説はブルターニュ（サン＝ブルヴァン＝レ＝パン）とする。[（BIS, Huth）](https://www.eclassical.com/shop/art53/BIS-1820-SA_booklet.pdf-0ce5e0.pdf)[（Jacksonville Symphony）](https://www.jaxsymphony.org/conrad-tao-plays-prokofiev/)[（Gramophone）](https://gramophone.co.uk/articles/prokofiev-s-third-piano-concerto-a-century-of-recordings-from-the-composer-to-contemporary-mavericks)
 - **作曲年の幅**：IRCAMとIMSLPは1917〜1921年とするが、楽想は1913年にさかのぼり、第1楽章の三和音の楽句はさらに前の第1番協奏曲のころのものである。[（IRCAM）](https://brahms-old.ircam.fr/en/works/work/44147)[（BIS, Huth）](https://www.eclassical.com/shop/art53/BIS-1820-SA_booklet.pdf-0ce5e0.pdf)
 - **白鍵の四重奏曲**：終楽章の主題の出どころとなった弦楽四重奏曲は完成されなかった。ピアノに移すと白鍵だけで弾ける音で書かれていた。[（Budapest Philharmonic）](https://www.filharmonikusok.hu/en/?p=91254)
 - **バリモントとの関係**：献呈と同じ年に、プロコフィエフはバリモントの詩による5つの歌曲作品36を書いた。伝記作者ハーロウ・ロビンソン（Harlow Robinson）は、この協奏曲と作品36の歌曲を並べて論じている。[（Jacksonville Symphony）](https://www.jaxsymphony.org/conrad-tao-plays-prokofiev/)

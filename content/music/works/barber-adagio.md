@@ -95,6 +95,5 @@ sources:
 
 - **《アニュス・デイ》**：1967年、バーバーはこの曲を〈アニュス・デイ〉の歌詞による合唱曲に編曲した。[（All Classical Research）](https://research.allclassical.org/composer/barber-samuel/adagio-for-strings-opus-11/)[（Interlude）](https://interlude.hk/from-quartet-to-orchestra-to-the-world-samuel-barber-agnus-dei/)
 - **四重奏曲の形の変遷**：四重奏曲は2楽章で初演され、1937年には3楽章で演奏され、1943年に2楽章で出版された。出版時に緩徐楽章の終わりが書き直されている。[（Interlude）](https://interlude.hk/from-quartet-to-orchestra-to-the-world-samuel-barber-agnus-dei/)弦楽合奏版は、四重奏曲の出版より前の1938年に初演された。
-- **初演の日付**：多くの資料は1938年11月5日とする。NPRの2006年の番組は11月6日としている。[（NPR）](https://www.npr.org/transcripts/6427815)
 - **作曲年の表記**：四重奏曲の作曲年1936年で示す資料と、弦楽合奏版の年1938年で示す資料があり、ベルリン・フィルの解説は1936〜38年とする。[（Berliner Philharmoniker）](https://berliner-philharmoniker.de/en/programme-notes/samuel-barber-adagio-for-strings)
 - **政治的な背景**：トスカニーニはムッソリーニのイタリアを離れており、当時の聴衆はその演奏をファシズムへの反対と結びつけて聴いたとする解説がある。[（All Classical Research）](https://research.allclassical.org/composer/barber-samuel/adagio-for-strings-opus-11/)ムッソリーニは1938年にトスカニーニの旅券を取り上げた。[（NPR）](https://www.npr.org/transcripts/6427815)

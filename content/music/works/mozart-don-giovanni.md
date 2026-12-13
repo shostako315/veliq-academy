@@ -144,7 +144,7 @@ sources:
 
 ジュリーニ盤は、1959年10月7〜15日と11月23〜24日にロンドンのアビー・ロード第1スタジオで録音された。配役はほかに、フリック（騎士長）、アルヴァ（オッターヴィオ）、カップッチッリ（マゼット）、シュッティ（ツェルリーナ）である。[（MusicWeb International）](https://www.musicweb-international.com/classrev/2012/Nov12/Mozart_DonGiovanni_PACO078.htm)
 
-映像では、1954年のザルツブルクでのフルトヴェングラー（Wilhelm Furtwängler）指揮の上演（シエピ、エーデルマン、グリュンマー、デラ・カーザ）と、1978年のジョゼフ・ロージー（Joseph Losey）監督の映画（マゼール指揮、パリ・オペラ座管弦楽団、ライモンディ、ヴァン・ダム、テ・カナワ。ヴェネツィアとヴィチェンツァで撮影）がある。[（Gramophone）](https://gramophone.co.uk/feature/mozarts-don-giovanni-a-guide-to-essential-recordings)
+映像では、1954年のザルツブルクでのフルトヴェングラー（Wilhelm Furtwängler）指揮の上演（シエピ、エーデルマン、グリュンマー、デラ・カーザ）と、1979年公開のジョゼフ・ロージー（Joseph Losey）監督の映画（マゼール指揮、パリ・オペラ座管弦楽団、ライモンディ、ヴァン・ダム、テ・カナワ。ヴェネツィアとヴィチェンツァで撮影）がある。[（Gramophone）](https://gramophone.co.uk/feature/mozarts-don-giovanni-a-guide-to-essential-recordings)
 
 ## もっと深く
 

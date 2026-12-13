@@ -38,7 +38,7 @@ sources:
 
 ### ジングシュピールの作曲と初演
 
-コダーイは1925〜26年にジングシュピールを作曲した。初演は1926年10月16日、ブダペストの王立ハンガリー歌劇場で、ネンドル・レーカイ（Nándor Rékai）が指揮した。[（Hungarian Review）](https://hungarianreview.com/?p=1680)UE はこの作品を演奏時間120分、作曲年1926年としている。[（Universal Edition）](https://www.universaledition.com/en/Works/Hary-Janos/P0055334)
+コダーイは1925〜26年にジングシュピールを作曲した。初演は1926年10月16日、ブダペストの王立ハンガリー歌劇場で、ナーンドル・レーカイ（Nándor Rékai）が指揮した。[（Hungarian Review）](https://hungarianreview.com/?p=1680)UE はこの作品を演奏時間120分、作曲年1926年としている。[（Universal Edition）](https://www.universaledition.com/en/Works/Hary-Janos/P0055334)
 
 ハンガリー国立歌劇場の2016/17年シーズンの上演では、作品はプロローグ、4つの冒険、エピローグからなる2部のジングシュピールとして、休憩なしで上演された。筋は次のとおりである。[（Hungarian State Opera）](https://elso.opera.hu/en/programme/2016-2017/hary-janos-2016/)
 
@@ -92,7 +92,7 @@ UE によれば、組曲は1928年から1930年にかけて各地で広く演奏
 
 曲は、話を疑う学生のくしゃみを表す鋭いグリッサンドで始まる。続いて英雄的な主題が上っていくが、頂点に達しないまま途切れる。[（Hungarian Review）](https://hungarianreview.com/?p=1680)
 
-デュページ交響楽団の聴きどころの解説は、コダーイが総譜の序文に書いた言葉として、「ハーリの忠実な聞き手の1人が、老いた話し手のいちばん途方もない主張にくしゃみをする」「組曲はこの種のくしゃみで始まる」を引いている。[（DuPage Symphony Orchestra）](https://www.dupagesymphony.org/wp-content/uploads/2023/10/Hary-Janos-Listening-Guide.pdf)UC デイヴィスの解説は、くしゃみを、話を真に受けなくてよいというしるしのハンガリーの習わしとしている。[（UC Davis Arts）](https://arts.ucdavis.edu/post/kodaly-suite-hary-janos)
+デュページ交響楽団の聴きどころの解説は、コダーイが総譜の序文に書いた言葉として、「ハーリの忠実な聞き手の1人が、老いた話し手のいちばん途方もない主張にくしゃみをする」「組曲はこの種のくしゃみで始まる」を引いている。[（DuPage Symphony Orchestra）](https://www.dupagesymphony.org/wp-content/uploads/2023/10/Hary-Janos-Listening-Guide.pdf)
 
 ### 第2曲 〈ウィーンの音楽時計〉
 
@@ -144,8 +144,7 @@ BBCミュージック・マガジンのマルコム・ヘイズ（Malcolm Hayes�
 
 ## もっと深く
 
-- **組曲の初演地**：UE、ボーニシュ、International Kodály Society、IMSLP は1927年3月24日のバルセロナを初演とする。一方、UC デイヴィスの解説は1927年12月15日のニューヨーク（メンゲルベルク指揮）を初演としている。[（UC Davis Arts）](https://arts.ucdavis.edu/post/kodaly-suite-hary-janos)ニューヨークの演奏はアメリカ初演にあたる。
-- **くしゃみの意味**：UC デイヴィスの解説は、話を真に受けなくてよいというしるしとしている。キングストン交響楽団の解説は、くしゃみが話の真実を裏づけるというハンガリーの言い伝えとしており、説明が分かれる。[（Kingston Symphony Orchestra）](https://ksorchestra.ca/wp-content/uploads/2025/08/Kodaly-Hary-Janos-suite.pdf)コダーイの序文の言葉として引かれるのは、聞き手が途方もない主張にくしゃみをするという部分である。[（DuPage Symphony Orchestra）](https://www.dupagesymphony.org/wp-content/uploads/2023/10/Hary-Janos-Listening-Guide.pdf)
+- **くしゃみの意味**：キングストン交響楽団の解説は、くしゃみが話の真実を裏づけるというハンガリーの言い伝えとしている。[（Kingston Symphony Orchestra）](https://ksorchestra.ca/wp-content/uploads/2025/08/Kodaly-Hary-Janos-suite.pdf)コダーイの序文の言葉として引かれるのは、聞き手が途方もない主張にくしゃみをするという部分である。[（DuPage Symphony Orchestra）](https://www.dupagesymphony.org/wp-content/uploads/2023/10/Hary-Janos-Listening-Guide.pdf)
 - **〈ウィーンの音楽時計〉の題**：もとの題は〈塔の時計〉で、王宮に時計塔がなかったことから旋律の選び方が変わった。[（Hungarian Review）](https://hungarianreview.com/?p=1680)
 - **〈間奏曲〉の来歴**：1802年のピアノ教本の歌から、1920年代初めの室内管弦楽版、ジングシュピールの場面転換の音楽を経て組曲に入った。[（Hungarian Review）](https://hungarianreview.com/?p=1680)
 - **2011年の校訂**：ボーニシュは変更点の詳細な一覧を不要と判断した。変更の大半は強弱とアゴーギクのアクセントで、コダーイの改訂の意図が資料でたどれるものに限られる。[（Hungarian Review）](https://hungarianreview.com/?p=1680)

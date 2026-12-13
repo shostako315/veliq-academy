@@ -167,6 +167,6 @@ sources:
 - **和声の扱い**：ブリタニカは、この作品の和声を、音階外の音を多く用いる半音階的なものとし、終止がしばしば準備のない遠い調への転換で中断されること、複雑な和音が予想外の形で解決すること、示導動機が対位法的に重ねられることを挙げている。シェーンベルク（Arnold Schoenberg）の初期の弦楽四重奏曲は、調性の基盤を保ちながらこの半音階法から出発した。[（Britannica）](https://www.britannica.com/topic/Tristan-und-Isolde-opera-by-Wagner)
 - **トリスタン和音の後継**：スクリャービン（Alexander Scriabin）の《神聖な詩》はこの作品に言及している。パリー（Hubert Parry）は《Blest Pair of Sirens》でこの和音を揶揄した。ブリテン（Benjamin Britten）は《アルバート・ヘリング》で、ラム酒入りのレモネードを飲んだ主人公の場面にこの和音を使った。[（Classical Music）](https://www.classical-music.com/features/articles/tristan-chord-explained/)
 - **「愛の死」という呼び名**：今日〈愛の死（Liebestod）〉と呼ばれるのは終結部だが、ワーグナー自身は前奏曲を「Liebestod」、終結部を「Verklärung（浄化）」と呼んでいた。[（Boston Symphony Orchestra）](https://www.bso.org/works/wagner-prelude-and-liebestod-from-tristan-und-isolde)
-- **完成の年**：ボストン交響楽団とシュヴァイツァーホーフは総譜の完成を1859年8月とする。[（Boston Symphony Orchestra）](https://www.bso.org/works/wagner-prelude-and-liebestod-from-tristan-und-isolde)NPRの記事は「1860年に書き終えた」としている。[（WPSU / NPR）](https://radio.wpsu.org/2015-06-10/tristan-und-isolde-the-love-story-that-changed-opera-for-good)
+- **完成の年**：ボストン交響楽団とシュヴァイツァーホーフは総譜の完成を1859年8月とする。[（Boston Symphony Orchestra）](https://www.bso.org/works/wagner-prelude-and-liebestod-from-tristan-und-isolde)
 - **ウィーンの稽古の回数**：「70回以上」（Interlude）と「77回」（NPR）がある。
 - **原作**：ゴットフリートの『トリスタン』は1210年ごろの作とされる。[（University of Texas, LAITS）](https://laits.utexas.edu/tristan/source.php)

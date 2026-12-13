@@ -81,7 +81,7 @@ sources:
 
 ### 初演後の演奏と評
 
-初演から14日後、ショパンはブレスラウ（現ヴロツワフ）でこの曲を演奏し、家族への手紙で、ドイツの聴衆はピアニストとしての軽いタッチをほめたが、作品そのものについては何も書かれなかったとこぼした。[（Interlude）](https://interlude.hk/on-this-day-11-october-frederic-chopin-piano-concerto-no-1-was-premiered/)1831年のミュンヘンでの演奏の評は、演奏の繊細さとロンドの主題をほめる一方、作品に独創や深みは乏しいとした。パリでは、フランソワ＝ジョゼフ・フェティス（François-Joseph Fétis）が旋律の独創とピアノの書法をほめ、転調の多さとフレーズの乱れを批判した。[（Interlude）](https://interlude.hk/on-this-day-11-october-frederic-chopin-piano-concerto-no-1-was-premiered/)
+1830年11月、ショパンはブレスラウ（現ヴロツワフ）でこの曲を演奏し、家族への手紙で、ドイツの聴衆はピアニストとしての軽いタッチをほめたが、作品そのものについては何も書かれなかったとこぼした。[（Interlude）](https://interlude.hk/on-this-day-11-october-frederic-chopin-piano-concerto-no-1-was-premiered/)1831年のミュンヘンでの演奏の評は、演奏の繊細さとロンドの主題をほめる一方、作品に独創や深みは乏しいとした。パリでは、フランソワ＝ジョゼフ・フェティス（François-Joseph Fétis）が旋律の独創とピアノの書法をほめ、転調の多さとフレーズの乱れを批判した。[（Interlude）](https://interlude.hk/on-this-day-11-october-frederic-chopin-piano-concerto-no-1-was-premiered/)
 
 ボストン交響楽団は1882年12月22・23日にゲオルク・ヘンシェル（Georg Henschel）の指揮、マデライン・シラー（Madeline Schiller）の独奏で初めて演奏した。タングルウッドでは1960年8月13日、シャルル・ミュンシュ（Charles Munch）の指揮、ゲイリー・グラフマン（Gary Graffman）の独奏で演奏された。[（Boston Symphony Orchestra）](https://bso.org/works/chopin-piano-concerto-no-1)
 
