@@ -60,7 +60,7 @@ sources:
 
 フランク（César-Auguste-Jean-Guillaume-Hubert Franck）は1822年12月10日、リエージュに生まれた。父ニコラ＝ジョゼフ（Nicolas-Joseph Franck、1794〜1871）はジュマニッシュ生まれで、リエージュのフレザール銀行に勤めていた。母マリー＝カトリーヌ＝バルブ・フリングス（Marie-Catherine-Barbe Frings、1788〜1860）はアーヘンの生まれである。[（Weller）](https://franck.orgue-clotilde-paris.info/index_htm_files/Biographie%20Franck.pdf)ブリタニカは、父をワロン系、母をドイツ系としている。[（Britannica）](https://www.britannica.com/print/article/216892)弟ジョゼフ（Joseph Franck）も音楽家で、ヴァイオリンを弾いた。[（Britannica）](https://www.britannica.com/print/article/216892)
 
-1831年にリエージュ王立音楽院に入り、ソルフェージュとピアノで1等賞を得た。[（Weller）](https://franck.orgue-clotilde-paris.info/index_htm_files/Biographie%20Franck.pdf)ベイカーの事典によれば、師はドーソワーニュ（Daussoigne）らで、9歳で歌唱、12歳でピアノの1等賞を得た。[（Baker's / Encyclopedia.com）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/franck-cesar-auguste-jean-guillaume-hubert)1834年に父に連れられて演奏旅行をし、1835年にはパリでアントン・ライヒャ（Anton Reicha）に学ぶために送り出された。一家は1836年にパリへ移った。[（Britannica）](https://www.britannica.com/print/article/216892)
+1831年にリエージュ王立音楽院に入り、ソルフェージュとピアノで1等賞を得た。[（Weller）](https://franck.orgue-clotilde-paris.info/index_htm_files/Biographie%20Franck.pdf)ベイカーの事典によれば、師はドーソワーニュ（Daussoigne）らで、9歳で歌唱、12歳でピアノの1等賞を得た。[（Baker's / Encyclopedia.com）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/franck-cesar-auguste-jean-guillaume-hubert)1834年に父に連れられて演奏旅行をし、1835年には一家でパリへ移り、アントン・ライヒャ（Anton Reicha）に学んだ。[（Britannica）](https://www.britannica.com/print/article/216892)
 
 1837年10月、パリ音楽院に入った。[（Weller）](https://franck.orgue-clotilde-paris.info/index_htm_files/Biographie%20Franck.pdf)ピアノをツィンマーマン（Pierre-Joseph-Guillaume Zimmerman）、オルガンをフランソワ・ブノワ（François Benoist）、理論をエメ・ルボルヌ（Aimé Leborne）に学んだ。入学から数か月後、フーガを3度下に移して初見で弾き、特別の「名誉大賞」を受けた。賞は1838年にピアノの1等賞、1839年に対位法の2等賞、1840年にフーガの1等賞、1841年にオルガンの2等賞である。[（Baker's / Encyclopedia.com）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/franck-cesar-auguste-jean-guillaume-hubert)父は息子をピアノの名手として売り出すために音楽院を早く辞めさせ、フランクはオペラの旋律による幻想曲などを弾いた。[（Britannica）](https://www.britannica.com/print/article/216892)
 
@@ -181,7 +181,6 @@ sources:
 
 ## もっと深く
 
-- **生年月日**：ほとんどの資料は1822年12月10日とするが、ニューカトリック百科事典は12月22日としている。[（New Catholic Encyclopedia）](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/franck-cesar-auguste)グラン・キュルティウスの頁は没日を1890年12月8日と書いているが、他の資料はいずれも11月8日である。[（Grand Curtius）](https://www.grandcurtius.be/en/node/784)
 - **教会の職の年代**：サン＝ジャン＝サン＝フランソワ教会への就任を、ベイカーの事典とブリタニカは1851年、ヴェレールは1853年とする。サント＝クロティルド教会については、ベイカーの事典、ブリタニカ、ニューカトリック百科事典が1858年のオルガン奏者就任とし、ヴェレールは1856年に楽長、1857年に正オルガン奏者としている。[（Weller）](https://franck.orgue-clotilde-paris.info/index_htm_files/Biographie%20Franck.pdf)オルガンの落成は1859年12月19日である。[（サント＝クロティルド記念冊子）](https://franck.orgue-clotilde-paris.info/index_htm_files/Program%20Livret%20final%20.pdf)
 - **国籍**：ブリタニカは「ベルギー＝フランスの作曲家」としている。[（Britannica）](https://www.britannica.com/print/article/216892)フランス国籍の取得について、ワイズ・ミュージックは1872年の音楽院教授就任の条件として、[（Wise Music Classical）](https://www.wisemusicclassical.com/composer/486/César-Franck/)ニューカトリック百科事典は1873年として記す。Classiquenews は1837年の音楽院入学のころに父が帰化させたと書いている。[（Classiquenews）](https://www.classiquenews.com/cesar-franck-dossier-special-bicentenaire-1822-2022/?print=pdf)
 - **音楽院の受賞**：1840年の1等賞を、ブリタニカとベイカーの事典はフーガ、ヴェレールは対位法としている。

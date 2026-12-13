@@ -76,7 +76,7 @@ sources:
 
 1946年4月5日、チェロ協奏曲がラヤ・ガルボウゾヴァ（Raya Garbousova）の独奏とクーセヴィツキー指揮ボストン交響楽団により初演され、1947年にニューヨーク音楽批評家協会賞を受けた。1945年、1947年、1949年にはグッゲンハイム奨学金を受けた。[（Baker's）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/barber-samuel-0)1946年にはマーサ・グラハム（Martha Graham）とバレエ《メディア》を作った。[（Wise Music）](https://www.wisemusicclassical.com/composer/72/)
 
-ジェイムズ・エイジー（James Agee）の『家族の中の死』による《ノックスヴィル──1915年の夏》[（Encyclopedia of World Biography）](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/samuel-barber)は、1948年4月9日、ボストンでエレノア・スティーバー（Eleanor Steber）の独唱とクーセヴィツキーの指揮により初演された。ピアノ・ソナタは1949年12月9日、ハバナでウラディーミル・ホロヴィッツ（Vladimir Horowitz）が初演した。[（Baker's）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/barber-samuel-0)1952〜53年に《隠者の歌》、1953年に1幕のオペラ《ブリッジ遊び》を書いた。[（Baker's）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/barber-samuel-0)
+ジェイムズ・エイジー（James Agee）の散文（のちに『家族の中の死』の序に置かれた）による《ノックスヴィル──1915年の夏》[（Encyclopedia of World Biography）](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/samuel-barber)は、1948年4月9日、ボストンでエレノア・スティーバー（Eleanor Steber）の独唱とクーセヴィツキーの指揮により初演された。ピアノ・ソナタは1949年12月9日、ハバナでウラディーミル・ホロヴィッツ（Vladimir Horowitz）が初演した。[（Baker's）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/barber-samuel-0)1952〜53年に《隠者の歌》、1953年に1幕のオペラ《ブリッジ遊び》を書いた。[（Baker's）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/barber-samuel-0)
 
 ### オペラと晩年（1956〜1981年）
 
@@ -163,8 +163,5 @@ sources:
 
 ## もっと深く
 
-- **カーティスの卒業年**：ブリタニカは1934年[（Britannica）](https://www.britannica.com/biography/Samuel-Barber)、ベイカーの事典は1932年とする。[（Baker's）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/barber-samuel-0)ゲイル社の『世界人名事典』は1924年から9年間在籍したと書く。[（Encyclopedia of World Biography）](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/samuel-barber)
-- **最初のオペラの年齢**：G・シャーマーの紹介文は、要約で10歳、評伝で12歳としていて一致しない。[（Wise Music）](https://www.wisemusicclassical.com/composer/72/)
-- **作品の年**：ヴァイオリン協奏曲をブリタニカは1941年（初演の年）、ベイカーの事典は1939年とする。交響曲第2番の改訂を前者は1947年、後者は1948年、チェロ協奏曲を前者は1946年、後者は1945年とする。
 - **《アダージョ》の成立年**：弦楽四重奏曲は1936年だが、ベルリン・フィルハーモニーの解説は弦楽合奏版を含めて1936〜38年とする。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/samuel-barber-adagio-for-strings/)
 - **メノッティとの関係**：ブリタニカはメノッティを長年のパートナーと記す。[（Britannica）](https://www.britannica.com/biography/Samuel-Barber)二人は《ヴァネッサ》《ブリッジ遊び》の台本と《アントニーとクレオパトラ》の改訂で協働した。[（Wise Music）](https://www.wisemusicclassical.com/composer/72/)

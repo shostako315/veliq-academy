@@ -29,11 +29,11 @@ sources:
 | 1911 | 最初の出版作、歌曲集《エリラント》が出る |
 | 1912 | ギムナジウムを卒業せずに離れ、ミュンヘンの音楽アカデミーで作曲を学ぶ（1914年まで） |
 | 1915 | 劇場のコレペティトール（練習ピアニスト）となる |
-| 1916 | ミュンヘン室内劇場の楽長となる（NDB は1917年） |
+| 1916 | ミュンヘン室内劇場の楽長となる |
 | 1918 | マンハイム国民劇場とダルムシュタット州立劇場の楽長となる |
 | 1924 | ドロテー・ギュンターとギュンター学校を創立する |
 | 1925 | 4月17日、モンテヴェルディの《オルフェオ》の改作《オルフェウス》第1版がマンハイムで上演される |
-| 1930 | 《オルフ・シュールヴェルク》の刊行が始まる（年は資料により1930〜1932年） |
+| 1931 | 《オルフ・シュールヴェルク》の刊行が始まる（1934年まで） |
 | 1936 | ベルリン・オリンピックの開会式の音楽の一部を委嘱される |
 | 1937 | 6月8日、《カルミナ・ブラーナ》がフランクフルト・アム・マインで初演される |
 | 1938 | フランクフルトから《夏の夜の夢》の付随音楽を委嘱される |
@@ -56,13 +56,13 @@ sources:
 
 1912年、人文系のギムナジウムを卒業せずに離れ、音楽と演劇に専念した。[（NDB）](https://www.deutsche-biographie.de/sfz73750.html)1912年から1914年までミュンヘンの音楽アカデミーでアントン・ベーア＝ヴァルブルン（Anton Beer-Walbrunn）に作曲を学び、1914年からヘルマン・ツィルヒャー（Hermann Zilcher）にピアノを学んだ。[（Orff-Zentrum）](https://www.orff-zentrum.de/meta/informationen_englisch/biographical-sketch/index.html)のちにハインリヒ・カミンスキー（Heinrich Kaminski）にも作曲を学んだ。この師事の年を、新ドイツ人名事典（NDB）は1921年[（NDB）](https://www.deutsche-biographie.de/sfz73750.html)、『現代ヨーロッパ百科』は1920年としている。[（Encyclopedia.com）](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/orff-carl-1895-1982)
 
-1915年に劇場のコレペティトールとなり、1916年にミュンヘン室内劇場（Münchner Kammerspiele）の楽長、1918年にはフルトヴェングラー（Wilhelm Furtwängler）のもとでマンハイム国民劇場とダルムシュタット州立劇場の楽長を務めた。[（Orff-Zentrum）](https://www.orff-zentrum.de/meta/informationen_englisch/biographical-sketch/index.html)NDB は室内劇場での勤務を1917年としている。1919年、フリーの作曲家としてミュンヘンに戻った。[（Stadt Salzburg）](https://www.stadt-salzburg.at/fileadmin/landingpages/stadtgeschichte/nsprojekt/strassennamen/biografien/orff_carl-v1.pdf)1920年代には16〜17世紀の音楽を学んで教え、モンテヴェルディ（Claudio Monteverdi）の《オルフェオ》《アリアンナの嘆き》《恩知らずの女たちのバッロ》を、1925年から《オルフェウス》《アリアドネの嘆き》《つれない女たちの踊り》として改作した。いずれも後にいくつもの版が作られた。[（NDB）](https://www.deutsche-biographie.de/sfz73750.html)ドイツ・グラモフォンの伝記は、この時期にシュッツ（Heinrich Schütz）の作品も編曲したとしている。[（Deutsche Grammophon）](https://www.deutschegrammophon.com/de/komponist-innen/carl-orff/biografie)《オルフェウス》第1版は1925年4月17日、マンハイム国民劇場で上演された。[（Schott）](https://www.schott-music.com/en/person/carl-orff/?p=3)
+1915年に劇場のコレペティトールとなり、1916年にミュンヘン室内劇場（Münchner Kammerspiele）の楽長、1918年にはフルトヴェングラー（Wilhelm Furtwängler）のもとでマンハイム国民劇場とダルムシュタット州立劇場の楽長を務めた。[（Orff-Zentrum）](https://www.orff-zentrum.de/meta/informationen_englisch/biographical-sketch/index.html)1919年、フリーの作曲家としてミュンヘンに戻った。[（Stadt Salzburg）](https://www.stadt-salzburg.at/fileadmin/landingpages/stadtgeschichte/nsprojekt/strassennamen/biografien/orff_carl-v1.pdf)1920年代には16〜17世紀の音楽を学んで教え、モンテヴェルディ（Claudio Monteverdi）の《オルフェオ》《アリアンナの嘆き》《恩知らずの女たちのバッロ》を、1925年から《オルフェウス》《アリアドネの嘆き》《つれない女たちの踊り》として改作した。いずれも後にいくつもの版が作られた。[（NDB）](https://www.deutsche-biographie.de/sfz73750.html)ドイツ・グラモフォンの伝記は、この時期にシュッツ（Heinrich Schütz）の作品も編曲したとしている。[（Deutsche Grammophon）](https://www.deutschegrammophon.com/de/komponist-innen/carl-orff/biografie)《オルフェウス》第1版は1925年4月17日、マンハイム国民劇場で上演された。[（Schott）](https://www.schott-music.com/en/person/carl-orff/?p=3)
 
 ### ギュンター学校とシュールヴェルク（1924〜1936年）
 
 1923年から、体操家ドロテー・ギュンター（Dorothee Günther）と、動きの教育、舞踊、リズム、初歩の合奏を結びつける構想を練り、1924年にミュンヘンでギュンター学校（Güntherschule）を創立した。[（NDB）](https://www.deutsche-biographie.de/sfz73750.html)学校は体操、舞踊、音楽を教え[（Britannica）](https://www.britannica.com/biography/Carl-Orff)、オルフは舞踊のための音楽教育の部門を受け持った。[（Orff-Zentrum）](https://www.orff-zentrum.de/meta/informationen_englisch/biographical-sketch/index.html)ピアノ製作者カール・マエンドラー（Karl Maendler）と、打楽器を中心とする楽器を開発した。[（NDB）](https://www.deutsche-biographie.de/sfz73750.html)
 
-この授業から生まれた教材《オルフ・シュールヴェルク》は、ギュニルト・ケートマン（Gunild Keetman）を主な協力者として刊行された。[（NDB）](https://www.deutsche-biographie.de/sfz73750.html)刊行の年は資料によって異なり、ブリタニカは初版を1930年[（Britannica）](https://www.britannica.com/biography/Carl-Orff)、NDB は1930〜35年、オルフ・ツェントルムは1931〜34年[（Orff-Zentrum, Kurzvita）](https://www.orff-zentrum.de/meta/informationen_englisch/carl-orff-kurzvita/index.html)、ザルツブルク市の調査はショット社からの刊行を1931/32年からとし、共著者にケートマンとハンス・ベルゲーゼ（Hans Bergese）を挙げている。[（Stadt Salzburg）](https://www.stadt-salzburg.at/fileadmin/landingpages/stadtgeschichte/nsprojekt/strassennamen/biografien/orff_carl-v1.pdf)
+この授業から生まれた教材《オルフ・シュールヴェルク》は、ギュニルト・ケートマン（Gunild Keetman）を主な協力者として刊行された。[（NDB）](https://www.deutsche-biographie.de/sfz73750.html)オルフ・ツェントルムは刊行を1931〜34年とする。[（Orff-Zentrum, Kurzvita）](https://www.orff-zentrum.de/meta/informationen_englisch/carl-orff-kurzvita/index.html)ザルツブルク市の調査は、ショット社からの刊行を1931/32年からとし、共著者にケートマンとハンス・ベルゲーゼ（Hans Bergese）を挙げている。[（Stadt Salzburg）](https://www.stadt-salzburg.at/fileadmin/landingpages/stadtgeschichte/nsprojekt/strassennamen/biografien/orff_carl-v1.pdf)
 
 1936年、カール・ディーム（Carl Diem）の委嘱で、ベルリン・オリンピックの開会式のための《オリンピック輪舞（Olympischer Reigen）》の作曲者に名を連ねた。上演はギュンター学校の生徒と4,000人を超える子どもによるもので、音楽はケートマンがオルフのスケッチから書いた。[（Stadt Salzburg）](https://www.stadt-salzburg.at/fileadmin/landingpages/stadtgeschichte/nsprojekt/strassennamen/biografien/orff_carl-v1.pdf)
 
@@ -136,5 +136,4 @@ sources:
 - **ナチス期の評価**：NDB は、オルフがいくつかの批判的な試みにもかかわらずナチス期に明確な立場をとれなかったとし、後年の本人の発言が同時代の資料と一致しないことがあると記している。[（NDB）](https://www.deutsche-biographie.de/sfz73750.html)ザルツブルク市の調査は、オルフの振る舞いをラトコルプ（Oliver Rathkolb）の言う「受け身の反ナチ」にあたるとする一方、《夏の夜の夢》の代替音楽がユダヤ人を文化生活から締め出すことに役立ったと記している。[（Stadt Salzburg）](https://www.stadt-salzburg.at/fileadmin/landingpages/stadtgeschichte/nsprojekt/strassennamen/biografien/orff_carl-v1.pdf)
 - **「白バラ」の主張**：音楽学者カーター（Michael Kater）によれば、オルフは元弟子で米軍の文化担当官だったニューウェル・ジェンキンス（Newell Jenkins）に、クルト・フーバー（Kurt Huber）と協力し青年グループを作ったと語った。この主張はバート・ホンブルクの審査では出されず、記録もない。ザルツブルク市の調査は、レッシュとラトコルプがこれを否定されたものとみていると記している。[（Stadt Salzburg）](https://www.stadt-salzburg.at/fileadmin/landingpages/stadtgeschichte/nsprojekt/strassennamen/biografien/orff_carl-v1.pdf)
 - **旧作の撤回**：《カルミナ・ブラーナ》以前の作品の大部分は撤回された。[（NDB）](https://www.deutsche-biographie.de/sfz73750.html)『現代ヨーロッパ百科』は、オルフが出版社に旧作の破棄を求めたと伝えられるとしている。[（Encyclopedia.com）](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/orff-carl-1895-1982)
-- **年の食い違い**：ショットの作曲家頁は本文で生年月日を7月10日としながら年表に7月20日と書き、《アフロディテの勝利》の年を1951年（作曲）と1953年（初演）で併記している。[（Schott）](https://www.schott-music.com/en/person/carl-orff/?p=3)NDB は同作の初演を1959年ミラノとしているが、ショットとブリタニカは1953年とする。
 - **弟子**：NDB は、16〜17世紀の音楽を教えた弟子にカール・マルクス（Karl Marx、作曲家）とヴェルナー・エック（Werner Egk）を挙げている。[（NDB）](https://www.deutsche-biographie.de/sfz73750.html)

@@ -17,7 +17,7 @@ sources:
 
 > 要点
 > - **1912年9月5日ロサンゼルス生まれ、1992年8月12日ニューヨーク没**。ヘンリー・カウエル、アドルフ・ワイス、アルノルト・シェーンベルクらに学んだ。
-> - 1938〜40年頃、ピアノの弦の間に物を挟んで音色を変える**プリペアド・ピアノ**を考案し、《ソナタとインターリュード》（1946〜48年）を書いた。
+> - 1940年、ピアノの弦の間に物を挟んで音色を変える**プリペアド・ピアノ**を考案し、《ソナタとインターリュード》（1946〜48年）を書いた。
 > - 1950年から『易経』を用いた**偶然性の手法**で作曲し、1952年8月29日、ウッドストックで**《4分33秒》**がデイヴィッド・テューダーにより初演された。
 > - 振付家マース・カニンガムと約50年協働し、1953年に結成されたカニンガム舞踊団の音楽監督を務めた。
 
@@ -31,7 +31,7 @@ sources:
 | 1933 | リチャード・ビューリッヒ、アドルフ・ワイス、ヘンリー・カウエルに学ぶ |
 | 1934 | シェーンベルクに対位法を学び始める |
 | 1935 | 6月7日、クセニア・カシェヴァロフと結婚する（1945年に離婚） |
-| 1938 | シアトルのコーニッシュ・スクールで舞踊クラスの伴奏者・作曲者となる。プリペアド・ピアノの研究を始める |
+| 1938 | シアトルのコーニッシュ・スクールで舞踊クラスの伴奏者・作曲者となる |
 | 1939 | 《心象風景第1番》《ファースト・コンストラクション（メタル）》を書く |
 | 1940 | プリペアド・ピアノのための《バッカナール》を書く |
 | 1941 | シカゴのスクール・オブ・デザインで実験音楽を教える |
@@ -65,7 +65,7 @@ sources:
 
 1937年夏にミルズ・カレッジで過ごしたのち、シアトルのコーニッシュ・スクールでボニー・バード（Bonnie Bird）の舞踊クラスの伴奏者・作曲者となり、打楽器合奏団を組織した。[（Baker's）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/cage-john-milton-jr)IRCAM は、1938年から1940年までここで教え、マース・カニンガム（Merce Cunningham）と出会ったとしている。[（IRCAM）](https://ressources.ircam.fr/en/john-cage)1939年に《心象風景第1番》と、6人の打楽器奏者のための《ファースト・コンストラクション（メタル）》を書いた。[（Universalis）](https://www.universalis.fr/encyclopedie/cage-reperes-chronologiques/)
 
-舞踊家シヴィラ・フォート（Syvilla Fort）から《バッカナール》の音楽を依頼された際、会場が狭くて打楽器合奏団を置けなかったため、ピアノの中に物を置いて弦の音を変えた。これがプリペアド・ピアノの始まりで、カウエルが弦をはじく奏法を試みていたことが下地になった。[（Contemporary Musicians）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/john-cage)依頼の年を『コンテンポラリー・ミュージシャンズ』は1938年とし、作品の年をユニヴェルサリス百科は1940年としている。[（Universalis）](https://www.universalis.fr/encyclopedie/cage-reperes-chronologiques/)グラモフォン誌の評は、プリペアド・ピアノの考案を1940年としている。[（Gramophone）](https://gramophone.co.uk/review/yuji-takahashi-plays-john-cage)
+舞踊家シヴィラ・フォート（Syvilla Fort）から《バッカナール》の音楽を依頼された際、会場が狭くて打楽器合奏団を置けなかったため、ピアノの中に物を置いて弦の音を変えた。これがプリペアド・ピアノの始まりで、カウエルが弦をはじく奏法を試みていたことが下地になった。[（Contemporary Musicians）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/john-cage)作品は1940年に書かれた。[（Universalis）](https://www.universalis.fr/encyclopedie/cage-reperes-chronologiques/)[（Gramophone）](https://gramophone.co.uk/review/yuji-takahashi-plays-john-cage)
 
 1941年、モホイ＝ナジ（László Moholy-Nagy）の招きでシカゴのスクール・オブ・デザインで実験音楽を教え、1942年にニューヨークに移った。[（Baker's）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/cage-john-milton-jr)
 
@@ -87,7 +87,7 @@ sources:
 
 1964年2月9日、レナード・バーンスタイン（Leonard Bernstein）指揮ニューヨーク・フィルハーモニックが《アトラス・エクリプティカリス》を演奏し、聴衆と楽団員の反発を受けた。[（Universalis）](https://www.universalis.fr/encyclopedie/cage-reperes-chronologiques/)1967年に《ミュージサーカス》を作り、1967年から1969年にかけてレジャレン・ヒラー（Lejaren Hiller）と、増幅したハープシコード、テープ、映像投影のための《HPSCHD》を作った。[（Universalis）](https://www.universalis.fr/encyclopedie/cage-reperes-chronologiques/)
 
-1970年代以後、《エチュード・オーストラル》（1974〜75年）、《フリーマン・エチュード》（1977〜90年、1991年6月29日チューリヒ初演）、《ロアラトリオ》（1979年10月20日ドナウエッシンゲン初演）を書いた。《ユーロペラ1・2》は1987年12月12日にフランクフルトで、《ユーロペラ3・4》は1990年6月17日にロンドンで、《ユーロペラ5》は1991年4月18日にバッファローで初演された。[（Baker's）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/cage-john-milton-jr)フランクフルトでの初演の数日前、歌劇場が放火で焼けた。[（Contemporary Musicians）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/john-cage)
+1970年代以後、《エチュード・オーストラル》（1974〜75年）、《フリーマン・エチュード》（1977〜90年、1991年6月29日チューリヒ初演）、《ロアラトリオ》（1979年10月20日ドナウエッシンゲン初演）を書いた。《ユーロペラ1・2》は1987年12月12日にフランクフルトで、《ユーロペラ3・4》は1990年6月17日にロンドンで、《ユーロペラ5》は1991年4月18日にバッファローで初演された。[（Baker's）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/cage-john-milton-jr)当初予定された初演の数日前、フランクフルトの歌劇場が放火で焼けた。[（Contemporary Musicians）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/john-cage)
 
 1988〜89年にハーヴァード大学のチャールズ・エリオット・ノートン講座を担当し[（Baker's）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/cage-john-milton-jr)、6回の講義《I-VI》を行った。[（John Cage Trust）](https://johncage.org/about.cfm)1989年に京都賞を受けた。1992年8月11日、カニンガムと住んでいたニューヨークのロフトで倒れ、翌12日の午後に脳卒中で没した。[（Baker's）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/cage-john-milton-jr)晩年の22年間をカニンガムと暮らした。[（Contemporary Musicians）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/john-cage)
 
@@ -103,7 +103,7 @@ sources:
 
 1950年代からは、『易経』による偶然の操作で作品の諸要素を決めた。《易の音楽》（1951年）は、その諸要素（パラメーター）を『易経』による偶然の操作で決めた作品である。[（Universalis）](https://www.universalis.fr/encyclopedie/cage-reperes-chronologiques/)カニンガム舞踊団のための《16のダンス》（1950年）では、限られた範囲で偶然の手順を用いた。[（Contemporary Musicians）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/john-cage)
 
-《4分33秒》（1952年）は、奏者が音を出さずに3つの部分を示す作品である。[（Contemporary Musicians）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/john-cage)3つの楽章は、ピアニストが鍵盤の蓋を閉じ、また開けることで区切られる。バーカーの音楽家事典は、ロバート・ラウシェンバーグ（Robert Rauschenberg）の白と黒の絵画の影響を挙げている。[（Baker's）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/cage-john-milton-jr)1963年の《ヴァリエーションズ III》《ヴァリエーションズ IV》は「任意の数の奏者」と「任意の音」のための作品である。[（Universalis）](https://www.universalis.fr/encyclopedie/cage-reperes-chronologiques/)
+《4分33秒》（1952年）は、奏者が音を出さずに3つの部分を示す作品である。[（Contemporary Musicians）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/john-cage)3つの楽章は、ピアニストが鍵盤の蓋を閉じ、また開けることで区切られる。ベイカーの音楽家事典は、ロバート・ラウシェンバーグ（Robert Rauschenberg）の白と黒の絵画の影響を挙げている。[（Baker's）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/cage-john-milton-jr)1963年の《ヴァリエーションズ III》《ヴァリエーションズ IV》は「任意の数の奏者」と「任意の音」のための作品である。[（Universalis）](https://www.universalis.fr/encyclopedie/cage-reperes-chronologiques/)
 
 ### 演劇的な催しと晩年の時間枠
 
@@ -125,7 +125,7 @@ sources:
 
 | 作品 | 年・初演 |
 |---|---|
-| 《バッカナール》 | 1940年（依頼は1938年とする資料もある） |
+| 《バッカナール》 | 1940年 |
 | 《ソナタとインターリュード》 | 1946〜48年、1948年4月6日ブラック・マウンテン |
 | 《易の音楽》 | 1951年、1952年1月1日テューダー |
 | 《4分33秒》（任意の楽器） | 1952年、8月29日ウッドストック、テューダー |
@@ -153,7 +153,7 @@ sources:
 | 《ユーロペラ3・4》 | 1990年6月17日ロンドン |
 | 《ユーロペラ5》 | 1991年4月18日バッファロー |
 
-年と初演はバーカーの音楽家事典とユニヴェルサリス百科による。
+年と初演はベイカーの音楽家事典とユニヴェルサリス百科による。
 
 ### 著作
 
@@ -171,9 +171,7 @@ sources:
 
 ## もっと深く
 
-- **年の食い違い**：シェーンベルクへの師事を、バーカーの事典は1934年から、IRCAM は1934〜36年とする。カニンガム舞踊団の音楽監督の始まりを、IRCAM とバーカーの事典は舞踊団結成の1953年、『コンテンポラリー・ミュージシャンズ』は1947年からとし、同じ頁に引かれたオックスフォードの小事典は1944〜68年としている。[（Contemporary Musicians）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/john-cage)
-- **《バッカナール》の年**：依頼を1938年、作品を1940年とする資料が並び立つ。ユニヴェルサリス百科は1938年をコーニッシュ・スクールでのプリペアド・ピアノの研究の始まりとしている。[（Universalis）](https://www.universalis.fr/encyclopedie/cage-reperes-chronologiques/)
-- **『易経』を初めて使った作品**：ユニヴェルサリス百科とバーカーの事典は1950年代初めの《易の音楽》の時期とするが、IRCAM は《プリペアド・ピアノと室内管弦楽のための協奏曲》第3楽章を最初としている。[（IRCAM）](https://ressources.ircam.fr/en/john-cage)
-- **最初の「ハプニング」**：1952年のブラック・マウンテンの催しを、バーカーの事典は最初期のハプニングとし、オックスフォードの小事典は《シアター・ピース》（1952年）を最初の音楽的ハプニングとしている。[（Contemporary Musicians）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/john-cage)
+- **『易経』を初めて使った作品**：ユニヴェルサリス百科とベイカーの事典は1950年代初めの《易の音楽》の時期とするが、IRCAM は《プリペアド・ピアノと室内管弦楽のための協奏曲》第3楽章を最初としている。[（IRCAM）](https://ressources.ircam.fr/en/john-cage)
+- **最初の「ハプニング」**：1952年のブラック・マウンテンの催しを、ベイカーの事典は最初期のハプニングとし、オックスフォードの小事典は《シアター・ピース》（1952年）を最初の音楽的ハプニングとしている。[（Contemporary Musicians）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/john-cage)
 - **資料の所在**：音楽の自筆譜はニューヨーク公共図書館、書簡はノースウェスタン大学、蔵書・視覚作品・録音はジョン・ケージ・トラストにある。蔵書は2017年に目録化され、トラストのウェブサイトで公開されている。[（John Cage Trust）](https://johncage.org/about.cfm)
 - **弟子**：クリスチャン・ウォルフ（Christian Wolff）はケージの元弟子で、1982年のラジオのインタビューでケージの偶然の手法を説明している。[（Contemporary Musicians）](https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/john-cage)

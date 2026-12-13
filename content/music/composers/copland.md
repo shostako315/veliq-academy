@@ -166,10 +166,6 @@ sources:
 
 ## もっと深く
 
-- **パリに渡った年**：議会図書館の目録とCopland Houseは1921年[（Library of Congress 目録）](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/mu002006/mu002006.pdf)、議会図書館のブログは1920年とする。[（Library of Congress ブログ）](https://blogs.loc.gov/music/2010/11/happy-birthday-copland/)
-- **オルガン交響曲の初演**：Copland Houseはエオリアン・ホールでのダムロッシュ指揮ニューヨーク交響楽団とし[（Copland House）](https://coplandhouse.org/aaron-copland/timeline/)、セント・ジェームズ事典はカーネギー・ホールとする。[（Encyclopedia.com）](https://www.encyclopedia.com/media/encyclopedias-almanacs-transcripts-and-maps/copland-aaron-1900-1990)
-- **《テンダー・ランド》の初演日**：Copland Houseは1954年4月1日[（Copland House）](https://coplandhouse.org/aaron-copland/timeline/)、議会図書館の目録は4月2日とする。[（Library of Congress 目録）](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/mu002006/mu002006.pdf)
 - **《インスケイプ》の機会**：議会図書館の目録はニューヨーク・フィルの創立125周年、IRCAMの事典は150周年とする。同楽団の創立は1842年で、1967年は125周年にあたる。
 - **アカデミー賞の年**：《北極星》のノミネートをCopland Houseは1944年、議会図書館のブログは1943年とし、《女相続人》の受賞を前者は1950年、後者は1949年とする。映画の公開年と授賞式の年の違いによる。
 - **家族の出自**：ブリタニカはロシア系ユダヤ人移民とし、セント・ジェームズ事典は一家が1870年代にポーランドとリトアニアから移住したと記す。
-- **最初のピアノ教師の名**：Copland Houseは Ludwig Wolfsohn、議会図書館の目録は Leopold Wolfsohn と書く。
