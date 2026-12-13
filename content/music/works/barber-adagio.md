@@ -1,5 +1,7 @@
 ---
 title: バーバー 弦楽のためのアダージョ 作品11
+seo_title: "バーバー 弦楽のためのアダージョ 作品11の解説"
+description: "弦楽四重奏曲 作品11の緩徐楽章を、作曲者が弦楽合奏用に編曲した約8分の曲。1938年11月5日、トスカニーニ指揮NBC交響楽団の全米ラジオ放送で初演された。"
 slug: barber-adagio
 section: works
 summary: 1936年に書かれた弦楽四重奏曲 作品11の緩徐楽章を、作曲者が弦楽合奏用に編曲した作品。1938年1月にトスカニーニへ送られ、1938年11月5日にトスカニーニ指揮NBC交響楽団の全米ラジオ放送で、《管弦楽のためのエッセイ》第1番とともに初演された。
@@ -20,7 +22,6 @@ sources:
   - "Wise Music Classical「Adagio for Strings (for string orchestra)」作品頁（1938年、8分、弦楽器のみ、出版社 G. Schirmer、1935年のローマ賞とイタリアでの2年間）. https://wisemusicclassical.com/composer/work/24306（閲覧日 2026-11-07）"
   - "American Youth Philharmonic Orchestras, program notes, National Gallery of Art, 75th Season of Concerts, 4 February 2017（弦楽四重奏曲 ロ短調 作品11、等しい4分音符で動く旋律、引き延ばされた掛留）. https://Www.Nga.gov/content/dam/ngaweb/research/gallery-archives/concertprograms/2010-2020/2016-2017/15A4_109119_20170204.pdf（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 1936年にザルツブルク近郊のザンクト・ヴォルフガングで書かれた**弦楽四重奏曲 作品11の緩徐楽章**を、弦楽合奏用に編曲した作品。
 > - 1938年1月に**トスカニーニ**へ送られ、総譜は何も言われずに返されたが、トスカニーニはすでに暗譜していた。

@@ -1,5 +1,7 @@
 ---
 title: ブルックナー 交響曲第8番 ハ短調 WAB108
+seo_title: "ブルックナー 交響曲第8番 WAB108の解説"
+description: "ピアニッシモのトレモロで始まり、スケルツォのトリオにハープが加わる、ハ短調・約75〜87分の交響曲。1890年に第2稿が完成し、1892年12月18日にウィーンでハンス・リヒターの指揮により初演された。"
 slug: bruckner-symphony-8
 section: works
 summary: 1884年に着手し1887年に第1稿を完成したが、指揮者レーヴィが初演を断ったため改訂され、1890年に第2稿が完成した交響曲。1892年12月18日にウィーンのムジークフェラインザールでハンス・リヒター指揮ウィーン・フィルが初演し、同年皇帝フランツ・ヨーゼフ1世の費用負担で出版された。
@@ -22,7 +24,6 @@ sources:
   - "YourClassical, Composers Datebook「Bruckner in Boston」（交響曲第8番のアメリカ初演：1909年、フィードラー指揮ボストン交響楽団）. https://www.yourclassical.org/episode/2024/12/27/composers-datebook-anton-bruckner（閲覧日 2026-12-13）"
   - "Carnegie Hall「Anton Bruckner’s Symphonies at Carnegie Hall」（第8番のニューヨーク初演：1909年3月18日、フィードラー指揮ボストン交響楽団）. https://carnegiehall.org/explore/articles/2021/08/03/anton-bruckners-symphonies-at-carnegie-hall（閲覧日 2026-12-13）"
 ---
-
 > **要点**
 > - 1884年に着手し、1887年に第1稿を完成した。初演を頼まれたヘルマン・レーヴィが断ったため改訂し、1890年に第2稿が完成した。
 > - 第2稿は1892年12月18日、ウィーンのムジークフェラインザールでハンス・リヒター指揮ウィーン・フィルにより初演された。皇帝フランツ・ヨーゼフ1世に献呈され、皇帝が出版費用を負担した。

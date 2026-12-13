@@ -1,5 +1,7 @@
 ---
 title: フランク 交響曲 ニ短調
+seo_title: "フランク 交響曲 ニ短調の解説"
+description: "終楽章で前の楽章の主題が戻る循環形式をとる、ニ短調・3楽章・約35〜39分の交響曲。1888年8月22日に完成し、1889年2月17日にパリ音楽院演奏協会により初演された。"
 slug: franck-symphony
 section: works
 summary: 1886〜88年に作曲され、1888年8月22日に完成した3楽章の交響曲。1889年2月17日、ジュール・ガルサン指揮パリ音楽院演奏協会により初演された。弟子のアンリ・デュパルクに献呈。イングリッシュ・ホルン、バス・クラリネット、コルネット2、ハープを含む編成で、終楽章で前の楽章の主題が戻る循環形式をとる。
@@ -22,7 +24,6 @@ sources:
   - "Gramophone「César Franck: Top 10 Recordings」2024年6月20日（モントゥー指揮シカゴ交響楽団、1961年、RCA）. https://gramophone.co.uk/articles/cesar-franck-top-10-recordings（閲覧日 2026-11-07）"
   - "Tim Perry, Review: Franck Symphony in D minor / Stravinsky Petrouchka, Monteux, RCA Living Stereo 82876 678972, MusicWeb International, May 2006（1961年1月7日、シカゴのオーケストラ・ホールでの録音、演奏時間39:00、比較盤のミュンシュとマゼール）. https://www.musicweb-international.com/classrev/2006/may06/Franck_Stravinsky_82876678972.htm（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 1886〜88年に作曲され、1888年8月22日に完成した。フランクが円熟期に書いた唯一の交響曲で、弟子のアンリ・デュパルクに献呈された。
 > - 1889年2月17日、ジュール・ガルサン指揮パリ音楽院演奏協会（Société des Concerts du Conservatoire）が初演した。評価は割れ、広く受け入れられたのは1893年のラムルー演奏会以後である。

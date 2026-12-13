@@ -1,5 +1,7 @@
 ---
 title: 反復と祈りの音楽——ミニマル・ミュージックとペルト、グレツキ
+seo_title: "ミニマル・ミュージックとは｜ライヒ・グラス・ペルト"
+description: "1960年代にヤング、ライリー、ライヒ、グラスが反復と持続音で書き始めた音楽と、1970年代にペルトとグレツキが書いた静かな宗教的な音楽を、技法（持続・反復・位相のずれ・加算）と初演の記録で整理する。"
 slug: minimal-music
 section: history
 summary: 1960年代のサンフランシスコとニューヨークで、ヤング、ライリー、ライヒ、グラスが反復と持続音で書き始めた音楽と、1970年代にエストニアのペルトとポーランドのグレツキが書いた静かな宗教的な音楽を、技法（持続・反復・位相のずれ・加算）と初演の記録で整理する。
@@ -21,7 +23,6 @@ sources:
   - 'English National Opera「An introduction to Symphony of Sorrowful Songs」（3つの楽章の歌詞） https://www.eno.org/discover-opera/operas/an-introduction-to-symphony-of-sorrowful-songs/ 閲覧日 2026-11-04'
   - 'Polish Music Center, University of Southern California, Luke B. Howard「Górecki’s Symphony No. 3」（初演、1992年の録音の発売） https://polishmusic.usc.edu/?p=1082 閲覧日 2026-11-03'
 ---
-
 ## 要点
 
 - ミニマル・ミュージックは、**反復する型、持続音（ドローン）、長く延ばした単音**を特徴とする音楽である。1964年に**サンフランシスコ**で《イン・C》が初演され、同じ頃**ニューヨーク**のロフトでも似た試みがあった。

@@ -1,5 +1,6 @@
 ---
 title: 《牛乳を注ぐ女》——フェルメールが台所の女中を描いた小さな油彩画
+seo_title: "フェルメール《牛乳を注ぐ女》｜アムステルダム国立美術館"
 slug: vermeer-milkmaid
 section: artworks
 summary: ヨハネス・フェルメールの《牛乳を注ぐ女》（1660年ごろ、アムステルダム国立美術館）。明るい部屋で水差しから鍋へ牛乳を注ぐ女中を描いた縦45.5cm・横41cmの油彩画。描かれた物、光の点の描き方、見どころをまとめる。
@@ -19,7 +20,6 @@ updated: 2026-11-18
 sources:
   - 'Rijksmuseum「The Milkmaid」SK-A-2344 https://www.rijksmuseum.nl/en/collection/SK-A-2344 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

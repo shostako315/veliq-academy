@@ -1,5 +1,7 @@
 ---
 title: ヴィトルト・ルトスワフスキ
+seo_title: "ルトスワフスキ（1913–1994）｜《管弦楽のための協奏曲》"
+description: "《管弦楽のための協奏曲》、《葬送音楽》、《ヴェネツィアの遊び》、交響曲4曲、チェロ協奏曲、ピアノ協奏曲を書いたポーランドの作曲家。1913年にワルシャワで生まれ、1994年に同地で没した。"
 slug: lutoslawski
 section: composers
 summary: 1913年にワルシャワで生まれ、1994年に同地で没したポーランドの作曲家。ワルシャワ音楽院でマリシェフスキに作曲を学び、《管弦楽のための協奏曲》（1954年）、《葬送音楽》（1958年）、《ヴェネツィアの遊び》（1961年）、交響曲4曲、チェロ協奏曲（1970年）、ピアノ協奏曲（1988年）を書いた。
@@ -17,7 +19,6 @@ sources:
   - "culture.pl「Concerto for Orchestra — Witold Lutosławski」（1954年11月26日の初演、ローマ・ホール、ロヴィツキ、1955年の国家賞、ZDF Magazin）. https://culture.pl/en/work/concerto-for-orchestra-witold-lutoslawski（閲覧日 2026-11-07）"
   - "Encyclopedia of World Biography（Gale）, „Witold Lutosławski“, Encyclopedia.com（1959年に国際現代音楽協会の会長とする記述、交響曲第3番へのグラウメイヤー賞、交響曲第3番のロサンジェルス・フィルの録音への1986年の諸賞）. https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/witold-lutoslawski（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1913年1月25日ワルシャワ生まれ、1994年2月7日ワルシャワ没**。ワルシャワ音楽院でヴィトルト・マリシェフスキに作曲を学び、1936年にピアノ、1937年に作曲の課程を修了した。
 > - 第二次世界大戦中はドイツ占領下のワルシャワでパヌフニクとカフェのピアノ二重奏を続け、2台ピアノのための《パガニーニの主題による変奏曲》（1941年）を書いた。

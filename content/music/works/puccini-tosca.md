@@ -1,5 +1,7 @@
 ---
 title: プッチーニ オペラ《トスカ》
+seo_title: "プッチーニ オペラ《トスカ》の解説"
+description: "サルドゥの戯曲をもとにした3幕のオペラ。教会、ファルネーゼ宮、サンタンジェロ城と舞台が移り、〈歌に生き、恋に生き〉〈星は光りぬ〉を含む。1900年1月14日にローマのコスタンツィ劇場で初演された。"
 slug: puccini-tosca
 section: works
 summary: サルドゥの戯曲『ラ・トスカ』（1887年）をもとに、イッリカとジャコーザが台本を書いた3幕のオペラ。1896年夏に着手し1899年9月末に完成、1900年1月14日にローマのコスタンツィ劇場でレオポルド・ムニョーネの指揮により初演された。
@@ -16,7 +18,6 @@ sources:
   - "Gramophone「Giacomo Puccini: Top 20 Recordings」2024年5月1日（デ・サバタ1953年、モリナーリ＝プラデッリ1959年、カラヤンとプライスの《トスカ》）. https://gramophone.co.uk/articles/giacomo-puccini-top-20-recordings（閲覧日 2026-11-08）"
   - "Mark Pullinger「A Puccini Century: 10 defining moments」, Gramophone (Opera Now), 2024年10月3日（1964年1月21日コヴェント・ガーデンのゼッフィレッリ演出、カラスとゴッビ、翌年の第2幕のテレビ放送とカラス最後の舞台、2004年まで使われた演出、1992年のローマ実景中継と107か国）. https://gramophone.co.uk/opera-now/articles/a-puccini-century-10-defining-moments（閲覧日 2026-11-08）"
 ---
-
 > **要点**
 > - ヴィクトリアン・サルドゥ（Victorien Sardou）がサラ・ベルナール（Sarah Bernhardt）のために書いた戯曲『ラ・トスカ』（1887年パリ初演）による3幕のオペラ。台本はルイージ・イッリカ（Luigi Illica）とジュゼッペ・ジャコーザ（Giuseppe Giacosa）。
 > - プッチーニは1889年に題材を望んだが、権利はいったんアルベルト・フランケッティ（Alberto Franchetti）に渡った。1896年夏に作曲を始め、1899年9月末に仕上げた。

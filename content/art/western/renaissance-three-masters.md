@@ -1,5 +1,6 @@
 ---
 title: ルネサンスの三巨匠
+seo_title: "ルネサンス三巨匠｜レオナルド・ミケランジェロ・ラファエロ"
 slug: renaissance-three-masters
 section: western
 summary: レオナルド、ミケランジェロ、ラファエロの3人は、1504年のフィレンツェと1508年以降のローマで同じ注文主のもとに重なって活動し、《モナ・リザ》《ダヴィデ》《アテネの学堂》を残した。
@@ -22,7 +23,6 @@ sources:
   - 'Britannica Students「Michelangelo」（生没、埋葬、《ピエタ》、《ダヴィデ》、天井画、《最後の審判》、ドーム） https://kids.britannica.com/students/article/Michelangelo/275822 閲覧日 2026-11-04'
   - 'Encyclopedia.com（European Art 1599 Biographies）「Raphael」（生没、父、ペルジーノ、フィレンツェ1504–1508、1508年のローマ、署名の間、サン・ピエトロ、《キリストの変容》） https://www.encyclopedia.com/people/literature-and-arts/european-art-1599-biographies/raphael 閲覧日 2026-11-04'
 ---
-
 ## 要点
 
 - **レオナルド**（1452–1519）、**ミケランジェロ**（1475–1564）、**ラファエロ**（1483–1520）は、1504年のフィレンツェと1508年以降のローマで同じ注文主のもとに集まった

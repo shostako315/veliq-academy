@@ -1,5 +1,7 @@
 ---
 title: チャイコフスキー 弦楽セレナード ハ長調 作品48
+seo_title: "チャイコフスキー 弦楽セレナード 作品48の解説"
+description: "弦楽合奏のための4楽章、約30分のセレナード。第2楽章はワルツ、第3楽章はエレジー。1880年に書かれ、公開初演は1881年10月30日（旧暦18日）にサンクトペテルブルクで行われた。"
 slug: tchaikovsky-serenade-strings
 section: works
 summary: 1880年9月から10月にかけて書かれた弦楽合奏のための4楽章のセレナード。1880年12月3日（旧暦11月21日）にモスクワ音楽院で作曲者へのサプライズとして内輪で演奏され、公開初演は1881年10月30日（旧暦18日）にサンクトペテルブルクでナプラヴニークの指揮で行われた。第1楽章をチャイコフスキーは「モーツァルトへのオマージュ」と呼んだ。
@@ -15,7 +17,6 @@ sources:
   - "Tchaikovsky Research「Serenade for String Orchestra」（楽章の速度表示・調・小節数、編成と楽譜の注記、演奏時間、作曲の経過と日付、ピアノ連弾版、作曲者の言葉、内輪の初演と公開初演、献呈、ユルゲンソンの出版、タネーエフの校正）. https://en.tchaikovsky-research.net/pages/Serenade_for_String_Orchestra（閲覧日 2026-11-18）"
   - "David Fick, program note「Serenade for Strings in C major, Op. 48」Los Angeles Philharmonic / Hollywood Bowl（《1812年》と同じ時期、各楽章の書法、作曲者の「モーツァルトへのオマージュ」、終楽章のヴォルガの舟歌風の民謡と冒頭のコラールの回帰）. https://www.hollywoodbowl.com/musicdb/pieces/4961/serenade-for-strings-in-c-major-op-48（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - **1880年9月から10月26日（旧暦14日）まで**に書かれた。同じ秋に序曲《1812年》も書いている。
 > - 1880年12月3日（旧暦11月21日）、モスクワ音楽院の教授と学生が作曲者へのサプライズとして内輪で演奏した。公開初演は**1881年10月30日（旧暦18日）、サンクトペテルブルク**で、エドゥアルド・ナプラヴニーク（Eduard Nápravník）が指揮した。

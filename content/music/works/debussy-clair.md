@@ -1,5 +1,7 @@
 ---
 title: ドビュッシー 《ベルガマスク組曲》より第3曲〈月の光〉 変ニ長調
+seo_title: "ドビュッシー〈月の光〉《ベルガマスク組曲》の解説"
+description: "ピアノのための《ベルガマスク組曲》の第3曲。変ニ長調、9/8拍子、約4分30秒。当初の題は「感傷的な散歩」だった。最初の形は1891年に出版社に渡され、最終稿は1905年6月に出版された。"
 slug: debussy-clair
 section: works
 summary: ピアノのための《ベルガマスク組曲》の第3曲。最初の形は1891年2月21日に出版社シューダンに渡され、最終稿は1905年4月にフロモンに渡されて同年6月に出版された。当初の題は「感傷的な散歩」。変ニ長調、9/8拍子、Andante très expressif。
@@ -20,7 +22,6 @@ sources:
   - "Rob Challinor, Review: Debussy, Walter Gieseking, APR 6040, MusicWeb International, 14 October 2022（1931年録音、1953〜55年の全集録音）. https://www.musicweb-international.com/classrev/2022/Oct/Debussy-Gieseking-6040.htm（閲覧日 2026-11-07）"
   - "Warner Classics, „Debussy: Suite bergamasque, Arabesques, Pour le piano & Rêverie“, Walter Gieseking（2022年11月18日発売）. https://www.warnerclassics.com/release/debussy-suite-bergamasque-gieseking（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **ピアノのための《ベルガマスク組曲》（前奏曲・メヌエット・月の光・パスピエ）の第3曲**。4曲のうち、描写的な題をもつのはこの曲だけである。
 > - 最初の形は**1891年2月21日に出版社シューダン（Choudens）に渡された**が出版されず、**最終稿が1905年4月にフロモン（Fromont）に渡され、同年6月に印刷**された。ドビュッシーは校正刷りに「1890」と書き入れた。

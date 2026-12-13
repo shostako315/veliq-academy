@@ -1,5 +1,7 @@
 ---
 title: 《ダンス（I）》——マティスがシチューキンの注文のために描いた習作
+seo_title: "マティス《ダンス（I）》｜ニューヨーク近代美術館"
+description: "アンリ・マティスの《ダンス（I）》（1909年初め、ニューヨーク近代美術館）。ロシアの収集家セルゲイ・シチューキンが注文した《ダンス》の構図の習作で、青・緑・黒・淡いピンクの4色で踊る人々を描く縦260.4cm・横390.4cmの油彩画。"
 slug: matisse-dance
 section: artworks
 summary: アンリ・マティスの《ダンス（I）》（1909年初め、ニューヨーク近代美術館）。ロシアの収集家セルゲイ・シチューキンが注文した《ダンス》の構図の習作で、青・緑・黒・淡いピンクの4色で踊る人々を描く縦260.4cm・横390.4cmの油彩画。見どころをまとめる。
@@ -19,7 +21,6 @@ sources:
   - 'The Museum of Modern Art「Dance (I)」201.1963 https://www.moma.org/collection/works/79124 閲覧日 2026-11-18'
   - 'Encyclopaedia Britannica「Henri Matisse」（summary） https://www.britannica.com/summary/Henri-Matisse 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

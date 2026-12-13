@@ -1,5 +1,7 @@
 ---
 title: ヨハン・シュトラウス2世 《宝のワルツ》作品418
+seo_title: "ヨハン・シュトラウス2世《宝のワルツ》の解説"
+description: "1885年のオペレッタ《ジプシー男爵》の旋律から作られたワルツ。1886年にハンブルクで出版された。1921年にウェーベルンが弦楽四重奏・ピアノ・ハルモニウムのために編曲した。"
 slug: strauss-j2-schatz-walzer
 section: works
 summary: 1885年のオペレッタ《ジプシー男爵》の旋律から作られたワルツ。1886年にハンブルクのアウグスト・クランツから出版された。1921年にウェーベルンが弦楽四重奏・ピアノ・ハルモニウムのために編曲した。
@@ -14,7 +16,6 @@ sources:
   - "Werner Bodendorff「Strauss, Johann (Sohn)」Neue Deutsche Biographie 25 (2013)（オペレッタ《ジプシー男爵》1885年）. https://www.deutsche-biographie.de/11861908X.html（閲覧日 2026-11-18）"
   - "Arnold Schönberg Center「Waltzes by Johann Strauss」（ウェーベルンの編曲、1921年5月27日の催し、競売で9000クローネ、協会の会長が落札）. https://schoenberg.at/en/schoenberg/kompositionen/waltzes-by-johann-strauss（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - 1885年のオペレッタ《ジプシー男爵（Der Zigeunerbaron）》の旋律からまとめたワルツ。
 > - 楽譜は**1886年、ハンブルクのアウグスト・クランツ（August Cranz）**から出版された。同じ年に独奏ヴァイオリン、ツィター、軍楽隊のための版も出ている。

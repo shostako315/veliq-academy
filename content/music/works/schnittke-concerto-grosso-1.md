@@ -1,5 +1,7 @@
 ---
 title: シュニトケ 合奏協奏曲第1番
+seo_title: "シュニトケ 合奏協奏曲第1番の解説"
+description: "2つのヴァイオリン、チェンバロ、プリペアド・ピアノと弦楽のための6楽章、約25分の合奏協奏曲。自作の映画音楽の素材を転用している。1977年3月21日にレニングラードで初演された。"
 slug: schnittke-concerto-grosso-1
 section: works
 summary: ギドン・クレーメルとタチアナ・グリンデンコの依頼で1977年に書かれた、2つのヴァイオリン、チェンバロ、プリペアド・ピアノと弦楽のための6楽章の合奏協奏曲。1977年3月21日にレニングラードで初演された。自作の映画音楽の素材を各楽章に転用している。
@@ -18,7 +20,6 @@ sources:
   - "Tony Haywood, MusicWeb International「Schnittke Concerto Grosso No 1 & 5」（2003年2月の評の再掲、2025年2月18日）（DG 471 626-2、1990年の初出、トッカータ、タンゴ、プリペアド・ピアノ）. https://musicwebinternational.com/2025/02/schnittke-concerto-grosso-no-1-5-deutsche-grammophon/（閲覧日 2026-11-07）"
   - "Forsyths「Schmelz, Peter J. – Alfred Schnittke's Concerto Grosso no. 1」書誌頁（Oxford University Press, The Oxford Keynotes Series, 2019年、180頁、書簡・インタビュー・スケッチの使用）. https://www.forsyths.co.uk/music/books/199666-schmelz-peter-j-alfred-schnittke-s-concerto-grosso-no-1.html（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - ヴァイオリン奏者ギドン・クレーメルとタチアナ・グリンデンコの依頼で書かれ、**1977年3月21日にレニングラードで**初演された。シュニトケが1977年から1993年までに書いた6曲の合奏協奏曲の第1作である。
 > - 独奏は2つのヴァイオリン、これにチェンバロとプリペアド・ピアノ、弦楽合奏が加わる。前奏曲、トッカータ、レチタティーヴォ、カデンツァ、ロンド、後奏曲の6楽章を続けて演奏する。

@@ -1,5 +1,7 @@
 ---
 title: ギヨーム・ド・マショー
+seo_title: "マショー（1300頃–1377）｜《ノートルダム・ミサ》"
+description: "《ノートルダム・ミサ》、モテット23曲、バラード、ロンドー、ヴィルレーと長編の物語詩を残したフランスの詩人・作曲家。1337年からランス大聖堂の参事会員となり、1377年にランスで没した。"
 slug: machaut
 section: composers
 summary: 1300年頃にランス近郊のマショーで生まれ、1377年にランスで没したフランスの詩人・作曲家。ボヘミア王ヨハンの秘書を務めたのち、1337年からランス大聖堂の参事会員となり、《ノートルダム・ミサ》、モテット23曲、バラード、ロンドー、ヴィルレー、レーと、長編の物語詩を残した。
@@ -16,7 +18,6 @@ sources:
   - "Philip Harrison, Review「Machaut: A lover's death」Hyperion CDA68430, MusicWeb International, 15 January 2025（オーランド・コンソートのマショー・シリーズ2012年〜、2023年録音、2023年夏の解散、M19が1335年にさかのぼる可能性）. https://musicwebinternational.com/2025/01/machaut-a-lovers-death-hyperion/（閲覧日 2026-11-07）"
   - "Civica Scuola di Musica Claudio Abbado（Fondazione Milano）, プログラム「Messe de Nostre Dame」（1363年12月9日の文書、BnF fr. 1584 を底本とする版、5つの資料）. https://musica.fondazionemilano.eu/uploads/news/Messe-de-Nostre-Dame-Civica-Scuola-di-Musica-Claudio-Abbado.pdf（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1300年頃マショー生、1377年ランス没**。聖職者として、1323年頃からボヘミア王ヨハン（ルクセンブルク家）の秘書・礼拝堂付司祭を務めた。
 > - ヴェルダン（1330年）、アラス（1332年）、**ランス（1337年）**の参事会員職を得て、のちにランス大聖堂に落ち着いた。王侯の庇護はボンヌ・ド・リュクサンブール、ナバラ王カルロス2世、ベリー公ジャンらに及ぶ。

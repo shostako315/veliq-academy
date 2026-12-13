@@ -1,5 +1,7 @@
 ---
 title: 《夜警》——レンブラントがアムステルダムの市民隊を描いた集団肖像画
+seo_title: "レンブラント《夜警》｜アムステルダム国立美術館"
+description: "レンブラントの《夜警》（1642年、アムステルダム国立美術館）。隊長フランス・バニング・コックの率いる第2地区の市民隊が、門から出ていく場面を描いた縦379.5cm・横453.5cmの油彩画。"
 slug: rembrandt-night-watch
 section: artworks
 summary: レンブラントの《夜警》（1642年、アムステルダム国立美術館）。隊長フランス・バニング・コックの率いる第2地区の市民隊が、門から出ていく場面を描いた縦379.5cm・横453.5cmの油彩画。注文の経緯、画面の人物、「夜警」の名の由来をまとめる。
@@ -19,7 +21,6 @@ sources:
   - 'Rijksmuseum「The Night Watch」SK-C-5 https://www.rijksmuseum.nl/en/collection/SK-C-5 閲覧日 2026-11-18'
   - 'Encyclopaedia Britannica「Rembrandt」（summary） https://www.britannica.com/summary/Rembrandt-van-Rijn 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

@@ -1,5 +1,7 @@
 ---
 title: プッチーニ オペラ《蝶々夫人》
+seo_title: "プッチーニ オペラ《蝶々夫人》の解説"
+description: "ロングの短編とベラスコの一幕劇に基づくオペラで、アリア〈ある晴れた日に〉を含む。1904年2月17日のミラノ・スカラ座の初演は失敗し、同年5月28日にブレシアで改訂版が上演された。"
 slug: puccini-butterfly
 section: works
 summary: ジョン・ルーサー・ロングの短編とベラスコの一幕劇に基づき、イッリカとジャコーザの台本で書かれたオペラ。1904年2月17日にミラノのスカラ座で初演されて失敗し、同年5月28日にブレシアで改訂版が上演された。その後も1905年、1906年に改訂され、1906年12月のパリ上演の形が今日の標準となっている。
@@ -19,7 +21,6 @@ sources:
   - "AFP / The Local, „Original Madame Butterfly opens in Milan, 112 years later“, 7 December 2016（2016年スカラ座の1904年版上演、指揮シャイー、演出ヘルマニス）. https://www.thelocal.com/20161207/original-madame-butterfly-opens-in-milan-112-years-later（閲覧日 2026-11-07）"
   - "Mark Pullinger, „Puccini's Madama Butterfly: the greatest recordings“, Gramophone, 2 October 2024（1921年の最初の全曲録音、カラヤン1955、セラフィン1958、バルビローリ1966ほか）. https://gramophone.co.uk/features/article/puccini-s-madama-butterfly-the-greatest-recordings（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - ロング（John Luther Long）の短編（1898年）を基にしたベラスコ（David Belasco）の一幕劇を、プッチーニは1900年にロンドンで観てオペラ化を決めた。台本はイッリカ（Luigi Illica）とジャコーザ（Giuseppe Giacosa）。
 > - 1904年2月17日、ミラノのスカラ座でカンパニーニ（Cleofonte Campanini）の指揮、ストルキオ（Rosina Storchio）の蝶々さんで初演され、失敗した。プッチーニは1回で上演を取り下げた。

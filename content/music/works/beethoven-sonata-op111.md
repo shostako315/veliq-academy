@@ -1,5 +1,7 @@
 ---
 title: ベートーヴェン ピアノ・ソナタ第32番 ハ短調 作品111
+seo_title: "ベートーヴェン ピアノ・ソナタ第32番 作品111の解説"
+description: "ベートーヴェン最後のピアノ・ソナタ。Maestoso の序奏をもつ第1楽章と、主題《アリエッタ》と変奏の第2楽章からなる。約26分。1822年春に完成し、ルドルフ大公に献呈された。"
 slug: beethoven-sonata-op111
 section: works
 summary: 1821年秋から集中して書かれ、1822年春に完成したベートーヴェン最後のピアノ・ソナタ。2楽章構成。1823年4月にパリのモーリス・シュレージンガー、5月にベルリンのアドルフ・マルティン・シュレージンガーから出版され、ルドルフ大公に献呈された。
@@ -20,7 +22,6 @@ sources:
   - "Jed Distler, Review „BEETHOVEN Piano Sonatas Nos 30 - 32 (Maurizio Pollini)“, Gramophone, April 2020（DG 483 8250GH、ライヴ録音、以前のDGのスタジオ録音との比較）. https://gramophone.co.uk/review/beethoven-piano-sonatas-nos-30-32-maurizio-pollini（閲覧日 2026-11-07）"
   - "Thomas Mann, Doktor Faustus, Kapitel VIII（クレッチュマーの講演「なぜベートーヴェンはピアノ・ソナタ作品111に第3楽章を書かなかったか」）, Projekt Gutenberg-DE. https://projekt-gutenberg.org/authors/thomas-mann/books/doktor-faustus/chapter/9（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - ベートーヴェンが**最後に書いたピアノ・ソナタ**。作品109・110とともにベルリンの出版者シュレージンガーに提供された3曲の3曲目で、1821年秋から集中して書かれ、**1822年春**に完成した。
 > - **2楽章構成**。第1楽章はハ短調の序奏付きソナタ形式、第2楽章はハ長調の主題《アリエッタ》と変奏。

@@ -1,5 +1,6 @@
 ---
 title: 音楽用語集
+seo_title: "音楽用語集｜通奏低音・カストラート・十二音技法ほか"
 slug: music-glossary
 section: glossary
 summary: 音楽用語の短い定義。通奏低音、カストラート、オルガヌム、十二音技法など。
@@ -18,7 +19,6 @@ sources:
   - 'Encyclopædia Britannica「basso continuo」 https://www.britannica.com/art/basso-continuo 閲覧日 2026-11-03'
   - 'Encyclopædia Britannica「castrato」 https://www.britannica.com/art/castrato 閲覧日 2026-11-03'
 ---
-
 ソナタ形式・フーガ・対位法・調性・交響曲・協奏曲・オペラ・オーケストラは[形式と概念](/music/concepts/)に個別のページがある。
 
 ## 要点

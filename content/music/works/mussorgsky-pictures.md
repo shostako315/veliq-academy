@@ -1,5 +1,7 @@
 ---
 title: ムソルグスキー 組曲《展覧会の絵》
+seo_title: "ムソルグスキー 組曲《展覧会の絵》の解説"
+description: "プロムナードをはさみながら10の絵を描き、〈キエフの大門〉で終わるピアノ組曲。ハルトマンの遺作展に基づき1874年6月に書かれた。1922年のラヴェルによる管弦楽編曲（約33〜35分）でも知られる。"
 slug: mussorgsky-pictures
 section: works
 summary: 1873年に没した建築家・画家ハルトマンの遺作展に基づき、1874年6月にサンクトペテルブルクで書かれたピアノ組曲。自筆譜は6月22日の日付をもち、スターソフに献呈された。作曲者の生前には出版されず、1886年にリムスキー＝コルサコフの校訂でベッセルから出た。1922年のラヴェルによる管弦楽編曲でも知られる。
@@ -18,7 +20,6 @@ sources:
   - "Mark Pullinger「Mussorgsky's Pictures at an Exhibition (orch Ravel): a guide to the best recordings」, Gramophone, 20 September 2023（1922年10月19日パリ・オペラ座の初演、6年の独占権、ラヴェルの変更、録音）. https://gramophone.co.uk/articles/mussorgsky-s-pictures-at-an-exhibition-orch-ravel-a-guide-to-the-best-recordings（閲覧日 2026-11-07）"
   - "harmonia mundi「Mussorgsky: Pictures at an Exhibition / Schumann: Fantasie」Paul Lewis, HMC902096（各曲の速度表示と演奏時間）. https://harmoniamundi.com/en/albums/pictures-at-an-exhibition（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 1873年に39歳で急死した建築家・画家ヴィクトル・ハルトマンの遺作展（1874年春、サンクトペテルブルク）をもとに、**1874年6月**に書かれた。自筆譜の末尾の日付は**6月22日**。
 > - 10曲の「絵」の間に〈プロムナード〉が挟まる。自筆譜の表紙には「ヴラジーミル・ヴァシーリエヴィチ・スターソフに献呈」「ヴィクトル・ハルトマンの思い出」とある。

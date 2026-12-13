@@ -1,5 +1,6 @@
 ---
 title: 光と影のバロック
+seo_title: "バロック絵画の光と影｜カラヴァッジョとレンブラント"
 slug: baroque-light-and-shadow
 section: western
 summary: 17世紀のカラヴァッジョ、ベラスケス、レンブラントは、深い闇から人物を浮かび上がらせる明暗の対比で、ローマの礼拝堂、マドリードの宮廷、アムステルダムの市民の注文に応えた。
@@ -15,7 +16,6 @@ sources:
   - 'Rijksmuseum「10 things about Rembrandt''s Night Watch」 https://www.rijksmuseum.nl/en/stories/10-things/story/10-things-about-rembrandt-s-night-watch 閲覧日 2026-11-03'
   - 'Rijksmuseum「10 things about the life of Rembrandt」 https://www.rijksmuseum.nl/en/stories/10-things/story/10-things-about-life-rembrandt 閲覧日 2026-11-03'
 ---
-
 ## 要点
 
 - **テネブリズム**は「劇的な効果のために光と闇の極端な対比を用いること」で、カラヴァッジョが導入したとされる

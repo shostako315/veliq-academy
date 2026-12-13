@@ -1,5 +1,7 @@
 ---
 title: チャイコフスキー 交響曲第4番 ヘ短調 作品36
+seo_title: "チャイコフスキー 交響曲第4番 作品36の解説"
+description: "金管のファンファーレの動機で始まり、第3楽章は弦楽器が終始ピッツィカートで弾く。ヘ短調、約40〜45分の交響曲。1878年2月22日（旧暦10日）にモスクワで初演された。"
 slug: tchaikovsky-symphony-4
 section: works
 summary: 1877年春に着手され、1878年1月にサンレモで書き終えられた交響曲。ナジェジダ・フォン・メックに「私の最良の友へ」として献呈された。1878年2月22日（旧暦10日）にモスクワのロシア音楽協会の演奏会で、ニコライ・ルビンシテインの指揮により初演され、1879年にユルゲンソンから出版された。
@@ -19,7 +21,6 @@ sources:
   - "Rob Barnett, Review: Tchaikovsky Symphonies 4–6, Mravinsky（Pristine Audio PASC 396）, MusicWeb International, 2014年2月（1960年9月14・15日ウェンブリー・タウン・ホール録音、DG SLPM 138657、演奏時間42分48秒）. https://www.musicweb-international.com/classrev/2014/Feb14/Tchaikovsky_sys456_PASC396.htm（閲覧日 2026-11-08）"
   - "BBC Music Magazine「These are the 31 greatest classical albums to start your collection」2025年10月9日（ムラヴィンスキーの交響曲第4〜6番、1960年、ロンドンとウィーンで録音、DG）. https://www.classical-music.com/features/recordings/tchaikovsky-symphonies-nos-4-6（閲覧日 2026-11-08）"
 ---
-
 > 要点
 > - **1877年春に着手**し、5月までに3つの楽章の草稿を書き、8月から管弦楽化して、**1878年1月7日（旧暦1877年12月26日）にサンレモで書き終えた**。オペラ《エフゲニー・オネーギン》と並行して書かれた。
 > - パトロンのナジェジダ・フォン・メック（Nadezhda von Meck）に、名を伏せて「私の最良の友へ」として献呈された。

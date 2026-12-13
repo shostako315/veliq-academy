@@ -1,5 +1,6 @@
 ---
 title: "ワインを選ぶ（イタリア語）——ボローニャのエノテカで、土地のワインを選ぶ"
+seo_title: "ワインを選ぶ（イタリア語）｜フレーズと単語"
 slug: it-vino
 section: it
 summary: "エノテカ（ワインの店・バー）では、色と味わいの好みを伝えれば、店の人が土地のワインを選んでくれます。形容詞の語尾の変化に気をつけます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」イタリア語・ワインを選ぶ（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==グラスは <span lang="it">un calice di</span> 〜（脚付きのグラス）/ <span lang="it">un bicchiere di</span> 〜==

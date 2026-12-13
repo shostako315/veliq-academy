@@ -1,5 +1,6 @@
 ---
 title: 《湖畔》——黒田清輝が箱根・芦ノ湖で描いた浴衣の女性
+seo_title: "黒田清輝《湖畔》｜東京国立博物館"
 slug: kuroda-kohan
 section: artworks
 summary: 黒田清輝の《湖畔》（東京国立博物館、重要文化財）。1897年夏、箱根の芦ノ湖畔で、のちに妻となる照子をモデルに描いた油彩画（69.0×84.7cm）。白馬会展と1900年パリ万博での展示、淡い色づかい、どこで見られるかをまとめる。
@@ -21,7 +22,6 @@ sources:
   - '文化遺産オンライン「湖畔〈黒田清輝筆 一八九七年／油絵 麻布〉」 https://online.bunka.go.jp/heritages/detail/198786 閲覧日 2026-11-18'
   - 'ColBase「湖畔」KU-a117 https://colbase.nich.go.jp/collection_items/tnm/KU-a117 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

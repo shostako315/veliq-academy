@@ -1,5 +1,6 @@
 ---
 title: "ホテルにチェックイン（イタリア語）——フィレンツェのホテルで、チェックインと質問"
+seo_title: "ホテルにチェックイン（イタリア語）｜フレーズと単語"
 slug: it-hotel
 section: it
 summary: "チェックインでは、予約の名前と泊数を伝え、身分証を見せたあと、朝食や部屋のことを尋ねます。c'è（〜がある）が使えれば、たいていのことは聞けます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」イタリア語・ホテルにチェックイン（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==予約は <span lang="it">Ho una prenotazione a nome Tanaka.</span>==

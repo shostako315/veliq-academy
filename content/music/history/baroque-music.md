@@ -1,5 +1,7 @@
 ---
 title: バロックの音楽——通奏低音から《音楽の捧げもの》まで
+seo_title: "バロック音楽の歴史｜通奏低音から《音楽の捧げもの》まで"
+description: "1600年頃から1750年頃までのバロック音楽を、通奏低音の理論、モンテヴェルディ、リュリとフランス風序曲、ヴィヴァルディの協奏曲、ライプツィヒのバッハ、ヘンデル、テレマンの順に、時代を追ってたどる。"
 slug: baroque-music
 section: history
 summary: 1600年頃から1750年頃までを、アガッツァーリの通奏低音論、モンテヴェルディの「激しい様式」、シュッツとカリッシミ、フレスコバルディからブクステフーデに至る鍵盤音楽、リュリの楽団とフランス風序曲、クープランの組曲、ビーバーとパーセル、トレッリとヴィヴァルディの協奏曲、ライプツィヒのバッハのカンタータと出版譜、ヘンデルの《アグリッピーナ》、テレマン、ドメニコ・スカルラッティ、クヴァンツとC. P. E. バッハの教本の順にたどる。
@@ -28,9 +30,6 @@ sources:
   - 'Neue Deutsche Biographie「Quantz, Johann Joachim」 https://www.deutsche-biographie.de/sfz75382.html 閲覧日 2026-10-30'
   - 'Carl Philipp Emanuel Bach: The Complete Works, Series VII vol. 1, Introduction（Versuch über die wahre Art das Clavier zu spielen） https://cpebach.org/pdfs/introductions/VII-1-Intro.pdf 閲覧日 2026-10-30'
 ---
-
-
-
 ## 通奏低音——「土台」と「装飾」
 
 数字付き低音による伴奏は、1600年頃から1750年頃までのほぼすべての分野で使われた。その奏法を早い時期に体系立てて説明したのが、アゴスティーノ・アガッツァーリ（Agostino Agazzari）の1607年の論考『低音の上で奏することについて』（Del sonare sopra'l basso）である。アガッツァーリは、合奏に加わる楽器を2つの役割に分けた。[（Wikla, Strunk の英訳による）](https://www.cs.Helsinki.FI/u/wikla/mus/agazzari.html)

@@ -1,5 +1,7 @@
 ---
 title: オルフ 《カルミナ・ブラーナ》
+seo_title: "オルフ《カルミナ・ブラーナ》の解説"
+description: "序と終わりの〈運命の女神、世界の支配者〉が3部の歌をはさむ25曲、約65分の舞台カンタータ。最初の合唱は〈おお、運命の女神よ〉。13世紀の写本の詩により、1937年6月8日にフランクフルトで初演された。"
 slug: orff-carmina-burana
 section: works
 summary: 13世紀の写本「ブラーナ写本」の詩による、独唱・合唱・管弦楽のための舞台カンタータ。1935〜36年に作曲され、1937年6月8日にフランクフルト・アム・マインの歌劇場でベルティル・ヴェッツェルスベルガーの指揮により舞台上演で初演された。序と終わりの〈運命の女神、世界の支配者〉が3部の歌をはさむ25曲からなる。
@@ -22,7 +24,6 @@ sources:
   - "Mark Pullinger / Alexandra Coghlan, „Classics Reconsidered: Orff's Carmina Burana (Eugen Jochum)“, Gramophone, 24 January 2025（ヨッフム盤の演奏者と1967年10月の録音、オルフの承認、ヨッフムの旧録音、プレヴィン1974年、ムーティ1979年、ラトル2004年）. https://gramophone.co.uk/articles/classics-reconsidered-orff-s-carmina-burana-eugen-jochum（閲覧日 2026-11-07）"
   - "Deutsche Grammophon「Carl Orff – Biografie」（出版社への言葉「《カルミナ・ブラーナ》で私の作品集が始まる」）. https://www.deutschegrammophon.com/de/komponist-innen/carl-orff/biografie（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 副題は「楽器の伴奏と魔術的な場面を伴い、独唱と合唱によって歌われる世俗の歌（Cantiones profanae cantoribus et choris cantandae comitantibus instrumentis atque imaginibus magicis）」。舞台での上演を前提にした作品である。
 > - 歌詞は、1803年にベネディクトボイエルン修道院から見つかった13世紀の写本（バイエルン州立図書館 clm 4660）の詩から取られ、ラテン語、中高ドイツ語、古フランス語が混じる。

@@ -1,5 +1,8 @@
 ---
 title: モーツァルト 交響曲第41番 ハ長調 K.551《ジュピター》
+seo_title: "モーツァルト 交響曲第41番《ジュピター》の解説"
+description: "終楽章のコーダで5つの主題が同時に組み合わされる、モーツァルト最後の交響曲。ハ長調、約31分。1788年8月10日にウィーンで完成した。「ジュピター」の名は作曲者の死後に付けられた。"
+aka: ["ジュピター"]
 slug: mozart-symphony-41
 section: works
 summary: 1788年8月10日にウィーンで完成した、モーツァルトの最後の交響曲。同じ夏に書かれた第39番・第40番に続く3曲目で、終楽章のコーダでは冒頭のド・レ・ファ・ミの動機を含む5つの主題が同時に組み合わされる。「ジュピター」の名は作曲者の死後に付けられた。
@@ -22,7 +25,6 @@ sources:
   - "Rob Cowan / James Jolly「Mozart's Symphony No 41, ‘Jupiter’: 10 Great Recordings」, Gramophone, 2021年9月2日. https://gramophone.co.uk/features/article/mozart-s-symphony-no-41-jupiter-10-great-recordings（閲覧日 2026-11-07）"
   - "Review「Mozart Symphonies 40 & 41」（バレンボイム、イギリス室内管弦楽団、終楽章の両半分の反復）, Gramophone. https://gramophone.co.uk/review/mozart-symphonies-40-41（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1788年8月10日**、ウィーンで完成した。同じ夏の第39番 変ホ長調 K.543、第40番 ト短調 K.550 に続く、モーツァルトの最後の交響曲である。
 > - 編成はフルート1、オーボエ2、ファゴット2、ホルン2、トランペット2、ティンパニ、弦楽。クラリネットを含まない。

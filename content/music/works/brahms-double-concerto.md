@@ -1,5 +1,8 @@
 ---
 title: ブラームス ヴァイオリンとチェロのための協奏曲（二重協奏曲） イ短調 作品102
+seo_title: "ブラームス 二重協奏曲（ヴァイオリンとチェロ）作品102"
+description: "ヴァイオリンとチェロを独奏とする3楽章、約33〜35分の協奏曲で、ブラームス最後の管弦楽作品。1887年10月18日、ケルンでヨアヒムとハウスマンの独奏、ブラームスの指揮により初演された。"
+aka: ["二重協奏曲"]
 slug: brahms-double-concerto
 section: works
 summary: 1887年夏にスイスのトゥーン湖畔で書かれた、ブラームス最後の管弦楽作品。1887年10月18日にケルンのギュルツェニヒで、ヨーゼフ・ヨアヒムとロベルト・ハウスマンの独奏、ブラームスの指揮により初演され、1888年5〜6月にジムロックから出版された。印刷譜に正式な献辞は無い。
@@ -21,7 +24,6 @@ sources:
   - 'Alexis Lawler, Oistrakh, Rostropovich, and Szell, oh my!, The Cleveland Orchestra（2016年2月18日）. https://www.clevelandorchestra.com/posts/oistrakh-rostropovich-and-szell-oh-my（閲覧日 2026-10-30）'
   - 'Gramophone「The 50 best Johannes Brahms albums」（2023年1月1日）. https://gramophone.co.uk/articles/the-50-best-johannes-brahms-albums（閲覧日 2026-10-30）'
 ---
-
 ## 成立
 
 ### ハウスマンの依頼

@@ -1,5 +1,7 @@
 ---
 title: マーラー 大地の歌（テノールとアルト〔またはバリトン〕と管弦楽のための交響曲）
+seo_title: "マーラー《大地の歌》の解説"
+description: "ベートゲの詩集『中国の笛』による、テノールとアルト（またはバリトン）独唱と管弦楽のための6楽章、約60〜65分の作品。主に1908年夏に書かれ、マーラーの死後の1911年11月20日に初演された。"
 slug: mahler-das-lied
 section: works
 summary: ハンス・ベートゲの詩集『中国の笛』（1907年）による、テノールとアルト（またはバリトン）独唱と管弦楽のための6楽章の作品。主に1908年夏にトーブラッハで書かれ、1909年に総譜が完成した。初演はマーラーの死後の1911年11月20日、ミュンヘンでブルーノ・ワルターの指揮による。
@@ -20,7 +22,6 @@ sources:
   - "John Quinn, Review: Mahler, Das Lied von der Erde（Klemperer, Warner Classics 2564607598）, MusicWeb International（録音日と録音場所）. https://musicwebinternational.com/?p=39243（閲覧日 2026-11-07）"
   - "Pristine Classical, „WALTER Das Lied von der Erde (1952) - PASC109“. https://pristineclassical.com/products/pasc109（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **ハンス・ベートゲ（Hans Bethge）の詩集『中国の笛』（1907年）の唐詩の翻案に、マーラーがさらに手を加えた詩による6楽章の作品**。テノールとアルト（またはバリトン）が楽章ごとに交互に歌う。
 > - **主に1908年夏、トーブラッハ近くの作曲小屋で書かれた**。最後のスケッチは1908年9月1日に終わり、総譜は1909年に完成した。題扉には「交響曲（Eine Symphonie）」とある。

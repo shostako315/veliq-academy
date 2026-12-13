@@ -1,5 +1,7 @@
 ---
 title: ブラームス 交響曲第3番 ヘ長調 作品90
+seo_title: "ブラームス 交響曲第3番 作品90の解説"
+description: "管楽器が示す3音の動機で始まる、ヘ長調・約35分の交響曲。第3楽章 Poco allegretto はハ短調。1883年夏にヴィースバーデンで作曲され、同年12月2日にウィーンで初演された。"
 slug: brahms-symphony-3
 section: works
 summary: 1883年の夏にヴィースバーデンで作曲された交響曲。1883年12月2日にウィーン楽友協会大ホールでハンス・リヒター指揮のウィーン・フィルハーモニーにより初演され、1884年5月にジムロックから出版された。
@@ -19,7 +21,6 @@ sources:
   - '録音データ：MusicWeb International（Toscanini PASC349 評 2013年8月／Furtwängler PASC456 評 2016年3月／Klemperer EMI 5 62742 2 評 2004年3月／Mackerras Telarc CD-80465 評 2005年11月）（閲覧日 2026-10-29）'
   - 'Ralph Moore, Review: Toscanini conducts Brahms, Complete Symphonies（Pristine PASC349）, MusicWeb International, August 2013. https://musicweb-international.com/classrev/2013/Aug13/Brahms_sys_PASC349.htm（閲覧日 2026-10-29）'
 ---
-
 ## 成立
 
 ### ヴィースバーデンの夏（1883年）

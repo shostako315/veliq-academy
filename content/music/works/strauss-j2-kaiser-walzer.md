@@ -1,5 +1,7 @@
 ---
 title: ヨハン・シュトラウス2世 ワルツ《皇帝円舞曲》作品437
+seo_title: "ヨハン・シュトラウス2世 ワルツ《皇帝円舞曲》"
+description: "行進曲の速さの導入、5つのワルツ、コーダからなるワルツ。1889年に書かれ、同年10月21日にベルリンで初演された。1925年にシェーンベルクが室内楽用に編曲している。"
 slug: strauss-j2-kaiser-walzer
 section: works
 summary: 1889年に書かれ、同年10月21日にベルリンで初演されたヨハン・シュトラウス2世のワルツ。同年ベルリンのジムロックから出版された。行進曲の速さの導入、5つのワルツ、コーダからなる。1925年にシェーンベルクが室内楽用に編曲している。
@@ -15,7 +17,6 @@ sources:
   - "Paul Serotsky, programme note「Johann Strauss II: Emperor Waltz」MusicWeb International（フランツ・ヨーゼフに敬意を表した曲とする説明、2/4拍子の行進曲風の導入、チェロの独奏から第1ワルツへ、金管の主題、結びの扱い）. https://musicweb-international.com/programme_notes/jstrauss_empwltz.htm（閲覧日 2026-11-18）"
   - "Arnold Schönberg Center「Waltzes by Johann Strauss」（シェーンベルクの《皇帝円舞曲》の編曲1925年、フルート・クラリネット・弦楽四重奏・ピアノ、ショット社）. https://schoenberg.at/en/schoenberg/kompositionen/waltzes-by-johann-strauss（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - 1889年の作。IMSLP の作品情報は、初演を**1889年10月21日、ベルリン**とし、同年ベルリンのジムロック（Simrock）から出版されたとしている。
 > - 行進曲の速さ（Langsames Marschtempo）の導入で始まり、5つのワルツとコーダが続く。

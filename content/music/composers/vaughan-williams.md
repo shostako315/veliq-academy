@@ -1,5 +1,7 @@
 ---
 title: レイフ・ヴォーン・ウィリアムズ
+seo_title: "ヴォーン・ウィリアムズ（1872–1958）｜《揚げひばり》"
+description: "交響曲9曲、《トマス・タリスの主題による幻想曲》、《揚げひばり》を書いたイギリスの作曲家。800を超える民謡を採集し、『イングリッシュ・ヒムナル』の音楽編集を務めた。1958年にロンドンで没した。"
 slug: vaughan-williams
 section: composers
 summary: 1872年10月12日にグロスターシャーのダウン・アンプニーで生まれ、1958年8月26日にロンドンで没したイギリスの作曲家。800を超える民謡を採集し、『イングリッシュ・ヒムナル』（1906年）の音楽編集を務めた。交響曲9曲、《トマス・タリスの主題による幻想曲》（1910年）、《揚げひばり》、オペラ《天路歴程》などを書き、1935年にメリット勲章を受けた。
@@ -16,7 +18,6 @@ sources:
   - "YourClassical, Composers Datebook「Vaughan Williams at Westminster」（1958年9月19日の葬儀、本人の指示による音楽、BBCの生中継）. https://yourclassical.org/episode/2020/09/19/vaughan-williams-at-westminster（閲覧日 2026-11-07）"
   - "Byron Adams, American Symphony Orchestra, Concert notes「Ralph Vaughan Williams, A Sea Symphony」（作曲1903〜09年、1910年10月12日リーズ音楽祭で作曲者の指揮、ラッセルの勧めによるホイットマン）. https://americansymphony.org/concert-notes/ralph-vaughan-williams-a-sea-symphony/（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1872年10月12日ダウン・アンプニー生まれ、1958年8月26日ロンドン没**。父は村の牧師、母はウェッジウッド家の出身。
 > - 王立音楽大学でパリーとスタンフォードに、ケンブリッジ大学で学び、ベルリンでブルッフ、パリでラヴェルに師事した。

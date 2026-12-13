@@ -1,5 +1,7 @@
 ---
 title: プッチーニ オペラ《ラ・ボエーム》
+seo_title: "プッチーニ オペラ《ラ・ボエーム》の解説"
+description: "屋根裏部屋、カフェ・モミュス、アンフェール関所と舞台が移る4幕のオペラ。ロドルフォのアリア〈冷たい手を〉を含む。1896年2月1日、トリノのレージョ劇場でトスカニーニの指揮により初演された。"
 slug: puccini-boheme
 section: works
 summary: アンリ・ミュルジェールの『ボヘミアン生活の情景』に基づき、イッリカとジャコーザの台本で書かれた4幕のオペラ。1896年2月1日にトリノのレージョ劇場で、アルトゥーロ・トスカニーニの指揮により初演された。
@@ -19,7 +21,6 @@ sources:
   - "Göran Forsling, Review: Puccini La Bohème, Karajan, MusicWeb International, 2008（ベルリンのイエス・キリスト教会での録音、ビーチャム盤の成立、効果音）. https://www.musicweb-international.com/classrev/2008/oct08/puccini_boheme_4780254.htm（閲覧日 2026-11-07）"
   - "Encyclopedia.com（Baker's Biographical Dictionary of Musicians）「Puccini」（《マノン・レスコー》と《ラ・ボエーム》の初演がともに2月1日、トリノのレージョ劇場）. https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/puccini（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 原作はアンリ・ミュルジェール（Henri Murger）の『ボヘミアン生活の情景』。台本はルイージ・イッリカ（Luigi Illica）とジュゼッペ・ジャコーザ（Giuseppe Giacosa）。プッチーニの4作目のオペラである。
 > - 1896年2月1日、トリノのレージョ劇場で、アルトゥーロ・トスカニーニ（Arturo Toscanini）の指揮により初演された。3年前の同じ日、同じ劇場で《マノン・レスコー》が初演されている。

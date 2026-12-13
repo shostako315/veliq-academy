@@ -1,5 +1,7 @@
 ---
 title: パウル・ヒンデミット
+seo_title: "ヒンデミット（1895–1963）｜交響曲《画家マティス》"
+description: "交響曲《画家マティス》、オペラ《カルディヤック》、ピアノ曲《ルードゥス・トナーリス》、理論書『作曲の手引き』を残した作曲家・ヴィオラ奏者。ナチス政権下で演奏を禁じられ、1938年に亡命した。"
 slug: hindemith
 section: composers
 summary: 1895年にハーナウで生まれ、1963年にフランクフルト・アム・マインで没したドイツ出身の作曲家・ヴィオラ奏者・指揮者・教育者。1927年からベルリン高等音楽学校で作曲を教え、ナチス政権下で作品の演奏を禁じられて1938年に亡命し、1940〜53年にイェール大学、1951年からチューリヒ大学で教えた。交響曲《画家マティス》、オペラ《カルディヤック》、ピアノ曲《ルードゥス・トナーリス》、理論書『作曲の手引き』がある。
@@ -19,7 +21,6 @@ sources:
   - "Erik Levi, „A guide to Hindemith's Mathis der Maler Symphony and its best recordings“, BBC Music Magazine（classical-music.com）, 24 July 2023（1934年11月のフルトヴェングラーの新聞記事、12月のゲッベルスの非難）. https://classical-music.com/features/recordings/hindemiths-mathis-der-maler-symphony-guide-best-recordings（閲覧日 2026-11-07）"
   - "Rob Barnett, Review: Paul Hindemith conducts Hindemith（DG 474 770-2）, MusicWeb International, January 2004（1954〜57年ベルリン＝ダーレムのイエス・キリスト教会での録音、収録曲と年）. https://musicweb-international.com/classrev/2004/Jan04/Hindemith_DG.htm（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1895年11月16日ハーナウ生まれ、1963年12月28日フランクフルト・アム・マイン没**。フランクフルトのホーホ音楽院で学び、1915〜23年にフランクフルト歌劇場管弦楽団のコンサートマスターを務めた。
 > - 1922〜29年に**アマール四重奏団**のヴィオラ奏者。1927年からベルリン高等音楽学校で作曲を教えた。

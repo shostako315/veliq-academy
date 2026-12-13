@@ -1,5 +1,7 @@
 ---
 title: ブラームス ハンガリー舞曲集
+seo_title: "ブラームス ハンガリー舞曲集の解説"
+description: "ピアノ連弾のための21曲の舞曲集。管弦楽版は第1・3・10番をブラームス自身が、ほかの曲はドヴォルザークらが編曲した。最初の10曲は1869年に出版された。"
 slug: brahms-hungarian-dances
 section: works
 summary: ブラームスがピアノ連弾のために編曲した21曲の舞曲集。最初の10曲は1869年に出版された。1853年にヴァイオリン奏者エデ・レメーニの伴奏者として演奏旅行したときに、ハンガリーのロマの音楽を知ったことがもとになっている。管弦楽版は、第1・3・10番をブラームス自身が、ほかの曲はドヴォルザークらが編曲した。
@@ -12,7 +14,6 @@ sources:
   - "Program note「Three Hungarian Dances (No. 1 in G minor; No. 6 in D major; No. 5 in G minor)」Los Angeles Philharmonic / Hollywood Bowl（1853年のレメーニとの演奏旅行、ロマの音楽、旋律がブラームスの作でもハンガリーのものでもないこと、ピアノ連弾版と1869年の最初の10曲、全21曲、第1・3・10番のブラームス自身の管弦楽化、ドヴォルザークなどの編曲、第5・6番のアルベルト・パーロウの編曲、作曲1869年、3曲で約10分、編成、ロサンゼルス・フィルでの初演奏）. https://www.hollywoodbowl.com/musicdb/pieces/4240/three-hungarian-dances-no-1-in-g-minor-no-6-in-d-major-no-5-in-g-minor（閲覧日 2026-11-18）"
   - "Antonín Dvořák（チェコのドヴォルザーク協会のサイト）「Slavonic Dances, series I, Op. 46, B83」（ジムロックが《ハンガリー舞曲》に並ぶ舞曲集を求めたこと、既存の民謡を使ったブラームスと自作の主題によるドヴォルザークの違い）. https://www.antonin-dvorak.cz/en/work/slavonic-dances-series-1/（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - 1853年、ブラームスはハンガリー出身のヴァイオリン奏者エデ・レメーニ（Ede Reményi）の伴奏者として演奏旅行し、レメーニがよく弾いたロマの音楽を知った。
 > - ピアノ連弾のために編曲し、**最初の10曲を1869年**に出版した。最終的に21曲になった。

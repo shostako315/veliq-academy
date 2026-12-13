@@ -1,5 +1,6 @@
 ---
 title: 海外の美術館と名品
+seo_title: "海外の美術館と名品｜オルセー美術館・プラド美術館ほか"
 slug: world-museums
 section: museums
 summary: パリのオルセー美術館、マドリードのプラド美術館、ニューヨーク近代美術館、ロンドンのナショナル・ギャラリーには、美術史の教科書に載る作品が集まっている。
@@ -21,7 +22,6 @@ sources:
   - 'The National Gallery, London「Jan van Eyck, The Arnolfini Portrait」NG186 https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait 閲覧日 2026-11-03'
   - 'Museo Nacional del Prado, The Collection「Las Meninas」（王室コレクションの来歴） https://www.museodelprado.es/en/the-collection/art-work/las-meninas/9fdc7800-9ade-48b0-ab8b-edee94ea877f 閲覧日 2026-11-03'
 ---
-
 ## 要点
 
 - **オルセー美術館**（パリ）の建物は、ヴィクトル・ラルーが設計して1900年に完成した**鉄道駅**（ホテル併設）で、1986年に美術館として開館した。収蔵は主に1848年から1914年までのフランスの作品

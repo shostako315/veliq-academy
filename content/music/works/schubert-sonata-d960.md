@@ -1,5 +1,7 @@
 ---
 title: シューベルト ピアノ・ソナタ 変ロ長調 D960
+seo_title: "シューベルト ピアノ・ソナタ 変ロ長調 D960の解説"
+description: "シューベルト最後のピアノ・ソナタ。変ロ長調、4楽章、約40分。第2楽章は嬰ハ短調。1828年9月26日に書き上げられたとされ、死後にウィーンのディアベッリから出版された。"
 slug: schubert-sonata-d960
 section: works
 summary: 1828年に作曲されたシューベルト最後のピアノ・ソナタ。ハ短調 D958、イ長調 D959 とともに晩年の3つのソナタをなし、1828年9月26日に書き上げられたとされる。フンメルに献呈する予定だったが、死後の1838年（1839年とする資料もある）にウィーンのディアベッリから出版された際、ロベルト・シューマンに献呈された。
@@ -17,7 +19,6 @@ sources:
   - "Gilead Bar-Elli, „Schubert – Piano Sonata in B-flat major, opus posthumous D.960: Faces of musical ambivalence and their meaning“, lecture notes, Jerusalem, July 2012（完成時期、1838年のディアベッリ版、生前に出版されたソナタの数、友人への演奏の伝えへの疑問、楽章の調と形式、第1楽章・第4楽章の小節番号、自筆譜のトリルの書き方とシフの指摘、トーヴィ、シャウフラー、シュナーベル）. https://openscholar.huji.ac.il/sites/default/files/gileadbar-elli/files/schubertd960_1.pdf（閲覧日 2026-11-07）"
   - "„Schubert: the 50 greatest recordings“, Gramophone, 1 January 2023（ツィマーマン、シュナーベル、シフ、ケンプの録音）. https://gramophone.co.uk/feature/the-50-greatest-schubert-recordings（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 1828年夏から書かれた晩年の3つのソナタ（ハ短調 D958、イ長調 D959、変ロ長調 D960）の最後の曲で、1828年9月26日に書き上げられたとされる。
 > - 4楽章構成。第1楽章は Molto moderato、第2楽章は嬰ハ短調の Andante sostenuto。第1楽章の主題の終わりに、低音で弱音のトリルが置かれる。

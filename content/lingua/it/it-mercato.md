@@ -1,5 +1,6 @@
 ---
 title: "買い物（市場）（イタリア語）——ボローニャの市場で、生ハムと果物を買う"
+seo_title: "買い物（市場）（イタリア語）｜フレーズと単語"
 slug: it-mercato
 section: it
 summary: "市場や食料品店では、量り売りの単位と、店の人に選んでもらう作法を知っておくと気持ちよく買えます。un etto（100グラム）は毎日のように使う言葉です。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」イタリア語・買い物（市場）（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==量は <span lang="it">un etto</span>（100グラム）、<span lang="it">mezzo chilo</span>（500グラム）で頼む==

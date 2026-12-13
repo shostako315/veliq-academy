@@ -1,5 +1,7 @@
 ---
 title: ベートーヴェン 弦楽四重奏曲第14番 嬰ハ短調 作品131
+seo_title: "ベートーヴェン 弦楽四重奏曲第14番 作品131の解説"
+description: "7楽章からなる約44分の弦楽四重奏曲。第1楽章は嬰ハ短調のフーガで、4つの楽器が順に主題を出す。1826年前半に作曲され、作曲者の没後の1827年に出版された。"
 slug: beethoven-quartet-op131
 section: works
 summary: 1826年前半に作曲され、同年6月頃に完成した7楽章の弦楽四重奏曲。1826年8月12日にマインツのショット社へ送られ、作曲者の没後の1827年にパート譜、同年5月に総譜が出版された。甥カールの入隊を引き受けたシュトゥッターハイム男爵に献呈。
@@ -18,7 +20,6 @@ sources:
   - "Peter Quantrill / Richard Bratby, „Classics Reconsidered: the Takács Quartet’s late Beethoven String Quartets“, Gramophone, 11 December 2023（タカーチ四重奏団の録音2003〜04年、デッカ、団員）. https://gramophone.co.uk/articles/classics-reconsidered-the-takacs-quartet-s-late-beethoven-string-quartets（閲覧日 2026-11-07）"
   - "Tully Potter, „Icons: The Busch Quartet“, Gramophone, 21 March 2016（ブッシュ四重奏団の成り立ちと団員、1932年9月からのアビー・ロードでのHMV録音、作品131の録音への言及）. https://gramophone.co.uk/features/article/icons-the-busch-quartet（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1826年前半**に作曲され、**6月頃**に完成した。ゴリツィン侯の委嘱による3曲を書き終えた後の作品である。
 > - **7楽章**を切れ目なく演奏するよう書かれている。第1楽章は嬰ハ短調のフーガで、終楽章は同じ嬰ハ短調に戻る。

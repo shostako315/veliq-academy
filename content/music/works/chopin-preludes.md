@@ -1,5 +1,7 @@
 ---
 title: ショパン 24の前奏曲 作品28
+seo_title: "ショパン 24の前奏曲 作品28（雨だれ）の解説"
+description: "24曲のピアノ曲集。全曲で約35分。第15番 変ニ長調は「雨だれ」の通称で呼ばれる。1838〜39年の冬にマヨルカ島で仕上げられ、1839年にパリとライプツィヒで出版された。"
 slug: chopin-preludes
 section: works
 summary: 一部は1830年代にさかのぼり、1838〜39年の冬にマヨルカ島で仕上げられた24曲のピアノ曲集。1839年1月22日にショパンがプレイエルに完成を知らせ、同年8月にパリのカトラン、9月にライプツィヒのブライトコップフ・ウント・ヘルテルから出版された。献呈はフランス版・英国版がカミーユ・プレイエル、ドイツ版がヨーゼフ・クリストフ・ケスラー。
@@ -20,7 +22,6 @@ sources:
   - "John Leeman, Review: Chopin Preludes Op. 28 / Sonata No. 2, Martha Argerich, DG 463 663-2, MusicWeb International, 2002. https://musicweb-international.com/classrev/2002/jun02/CHOPIN_Preludes_Son2_Argerich.htm（閲覧日 2026-11-08）"
   - "Biblioteka Narodowa, „Historical interpretations of Fryderyk Chopin works“, Preludes Op. 28（ブゾーニの第5番、1923年、Duo-Art ピアノロール、Nimbus NI 8810）. https://bn.org.pl/chopin/index.php/en/catalog/26（閲覧日 2026-11-08）"
 ---
-
 > **要点**
 > - ハ長調とイ短調から始め、5度ずつ上がる長調とその平行短調を交互に並べて、24の調すべてを1曲ずつ使う。
 > - 一部は1830年代前半にさかのぼる可能性があり、1838年11月から滞在したマヨルカ島で仕上げられた。1839年1月22日、ショパンはプレイエルに、プレイエルのピアノで前奏曲を書き終えたと書いている。

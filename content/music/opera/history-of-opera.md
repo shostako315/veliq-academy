@@ -1,5 +1,7 @@
 ---
 title: オペラの歴史——フィレンツェのカメラータから20世紀まで
+seo_title: "オペラの歴史｜フィレンツェのカメラータから20世紀まで"
+description: "1600年前後のフィレンツェでの最初のオペラから、ヴェネツィアの公開劇場、グルックの改革、モーツァルト、ベルカント、ヴェルディ、ワーグナー、プッチーニ、20世紀の作品、日本での受容までを、初演年と初演劇場を添えてたどる。"
 slug: history-of-opera
 section: opera
 summary: 1600年前後のフィレンツェでの最初のオペラから、ヴェネツィアの公開劇場、リュリの音楽悲劇、オペラ・セリアとインテルメッゾ、ブフォン論争、グルックの改革、モーツァルト、ベルカント、ヴェルディ、ワーグナーとバイロイト、ヴェリズモとプッチーニ、ロシア、R. シュトラウス、20世紀の作品、歌劇場の制度、日本での受容までを、初演年と初演劇場を添えて時代順にたどる。
@@ -66,7 +68,6 @@ sources:
   - 'Opera Europa「Tokyo Nikikai Opera Foundation」 https://opera-europa.org/de/node/6576 閲覧日 2026-10-29'
   - 'Google Arts & Culture（新国立劇場）「Exploring the History of the New National Theatre, Tokyo」 https://artsandculture.google.com/story/yQXBz66hhvvYtA 閲覧日 2026-10-29'
 ---
-
 ## 前史——フィレンツェの宮廷とカメラータ
 
 オペラの直接の祖先とされる催しは16世紀のイタリアに現れた。1589年、トスカーナ大公フェルディナンド1世・デ・メディチの婚礼を祝う祝典の締めくくりに、劇の幕間に上演する大規模な「インテルメディオ」が制作され、バルディ（Giovanni de' Bardi）がこれを率いた。このとき携わった人々の一部が、約10年後のフィレンツェでの最初のオペラ上演に加わった。[（Britannica）](https://www.britannica.com/art/opera-music)

@@ -1,5 +1,6 @@
 ---
 title: エゴン・シーレ——クリムトに出会い28歳で没したウィーンの画家
+description: "エゴン・シーレ（1890–1918）の生涯を年表で追い、クリムトとの出会い、1912年の《ほおずきの実のある自画像》、1918年の分離派展での成功とスペイン風邪による死、ウィーンで作品を見られる場所をまとめる。"
 slug: schiele
 section: artists
 summary: エゴン・シーレ（1890–1918）の生涯を年表で追い、ウィーン美術アカデミーでの学びとクリムトとの出会い、新芸術家集団の結成、1912年の《ほおずきの実のある自画像》、1918年の分離派展での成功とスペイン風邪による死、ウィーンで作品を見られる場所をまとめる。
@@ -14,7 +15,6 @@ sources:
   - 'Encyclopaedia Britannica「Egon Schiele」 https://www.britannica.com/biography/Egon-Schiele 閲覧日 2026-11-18'
   - 'Leopold Museum「Self-Portrait with Chinese Lantern Plant」Inv. 454 https://onlinecollection.leopoldmuseum.org/en/object/528-self-portrait-with-chinese-lantern-plant/ 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

@@ -1,5 +1,7 @@
 ---
 title: 《落穂拾い》——ミレーが描いた、収穫の済んだ畑で穂を拾う3人の女性
+seo_title: "ミレー《落穂拾い》｜オルセー美術館"
+description: "ジャン＝フランソワ・ミレーの《落穂拾い》（1857年、オルセー美術館）。収穫後の畑で残った穂を拾う3人の女性を描いた油彩画（83.5×110.0cm）。"
 slug: millet-gleaners
 section: artworks
 summary: ジャン＝フランソワ・ミレーの《落穂拾い》（1857年、オルセー美術館）。収穫後の畑で残った穂を拾う3人の女性を描いた油彩画（83.5×110.0cm）。前景の3人の動き、遠くの収穫、馬上の人物、1857年のサロン、来歴、東京での展示（東京都美術館、2027年3月28日まで）をまとめる。
@@ -26,7 +28,6 @@ sources:
   - 'Google Arts & Culture（ゴッホ《昼寝（ミレーによる）》） https://artsandculture.google.com/asset/LwFmpmDARcicFQ 閲覧日 2026-11-24'
   - 'France.fr（オルセー美術館展の紹介） https://www.france.fr/ja/article/enewsgp2610-exppoorsay/ 閲覧日 2026-11-24'
 ---
-
 ## 要点
 
 > 要点

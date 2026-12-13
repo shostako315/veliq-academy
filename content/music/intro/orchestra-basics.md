@@ -1,5 +1,7 @@
 ---
 title: オーケストラの楽器と並び
+seo_title: "オーケストラの楽器の配置と種類｜弦・木管・金管・打楽器"
+description: "オーケストラは弦・木管・金管・打楽器の4つのグループからなり、音の小さい弦楽器が前、音の大きい金管と打楽器が後ろに座る。今多い配置と対向配置を図で示し、チューニングとコンサートマスターの役割も説明する。"
 slug: orchestra-basics
 section: intro
 order: 1
@@ -21,7 +23,6 @@ sources:
   - 'Britannica Students「orchestra」（19世紀初めの木管の二管、マーラーとブルックナーによる拡大） https://kids.britannica.com/students/article/orchestra/276204 閲覧日 2026-11-04'
   - 'Encyclopædia Britannica「Symphony No. 8 in E-flat Major」（1910年9月12日ミュンヘン初演、1,028人） https://www.britannica.com:443/topic/Symphony-No-8-in-E-flat-Major 閲覧日 2026-11-04'
 ---
-
 オーケストラ（管弦楽団）は、**弦楽器・木管楽器・金管楽器・打楽器**の4つのグループでできている。舞台の上では、音の小さい弦楽器が指揮者の近くに、音の大きい金管楽器と打楽器が奥に座る。この記事では、楽器の顔ぶれ、舞台での並び、演奏が始まるまでの流れを順に説明する。
 
 ## 要点
@@ -31,7 +32,7 @@ sources:
 > - 今の演奏会で多い並びは、指揮者の左から第1ヴァイオリン、第2ヴァイオリン、ヴィオラ、チェロ。第1と第2のヴァイオリンを左右に分ける「対向配置」もある。
 > - 演奏の前には、オーボエが出す「ラ」の音に全員が音の高さをそろえる（チューニング）。
 
-## 楽器の4つのグループ
+## オーケストラの楽器の種類——4つのグループ
 
 楽器は、音の出し方でグループに分かれる。
 
@@ -58,11 +59,11 @@ sources:
 
 ティンパニは音の高さを変えられる太鼓で、古典派の交響曲から使われている。大太鼓、シンバル、トライアングルは、18世紀にトルコの軍楽を真似る形でオーケストラに入った。ハイドンの交響曲第100番《軍隊》（1794年ロンドン初演）は、この3つを加えた早い例である。[（Boston Symphony Orchestra）](https://www.bso.org/works/symphony-100-military)
 
-## 舞台での並び
+## 楽器の配置——舞台での並び
 
 <figure style="margin:8px 0 20px"><svg viewBox="0 0 360 250" width="100%" role="img" aria-label="オーケストラの並びの例。指揮者の前、左から第1ヴァイオリン、第2ヴァイオリン、ヴィオラ、チェロ。チェロの後ろにコントラバス。弦楽器の後ろに木管楽器、その後ろに金管楽器、いちばん奥にティンパニと打楽器" style="display:block;height:auto;max-width:520px;margin:0 auto"><g font-size="12" text-anchor="middle" fill="#1A1A1A"><rect x="100" y="14" width="160" height="34" rx="4" fill="#EDEDED"/><text x="180" y="35">ティンパニ・打楽器</text><rect x="60" y="54" width="240" height="34" rx="4" fill="#EDEDED"/><text x="180" y="75">金管楽器</text><rect x="98" y="94" width="168" height="34" rx="4" fill="#EDEDED"/><text x="182" y="115">木管楽器</text><rect x="270" y="94" width="80" height="34" rx="4" fill="#EDEDED"/><text x="310" y="115">コントラバス</text><rect x="10" y="134" width="84" height="40" rx="4" fill="#E2E2E2"/><text x="52" y="151">第1</text><text x="52" y="166">ヴァイオリン</text><rect x="98" y="134" width="82" height="40" rx="4" fill="#E2E2E2"/><text x="139" y="151">第2</text><text x="139" y="166">ヴァイオリン</text><rect x="184" y="134" width="82" height="40" rx="4" fill="#E2E2E2"/><text x="225" y="158">ヴィオラ</text><rect x="270" y="134" width="80" height="40" rx="4" fill="#E2E2E2"/><text x="310" y="158">チェロ</text><circle cx="180" cy="200" r="8" fill="#1A1A1A"/><text x="180" y="226">指揮者</text><text x="180" y="244" fill="#6B6B6B" font-size="10">客席</text></g></svg></figure>
 
-### 今多い並び
+### 今多い配置
 
 今の演奏会で多いのは、指揮者の左から**第1ヴァイオリン、第2ヴァイオリン、ヴィオラ、チェロ**と、音の高い順に並べる形である。コントラバスはチェロの後ろに立つ。弦楽器の後ろの中央に木管楽器、その後ろに金管楽器、いちばん奥に打楽器が並ぶ。[（Classic FM）](https://www.classicfm.com/discover-music/orchestra-layout-explained/)
 
@@ -70,7 +71,7 @@ sources:
 
 この並びは、1920年代にフィラデルフィア管弦楽団の指揮者ストコフスキー（Leopold Stokowski）が広めた。ヴァイオリン同士がお互いの音を聞きやすいように、弦楽器を左から高い順にまとめた。アメリカで広く採用され、イギリスでも指揮者ヘンリー・ウッド（Henry Wood）が同じ並びを好んだ。[（Jacksonville Symphony）](https://www.jaxsymphony.org/musical-chairs-why-orchestras-sit-the-way-they-do/)
 
-### 対向配置
+### 対向配置——第2ヴァイオリンを右に置く
 
 18世紀から19世紀には、**第1ヴァイオリンを指揮者の左、第2ヴァイオリンを右**に向かい合わせて置くのがふつうだった。これを**対向配置**（ドイツ式配置）と呼ぶ。2つのヴァイオリンのパートが左右で受け答えするように聞こえる。ベートーヴェンの交響曲や、チャイコフスキーの交響曲第6番《悲愴》（1893年）は、この並びを前提に書かれていると考えられている。[（Jacksonville Symphony）](https://www.jaxsymphony.org/musical-chairs-why-orchestras-sit-the-way-they-do/)
 
@@ -84,7 +85,7 @@ sources:
 
 どの並びを選ぶかは指揮者と曲目で決まる。演奏会の日は、まずヴァイオリンが左右どちらにいるかを見ると、その日の並びが分かる。
 
-## 演奏が始まるまで
+## 演奏が始まるまで——入場とチューニング
 
 1. **楽員が入場して席に着く。**
 2. **コンサートマスターが入場する。** コンサートマスターは第1ヴァイオリンの首席奏者で、指揮者のすぐ左の席に座る。指揮者と楽員の間に立ってオーケストラをまとめ、チューニングを先導する。[（Berklee College of Music）](https://www.berklee.edu/career-pathways/concertmaster)

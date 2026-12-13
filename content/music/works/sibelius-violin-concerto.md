@@ -1,5 +1,7 @@
 ---
 title: シベリウス ヴァイオリン協奏曲 ニ短調 作品47
+seo_title: "シベリウス ヴァイオリン協奏曲 作品47の解説"
+description: "弦のトレモロの上に独奏ヴァイオリンが入って始まる、ニ短調・約30〜32分の協奏曲。シベリウスが書いた唯一の協奏曲で、1904年の初稿を改訂し、改訂稿は1905年10月19日にベルリンで初演された。"
 slug: sibelius-violin-concerto
 section: works
 summary: シベリウスが書いた唯一の協奏曲。1903〜04年に作曲され、1904年2月8日にヘルシンキでヴィクトル・ノヴァーチェクの独奏、作曲者の指揮により初演された。シベリウスはこの初稿を引き下げて1905年に改訂し、改訂稿は1905年10月19日にベルリンでカレル・ハリーシュの独奏、リヒャルト・シュトラウスの指揮により初演された。1905年にベルリンのリーナウ社から出版され、フランツ・フォン・ヴェチェイに献呈された。
@@ -25,7 +27,6 @@ sources:
   - 'Andrew Mellor, Leonidas Kavakos on his ever-deepening relationship with the Sibelius concerto, The Strad, 2016年1月号. https://thestrad.com/artists/leonidas-kavakos-on-his-ever-deepening-relationship-with-the-sibelius-concerto/7593.article（閲覧日 2026-10-30）'
   - 'Richard S. Ginell, Fire and ice: the best recordings of the Sibelius Violin Concerto, The Strad（2007）. https://www.thestrad.com/reviews/fire-and-ice-the-best-recordings-of-the-sibelius-violin-concerto/7351.article（閲覧日 2026-10-30）'
 ---
-
 ## 成立
 
 ### ヴァイオリン奏者としてのシベリウス

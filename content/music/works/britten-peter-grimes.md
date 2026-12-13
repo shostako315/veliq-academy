@@ -1,5 +1,7 @@
 ---
 title: ブリテン オペラ《ピーター・グライムズ》作品33
+seo_title: "ブリテン オペラ《ピーター・グライムズ》の解説"
+description: "クラッブの詩《町》に基づく、プロローグと3幕、約2時間30分のオペラ。演奏会用の組曲もある。1945年6月7日、ロンドンのサドラーズ・ウェルズ劇場でグッドールの指揮により初演された。"
 slug: britten-peter-grimes
 section: works
 summary: ジョージ・クラッブの詩《町》（1810年）に基づき、モンタギュー・スレイターが台本を書いたプロローグと3幕のオペラ。クーセヴィツキー音楽財団の委嘱で1944年に作曲が始まり、1945年2月10日に総譜が完成した。1945年6月7日、ロンドンのサドラーズ・ウェルズ劇場でレジナルド・グッドールの指揮により初演された。
@@ -21,7 +23,6 @@ sources:
   - "„The Gramophone Collection: Britten's Peter Grimes“, Gramophone（1948年の抜粋録音、1958年のブリテン指揮デッカ盤、1969年の BBC テレビ映画、1978年デイヴィス盤、ハイティンク、ヒコックス、ウィグルスワース、LSO Live、映像の各盤、推薦盤）. https://gramophone.co.uk/articles/the-gramophone-collection-britten-s-peter-grimes（閲覧日 2026-11-08）"
   - "Britten Pears Arts Catalogue, programme「Britten, Peter Grimes, Sadler's Wells, London」7 Jun 1945（サドラーズ・ウェルズ・オペラの7週間の公演、出演者ピアーズ、クロス、イーディス・コーツ、オーウェン・ブラニガン）. https://www.bpacatalogue.org/view/2283519（閲覧日 2026-11-08）"
 ---
-
 > 要点
 > - 原作はジョージ・クラッブ（George Crabbe）の詩《町》（The Borough、1810年）の一節。台本はモンタギュー・スレイター（Montagu Slater）。プロローグと3幕からなり、場と場を6つの管弦楽の間奏曲がつなぐ。
 > - クーセヴィツキー（Serge Koussevitzky）の音楽財団の委嘱。1944年に作曲が始まり、総譜は1945年2月10日に完成した。ナタリー・クーセヴィツキーの追悼に献呈された。

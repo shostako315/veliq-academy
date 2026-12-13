@@ -1,5 +1,7 @@
 ---
 title: リムスキー＝コルサコフ 交響組曲《シェエラザード》作品35
+seo_title: "リムスキー＝コルサコフ 交響組曲《シェエラザード》"
+description: "『千夜一夜物語』に基づく4楽章、約41〜47分の交響組曲。シェエラザードを表す独奏ヴァイオリンとハープが全曲に現れる。1888年夏に書かれ、同年サンクトペテルブルクで作曲者の指揮により初演された。"
 slug: rimsky-scheherazade
 section: works
 summary: 1888年夏、ルーガ近郊のネジゴヴィツィで書かれた4楽章の交響組曲。『千夜一夜物語』に基づき、1888年10月22日（新暦11月3日）にサンクトペテルブルクで作曲者の指揮で初演された。シェエラザードを表す独奏ヴァイオリンとハープ、シャフリヤール王の主題が全曲に現れる。
@@ -22,7 +24,6 @@ sources:
   - "Paul Serotsky, review: Rimsky-Korsakov Scheherazade, Beecham / RPO, MusicWeb International, 2003（録音日と会場、独奏スタリク、アンセルメ1958年とライナー1960年の録音）. https://musicweb-international.com/classrev/2003/Aug03/Rimsky_Beecham.htm（閲覧日 2026-11-07）"
   - "Lionel Salter, review: Rimsky-Korsakov Scheherazade, Kondrashin / Concertgebouw Orchestra, Gramophone, March 1983. https://gramophone.co.uk/review/rimsky-korsakov-scheherazade-4（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1888年夏**、ルーガ近郊のネジゴヴィツィで書かれた。4つの楽章は7月4日から7月26日までに順に書き上げられた。
 > - 初演は**1888年10月22日（新暦11月3日）**、サンクトペテルブルクで作曲者の指揮による。

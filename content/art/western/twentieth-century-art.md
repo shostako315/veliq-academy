@@ -1,5 +1,6 @@
 ---
 title: 20世紀の美術——キュビスムからレディメイドまで
+seo_title: "20世紀の美術｜キュビスム・抽象・レディメイド"
 slug: twentieth-century-art
 section: western
 summary: 20世紀最初の20年ほどの間に、キュビスム、抽象、レディメイドが続けて現れ、見たとおりに描くという絵画の前提が崩れた。
@@ -20,7 +21,6 @@ sources:
   - 'Tate Modern「Around the Fountain」（1917年、R. Mutt、猥褻とされたこと、原物の喪失、1964年の再制作品） https://www.tate.org.uk/visit/tate-modern/display/materials-and-objects/around-the-fountain 閲覧日 2026-11-04'
   - '文化庁 アートプラットフォームジャパン「泉」京都国立近代美術館 S00041（1917/1964、シュヴァルツ版 6/8、1987年度購入） https://artplatform.go.jp/collections/W326964 閲覧日 2026-11-04'
 ---
-
 ## 要点
 
 - **キュビスム**はピカソとブラックが始めた。名は1908年11月のブラックの展覧会をヴォークセルが「立方体（キューブ）に還元」と評したことに由来し、1911年に広まった

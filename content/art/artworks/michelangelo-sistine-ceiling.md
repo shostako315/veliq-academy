@@ -1,5 +1,6 @@
 ---
 title: システィーナ礼拝堂天井画——ミケランジェロが1508〜12年に描いた創世記
+seo_title: "ミケランジェロ システィーナ礼拝堂天井画｜ヴァチカン美術館"
 slug: michelangelo-sistine-ceiling
 section: artworks
 summary: ミケランジェロのシスティーナ礼拝堂天井画（ヴァチカン美術館）。教皇ユリウス2世の注文で1508年に契約し、1512年10月末までに完成した。創世記の9場面、預言者と巫女12人、キリストの祖先などの配置と、制作の経緯をまとめる。
@@ -19,7 +20,6 @@ sources:
   - 'Musei Vaticani「Ceiling」（Sistine Chapel） https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta.html 閲覧日 2026-11-18'
   - 'Encyclopaedia Britannica「Michelangelo: The middle years」 https://www.britannica.com/biography/Michelangelo/The-middle-years 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

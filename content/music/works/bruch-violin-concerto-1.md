@@ -1,5 +1,7 @@
 ---
 title: ブルッフ ヴァイオリン協奏曲第1番 ト短調 作品26
+seo_title: "ブルッフ ヴァイオリン協奏曲第1番 作品26の解説"
+description: "第1楽章を「前奏曲」と題し、変ホ長調のアダージョを続ける、ト短調・約25分の協奏曲。ヨアヒムの助言で改訂され、決定稿は1868年1月7日にブレーメンでヨアヒムの独奏により初演された。"
 slug: bruch-violin-concerto-1
 section: works
 summary: 1864年夏に書き始められ、初稿が1866年4月24日にコブレンツで演奏されたのち、ヨアヒムの助言で改訂されて1867年10月に完成したヴァイオリン協奏曲。決定稿は1868年1月7日にブレーメンでヨアヒムの独奏により初演され、同年3月末にブレーメンのクランツ社から出版された。
@@ -20,7 +22,6 @@ sources:
   - "Burgess Hill Symphony Orchestra, programme note「Bruch: Violin Concerto No 1 in G Minor Op. 26」（アダージョの調、変ロ長調から変ト長調への転調、終楽章の Presto）. https://www.bhso.org.uk/?p=3811（閲覧日 2026-11-07）"
   - "„Bruch's Violin Concerto No 1 – a quick guide to the best recordings“, Gramophone, 24 May 2021. https://gramophone.co.uk/articles/bruch-s-violin-concerto-no-1-a-quick-guide-to-the-best-recordings（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1864年夏**に書き始められ、初稿は**1866年4月24日、コブレンツ**でオットー・フォン・ケーニヒスレーヴの独奏、作曲者の指揮で演奏された。
 > - その後ヨーゼフ・ヨアヒムの助言で改訂され、総譜には「ゾンダースハウゼン、1867年10月22日」と記されている。決定稿の初演は**1868年1月7日、ブレーメン**、独奏はヨアヒム。

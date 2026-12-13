@@ -1,5 +1,7 @@
 ---
 title: 細川俊夫
+seo_title: "細川俊夫（1955–）｜オペラ《班女》《松風》"
+description: "能に題材をとったオペラ《班女》《松風》、《海、静かな海》、2025年に新国立劇場で初演された《ナターシャ》を書いた作曲家。1955年に広島で生まれ、ベルリンでユン・イサンに学んだ。"
 slug: hosokawa
 section: composers
 summary: 1955年10月23日に広島で生まれた作曲家。1976年からベルリンでユン・イサン、1983〜86年にフライブルクでクラウス・フーバーに学んだ。能に題材をとったオペラ《班女》（2004年）、《松風》（2011年）、福島の原発事故を背景とする《海、静かな海》（2016年）、新国立劇場で初演された《ナターシャ》（2025年）を書いた。
@@ -16,7 +18,6 @@ sources:
   - "Schott Music「Lotus under the moonlight」（2006年4月7日ハンブルク、ライスハレでの初演：児玉桃、準・メルクル指揮NDR交響楽団。NDRの委嘱）. https://www.schott-music.com/en/lotus-under-the-moonlight-no249988.html（閲覧日 2026-12-13）"
   - "Schott Music blog「Elbphilharmonie Hamburg: Online Première of Toshio Hosokawa’s new Violin Concerto」（《Genesis》の初演：2021年5月19日、エルプフィルハーモニー、エーベルレ、ナガノ指揮）. https://www.schott-music.com/en/blog/tag/Veronika+Eberle（閲覧日 2026-12-13）"
 ---
-
 > 要点
 > - **1955年10月23日広島生まれ**。1976年からドイツで学び、ベルリンでユン・イサン、1983〜86年にフライブルクでクラウス・フーバーに師事した。
 > - 1989〜98年に秋吉台で現代音楽祭を主宰し、1998〜2007年に東京交響楽団のコンポーザー・イン・レジデンスを務めた。武生国際音楽祭の音楽監督を務める。

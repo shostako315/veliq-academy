@@ -1,5 +1,6 @@
 ---
 title: 音程
+seo_title: "音程とは｜度数と長・短・完全・増・減の呼び方"
 slug: intervals
 section: theory
 order: 5
@@ -10,7 +11,6 @@ sources:
   - 'MIT OpenCourseWare, 21M.301 Harmony and Counterpoint I（2005年春学期）講義資料「Intervals」 https://www.ocw.mit.edu/courses/21m-301-harmony-and-counterpoint-i-spring-2005/e8719c712f83b7e2ec647e1d0b0148a8_intervals_real.pdf 閲覧日 2026-12-08'
   - 'Steinberg Media Technologies「Bravura」（SMuFL 準拠の楽譜用フォント、SIL Open Font License 1.1） https://github.com/steinbergmedia/bravura 閲覧日 2026-12-08'
 ---
-
 2つの音の高さの隔たりを音程（interval）という。日本の楽典では、音程を「度数」と「長・短・完全・増・減」の2つの語を組み合わせて呼ぶ。
 
 ## 要点

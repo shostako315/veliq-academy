@@ -1,5 +1,7 @@
 ---
 title: メシアン 世の終わりのための四重奏曲
+seo_title: "メシアン 世の終わりのための四重奏曲の解説"
+description: "クラリネット、ヴァイオリン、チェロ、ピアノのための8楽章、約50分の作品。メシアンがドイツ軍の捕虜としてゲルリッツの収容所で仕上げ、1941年1月15日に収容所内で初演された。"
 slug: messiaen-quartet
 section: works
 summary: 1940年にドイツ軍の捕虜となったメシアンが、ゲルリッツの捕虜収容所シュタラークVIII-Aで仕上げた、クラリネット、ヴァイオリン、チェロ、ピアノのための8楽章の作品。1941年1月15日に収容所内で初演され、同年6月24日にパリのマテュラン劇場で公開初演された。
@@ -22,7 +24,6 @@ sources:
   - "Fred Kirshnit「A Precious Recording, and a Tashi Reunion」The New York Sun, 2008年5月6日（タシのRCA盤）. https://www.nysun.com/article/arts-precious-recording-and-a-tashi-reunion（閲覧日 2026-11-07）"
   - "St. Mark's Church, concert programme「Quartet for the End of Time」2024年（メシアンの序文から各楽章への注記の英訳、初演時のピアノの状態）. https://saintmarks.org/wp-content/uploads/Quartet-for-the-End-of-Time-Program-2024.pdf（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1940年にドイツ軍の捕虜**となったメシアンが、ゲルリッツの捕虜収容所シュタラークVIII-Aで仕上げた。編成は収容所にいた奏者と楽器に合わせて決まった。
 > - **1941年1月15日、収容所内で初演**された。演奏はアンリ・アコカ（クラリネット）、ジャン・ル・ブーレール（ヴァイオリン）、エティエンヌ・パスキエ（チェロ）、メシアン（ピアノ）。

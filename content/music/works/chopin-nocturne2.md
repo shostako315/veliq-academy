@@ -1,5 +1,8 @@
 ---
 title: ショパン 夜想曲第2番 変ホ長調 作品9-2
+seo_title: "ショパン 夜想曲（ノクターン）第2番 作品9-2の解説"
+description: "変ホ長調、Andante、約4〜5分の夜想曲。弟子の楽譜にショパンが書き込んだ装飾の異稿が残る。1830〜32年に書かれた作品9の第2曲で、マリー・プレイエルに献呈された。"
+aka: ["ノクターン第2番"]
 slug: chopin-nocturne2
 section: works
 summary: 1830〜32年に書かれた3曲の夜想曲集作品9の第2曲。1832年にライプツィヒのキストナー、1833年にパリのシュレザンジェから出版され、ピアニストのマリー・プレイエル（カミーユ・プレイエル夫人）に献呈された。弟子の楽譜にショパンが書き込んだ装飾の異稿が残る。
@@ -23,7 +26,6 @@ sources:
   - "Aylesbury Lunchtime Music, „Ballade No. 1 in G minor, Op. 23 (Chopin)“（1831年のウィーン滞在8か月）. https://aylesburylunchtimemusic.co.uk/?p=3335（閲覧日 2026-11-07）"
   - "Hugh Macdonald, Preface. In: Berlioz, Symphonie fantastique, BA 5781, Kassel: Bärenreiter（ベルリオーズとカミーユ・モーク）. https://www.barenreiter.co.uk/prefaces/9790006473496_Innenansicht.pdf（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **作品9**の3曲（変ロ短調、変ホ長調、ロ長調）の第2曲。作曲時期はヘンレ版で**1830/31年**、ほかの資料では1830〜32年、1831〜32年とされる。
 > - ドイツ初版はライプツィヒの**キストナー**（1832年）、フランス初版はパリの**シュレザンジェ**（1833年）から出た。ショパンが最初に出版した夜想曲集である。

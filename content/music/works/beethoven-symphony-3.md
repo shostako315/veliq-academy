@@ -1,5 +1,8 @@
 ---
 title: ベートーヴェン 交響曲第3番 変ホ長調 作品55《英雄》
+seo_title: "ベートーヴェン 交響曲第3番 作品55《英雄》の解説"
+description: "第2楽章に葬送行進曲、終楽章に《プロメテウス》の主題による変奏曲を置く約50分の交響曲。ナポレオンへの献呈を取りやめて出版された。公開初演は1805年4月7日、アン・デア・ウィーン劇場。"
+aka: ["英雄"]
 slug: beethoven-symphony-3
 section: works
 summary: 1802年秋に構想され、主に1803年に作曲された交響曲。1804年にロプコヴィッツ侯邸で私的に演奏され、1805年4月7日にアン・デア・ウィーン劇場で公開初演された。ナポレオンへの献呈を取りやめ、1806年に「ある偉大な人物の思い出を記念するために」の副題とロプコヴィッツ侯への献辞を付けて出版された。
@@ -30,7 +33,6 @@ sources:
   - "Beethoven-Haus Bonn, „Schicksal“（ハイリゲンシュタットの遺書）. https://www.beethoven.de/en/g/schicksal（閲覧日 2026-11-24）"
   - "Stefano Russomanno, „How Beethoven went from Napoleon's biggest fan to his worst critic“, National Geographic（リースが伝えたベートーヴェンの言葉）. https://www.nationalgeographic.com/history/world-history-magazine/article/napoleon-inspiration-beethoven-third-symphony（閲覧日 2026-11-24）"
 ---
-
 ## 成立
 
 ### スケッチ

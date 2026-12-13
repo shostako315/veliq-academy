@@ -1,5 +1,7 @@
 ---
 title: ブラームス 交響曲第2番 ニ長調 作品73
+seo_title: "ブラームス 交響曲第2番 作品73の解説"
+description: "チェロとコントラバスの3音の動機で始まる、ニ長調・約40〜45分の交響曲。1877年夏にヴェルター湖畔ペルチャッハで書き始め、同年12月30日にウィーンでハンス・リヒターの指揮により初演された。"
 slug: brahms-symphony-2
 section: works
 summary: 1877年夏にヴェルター湖畔ペルチャッハで書き始められ、同年10月にリヒテンタールで完成した交響曲。1877年12月30日にウィーン楽友協会大ホールでハンス・リヒター指揮のウィーン・フィルハーモニーにより初演され、1878年8月にジムロックから出版された。
@@ -20,7 +22,6 @@ sources:
   - 'Ralph Moore, Review: Toscanini conducts Brahms, Complete Symphonies（Pristine PASC349）, MusicWeb International, August 2013. https://musicweb-international.com/classrev/2013/Aug13/Brahms_sys_PASC349.htm（閲覧日 2026-10-29）'
   - 'Review: Brahms, Symphonies, Philharmonia Orchestra / Klemperer（EMI 5 62742 2）, MusicWeb International, March 2004. https://musicweb-international.com/classrev/2004/Mar04/Brahms_Klemperer.htm（閲覧日 2026-10-29）'
 ---
-
 ## 成立
 
 ### ペルチャッハとリヒテンタール

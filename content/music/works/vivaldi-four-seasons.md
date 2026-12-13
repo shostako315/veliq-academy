@@ -1,5 +1,8 @@
 ---
 title: ヴィヴァルディ ヴァイオリン協奏曲集《四季》 作品8 第1〜4番
+seo_title: "ヴィヴァルディ ヴァイオリン協奏曲集《四季》の解説"
+description: "《春》《夏》《秋》《冬》の4曲からなる、独奏ヴァイオリン、弦楽と通奏低音のための協奏曲。約44分。各曲にソネットが付く。1725年にアムステルダムで出版された作品8の第1〜4番。"
+aka: ["四季"]
 slug: vivaldi-four-seasons
 section: works
 summary: 独奏ヴァイオリン、弦楽と通奏低音のための4曲の協奏曲。1725年にアムステルダムのル・セーヌから出版された12曲の協奏曲集《和声と創意の試み》作品8の第1〜4番で、モルツィン伯に献呈された。各曲にソネットが付き、詩の行が楽譜の該当箇所に記されている。
@@ -24,7 +27,6 @@ sources:
   - "Lucy Chaudhuri, „Vivaldi Four Seasons: five of the greatest recordings of all time“, Classical Music (BBC Music Magazine), 28 May 2025（ブラウン1979年、ケネディ1989年、ヤンセン2004年、チャンドラー2015年、ポッジャー2018年、リヒター2014年）. https://classical-music.com/features/recordings/the-best-recordings-of-vivaldis-the-four-seasons（閲覧日 2026-11-07）"
   - "Decca Classics, „A new Four Seasons from the group who made the first stereo recording of Vivaldi's iconic work“（イ・ムジチの結成1951年、フィリップスへの録音）. https://www.deccaclassics.com/en/artists/desian-test-alias/news/a-new-four-seasons-from-the-group-who-made-the-first-stereo-recording-of-vivaldis-iconic-work-265475（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 12曲の協奏曲集《和声と創意の試み（Il cimento dell'armonia e dell'inventione）》作品8の第1〜4番で、1725年にアムステルダムのミシェル＝シャルル・ル・セーヌ（Michel-Charles Le Cène）から出版された。ボヘミアのヴェンツェル・フォン・モルツィン伯（Wenzel von Morzin）に献呈されている。
 > - 4曲は《春》ホ長調 RV 269、《夏》ト短調 RV 315、《秋》ヘ長調 RV 293、《冬》ヘ短調 RV 297。いずれも急・緩・急の3楽章からなる。

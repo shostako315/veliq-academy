@@ -1,5 +1,7 @@
 ---
 title: ヴィンチェンツォ・ベッリーニ
+seo_title: "ベッリーニ（1801–1835）｜《ノルマ》《夢遊病の女》"
+description: "《夢遊病の女》《ノルマ》《清教徒》を書いたイタリアのオペラ作曲家。台本作家フェリーチェ・ロマーニと組んだ。1801年にシチリアのカターニアで生まれ、1835年にパリ近郊で没した。"
 slug: bellini
 section: composers
 summary: 1801年にシチリアのカターニアで生まれ、1835年にパリ近郊ピュトーで没したイタリアのオペラ作曲家。ナポリの音楽院で学び、《海賊》（1827年）以降、台本作家フェリーチェ・ロマーニと組んで《夢遊病の女》《ノルマ》（ともに1831年）などを書いた。最後のオペラ《清教徒》は1835年にパリのテアトル・イタリアンで初演された。
@@ -10,7 +12,6 @@ sources:
   - "Larousse, Dictionnaire de la musique「Vincenzo Bellini」（腸の感染症による死、ツィンガレッリ、オーボエと弦楽のための協奏曲、宗教曲約20曲〔1810〜25年〕、若書きの交響曲7曲、4手のポロネーズ、スケッチ帳、《清教徒》で切れ目なく続く幕、ショパンとの関係）. https://www.larousse.fr/encyclopedie/musdico/Vincenzo_Bellini/166183（閲覧日 2026-11-07）"
   - "Ministero per i Beni e le Attività Culturali / Comitato Nazionale「Obiettivi」（批判校訂版『Edizione critica delle opere di Vincenzo Bellini』、BMG-Ricordi、カターニアのマッシモ・ベッリーニ劇場の資金、1999年開始、2003年の第1巻《カプレーティ家とモンテッキ家》、トスカーニ校訂、ベッリーニ資料センター、2001年の生誕200年の催し）. https://biblioteche.cultura.gov.it/it/documenti/Obiettivi_Bellini.pdf（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1801年11月3日、シチリアのカターニア生まれ、1835年9月23日、パリ近郊ピュトー没**。祖父も父も音楽家であった。
 > - 1819年にカターニア市の奨学金を得てナポリの音楽院に入り、ツィンガレッリらに学んだ。

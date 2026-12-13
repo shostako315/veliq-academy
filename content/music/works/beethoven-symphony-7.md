@@ -1,5 +1,7 @@
 ---
 title: ベートーヴェン 交響曲第7番 イ長調 作品92
+seo_title: "ベートーヴェン 交響曲第7番 作品92の解説"
+description: "ワーグナーが「舞踏の神化」と呼んだ、イ長調・約36〜42分の交響曲。第2楽章 Allegretto は変奏とフガートを含む。1813年12月8日、ウィーン大学の大講堂で作曲者の指揮により初演された。"
 slug: beethoven-symphony-7
 section: works
 summary: 1811年秋から1812年春にかけて作曲され、1813年12月8日にウィーン大学の大講堂で、ハーナウの戦いの負傷兵のための慈善演奏会において作曲者の指揮で初演された交響曲。フリース伯爵に献呈され、1816年にシュタイナーから出版された。
@@ -21,7 +23,6 @@ sources:
   - "„On Tempo Indications Based on Beethoven's Music“, College Music Symposium 25（著者名はウェブ版に表示なし）. https://symposium.music.org/volume-25/articles-1752877059/on-tempo-indications-based-on-beethovens-music（閲覧日 2026-10-29）"
   - "録音データ：Gramophone（Zinman 第7・8番評 1998年7月、Gardiner 全集評）、MusicWeb International（Harnoncourt Teldec 全集評 2003年8月）（閲覧日 2026-10-29）"
 ---
-
 ## 成立
 
 ### 作曲

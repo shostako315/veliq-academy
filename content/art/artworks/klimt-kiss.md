@@ -1,5 +1,7 @@
 ---
 title: 《接吻（恋人たち）》——クリムトが金箔と油彩で描いたベルヴェデーレの代表作
+seo_title: "クリムト《接吻（恋人たち）》｜ベルヴェデーレ"
+description: "グスタフ・クリムトの《接吻（恋人たち）》（1907/08年、ウィーン、ベルヴェデーレ）。花の咲く崖のふちで抱き合う男女を、金箔と油彩で描いた180×180cmの正方形の画面。"
 slug: klimt-kiss
 section: artworks
 summary: グスタフ・クリムトの《接吻（恋人たち）》（1907/08年、ウィーン、ベルヴェデーレ）。花の咲く崖のふちで抱き合う男女を、金箔と油彩で描いた180×180cmの正方形の画面。1908年に国が買い上げた経緯と、ウィーンで見るときのポイントをまとめる。
@@ -22,7 +24,6 @@ sources:
   - 'Belvedere「Klimt Collection Belvedere」 https://www.belvedere.at/en/press/klimt-collection-belvedere.md 閲覧日 2026-11-18'
   - 'Belvedere「Who Was Gustav Klimt?」 https://www.belvedere.at/en/stories/who-was-gustav-klimt 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

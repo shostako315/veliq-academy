@@ -1,5 +1,6 @@
 ---
 title: 音楽史の目次
+seo_title: "西洋音楽史の目次｜中世から現代、日本の洋楽受容まで"
 slug: western-music-history-guide
 section: history
 summary: 中世から現代までと、日本の洋楽受容を、時代順にたどる入口。
@@ -8,7 +9,6 @@ aliases: ["音楽史の目次"]
 sources:
   - 'Veliq Academy 各記事の参考文献による（各リンク先の頁の末尾に記載）'
 ---
-
 西洋音楽の歴史を、時代の順に読むための目次。時代ごとに、概要、通史、作曲家や論点の記事の順に並べた。全体を1本で通して読むには[西洋音楽史の通史](/music/history/western-music-history/)がある。年代の区切りはおおよそのもので、隣り合う時代は重なる。
 
 ## 要点

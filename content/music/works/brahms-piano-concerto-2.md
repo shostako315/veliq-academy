@@ -1,5 +1,7 @@
 ---
 title: ブラームス ピアノ協奏曲第2番 変ロ長調 作品83
+seo_title: "ブラームス ピアノ協奏曲第2番 作品83の解説"
+description: "ホルンの主題にピアノが答えて始まり、第3楽章は独奏チェロの長い旋律で始まる。4楽章、約50分の協奏曲。1881年に完成し、同年11月9日にブダペストでブラームス自身の独奏により初演された。"
 slug: brahms-piano-concerto-2
 section: works
 summary: 1878年5月に着手され、1881年6月にウィーン近郊プレスバウムで完成した4楽章の協奏曲。1881年11月9日にブダペストでブラームス自身の独奏により初演された。ピアノ連弾版は1882年1月、総譜は1882年9月にジムロックから出版され、師エドゥアルト・マルクスゼンに献呈された。
@@ -20,7 +22,6 @@ sources:
   - 'Herbert Glass, Program note: Piano Concerto No. 2 in B-flat major, Op. 83, Los Angeles Philharmonic / Hollywood Bowl. https://www.hollywoodbowl.com/musicdb/pieces/2754/piano-concerto-no-2-in-b-flat-major-op-83（閲覧日 2026-10-30）'
   - 'Gramophone「The 50 best Johannes Brahms albums」（2023年1月1日）. https://gramophone.co.uk/articles/the-50-best-johannes-brahms-albums（閲覧日 2026-10-30）'
 ---
-
 ## 成立
 
 ### 1859年の予告

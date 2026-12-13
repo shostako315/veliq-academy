@@ -1,5 +1,7 @@
 ---
 title: 《雨、蒸気、速度――グレート・ウェスタン鉄道》——ターナーが描いた雨の中の機関車
+seo_title: "ターナー《雨、蒸気、速度――グレート・ウェスタン鉄道》"
+description: "J. M. W. ターナーの《雨、蒸気、速度――グレート・ウェスタン鉄道》（1844年、ロンドン・ナショナル・ギャラリー）。ブルネル設計のメイドンヘッド鉄道橋を、雨の中で蒸気機関車が渡る油彩画（91×121.8cm）。"
 slug: turner-rain-steam-speed
 section: artworks
 summary: J. M. W. ターナーの《雨、蒸気、速度――グレート・ウェスタン鉄道》（1844年、ロンドン・ナショナル・ギャラリー）。ブルネル設計のメイドンヘッド鉄道橋を、雨の中で蒸気機関車が渡る油彩画（91×121.8cm）。画面の兎、小舟と鋤、1856年のターナー遺贈をまとめる。
@@ -19,7 +21,6 @@ sources:
   - 'The National Gallery「Rain, Steam, and Speed - The Great Western Railway」NG538 https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-rain-steam-and-speed-the-great-western-railway 閲覧日 2026-11-18'
   - 'Encyclopaedia Britannica「J.M.W. Turner」 https://www.britannica.com/biography/J-M-W-Turner 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

@@ -1,5 +1,6 @@
 ---
 title: "体調が悪いとき（イタリア語）——フィレンツェの薬局で、症状を伝える"
+seo_title: "体調が悪いとき（イタリア語）｜フレーズと単語"
 slug: it-farmacia
 section: it
 summary: "旅先で体調を崩したら、まず薬局で症状を伝えます。Ho mal di 〜（〜が痛い）の形と、いつからかを言えれば、薬剤師が適した薬を選んでくれます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」イタリア語・体調が悪いとき（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==症状は <span lang="it">Ho mal di testa.</span>（頭が痛い）のように <span lang="it">avere</span> で言う==

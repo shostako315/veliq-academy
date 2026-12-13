@@ -1,5 +1,8 @@
 ---
 title: メンデルスゾーン 交響曲第4番 イ長調 作品90《イタリア》
+seo_title: "メンデルスゾーン 交響曲第4番《イタリア》の解説"
+description: "イ長調で始まり、短調の舞曲サルタレッロで終わる約30分の交響曲。1830〜31年のイタリア旅行中に書き始め、1833年5月13日にロンドンで作曲者の指揮により初演された。"
+aka: ["イタリア"]
 slug: mendelssohn-symphony-4
 section: works
 summary: 1830〜31年のイタリア旅行中に書き始められ、ロンドンのフィルハーモニック協会の委嘱で1833年3月13日に完成した交響曲。1833年5月13日にロンドンで作曲者の指揮で初演された。1834年に後半3楽章が改訂されたが、作曲者の生前には出版されず、1851年にブライトコップフ・ウント・ヘルテルから出版された。
@@ -21,7 +24,6 @@ sources:
   - "Steven Hollingsworth, „Symphony No. 4 in A Major, Op. 90 „Italian““, Chattanooga Symphony & Opera, program note（ゲーテの勧め、1833年3月13日の完成と2か月後の初演、生前ドイツでの演奏を認めなかったこと、遺言執行者が改訂案を採らなかったこと、短調で終わること、冒頭の木管とホルンの和音）. https://audienceaccess.co/bio/CHATTSYMPHONY-66274（閲覧日 2026-11-08）"
   - "IMSLP, „Symphony No.4, Op.90 (Mendelssohn, Felix)“（作品一覧欄の「1833, rev.1834」、録音の楽章名 Saltarello: Presto）. https://imslp.org/wiki/Symphony_No.4%2C_Op.90_(Mendelssohn%2C_Felix)（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 1830〜31年のイタリア旅行中に書き始められ、ロンドンのフィルハーモニック協会の委嘱で**1833年3月13日に完成**した。
 > - **1833年5月13日、ロンドンで作曲者の指揮により初演**された。

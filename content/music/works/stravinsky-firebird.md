@@ -1,5 +1,7 @@
 ---
 title: ストラヴィンスキー バレエ音楽《火の鳥》（1910年全曲版）
+seo_title: "ストラヴィンスキー バレエ音楽《火の鳥》の解説"
+description: "ストラヴィンスキーの最初のバレエ音楽。魔王カスチェイの手下たちの踊り、子守歌、終曲と進む約45分の全曲版のほか、1911年、1919年、1945年の組曲がある。1910年6月25日にパリ・オペラ座で初演。"
 slug: stravinsky-firebird
 section: works
 summary: ディアギレフのバレエ・リュスのために1909年11月から1910年5月にかけて書かれたストラヴィンスキーの最初のバレエ音楽。1910年6月25日にパリ・オペラ座でガブリエル・ピエルネの指揮により初演された。演奏時間約45分。のちに1911年、1919年、1945年の組曲が作られた。
@@ -20,7 +22,6 @@ sources:
   - "Rob Barnett, Review: Stravinsky, The Firebird（Dorati / LSO, Mercury Living Presence）, MusicWeb International, September 2004（1959年6月7日、ワトフォード・タウン・ホール）. https://musicweb-international.com/classrev/2004/Sept04/Firebird_Dorati.htm（閲覧日 2026-11-07）"
   - "Edward Greenfield, Review: Stravinsky, Firebird（Ozawa / Boston Symphony Orchestra, EMI 747017-2）, Gramophone, May 1984. https://www.gramophone.co.uk/review/stravinsky-firebird（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **ディアギレフ（Sergei Diaghilev）のバレエ・リュスが1910年のパリ公演のために依頼した新作**。リャードフが進めなかったため、27歳のストラヴィンスキーに回ってきた。
 > - **1909年11月に書き始められ、1910年3月までに作曲、翌月に管弦楽法を終えた**。手稿の最後の日付は1910年5月18日。

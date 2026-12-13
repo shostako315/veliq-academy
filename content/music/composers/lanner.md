@@ -1,5 +1,7 @@
 ---
 title: ヨーゼフ・ランナー
+seo_title: "ランナー（1801–1843）｜ウィーンのワルツ"
+description: "ヨハン・シュトラウス1世とともにウィーンのワルツを形づくったオーストリアの作曲家・ヴァイオリン奏者・楽長。作品番号付きの作品は208曲。1801年にウィーンで生まれ、1843年に没した。"
 slug: lanner
 section: composers
 summary: 1801年にウィーンで生まれ、1843年にウィーン近郊のオーバーデープリングで没したオーストリアの作曲家・ヴァイオリン奏者・楽長。1824年に弦楽オーケストラを組み、ヨハン・シュトラウス1世とともにウィーンのワルツを形づくった。作品番号付きの作品は208曲。
@@ -12,7 +14,6 @@ sources:
   - "EBSCO Research Starters「Spread of the Waltz」（ワルツの語と舞踊、1790年代の楽譜、1800年代のウィーンの舞踏場とアポロザール、ランナーとシュトラウス1世が1825年まで同じ楽団、シュトラウス1世を「ワルツの創始者」とする記述、ヨハン2世の兄弟ヨーゼフとエドゥアルトも指揮者）. https://www.ebsco.com/research-starters/history/spread-waltz/（閲覧日 2026-12-08）"
   - "Baker's Biographical Dictionary of Musicians「Lanner, August (Joseph)」, Encyclopedia.com（息子アウグストの名）. https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/lanner-august-joseph（閲覧日 2026-12-13）"
 ---
-
 > 要点
 > - **1801年4月12日ウィーン生まれ、1843年4月14日オーバーデープリング没**（新ドイツ伝記事典 NDB による）。
 > - 1819年に組んだ小さな合奏団に、のちのヨハン・シュトラウス1世がヴィオラ奏者として加わった。1824年に弦楽オーケストラを組み、1825年に楽団を2つに分けて一方をシュトラウスに任せた。

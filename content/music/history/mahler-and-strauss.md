@@ -1,5 +1,6 @@
 ---
 title: マーラーとR.シュトラウス
+seo_title: "マーラーとR.シュトラウス｜交響曲と交響詩・歌劇"
 slug: mahler-and-strauss
 section: history
 summary: マーラーとR.シュトラウスはともに歌劇場の指揮者として働きながら、大編成の管弦楽のための交響曲と交響詩・歌劇を書いた。
@@ -13,7 +14,6 @@ sources:
   - "Encyclopædia Britannica「Richard Strauss summary」（生没、父、ビューローの後任、交響詩、歌劇の作曲年、ホーフマンスタール、晩年の作品、戦時中の職）. https://www.britannica.com/summary/Richard-Strauss（閲覧日 2026-11-03）"
   - "Encyclopædia Britannica「Der Rosenkavalier」（1911年1月26日ドレスデン初演、ホーフマンスタール、18世紀半ばのウィーン、配役、「音楽のための喜劇」、ワルツ、終幕の三重唱）. https://www.britannica.com/topic/Der-Rosenkavalier（閲覧日 2026-11-03）"
 ---
-
 ## 1. 要点
 
 > 要点

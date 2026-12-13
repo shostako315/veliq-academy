@@ -1,5 +1,7 @@
 ---
 title: コープランド バレエ《アパラチアの春》
+seo_title: "コープランド バレエ《アパラチアの春》の解説"
+description: "マーサ・グラハムのために書かれた1幕のバレエ。全曲 約33分、管弦楽の組曲は約24分。1944年10月30日にワシントンの議会図書館で13の楽器の編成により初演され、1945年にピュリッツァー賞を受けた。"
 slug: copland-appalachian-spring
 section: works
 summary: エリザベス・スプレイグ・クーリッジの委嘱で、マーサ・グラハムのために1943〜44年に書かれた1幕のバレエ。1944年10月30日にワシントンの議会図書館クーリッジ・オーディトリアムで、13の楽器の編成により初演された。1945年に管弦楽のための組曲が作られ、同年ピュリッツァー賞を受けた。
@@ -20,7 +22,6 @@ sources:
   - "Kerstin Schüssler-Bach「Aaron Copland: Appalachian Spring, Suite (1945)」, Berliner Philharmoniker, programme notes（1945年10月4日ニューヨーク・フィルとロジンスキ、作曲者の言葉「春の最初の開拓者たちの祝い」、グラハムの言葉、1950年4月4日のチェリビダッケ指揮によるベルリン・フィル初演）. https://www.berliner-philharmoniker.de/en/programme-notes/aaron-copland-appalachian-spring-suite-1945（閲覧日 2026-11-07）"
   - "Library of Congress, Music Division「Aaron Copland Collection」finding aid（マーサ・グラハムのバレエの自筆譜の所蔵、1944年の作曲、クーリッジ財団の委嘱、1945年のピュリッツァー賞とニューヨーク音楽批評家協会賞）. https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/mu002006/mu002006.pdf（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **エリザベス・スプレイグ・クーリッジの委嘱で、マーサ・グラハムのために書かれた1幕のバレエ**。作曲は1943年6月にハリウッドで始まり、約1年後にマサチューセッツ州ケンブリッジで終わった。仮題は「マーサのためのバレエ」。
 > - **初演は1944年10月30日、ワシントンの議会図書館クーリッジ・オーディトリアム**。クーリッジの80歳の誕生日で、編成はフルート、クラリネット、ファゴット、ピアノと9人の弦の13の楽器だった。

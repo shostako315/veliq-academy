@@ -1,5 +1,7 @@
 ---
 title: グルック オペラ《オルフェオとエウリディーチェ》
+seo_title: "グルック オペラ《オルフェオとエウリディーチェ》"
+description: "カルツァビージのイタリア語台本による3幕の作品。1762年ウィーン版で約90分。1762年10月5日にウィーンのブルク劇場で初演され、1774年のパリ版、1859年のベルリオーズ版などがある。"
 slug: gluck-orfeo
 section: works
 summary: カルツァビージのイタリア語台本による「アツィオーネ・テアトラーレ」。1762年10月5日、皇帝フランツ1世の名の日の祝いとしてウィーンのブルク劇場で初演され、オルフェオ役はアルトのカストラート、グァダーニが歌った。1769年のパルマ版、1774年のパリ版、1859年のベルリオーズ版がある。
@@ -22,7 +24,6 @@ sources:
   - "Gramophone, Review: Gluck Orfeo ed Euridice, Malgoire, Auvidis E8538, 1995年1月号（1762年版のみによる演奏、イタリア語原典版の長さ約80分、配役）. https://www.gramophone.co.uk/review/gluck-orfeo-ed-euridice-4（閲覧日 2026-11-07）"
   - "Gramophone, Review: Gluck Orfeo ed Euridice, Equilbey, Archiv 479 5315（1762年版とパリ版からの追加、〈Addio, o miei sospiri〉の出どころ、〈Che farò〉の結び、ミンコフスキ盤の1774年版）. https://gramophone.co.uk/review/gluck-orfeo-ed-euridice-13（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - カルツァビージ（Ranieri de' Calzabigi）の台本による「アツィオーネ・テアトラーレ」。1762年10月5日、皇帝フランツ1世の名の日の祝いとして、ウィーンのブルク劇場で初演された。
 > - 登場人物はオルフェオ、エウリディーチェ、アモーレの3人と合唱。レチタティーヴォはすべて管弦楽の伴奏で歌われる。

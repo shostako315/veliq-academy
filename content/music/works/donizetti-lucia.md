@@ -1,5 +1,7 @@
 ---
 title: ドニゼッティ オペラ《ランメルモールのルチア》
+seo_title: "ドニゼッティ オペラ《ランメルモールのルチア》"
+description: "スコットの小説をもとにカンマラーノが台本を書いた3幕のオペラ。第3幕の狂乱の場にグラス・ハーモニカが使われる。1835年9月26日、ナポリのサン・カルロ劇場で初演された。"
 slug: donizetti-lucia
 section: works
 summary: ウォルター・スコットの小説『ラマームアの花嫁』（1819年）をもとにサルヴァトーレ・カンマラーノが台本を書いた3幕のドランマ・トラジコ。1835年5月末から7月6日にかけて作曲され、1835年9月26日にナポリのサン・カルロ劇場で初演された。1839年にはフランス語版《ルチー・ド・ランメルモール》がパリで初演された。
@@ -19,7 +21,6 @@ sources:
   - "Encyclopædia Universalis「DONIZETTI GAETANO (repères chronologiques)」（《ルチー・ド・ランメルモール》1839年8月6日ルネサンス座）. https://www.universalis.fr/encyclopedie/donizetti-reperes-chronologiques/（閲覧日 2026-11-07）"
   - "Steven W. Shrader「Gaetano Donizetti」, EBSCO Research Starters, 2024（カンマラーノとの最初の共作）. https://www.ebsco.com/research-starters/history/gaetano-donizetti/（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 原作はウォルター・スコットの小説『ラマームアの花嫁』（1819年）。台本は**サルヴァトーレ・カンマラーノ**で、ドニゼッティとの最初の共作である。3幕のドランマ・トラジコ。
 > - 1835年5月末から7月6日にかけて作曲され、**1835年9月26日、ナポリのサン・カルロ劇場**で初演された。ルチアはファニー・タッキナルディ・ペルシアーニ、エドガルドはジルベール・デュプレが歌った。

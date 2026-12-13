@@ -1,5 +1,7 @@
 ---
 title: モンテヴェルディ 音楽による寓話《オルフェオ》
+seo_title: "モンテヴェルディ 音楽による寓話《オルフェオ》"
+description: "トッカータで始まる、プロローグと5幕の「音楽による寓話」。ストリッジョの台本により、1607年2月24日にマントヴァの公爵宮殿で初演され、総譜は1609年にヴェネツィアで出版された。"
 slug: monteverdi-orfeo
 section: works
 summary: アレッサンドロ・ストリッジョの台本による、プロローグと5幕の「音楽による寓話」。1607年2月24日、マントヴァの公爵宮殿でアッカデミア・デッリ・インヴァギーティの前で初演され、総譜は1609年にヴェネツィアのアマディーノから出版された（1615年再版）。
@@ -17,7 +19,6 @@ sources:
   - "Gustav Leonhardt discography, „1969 SKH 21/1-3 Monteverdi Orfeo“（アーノンクール指揮ウィーン・コンツェントゥス・ムジクス、配役、1968年12月カジノ・ツェーゲルニッツ録音、テレフンケン、レオンハルトの通奏低音）. https://www.heinrichvontrotta.eu/Leonhardt/Label/Telefunken/1969-SKH-21-1-3-Monteverdi-Orfeo.html（閲覧日 2026-11-07）"
   - "Iain Fenlon, Review: Monteverdi L'Orfeo（Ainsley / New London Consort / Pickett, L'Oiseau-Lyre 433 545-2OH2）, Gramophone, February 1993. https://gramophone.co.uk/review/monteverdi-lorfeo-2（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **アレッサンドロ・ストリッジョ（Alessandro Striggio）の台本による、プロローグと5幕の「音楽による寓話」（favola in musica）**。モンテヴェルディの最初のオペラである。
 > - **1607年2月24日、マントヴァの公爵宮殿の一室で、アッカデミア・デッリ・インヴァギーティの前で初演**され、3月1日に再演された。上演を実際に進めたのはヴィンチェンツォ1世の息子フランチェスコ・ゴンザーガである。

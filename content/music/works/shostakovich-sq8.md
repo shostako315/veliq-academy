@@ -1,5 +1,7 @@
 ---
 title: ショスタコーヴィチ 弦楽四重奏曲第8番 ハ短調 作品110
+seo_title: "ショスタコーヴィチ 弦楽四重奏曲第8番の解説"
+description: "作曲者の名による D–Es–C–H の音型を全体の基にした、ハ短調・5楽章・約20分の弦楽四重奏曲。1960年7月12日から14日にかけて書かれ、同年10月2日にレニングラードでベートーヴェン四重奏団が初演した。"
 slug: shostakovich-sq8
 section: works
 summary: 1960年7月12日から14日にかけて、ドレスデン近郊のゲーリッシュで書かれた5楽章の弦楽四重奏曲。1960年10月2日にレニングラードでベートーヴェン四重奏団により初演された。印刷譜に「ファシズムと戦争の犠牲者の思い出に」の献辞がある。
@@ -21,7 +23,6 @@ sources:
   - "Nigel Simeone, „SHOSTAKOVICH Dmitri, String Quartet No.8“, Music in the Round（グリークマン宛の言葉、モスクワの友人への演奏、ベルリンスキーの言葉）. https://musicintheround.co.uk/?p=3479（閲覧日 2026-11-07）"
   - "Borodin Quartet, Shostakovich: String Quartets No. 4 op. 83 and No. 8 op. 110（Decca）商品頁（録音1962年6月、モスクワ音楽院大ホール）. https://www.highresaudio.com/en/album/view/qv95ny/borodin-quartet-shostakovich-string-quartets-no-4-op-83-and-no-8-op-110（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 1960年7月12日から14日、映画《5日5夜》の音楽の仕事で東ドイツに滞在中、ドレスデン近郊のゲーリッシュで書かれた。
 > - 初演は1960年10月2日、レニングラードでベートーヴェン四重奏団。

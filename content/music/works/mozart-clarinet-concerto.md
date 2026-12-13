@@ -1,5 +1,7 @@
 ---
 title: モーツァルト クラリネット協奏曲 イ長調 K.622
+seo_title: "モーツァルト クラリネット協奏曲 K.622の解説"
+description: "低音域を広げたバセット・クラリネットのために書かれた、イ長調・3楽章・約30分の協奏曲。クラリネット奏者シュタードラーのために1791年秋に書かれ、同年10月16日にプラハで初演された。"
 slug: mozart-clarinet-concerto
 section: works
 summary: 1791年秋、クラリネット奏者アントン・シュタードラーのために、低音域を4半音広げたバセット・クラリネット用に書かれた協奏曲。シュタードラーが1791年10月16日にプラハで初演した。自筆譜は失われ、1801年に普通のクラリネット用に書き換えた形で出版された。
@@ -20,7 +22,6 @@ sources:
   - "Stanley Sadie「Wolfgang Amadeus Mozart: The last year」, Encyclopædia Britannica（9月29日までの完成、翌日の《魔笛》初演）. https://www.britannica.com/biography/Wolfgang-Amadeus-Mozart/The-last-year（閲覧日 2026-11-07）"
   - "Birmingham Hospitals Symphony Orchestra, Programme note「Mozart: Concerto for Clarinet in A K622」（第1楽章のソナタ形式、第2楽章のニ長調と三部形式、終楽章の8分の6拍子の主題と第57小節の第2主題、管弦楽の短いコーダ）. https://www.bhso.org.uk/work/mozart-concerto-for-clarinet-in-a-k622/（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - クラリネット奏者**アントン・シュタードラー**（Anton Stadler, 1753–1812）のために、1791年秋に書かれた。シュタードラーが使ったのは、低音域を普通のクラリネットより4半音広げた楽器で、今日「バセット・クラリネット」と呼ばれる。
 > - シュタードラーが**1791年10月16日にプラハ**で初演した。モーツァルトは同年12月5日に没した。

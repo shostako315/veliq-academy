@@ -1,5 +1,7 @@
 ---
 title: R. シュトラウス 《4つの最後の歌》
+seo_title: "R. シュトラウス《4つの最後の歌》の解説"
+description: "〈春〉〈9月〉〈眠りにつくとき〉〈夕映えの中で〉の4曲からなる、ソプラノと管弦楽のための約24分の歌曲。1948年に書かれ、作曲者の没後の1950年5月22日にロンドンで初演された。"
 slug: strauss-r-four-last-songs
 section: works
 summary: 1946年に読んだアイヒェンドルフの詩による〈夕映えの中で〉を1948年5月6日に仕上げ、同年7月から9月にヘッセの詩による3曲を書いたソプラノと管弦楽のための歌曲。作曲者の没後、1950年5月22日にロンドンでフラグスタートの独唱、フルトヴェングラー指揮フィルハーモニア管弦楽団により初演された。
@@ -18,7 +20,6 @@ sources:
   - "Calvin Dotsey, Houston Symphony（2019年11月12日。曲順は〈夕映えの中で〉を最後に置くことのほか指定がない、各曲の描写）. https://houstonsymphony.org/?p=44740（閲覧日 2026-11-08）"
   - "„Richard Strauss's Four Last Songs: a quick guide to essential recordings“, Gramophone, 2021年5月24日（推薦録音）. https://www.gramophone.co.uk/articles/richard-strauss-s-four-last-songs-a-quick-guide-to-essential-recordings（閲覧日 2026-11-08）"
 ---
-
 > 要点
 > - ソプラノと管弦楽のための4曲。〈夕映えの中で〉はアイヒェンドルフ、〈春〉〈9月〉〈眠りにつくとき〉はヘッセの詩による。
 > - 〈夕映えの中で〉を1948年5月6日に仕上げ、ヘッセの3曲を同年7月18日から9月20日にかけて書いた。〈9月〉がシュトラウスの完成した最後の作品である。

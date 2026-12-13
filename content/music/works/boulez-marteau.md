@@ -1,5 +1,7 @@
 ---
 title: ブーレーズ 《ル・マルトー・サン・メートル》（主なき槌）
+seo_title: "ブーレーズ《ル・マルトー・サン・メートル》（主なき槌）"
+description: "ルネ・シャールの詩による、アルトと6人の器楽奏者のための9曲、約35分の作品。1953〜55年に書かれ、1955年6月18日にバーデン＝バーデンでハンス・ロスバウトの指揮により初演された。"
 slug: boulez-marteau
 section: works
 summary: ルネ・シャールの詩による、アルト（コントラルト）と6人の器楽奏者のための9曲からなる作品。1953〜55年に書かれ、1955年6月18日にバーデン＝バーデンの国際現代音楽協会（ISCM）音楽祭でハンス・ロスバウトの指揮、シビラ・プラーテの独唱により初演された。ロスバウトに献呈。
@@ -20,7 +22,6 @@ sources:
   - "Tristan Jakob-Hoff, Classical Source「Pierre Boulez – Le Domaine Musical (Volume 1)」2006年8月（1956年のマリー＝テレーズ・カーン、1964年のジャンヌ・ドルーベの録音、Accord 476 9209）. https://www.classicalsource.com/cd/pierre-boulez-le-domaine-musical-volume-1/（閲覧日 2026-11-07）"
   - "Qobuz「Boulez: Le Marteau sans maître; Dérive 1 & 2」Deutsche Grammophon（ヒラリー・サマーズ、アンサンブル・アンテルコンタンポラン、ブーレーズ指揮、2005年発売、各曲の時間）. https://www.qobuz.com/br-pt/album/boulez-le-marteau-sans-maitre-derive-1-2-hilary-summers-ensemble-intercontemporain-pierre-boulez/0002894775327（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1953〜55年作曲、1955年6月18日バーデン＝バーデン初演**。国際現代音楽協会（ISCM）の音楽祭で、ハンス・ロスバウトの指揮、アルトのシビラ・プラーテにより演奏された。ロスバウトに献呈。
 > - ルネ・シャールの詩集『ル・マルトー・サン・メートル（主なき槌）』から3つの詩をとり、声を含む4曲と器楽だけの5曲、計9曲を組み合わせた。

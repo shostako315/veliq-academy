@@ -1,5 +1,6 @@
 ---
 title: 《眠る二人の子供》——ルーベンスが兄の遺児を描いたとされる板絵
+seo_title: "ルーベンス《眠る二人の子供》｜国立西洋美術館"
 slug: rubens-two-sleeping-children
 section: artworks
 summary: ペーテル・パウル・ルーベンスの《眠る二人の子供》（1612〜13年ごろ、国立西洋美術館）。1611年に亡くなった兄フィリップの子クララとフィリップを描いたとされる、板に油彩の習作。X線調査で分かった描き直し、どこを見るかをまとめる。
@@ -19,7 +20,6 @@ sources:
   - '国立西洋美術館「眠る二人の子供」P.1972-0001 https://www.nmwa.go.jp/jp/collection/1972-0001.html 閲覧日 2026-11-18'
   - 'Encyclopaedia Britannica「Peter Paul Rubens」 https://www.britannica.com/biography/Peter-Paul-Rubens 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

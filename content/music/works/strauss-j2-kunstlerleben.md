@@ -1,5 +1,7 @@
 ---
 title: ヨハン・シュトラウス2世 ワルツ《芸術家の生涯》作品316
+seo_title: "ヨハン・シュトラウス2世 ワルツ《芸術家の生涯》"
+description: "導入、5つのワルツ、コーダからなるワルツ。1867年2月18日、ウィーンのディアナバートの広間で初演された。同じ広間で《美しく青きドナウ》の合唱版が初演された3日後にあたる。"
 slug: strauss-j2-kunstlerleben
 section: works
 summary: 1866年秋から1867年にかけて書かれたワルツ。1867年2月18日、ウィーンのディアナバートの広間で初演された。同じ広間で《美しく青きドナウ》の合唱版が初演された3日後にあたる。導入、5つのワルツ、コーダからなる。
@@ -13,7 +15,6 @@ sources:
   - "IMSLP「Künstlerleben, Op.316 (Strauss Jr., Johann)」General Information（調、導入・5つの部分・コーダ、作曲1866年秋〜1867年、初演1867年2月18日ウィーンのディアナバートの広間、初版1867年ウィーンのシュピーナ）. https://imslp.org/wiki/K%C3%BCnstlerleben,_Op.316_(Strauss_Jr.,_Johann)（閲覧日 2026-11-18）"
   - "Wiener Institut für Strauss-Forschung（WISF）「An der schönen blauen Donau」（《美しく青きドナウ》の合唱版の初演1867年2月15日、ディアナバートの広間）. https://www.johann-strauss.at/en/forschung/forschungssplitter/an-der-schoenen-blauen-donau/（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - 1866年秋から1867年にかけて書かれた。初演は**1867年2月18日、ウィーンのディアナバートの広間**。
 > - 同じ広間で[《美しく青きドナウ》](/music/works/strauss-j2-blue-danube/)の合唱版が初演されたのは、その3日前の1867年2月15日である。

@@ -1,5 +1,8 @@
 ---
 title: ニルセン 交響曲第4番 作品29《不滅》
+seo_title: "ニルセン 交響曲第4番 作品29《不滅》の解説"
+description: "4つの楽章が切れ目なく続き、終楽章で向かい合わせに置いた2組のティンパニが掛け合う約35分の交響曲。1916年1月14日に完成し、同年2月1日にコペンハーゲンで初演された。"
+aka: ["不滅"]
 slug: nielsen-symphony-4
 section: works
 summary: 1914年夏に構想が始まり、1916年1月14日に完成した4楽章の交響曲。楽章は切れ目なく続く。1916年2月1日にコペンハーゲンで初演された。終楽章で向かい合わせに置いた2組のティンパニが掛け合う。
@@ -20,7 +23,6 @@ sources:
   - "David Fanning, Review: Nielsen Symphonies Nos 3 & 4, BBC Scottish SO / Vänskä（BIS-CD-1209）, Gramophone, February 2003. https://gramophone.co.uk/review/nielsen-symphonies-nos-3-4（閲覧日 2026-11-07）"
   - "Rob Barnett, Review: Nielsen, The Six Symphonies, San Francisco Symphony / Blomstedt（Decca 443 117-2）, MusicWeb International, September 2004（第4番は1987年11月、デイヴィス・シンフォニー・ホール、36分13秒）. https://www.musicweb-international.com/classrev/2004/sept04/Nielsen_Blomstedt.htm（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 1914年夏に構想が始まり、**1916年1月14日に完成**した。題名《不滅（Det Uudslukkelige）》は完成後に決まった。
 > - **1916年2月1日、コペンハーゲンで初演**。ニルセンは第1番を除く自分の交響曲の初演をすべて自ら指揮した。

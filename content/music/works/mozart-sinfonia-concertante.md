@@ -1,5 +1,7 @@
 ---
 title: モーツァルト ヴァイオリンとヴィオラのための協奏交響曲 変ホ長調 K.364
+seo_title: "モーツァルト 協奏交響曲 変ホ長調 K.364の解説"
+description: "ヴァイオリンとヴィオラを独奏とする3楽章、約30分の協奏交響曲。独奏ヴィオラは弦を半音高く調弦して弾き、第2楽章は短調のアンダンテ。1779年に書かれた。"
 slug: mozart-sinfonia-concertante
 section: works
 summary: 1779年、マンハイムとパリへの旅のあとに書かれた、ヴァイオリンとヴィオラを独奏とする協奏交響曲。独奏ヴィオラのパートはニ長調で書かれ、弦を半音高く調弦して変ホ長調で響かせる。第2楽章は短調のアンダンテ。カデンツァはモーツァルト自身が書き込んでいる。
@@ -15,7 +17,6 @@ sources:
   - "IMSLP「Sinfonia concertante in E-flat major, K.364/320d (Mozart, Wolfgang Amadeus)」（3楽章 Allegro maestoso／Andante／Presto、作曲年1779、初版1802年オッフェンバッハのアンドレ、版番号1588）. https://imslp.org/wiki/Sinfonia_concertante_in_E-flat_major,_K.364/320d_(Mozart,_Wolfgang_Amadeus)（閲覧日 2026-11-18）"
   - "Thomas May, program note「Sinfonia Concertante in E-flat for Violin and Viola, K. 364」Los Angeles Philharmonic / Hollywood Bowl（1779年、マンハイムとパリへの旅、コロレド大司教のもとでの勤め、編成と2部のヴィオラ、ヴィオラのスコルダトゥーラ、各楽章の書法、短調の緩徐楽章とメイナード・ソロモンの見方、書き込まれたカデンツァ、独奏の入りの高い変ホ音、バランシンのバレエ、約30分）. https://www.hollywoodbowl.com/musicdb/pieces/657/sinfonia-concertante-in-e-flat-for-violin-and-viola-k-364（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - **1779年**、マンハイムとパリへの旅から戻り、ザルツブルクのコロレド大司教のもとで働いていた時期の作。
 > - 独奏ヴィオラのパートはニ長調で書かれ、奏者は弦を半音高く調弦する。ヴァイオリンと釣り合う響きを得るためである。

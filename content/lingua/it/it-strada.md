@@ -1,5 +1,6 @@
 ---
 title: "道をたずねる（イタリア語）——ボローニャの街で、マッジョーレ広場への道を聞く"
+seo_title: "道をたずねる（イタリア語）｜フレーズと単語"
 slug: it-strada
 section: it
 summary: "道を聞くときは、声をかける・行き先を言う・案内を聞き取る・お礼、の四つです。案内は Lei に対する命令形で返ってくるので、その形を聞き取れるようにします。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」イタリア語・道をたずねる（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==声をかけて <span lang="it">Scusi, dov'è</span> 〜? / <span lang="it">Come arrivo a</span> 〜?==

@@ -1,5 +1,7 @@
 ---
 title: ヴェーベルン 管弦楽のための6つの小品 作品6
+seo_title: "ヴェーベルン 管弦楽のための6つの小品 作品6の解説"
+description: "6曲の平均が約25小節という短い管弦楽曲。全曲で約10〜13分。1909年に書かれ、1913年3月31日にウィーン楽友協会大ホールでシェーンベルクの指揮により初演された。1928年の改訂版がある。"
 slug: webern-op6
 section: works
 summary: 1909年に書かれ、1913年3月31日にウィーン楽友協会大ホールでシェーンベルクの指揮により初演された管弦楽曲。6曲の平均は約25小節で、1928年に作曲者が編成を縮めた改訂版を作り、1929年1月27日にベルリンでシェルヘンの指揮で初演された。
@@ -21,7 +23,6 @@ sources:
   - "Fabrice Fitch, Review: Webern Complete Edition（DG 457 637-2GX6）, Gramophone, June 2000（ブーレーズ指揮ベルリン・フィルの作品6、私的演奏協会版が収められていないこと）. https://gramophone.co.uk/review/webern-complete-edition（閲覧日 2026-11-07）"
   - "Deutsche Grammophon「WEBERN Orchesterwerke / Boulez」（ベルリン・フィル／ブーレーズ、収録曲、2015年12月4日発売）. https://www.deutschegrammophon.com/en/catalogue/products/webern-orchesterwerke-boulez-4608（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1909年**作曲。6曲の平均は約25小節で、最も長い第4曲が41小節、最も短い第3曲が11小節である。
 > - **1913年3月31日**、ウィーン楽友協会大ホールで**シェーンベルク**の指揮により初演された。演奏会は聴衆の騒ぎで中断した。

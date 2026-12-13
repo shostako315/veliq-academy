@@ -1,5 +1,7 @@
 ---
 title: バッハ ミサ曲 ロ短調 BWV232
+seo_title: "バッハ ミサ曲 ロ短調 BWV232の解説"
+description: "キリエからドナ・ノビス・パーチェムまで、約2時間のラテン語のミサ曲。1733年のキリエとグロリアに、1748〜49年頃に残りを加えて全曲とした。バッハの生前に全曲は演奏されず、全曲初演は1859年。"
 slug: bach-mass-b
 section: works
 summary: 1733年にザクセン選帝侯フリードリヒ・アウグスト2世に献呈したキリエとグロリア（ミサ）に、1748〜49年頃、クレド、サンクトゥス、オザンナからドナ・ノビス・パーチェムまでを加えて全曲としたラテン語のミサ曲。バッハの生前に全曲は演奏されず、出版は1833年と1845年、全曲の初演は1859年である。
@@ -23,7 +25,6 @@ sources:
   - "Paul Riley, „'All-conquering': inside Bach's mighty B minor Mass – and its greatest recording“, BBC Music Magazine（classical-music.com）（推薦盤、ハイドンとベートーヴェン、1859年の演奏とリスト、リフキン）. https://www.classical-music.com/features/recordings/a-guide-to-bachs-mass-in-b-minor-and-its-best-recordings/（閲覧日 2026-11-07）"
   - "Donald Satz, „Bach's B minor Mass on Period Instruments“, Bach Cantatas Website, 2000（ピリオド楽器による録音の一覧と年）. https://bach-cantatas.com/Articles/MBM-Satz.htm（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 1733年7月、バッハはキリエとグロリアからなる「ミサ」のパート譜を、即位したザクセン選帝侯フリードリヒ・アウグスト2世に献呈した。
 > - 1748年頃から1749年にかけて、クレド（ニカイア信経）、サンクトゥス、オザンナからドナ・ノビス・パーチェムまでを加え、4部からなる全曲の自筆総譜（ベルリン国立図書館 P 180）にまとめた。

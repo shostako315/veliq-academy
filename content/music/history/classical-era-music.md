@@ -1,5 +1,7 @@
 ---
 title: 古典派の音楽——公開演奏会、交響曲、弦楽四重奏曲
+seo_title: "古典派音楽の歴史｜公開演奏会・交響曲・弦楽四重奏曲"
+description: "1725年に始まる公開演奏会、サンマルティーニとシュターミッツによる交響曲の形成、ソナタ形式の骨組み、エステルハージ家とロンドンのハイドン、ウィーンのモーツァルト、ボンを発つベートーヴェンまでを時代順にたどる。"
 slug: classical-era-music
 section: history
 summary: 1725年のコンセール・スピリチュエルに始まる公開演奏会、ミラノのサンマルティーニとマンハイムのシュターミッツによる交響曲の形成、ソナタ形式の骨組み、エステルハージ家とロンドンのハイドン（《告別》、作品20、パリ交響曲、作品50、ザロモン演奏会、作品76、《天地創造》）、ウィーンのフォルテピアノ、モーツァルトのパリ滞在とウィーンの予約演奏会、自作目録、「ハイドン・セット」、ボンを発つベートーヴェンと作品1・作品18までを、出版譜と書簡にもとづいて時代順にたどる。
@@ -27,9 +29,6 @@ sources:
   - 'Beethoven-Haus Bonn, Werkdatenbank「Drei Trios für Klavier, Violine und Violoncello op. 1」 https://www.beethoven.de/en/work/view/4704642575368192 閲覧日 2026-10-30'
   - 'G. Henle Verlag, Beethoven, String Quartets op. 18（HN 9139）序文 https://www.henle.de/media/ea/b2/13/1690899700/9139-1690899700-sync.pdf 閲覧日 2026-10-30'
 ---
-
-
-
 ## 公開演奏会の始まり——コンセール・スピリチュエル
 
 古典派の交響曲は、宮廷や貴族の邸だけでなく、入場料を払った聴衆の前で演奏されるようになった。その先駆けがパリのコンセール・スピリチュエル（Concert spirituel）である。[（Larousse）](https://www.larousse.fr/encyclopedie/divers/Concert_spirituel/179139)

@@ -1,5 +1,7 @@
 ---
 title: シューマン 歌曲集《詩人の恋》 作品48
+seo_title: "シューマン 歌曲集《詩人の恋》作品48の解説"
+description: "ハイネの詩による、声とピアノのための16曲、約27分の歌曲集。1840年5月24日から6月1日にかけて20曲の連作として書かれ、4曲を除いた形で1844年に出版された。"
 slug: schumann-dichterliebe
 section: works
 summary: ハイネ『歌の本』所収の「抒情的間奏曲」による声とピアノのための16曲の歌曲集。1840年5月24日から6月1日にかけて20曲の連作として書かれ、4曲を除いた形で1844年8月にライプツィヒのC・F・ペータースから出版された。ヴィルヘルミーネ・シュレーダー＝デフリントに献呈。
@@ -22,7 +24,6 @@ sources:
   - "Alan Blyth, „Schumann Dichterliebe, Op 48; Liederkreis, Op 39“, Gramophone, 1/2003（ギューラ／シュルツ、harmonia mundi HMC90 1766、ボストリッジ／ドレイク）. https://gramophone.co.uk/review/schumann-dichterliebe-op-48-liederkreis-op-39（閲覧日 2026-11-07）"
   - "HIGHRESAUDIO, „Schumann: Dichterliebe / Beethoven & Schubert: Lieder, Fritz Wunderlich & Hubert Giesen“（DG、曲名と各曲の演奏時間）. https://blog.highresaudio.com/album/view/fqoygq/fritz-wunderlich-hubert-giesen-schumann-dichterliebe-beethoven-schubert-lieder（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - ハイネ（Heinrich Heine）の詩集『歌の本』（1827年）の「抒情的間奏曲」から詩を採り、1840年5月24日から6月1日までの9日間に20曲の連作として書かれた。
 > - 1843年にペータースと出版の話がまとまり、1844年8月に16曲・作品48《詩人の恋》として出版された。除かれた4曲は後に作品127と作品142に入った。

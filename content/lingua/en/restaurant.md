@@ -1,5 +1,6 @@
 ---
 title: "レストランで食事（英語）——ロンドンのレストランで、予約から会計まで"
+seo_title: "レストランで食事（英語）｜フレーズと単語"
 slug: restaurant
 section: en
 summary: "レストランでは、予約の確認、飲み物、料理、会計の順にやりとりが進みます。それぞれに決まった言い方があるので、流れごと覚えると落ち着いて話せます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」英語・レストランで食事（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==予約は <span lang="en">a table for two under Tanaka</span>（田中の名前で2名）==

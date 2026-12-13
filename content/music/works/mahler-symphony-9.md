@@ -1,5 +1,7 @@
 ---
 title: マーラー 交響曲第9番 ニ長調
+seo_title: "マーラー 交響曲第9番の解説"
+description: "第1楽章と終楽章が遅い楽章で、弦楽器だけで始まるアダージョで終わる約75〜90分の交響曲。1910年4月1日に完成し、マーラーの生前には演奏されず、1912年6月26日にウィーンで初演された。"
 slug: mahler-symphony-9
 section: works
 summary: 1909年夏にトブラッハで草稿が書かれ、1909〜10年の冬にニューヨークで管弦楽化と浄書が行われ、1910年4月1日に完成した交響曲。マーラーの生前には演奏されず、1912年6月26日にウィーンでブルーノ・ヴァルター指揮ウィーン・フィルハーモニーが初演した。ニ長調で始まり、変ニ長調の緩徐楽章で終わる。
@@ -20,7 +22,6 @@ sources:
   - "John Quinn, Review「Mahler Symphony No. 9 / Vienna Philharmonic / Bruno Walter」, MusicWeb International, 2013（1938年1月ウィーン楽友協会でのライヴ録音、HMV のフレッド・ガイスバーグ、最初の録音、アンシュルスの数週間前）. https://www.musicweb-international.com/classrev/2013/Oct13/Mahler_sy9_PASC389.htm（閲覧日 2026-11-08）"
   - "Gramophone「Top 10 Gustav Mahler symphony recordings」（第9番：カラヤン指揮ベルリン・フィル、1982年ベルリンのライヴ、1980年のスタジオ録音〔DG〕、1982年の創立100年とザルツブルク・ベルリン・ニューヨークでの演奏）. https://gramophone.co.uk/articles/top-10-gustav-mahler-symphony-recordings（閲覧日 2026-11-08）"
 ---
-
 > 要点
 > - **1909年夏にトブラッハで草稿を書き、1909〜10年の冬にニューヨークで管弦楽化して、1910年4月1日に浄書を終えた**。マーラーが完成させた最後の交響曲である。
 > - **マーラーは1911年5月に没し、この曲を聴かなかった**。初演は1912年6月26日、ウィーンでブルーノ・ヴァルター指揮ウィーン・フィルハーモニーによる。

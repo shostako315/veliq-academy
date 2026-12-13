@@ -1,5 +1,6 @@
 ---
 title: 《三代目大谷鬼次の江戸兵衛》——東洲斎写楽の大首絵
+seo_title: "東洲斎写楽《三代目大谷鬼次の江戸兵衛》｜東京国立博物館"
 slug: sharaku-edobee
 section: artworks
 summary: 東洲斎写楽の《三代目大谷鬼次の江戸兵衛》（東京国立博物館、重要文化財）。1794年（寛政6年）、歌舞伎「恋女房染分手綱」の悪役を胸から上で描いた大判錦絵。何が描かれているか、両手の描き方、写楽の約10か月の活動のどこに位置するかをまとめる。
@@ -22,7 +23,6 @@ sources:
   - 'e国宝「三代目大谷鬼次の奴江戸兵衛」 https://emuseum.nich.go.jp/detail?langId=ja&webView=&content_base_id=100297&content_part_id=26&content_pict_id=0 閲覧日 2026-11-18'
   - 'コトバンク「東洲斎写楽」（日本大百科全書ほか） https://kotobank.jp/word/%E6%9D%B1%E6%B4%B2%E6%96%8E%E5%86%99%E6%A5%BD-103689 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

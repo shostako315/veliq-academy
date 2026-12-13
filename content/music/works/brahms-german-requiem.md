@@ -1,5 +1,7 @@
 ---
 title: ブラームス ドイツ・レクイエム 作品45
+seo_title: "ブラームス ドイツ・レクイエム 作品45の解説"
+description: "ルター訳聖書から選んだ句を歌う、独唱・合唱・管弦楽のための7楽章、約67分の作品。1868年4月10日にブレーメン大聖堂で6楽章の形で初演され、全曲は1869年2月18日にライプツィヒで初演された。"
 slug: brahms-german-requiem
 section: works
 summary: ルター訳聖書から選んだ15の短い句による、独唱・合唱・管弦楽のための7楽章の作品。1868年4月10日（聖金曜日）にブレーメン大聖堂でブラームスの指揮により6楽章の形で初演され、同年5月に第5楽章が加えられた。7楽章全曲の初演は1869年2月18日、ライプツィヒ・ゲヴァントハウスでカール・ライネッケの指揮による。総譜は1868年11月にリーター＝ビーダーマンから出版された。
@@ -19,7 +21,6 @@ sources:
   - 'Jürgen Ostmann, „Ich habe keine Gewalt mehr über das Stück“（ピアノ協奏曲第1番の解説）, Programmheft der Dresdner Philharmonie, 6./7. April 2019. https://slub.qucosa.de/en/api/qucosa%3A78280/attachment/ATT-0/（閲覧日 2026-10-30）'
   - 'Gramophone「The 50 best Johannes Brahms albums」（2023年1月1日）. https://gramophone.co.uk/articles/the-50-best-johannes-brahms-albums（閲覧日 2026-10-30）'
 ---
-
 ## 成立
 
 ### 「一種のドイツ・レクイエム」（1865年）

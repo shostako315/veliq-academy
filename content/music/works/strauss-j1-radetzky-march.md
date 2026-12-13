@@ -1,5 +1,7 @@
 ---
 title: ヨハン・シュトラウス1世 《ラデツキー行進曲》作品228
+seo_title: "ヨハン・シュトラウス1世《ラデツキー行進曲》の解説"
+description: "行進曲の部分とトリオからなる行進曲。1848年、ラデツキー将軍の勝利を祝い、負傷兵を援助する催しのために書かれ、同年8月31日にウィーンでヨハン・シュトラウス1世の楽団が初演した。"
 slug: strauss-j1-radetzky-march
 section: works
 summary: 1848年、北イタリアでのラデツキー将軍の勝利を祝い、負傷兵を援助する催しのために書かれた行進曲。1848年8月31日、ウィーンの市壁の外の広場（ヴァッサー・グラシ）でヨハン・シュトラウス1世の楽団によって初演され、同年ウィーンのハスリンガーから出版された。
@@ -15,7 +17,6 @@ sources:
   - "Werner Bodendorff「Strauss, Johann (Vater)」Neue Deutsche Biographie 25 (2013), S. 497–498（1848年の革命に対するシュトラウスの態度の変化）. https://www.deutsche-biographie.de/118619098.html（閲覧日 2026-11-18）"
   - "Wiener Philharmoniker, Konzertarchiv「Neujahrskonzert, 1. Januar 1971」（ボスコフスキー指揮、《美しく青きドナウ》に続いて演奏された曲目）. https://www.wienerphilharmoniker.at/en/konzerte/neujahrskonzert/7039/（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - 1848年、イタリアに出征したオーストリア軍の勝利（サンタ・ルチア、ヴィチェンツァ、クストーツァ）を祝い、負傷兵を援助する催しのために書かれた。
 > - 初演は**1848年8月31日、ウィーンのヴァッサー・グラシ**（当時の市壁の外の広場）。ヨハン・シュトラウス1世が自分の楽団を指揮した。

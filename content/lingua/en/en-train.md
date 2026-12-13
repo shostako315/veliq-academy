@@ -1,5 +1,6 @@
 ---
 title: "駅・切符（英語）——ロンドンの駅で、オックスフォード行きの切符を買う"
+seo_title: "駅・切符（英語）｜フレーズと単語"
 slug: en-train
 section: en
 summary: "切符売り場では、行き先・片道か往復か・何時の列車かを伝えます。ホームの番号と乗り換えも聞ければ、一人で移動できます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」英語・駅・切符（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==切符は <span lang="en">A return to Oxford, please.</span>（片道は <span lang="en">single</span>）==

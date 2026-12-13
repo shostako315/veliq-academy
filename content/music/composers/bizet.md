@@ -1,5 +1,7 @@
 ---
 title: ジョルジュ・ビゼー
+seo_title: "ビゼー（1838–1875）｜《カルメン》《アルルの女》"
+description: "《カルメン》、《アルルの女》の付随音楽、《真珠採り》を書いたフランスの作曲家。パリ音楽院に学び、1857年にローマ大賞を得た。《カルメン》は1875年3月3日に初演され、同年6月3日に没した。"
 slug: bizet
 section: composers
 summary: 1838年10月25日にパリで生まれ、1875年6月3日にブージヴァルで没したフランスの作曲家。パリ音楽院でアレヴィらに学び、1857年にローマ大賞を得た。《真珠採り》（1863年）、《アルルの女》の付随音楽（1872年）を書き、《カルメン》は1875年3月3日にオペラ＝コミック座で初演された。
@@ -17,7 +19,6 @@ sources:
   - "Rob Barnett, Review: Bizet Symphony in C, L'Arlésienne Suites, Beecham（EMI CDM 5 67231 2）, MusicWeb International, 2000（録音日と会場、ギローの第2組曲と《美しきパースの娘》からの転用）. https://www.musicweb-international.com/classrev/2000/apr00/bizetbeecham.htm（閲覧日 2026-11-07）"
   - "Gramophone, Review「BIZET The Pearl Fishers」2015年3月（死後に出版社が改変した版、ゴダールの三重唱の挿入、プラッソンの録音）. https://www.gramophone.co.uk/review/bizet-the-pearl-fishers（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - **1838年10月25日パリ生まれ、1875年6月3日ブージヴァル没**。洗礼名はアレクサンドル＝セザール＝レオポール。両親とも音楽家であった。
 > - 9歳でパリ音楽院に入り、作曲をアレヴィに学んだ。17歳の1855年に交響曲ハ長調を書き、1857年にローマ大賞を得た。

@@ -1,5 +1,7 @@
 ---
 title: ベートーヴェン 交響曲第8番 ヘ長調 作品93
+seo_title: "ベートーヴェン 交響曲第8番 作品93の解説"
+description: "ヘ長調、4楽章、約26分の交響曲。第2楽章では16分音符のスタッカートの和音が刻まれ続ける。第7番の完成直後の1812年に作曲され、1814年2月27日にウィーンで初演された。"
 slug: beethoven-symphony-8
 section: works
 summary: 第7番の完成直後の1812年に作曲され、自筆総譜には「リンツ、1812年10月」と記された交響曲。1814年2月27日にウィーンのレドゥーテンザールで第7番とともに演奏されて初演された。献呈はなく、1817年にシュタイナーから出版された。
@@ -22,7 +24,6 @@ sources:
   - "録音データ：Gramophone（Zinman 第7・8番評 1998年7月、Gardiner 全集評）、MusicWeb International（Harnoncourt Teldec 全集評 2003年8月）（閲覧日 2026-10-29）"
   - "Vorwort / Preface. In: Beethoven, Sinfonie Nr. 8 op. 93, Studien-Edition HN 9818, München: G. Henle（1815年5月20日のシュタイナーとの契約、初版の刊行を1817年4月とみる推定、自筆総譜の所蔵、AMZ 1814年3月23日の評）. https://www.henle.de/media/cc/7c/a7/1697725877/9818-1697725876-sync.pdf（閲覧日 2026-10-29）"
 ---
-
 ## 成立
 
 ### 作曲

@@ -1,5 +1,7 @@
 ---
 title: メンデルスゾーン 序曲《真夏の夜の夢》 ホ長調 作品21
+seo_title: "メンデルスゾーン 序曲《真夏の夜の夢》作品21の解説"
+description: "序奏の4つの和音で始まる、ホ長調・約12分の演奏会用序曲。シェイクスピアの喜劇によって1826年に作曲され、管弦楽による公開初演は1827年2月20日、シュテッティンで行われた。"
 slug: mendelssohn-mnd
 section: works
 summary: シェイクスピアの喜劇によって1826年に作曲された演奏会用序曲。同年11月に姉ファニーとピアノで演奏され、管弦楽による公開初演は1827年2月20日、シュテッティンでカール・レーヴェの指揮により行われた。1832年にロンドンとライプツィヒで出版され、プロイセン王太子に献呈された。
@@ -25,7 +27,6 @@ sources:
   - "Presto Music「A Midsummer Night's Dream - incidental music, Op. 61」（付随音楽の作品番号）. https://www.prestomusic.com/classical/works/43185--a-midsummer-nights-dream-incidental-music-op-61/browse（閲覧日 2026-11-07）"
   - "Gramophone, Review: Mendelssohn A Midsummer Night's Dream, Gardiner, LSO Live LSO0795. https://gramophone.co.uk/review/mendelssohn-a-midsummer-nights-dream-9（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 1826年、17歳のメンデルスゾーン（Felix Mendelssohn Bartholdy）が、シェイクスピアの喜劇『夏の夜の夢』のドイツ語訳を読んで書いた演奏会用序曲。劇の上演のためではなく、独立した作品として書かれた。
 > - 1826年11月に姉ファニー（Fanny Mendelssohn）とピアノで演奏された。管弦楽による公開初演は1827年2月20日、シュテッティン（現シュチェチン）でカール・レーヴェ（Carl Loewe）の指揮で行われた。

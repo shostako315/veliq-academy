@@ -1,5 +1,7 @@
 ---
 title: モーツァルト 交響曲第39番 変ホ長調 K.543
+seo_title: "モーツァルト 交響曲第39番 K.543の解説"
+description: "1788年夏に書かれた最後の3つの交響曲の最初の曲。オーボエを使わず、クラリネットが目立つ。変ホ長調、約30分。自作の目録には1788年6月26日に記入されている。"
 slug: mozart-symphony-39
 section: works
 summary: 1788年夏に書かれた最後の3つの交響曲の最初の曲。モーツァルトは1788年6月26日、自作の目録にこの曲の冒頭を書き入れた。オーボエを使わない唯一の成人後の交響曲で、クラリネットが目立つ。初期の演奏の記録は知られていない。演奏時間は約30分。
@@ -16,7 +18,6 @@ sources:
   - "Howard Posner, program note「Symphony No. 39 in E-flat, K. 543」Los Angeles Philharmonic / Hollywood Bowl（1788年夏とトルコとの戦争、予定した夏の演奏会の中止、「後世のために書いた」という物語への批判、筆写パート譜と第40番のクラリネット版と1791年の演奏、オーボエを使わない唯一の成人後の交響曲、約30分、各楽章の書法）. https://www.hollywoodbowl.com/musicdb/pieces/3981/symphony-no-39-in-e-flat-k-543（閲覧日 2026-11-18）"
   - "IMSLP「Symphony No.39 in E-flat major, K.543 (Mozart, Wolfgang Amadeus)」（4楽章、作曲1788年6月26日ウィーン、序奏の Adagio）. https://imslp.org/wiki/Symphony_No.39_in_E-flat_major,_K.543_(Mozart,_Wolfgang_Amadeus)（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - 1788年夏に書かれた最後の3つの交響曲（第39・40・41番）の最初の曲。モーツァルトは**1788年6月26日**、自作の目録にこの曲の冒頭を書き入れた。
 > - フルート1、クラリネット2を使い、オーボエを使わない。成人後のモーツァルトの交響曲でオーボエのないのはこの曲だけである。

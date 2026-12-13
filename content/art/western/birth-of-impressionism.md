@@ -1,5 +1,6 @@
 ---
 title: 印象派の誕生——1874年、パリで
+seo_title: "印象派とは｜1874年パリの第1回展から第8回展まで"
 slug: birth-of-impressionism
 section: western
 summary: 1874年4月15日にパリで開かれた第1回展から1886年の第8回展まで、官展とは別に自分たちの展覧会を開いた画家たちが「印象派」と呼ばれた。
@@ -18,7 +19,6 @@ sources:
   - 'Encyclopedia.com（Women in World History）「Morisot, Berthe (1841–1895)」（出生、コロー、1864年の官展、第1回展のただ一人の女性、結婚、ジュリー） https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/morisot-berthe-1841-1895 閲覧日 2026-11-04'
   - 'Encyclopædia Britannica「Édouard Manet」summary（落選展と《草上の昼食》、1865年の《オランピア》、印象派展に加わらなかったこと、《フォリー・ベルジェールのバー》） https://www.britannica.com:443/summary/Edouard-Manet 閲覧日 2026-11-04'
 ---
-
 ## 要点
 
 - 第1回印象派展は1874年4月15日、パリのキャピュシーヌ大通り35番地、**写真家ナダールの元スタジオ**で開幕した

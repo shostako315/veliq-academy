@@ -1,5 +1,7 @@
 ---
 title: ライヒ 《18人の音楽家のための音楽》
+seo_title: "ライヒ《18人の音楽家のための音楽》の解説"
+description: "11の和音の周期を冒頭と終わりに置き、各和音の上に小さな曲を組み立てる約55〜58分の作品。1976年3月に完成し、同年4月24日にニューヨークのタウン・ホールで初演された。"
 slug: reich-music-for-18
 section: works
 summary: 1974年5月に最初のスケッチが書かれ、1976年3月に完成したアンサンブルと声のための作品。11の和音の周期を冒頭と終わりに置き、各和音の上に小さな曲を組み立てる。1976年4月24日にニューヨークのタウン・ホールで、スティーヴ・ライヒ・アンド・ミュージシャンズが初演した。
@@ -17,7 +19,6 @@ sources:
   - "Pwyll ap Siôn, Review「REICH Music for 18 Musicians」（Colin Currie Group, Synergy Vocals, Colin Currie Records CCR0006）, Gramophone, August 2023（1976年4月の初演、ECM 1978年とNonesuch 1998年の録音、セクションVの4台のピアノと《ヴァイオリン・フェイズ》、アンサンブル・モデルンとアンサンブル・シグナルとの比較）. https://gramophone.co.uk/review/reich-music-for-18-musicians-1（閲覧日 2026-11-07）"
   - "Nenad Georgievski「Steve Reich: The ECM Recordings」, All About Jazz（2016年の80歳記念のECM3枚組、1973〜74年のガムランの学習、ペロタンとレオナンのオルガヌム）. https://www.allaboutjazz.com/steve-reich-the-ecm-recordings-by-nenad-georgievski（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1974年5月に最初のスケッチ、1976年3月に完成**。1976年4月24日、ニューヨークのタウン・ホールで作曲者のアンサンブル、スティーヴ・ライヒ・アンド・ミュージシャンズが初演した。
 > - 冒頭で**11の和音の周期**を示し、終わりで繰り返す。その間で、各和音の上にひとつずつ（第3の和音には2つ）小さな曲を組み立てる。

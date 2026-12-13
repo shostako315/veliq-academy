@@ -1,5 +1,7 @@
 ---
 title: モーツァルト フルート四重奏曲 第4番 イ長調 K.298
+seo_title: "モーツァルト フルート四重奏曲 第4番 K.298の解説"
+description: "既存の旋律を3つの楽章に用いたフルート四重奏曲。終楽章はパイジエッロのオペラのアリアを主題にする。新モーツァルト全集は1786年末ごろのウィーンの作とする。"
 slug: mozart-flute-quartet-4
 section: works
 summary: 既存の旋律を3つの楽章に用いたフルート四重奏曲。第1楽章はホフマイスターの歌曲「自然に寄す」に似た主題による変奏、メヌエットのトリオはフランスの歌、終楽章はパイジエッロのオペラ《寛大な競争》のアリアを主題にする。自筆譜には後の人の手で「パリ、1778年」と書かれているが、新モーツァルト全集はこれを退け、1786年末ごろのウィーンの作とする。
@@ -20,7 +22,6 @@ sources:
   - "Brilliant Classics「Mozart: Flute Quartets」レーベル解説（終楽章のアリアの題）. https://www.brilliantclassics.com/articles/m/mozart-flute-quartets/（閲覧日 2026-11-24）"
   - "Internationale Stiftung Mozarteum, Köchel-Verzeichnis online「KV 298/01」（第1楽章 Andante、編成 fl, vl, vla, vlc）. https://kv.mozarteum.at/en/work/3965（閲覧日 2026-11-10）"
 ---
-
 > 要点
 > - モーツァルトは3つの楽章のすべてに、他人の、あるいは古くからある旋律を使った。新モーツァルト全集はこの種の曲を「quatuor d'airs dialogués」（旋律を掛け合いで扱う四重奏曲）と呼んでいる。
 > - 第1楽章の主題はフランツ・アントン・ホフマイスター（Franz Anton Hoffmeister）の歌曲「自然に寄す」（An die Natur）の冒頭に似ている。終楽章の主題はジョヴァンニ・パイジエッロ（Giovanni Paisiello）のオペラ《寛大な競争》（Le gare generose）のアリアによる。

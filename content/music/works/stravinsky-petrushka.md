@@ -1,5 +1,7 @@
 ---
 title: ストラヴィンスキー バレエ音楽《ペトルーシュカ》
+seo_title: "ストラヴィンスキー バレエ音楽《ペトルーシュカ》"
+description: "謝肉祭の市を舞台にした4場のバレエ。約35分。ピアノと管弦楽のための演奏会用作品として書き始められ、1911年6月13日にパリのシャトレ座でバレエ・リュスにより初演された。"
 slug: stravinsky-petrushka
 section: works
 summary: ピアノと管弦楽のための演奏会用作品として書き始められ、ディアギレフの勧めでバレエになった4場の「ブルレスク」。1910年8月から1911年5月26日にかけて作曲され、1911年6月13日にパリのシャトレ座でバレエ・リュスにより、ピエール・モントゥーの指揮、フォーキンの振付、ニジンスキーの題名役で初演された。1946〜47年に編成を改めた版がある。
@@ -18,7 +20,6 @@ sources:
   - "Eloquence Classics「Stravinsky: Petrushka; The Rite of Spring」（モントゥー、パリ音楽院管弦楽団、カチェン、1956年11月6・7・9・10日、サル・ワグラム、デッカ、モントゥーの1911〜14年のバレエ・リュスでの活動、それ以前の3回の録音が1911年版であること）. https://www.eloquenceclassics.com/?p=77（閲覧日 2026-11-08）"
   - "Sony Music press release「Sony Classical Releases Igor Stravinsky: The Complete Columbia Album Collection」2015年10月16日（1940年のニューヨーク・フィルとの《ペトルーシュカ》の場面）. https://sony.mediaroom.com/2015-10-16-Sony-Classical-Releases-Igor-Stravinsky-The-Complete-Columbia-Album-Collection（閲覧日 2026-11-08）"
 ---
-
 > 要点
 > - 《火の鳥》の成功の後、ピアノと管弦楽のための演奏会用作品として書き始められた。ディアギレフがこれを聴いてバレエにすることを勧めた。
 > - 1910年8月から1911年5月26日にかけて作曲され、1911年6月13日、パリのシャトレ座でバレエ・リュスにより初演された。指揮はモントゥー、振付はフォーキン、台本と美術はベノワ、題名役はニジンスキーである。

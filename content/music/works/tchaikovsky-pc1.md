@@ -1,5 +1,7 @@
 ---
 title: チャイコフスキー ピアノ協奏曲第1番 変ロ短調 作品23
+seo_title: "チャイコフスキー ピアノ協奏曲第1番 作品23の解説"
+description: "変ニ長調の序奏で始まる、変ロ短調・3楽章・約35分の協奏曲。1874〜75年に作曲され、1875年10月25日にボストンでハンス・フォン・ビューローの独奏により初演された。"
 slug: tchaikovsky-pc1
 section: works
 summary: 1874年11月から1875年2月にかけて作曲されたピアノ協奏曲。1875年10月25日にボストンのミュージック・ホールでハンス・フォン・ビューローの独奏により初演され、ビューローに献呈された。1879年と1888〜89年に改訂され、1875年にユルゲンソンから出版された。
@@ -21,7 +23,6 @@ sources:
   - "„The 50 greatest Tchaikovsky recordings“, Gramophone（アルゲリッチ／アバド、ホロヴィッツ／トスカニーニ、サドビン、ハフの録音）. https://gramophone.co.uk/articles/the-50-greatest-tchaikovsky-recordings（閲覧日 2026-11-07）"
   - "Review: Tchaikovsky Piano Concerto No. 1, Pogorelich / LSO / Abbado (DG), Gramophone（アルゲリッチ／デュトワ1971年盤との比較）. https://gramophone.co.uk/review/tchaikovsky-piano-concerto-no1（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 1874年11月から1875年2月にかけて作曲。2台ピアノ版が1875年1月2日（新暦）、管弦楽総譜が2月21日（新暦）に完成した。
 > - 1875年10月25日、ボストンのミュージック・ホールでハンス・フォン・ビューローの独奏、ベンジャミン・ジョンソン・ラングの指揮で初演。ロシア初演は同年11月13日（新暦）のサンクトペテルブルク。

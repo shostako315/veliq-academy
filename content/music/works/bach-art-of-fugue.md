@@ -1,5 +1,7 @@
 ---
 title: バッハ フーガの技法 BWV1080
+seo_title: "バッハ フーガの技法 BWV1080の解説"
+description: "一つの主題から14のフーガと4つのカノンを作る曲集。最後のフーガは B-A-C-H の音名主題が入ったところで途切れる。自筆譜は1742年頃にさかのぼり、没後の1751年に未完のまま出版された。"
 slug: bach-art-of-fugue
 section: works
 summary: 一つの主題による14のフーガと4つのカノンから成る曲集。自筆譜（ベルリン国立図書館 P 200）は1742年頃にさかのぼり、バッハの没後、1751年に未完のまま出版され、1752年にマールプルクの序文を付けて再刊された。最後のフーガは B-A-C-H の音名主題が入ったところで途切れている。
@@ -19,7 +21,6 @@ sources:
   - "John Henken「The Art of Fugue, BWV 1080」, Los Angeles Philharmonic / Hollywood Bowl（ニ短調の主題、晩年5年間の2段階の作曲、最後のフーガは B-A-C-H による第3主題の後で途切れる、音源の長さ約75分）. https://www.hollywoodbowl.com/musicdb/pieces/7462/the-art-of-fugue-bwv-1080（閲覧日 2026-11-08）"
   - "Daniel Stepner, Program notes「The Art of Fugue」, Aston Magna, 2018（1741年頃の稿、〈汝の御座の前に〉の口述の伝承）. https://astonmagna.org/the-art-of-fugue-notes-on-the-program/（閲覧日 2026-11-08）"
 ---
-
 > 要点
 > - ニ短調の一つの主題によるフーガとカノンの曲集。自筆譜の紙と筆跡は1742年頃を示し、1740年以前に着手した可能性もある。
 > - バッハは彫版の一部を監督したが、1750年7月28日に没し、曲集は1751年に未完のまま21曲で出版された。1752年にマールプルクの序文付きで再刊された。

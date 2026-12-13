@@ -1,5 +1,6 @@
 ---
 title: ドビュッシーとラヴェル
+seo_title: "ドビュッシーとラヴェル｜「印象主義」と呼ばれた響き"
 slug: debussy-and-ravel
 section: history
 summary: パリで学んだドビュッシーとラヴェルは、長調・短調によらない和声と管弦楽の音色で、のちに「印象主義」と呼ばれる響きを作った。
@@ -13,7 +14,6 @@ sources:
   - "Encyclopædia Britannica「Maurice Ravel summary」（生没、パリ音楽院とフォーレ、《水の戯れ》、《ダフニスとクロエ》、《ラ・ヴァルス》、《ボレロ》）. https://www.britannica.com/summary/Maurice-Ravel（閲覧日 2026-11-03）"
   - "Encyclopædia Britannica「Boléro」（イダ・ルビンシュテインの委嘱、アルベニスの編曲の案、1928年11月22日パリ・オペラ座初演、小太鼓のリズム、2部の主題の18回の管弦楽法）. https://www.britannica.com/topic/Bolero-by-Ravel（閲覧日 2026-11-03）"
 ---
-
 ## 1. 要点
 
 > 要点

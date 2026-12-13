@@ -1,5 +1,7 @@
 ---
 title: ブラームス ピアノ協奏曲第1番 ニ短調 作品15
+seo_title: "ブラームス ピアノ協奏曲第1番 作品15の解説"
+description: "長い管弦楽の提示部で始まる、ニ短調・3楽章・約45分の協奏曲。2台ピアノのためのソナタとして書き始められた。1859年1月22日、ハノーファーでブラームスの独奏により初演された。"
 slug: brahms-piano-concerto-1
 section: works
 summary: 1854年に2台ピアノのためのソナタとして書き始められ、交響曲への改作の試みを経て協奏曲として完成した作品。1859年1月22日にハノーファーでブラームスの独奏、ヨーゼフ・ヨアヒムの指揮により初演され、5日後のライプツィヒ・ゲヴァントハウスでの演奏は失敗に終わった。パート譜は1861〜62年ごろ、総譜は1875年にリーター＝ビーダーマンから出版された。
@@ -30,7 +32,6 @@ sources:
   - 'WNYC, Battling Over Brahms（1962年4月6日のグールドとバーンスタインの演奏会）. https://wnyc.org/story/battling-over-brahms/（閲覧日 2026-10-30）'
   - '録音データ：High Def Tape Transfers（Curzon/Szell, Decca 1962 の録音記録）https://cdn.shopify.com/s/files/1/0778/3319/files/Brahms_PC_1_Curzon_Szell_LSO.pdf?13 ／ Gramophone「The 50 best Johannes Brahms albums」（2023年1月1日）https://gramophone.co.uk/articles/the-50-best-johannes-brahms-albums（閲覧日 2026-10-30）'
 ---
-
 ## 成立
 
 ### 1854年：2台ピアノのソナタから交響曲へ

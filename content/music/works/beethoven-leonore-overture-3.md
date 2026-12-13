@@ -1,5 +1,7 @@
 ---
 title: ベートーヴェン 序曲《レオノーレ》第3番 ハ長調 作品72b
+seo_title: "ベートーヴェン 序曲《レオノーレ》第3番の解説"
+description: "牢獄の情景の導入、フロレスタンのアリアの引用、舞台裏のトランペットの信号をもつ約13〜14分の序曲。1806年3月、2幕に改訂された《レオノーレ》の上演でウィーンで初めて演奏された。"
 slug: beethoven-leonore-overture-3
 section: works
 summary: ベートーヴェンが唯一のオペラ《レオノーレ》（のちの《フィデリオ》）のために書いた4つの序曲の一つ。1806年3月、2幕に改訂された《レオノーレ》の上演で、ウィーンのアン・デア・ウィーン劇場で初めて演奏された。牢獄の情景の導入、フロレスタンのアリアの引用、舞台裏のトランペットの信号をもつ。演奏時間は約13〜14分。
@@ -16,7 +18,6 @@ sources:
   - "Program note「Leonore Overture No. 3」The Ford / Los Angeles Philharmonic（作曲1806年、約13分、舞台裏のトランペットを含む編成、各部分の描写）. https://www.theford.com/musicdb/pieces/456/leonore-overture-no-3（閲覧日 2026-11-18）"
   - "IMSLP「Leonora Overture No.3, Op.72b (Beethoven, Ludwig van)」（Adagio – Allegro、作曲年1806）. https://imslp.org/wiki/Leonora_Overture_No.3,_Op.72b_(Beethoven,_Ludwig_van)（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - ベートーヴェンは唯一のオペラ《レオノーレ》（のちに改訂して《フィデリオ》）のために、10年ほどの間に4つの序曲を書いた。第3番はその3つ目にあたる。
 > - **1806年3月、ウィーンのアン・デア・ウィーン劇場**で、2幕に改訂された《レオノーレ》の上演で初めて演奏された。

@@ -1,5 +1,8 @@
 ---
 title: ドヴォルザーク 弦楽四重奏曲第12番 ヘ長調 作品96《アメリカ》
+seo_title: "ドヴォルザーク 弦楽四重奏曲第12番《アメリカ》"
+description: "五音音階の主題を特徴とする、ヘ長調・4楽章・約26分の弦楽四重奏曲。1893年6月にアイオワ州スピルヴィルで書かれ、1894年1月1日にボストンでクナイゼル四重奏団が初演した。"
+aka: ["アメリカ"]
 slug: dvorak-american-quartet
 section: works
 summary: 1893年6月、アイオワ州スピルヴィルで6月8〜10日に下書き、12〜25日に総譜が書かれた弦楽四重奏曲。1894年1月1日にボストンでクナイゼル四重奏団が初演し、同年ベルリンのジムロック社から出版された。
@@ -21,7 +24,6 @@ sources:
   - "Gramophone Classical Music Awards 2011, „Chamber (Recording of the Year)“（パヴェル・ハース四重奏団の受賞、ロブ・カウアンの評）. https://gramophone.co.uk/awards/gramophone-classical-music-awards-2011/chamber-recording-of-the-year（閲覧日 2026-11-07）"
   - "Jonathan Woolf, Review: Dvořák String Quartets Opp. 106 & 96, Pavel Haas Quartet, Supraphon SU4038-2, MusicWeb International, 2011（2010年6月、プラハのルドルフィヌムでの録音）. https://musicweb-international.com/classrev/2011/Jan11/dvorak_quartets_SU40382.htm（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 1893年6月、ニューヨークのナショナル音楽院の夏休みに、アイオワ州スピルヴィルで書かれた。下書きは6月8〜10日の3日間である。
 > - 1894年1月1日にボストンでクナイゼル四重奏団が初演し、同団はその後1年で50回演奏した。

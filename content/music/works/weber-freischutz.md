@@ -1,5 +1,7 @@
 ---
 title: ウェーバー 歌劇《魔弾の射手》作品77
+seo_title: "ウェーバー 歌劇《魔弾の射手》作品77の解説"
+description: "台詞を伴うドイツのジングシュピールによる3幕のオペラで、〈狩人の合唱〉を含む。約2時間。1820年5月に完成し、1821年6月18日にベルリンのシャウシュピールハウスでウェーバーの指揮により初演された。"
 slug: weber-freischutz
 section: works
 summary: フリードリヒ・キントの台本による3幕のオペラ。台詞を伴うドイツのジングシュピールで、1817年夏に作曲が始まり1820年5月に完成した。1821年6月18日、ベルリンのシャウシュピールハウスでウェーバーの指揮により初演された。
@@ -25,7 +27,6 @@ sources:
   - "All Classical Portland, Research「Der Freischütz, Op. 77」（Grove の Clive Brown 項目と IMSLP に基づく。キントの台本完成1817年3月、作曲完成1820年5月13日）. https://research.allclassical.org/composer/weber-carl-maria-von/der-freischutz-op-77/（閲覧日 2026-11-07）"
   - "IMSLP「Der Freischütz, Op.77」（自筆総譜2点の所蔵記号、1820年5月13日ドレスデンの日付、ペータース版1871年）. https://imslp.org/wiki/Der_Freisch%C3%BCtz,_Op.77_(Weber,_Carl_Maria_von)（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - フリードリヒ・キントの台本による**3幕**のオペラ。台詞を伴う**ドイツのジングシュピール**で、序曲と16曲からなる。
 > - **1817年夏**に作曲が始まり、**1820年5月**に序曲を含めて完成した。原題は《狩人の花嫁》であった。

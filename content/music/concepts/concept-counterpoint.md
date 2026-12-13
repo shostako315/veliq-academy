@@ -1,5 +1,7 @@
 ---
 title: 対位法
+seo_title: "対位法とは｜複数の旋律を同時に組み合わせる技法"
+description: "複数の異なる旋律線を同時に組み合わせる技法。記録に残る最初の例は9世紀の理論書に示されたオルガヌムで、中世とルネサンスの多声音楽の大半は対位法的に書かれた。バロック時代に通奏低音が現れると和声の側に重心が移った。"
 slug: concept-counterpoint
 section: concepts
 summary: 複数の異なる旋律線を同時に組み合わせる技法。記録に残る最初の例は9世紀の理論書に示されたオルガヌムで、中世とルネサンスの多声音楽の大半は対位法的に書かれた。バロック時代に通奏低音が現れると和声の側に重心が移った。1725年のフックス『グラドゥス・アド・パルナッスム』は、5つの「類」で段階的に学ぶ方法を示し、18世紀から現在まで教育に使われている。
@@ -11,7 +13,6 @@ sources:
   - "Mark Gotham, Kris Shaffer ほか「Introduction to Species Counterpoint」, Open Music Theory（フックス『グラドゥス・アド・パルナッスム』1725年、5つの類、定旋律、協和と不協和、声部の動き、開始と終止の音程）. https://viva.pressbooks.pub/openmusictheory/chapter/species-counterpoint/（閲覧日 2026-11-10）"
   - "Encyclopædia Britannica「Fugue」（13世紀のカノン、14世紀の「fuga」、パリ音楽院の学習フーガ）. https://www.britannica.com/art/fugue（閲覧日 2026-11-10）"
 ---
-
 > 要点
 > - 複数の異なる旋律線を同時に組み合わせる技法で、西洋音楽の特徴的な要素の一つである。
 > - 記録に残る最初の例は、==9世紀の理論書==に示されたオルガヌム。中世とルネサンスの多声音楽の大半は対位法的に書かれた。

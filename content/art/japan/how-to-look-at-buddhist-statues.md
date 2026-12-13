@@ -1,5 +1,6 @@
 ---
 title: 仏像の見方——如来から天まで
+seo_title: "仏像の見方｜如来・菩薩・明王・天の見分け方"
 slug: how-to-look-at-buddhist-statues
 section: japan
 summary: 仏像は如来・菩薩・明王・天の4つに分かれ、姿・持ち物・衣で見分けられる。
@@ -18,7 +19,6 @@ sources:
   - '文化庁 広報誌「ぶんかる」連載「文化財の紹介」第82回 https://www.bunka.go.jp/prmagazine/rensai/bunkazai/bunkazai_082.html 閲覧日 2026-11-03'
   - '世界遺産平等院「阿弥陀如来坐像」「古今平等院」 https://www.byodoin.or.jp/learn/sculpture/ https://www.byodoin.or.jp/learn/history/ 閲覧日 2026-11-03'
 ---
-
 ## 要点
 
 - 仏像は**如来**（悟りを開いた者）、**菩薩**（悟りを求める者）、**明王**（密教のほとけ）、**天**（仏教に帰依した古代インドの神々）の4つに分けられる

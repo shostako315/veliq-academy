@@ -1,5 +1,7 @@
 ---
 title: ヘンデル オペラ《ジュリオ・チェーザレ》 HWV 17
+seo_title: "ヘンデル オペラ《ジュリオ・チェーザレ》の解説"
+description: "ハイムの台本による3幕のイタリア語オペラ。全曲で約3時間50分〜4時間。1724年2月20日にロンドンのキングズ劇場で、セネジーノのチェーザレ、クッツォーニのクレオパトラで初演された。"
 slug: handel-giulio-cesare
 section: works
 summary: ニコラ・フランチェスコ・ハイムがブッサーニの台本をもとに書いた3幕のイタリア語オペラ。1723年に作曲され、1724年2月20日にロンドンのキングズ劇場で、王立音楽アカデミーの公演として、セネジーノのチェーザレ、クッツォーニのクレオパトラで初演された。
@@ -21,7 +23,6 @@ sources:
   - "Jonathan Woolf, Review: Handel Giulio Cesare（Harmonia Mundi HMC 901385.87、ヤーコプス）, MusicWeb International, 2002年1月（配役、編成の特徴、ライトナー1965年のドイツ語上演、マルゴワール盤）. https://www.musicweb-international.com/classrev/2002/Jan02/Handel_cesare.htm（閲覧日 2026-11-07）"
   - "CAGE（Collection of Archived Graphic Editions）「Giulio Cesare, opera in tre atti rappresentata al teatro del Re nel Mercato del fieno a Londra nell'anno 1723」（アーノルド版、ロンドン、1787〜97年）. https://cageweb.be/catalog/orp01:000002216（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 王立音楽アカデミーの1723–24年のシーズンに、ヘンデルが書いた唯一の新作オペラ。台本はニコラ・フランチェスコ・ハイムで、1677年にヴェネツィアでサルトーリオが作曲したブッサーニの台本をもとにしている。
 > - **1724年2月20日**、ロンドンのキングズ劇場で初演された。チェーザレはアルト・カストラートのセネジーノ、クレオパトラはフランチェスカ・クッツォーニが歌った。

@@ -1,5 +1,6 @@
 ---
 title: "数字と値段（イタリア語）——数、値段、支払い"
+seo_title: "数字と値段（イタリア語）｜フレーズと単語"
 slug: u0-numeri
 section: it
 summary: "値段を聞き取れると、買い物と会計がぐっと楽になります。数の言い方と、ユーロの値段の読み方、支払いのやりとりを覚えます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」イタリア語・数字と値段（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==値段は <span lang="it">Quanto costa?</span>（1つ）/ <span lang="it">Quanto costano?</span>（複数）で聞く==

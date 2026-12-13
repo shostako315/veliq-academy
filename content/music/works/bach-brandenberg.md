@@ -1,5 +1,7 @@
 ---
 title: バッハ ブランデンブルク協奏曲第3番 ト長調 BWV1048
+seo_title: "バッハ ブランデンブルク協奏曲第3番 BWV1048の解説"
+description: "ヴァイオリン3、ヴィオラ3、チェロ3と通奏低音のための協奏曲で、第2楽章は2つの和音だけが書かれている。約10〜13分。1721年3月24日付でブランデンブルク辺境伯に献呈された6曲の第3番。"
 slug: bach-brandenberg
 section: works
 summary: 1721年3月24日付でケーテンからブランデンブルク辺境伯クリスティアン・ルートヴィヒに献呈された6曲の協奏曲集「Six Concerts Avec plusieurs Instruments」の第3番。ヴァイオリン3、ヴィオラ3、チェロ3と通奏低音のための作品で、第2楽章はフリギア終止の2つの和音だけが書かれている。
@@ -25,7 +27,6 @@ sources:
   - "Kirk McElhearn, Review: Bach Brandenburg Concertos Nos 1–3, The English Concert / Pinnock（Archiv 471 720-2）, MusicWeb International, 2023（録音1982〜84年、ヘンリー・ウッド・ホール）. https://musicwebinternational.com/2023/04/bach-brandenburg-concertos-dg-archiv/（閲覧日 2026-11-07）"
   - "harmonia mundi, Bach: Brandenburg Concertos, Freiburger Barockorchester, HMC902176.77（第1楽章に速度表示がないこと、トラックの演奏時間、2014年2月発売）. https://www.harmoniamundi.com/wp-content/uploads/pdf/bach-j-s-brandenburg-concertos-HMC902176.77-de.pdf（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 1721年3月24日付でケーテンからブランデンブルク辺境伯クリスティアン・ルートヴィヒに献呈された自筆の清書総譜「Six Concerts Avec plusieurs Instruments」の第3曲である。収められた曲の多くはそれ以前に書かれていた。
 > - 編成はヴァイオリン3、ヴィオラ3、チェロ3と通奏低音。管楽器はなく、独奏群と合奏の区別もない。

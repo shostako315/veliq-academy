@@ -1,5 +1,8 @@
 ---
-title: ベートーヴェン 交響曲第5番 ハ短調 作品67
+title: ベートーヴェン 交響曲第5番 ハ短調 作品67「運命」
+seo_title: "ベートーヴェン 交響曲第5番「運命」作品67の解説"
+description: "冒頭の4音の動機で始まり、第3楽章から切れ目なく終楽章に入る、ハ短調・約33分の交響曲。「運命」の呼び名で知られる。1808年12月22日、アン・デア・ウィーン劇場で初演された。"
+aka: ["運命"]
 slug: beethoven-symphony-5
 section: works
 summary: 1804年初めにスケッチが始まり、1807年後半から1808年3月にかけて第6番と並行して完成した交響曲。1808年12月22日にアン・デア・ウィーン劇場のベートーヴェン主催演奏会で初演され、1809年4月にブライトコップフ・ウント・ヘルテルからパート譜が出版された。ロプコヴィッツ侯とラズモフスキー伯に献呈。
@@ -27,7 +30,6 @@ sources:
   - "YourClassical, Composers Datebook, „The Philharmonic does Beethoven“（1842年12月7日のフィルハーモニック協会の最初の演奏会）. https://yourclassical.org/episode/2016/12/07/the-philharmonic-does-beethoven（閲覧日 2026-11-03）"
   - 'California Symphony, „A Beethoven Premiere of Epic Proportions“（1808年12月22日の演奏会の状況、ライヒャルトの記述）. https://www.californiasymphony.org/composer/beethoven/a-beethoven-premiere-of-epic-proportions/（閲覧日 2026-10-29）'
 ---
-
 ## 成立
 
 ### スケッチと作曲の時期

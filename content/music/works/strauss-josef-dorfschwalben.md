@@ -1,5 +1,7 @@
 ---
 title: ヨーゼフ・シュトラウス ワルツ《オーストリアの村つばめ》作品164
+seo_title: "ヨーゼフ・シュトラウス ワルツ《オーストリアの村つばめ》"
+description: "ヨーゼフ・シュトラウスが1864年に書いたワルツ。作品164、変ホ長調。1865年に出版された。新ドイツ伝記事典はヨーゼフの主要作品の一つに挙げている。"
 slug: strauss-josef-dorfschwalben
 section: works
 summary: ヨーゼフ・シュトラウスが1864年に書いたワルツ（IMSLP は1864年または65年とする）。1865年に出版された。新ドイツ伝記事典はヨーゼフの主要作品の一つに挙げている。
@@ -13,7 +15,6 @@ sources:
   - "Werner Bodendorff「Strauss, Josef」Neue Deutsche Biographie 25 (2013), S. 500–501（主要作品としての《オーストリアの村つばめ》作品164、1864年）. https://www.deutsche-biographie.de/sfz128467.html（閲覧日 2026-11-18）"
   - "IMSLP「Dorfschwalben aus Österreich, Op.164 (Strauss, Josef)」General Information（調、作曲1864年または65年、初版1865年［Hofmeister『Monatsbericht』1865年54頁］）. https://imslp.org/wiki/Dorfschwalben_aus_%C3%96sterreich,_Op.164_(Strauss,_Josef)（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - [ヨーゼフ・シュトラウス](/music/composers/strauss-josef/)の作品164。NDB は作曲年を**1864年**とし、IMSLP は「1864年または65年」としている。
 > - 楽譜は1865年に出版された。

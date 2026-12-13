@@ -1,5 +1,7 @@
 ---
 title: ドヴォルザーク チェロ協奏曲 ロ短調 作品104
+seo_title: "ドヴォルザーク チェロ協奏曲 ロ短調 作品104の解説"
+description: "長い管弦楽の提示部で始まり、第2楽章はクラリネットの旋律で始まる、ロ短調・約40分の協奏曲。1894〜95年にニューヨークで作曲され、1896年3月19日にロンドンで作曲者の指揮により初演された。"
 slug: dvorak-vc
 section: works
 summary: 1894年11月8日から1895年2月9日にかけてニューヨークで作曲され、帰国後の1895年6月に終楽章の結尾が書き改められたチェロ協奏曲（B.191）。1896年3月19日にロンドンのクイーンズ・ホールで、レオ・スターンの独奏、作曲者の指揮で初演され、同年ベルリンのジムロックから出版された。ハヌシュ・ヴィハーンに献呈。
@@ -20,7 +22,6 @@ sources:
   - "Review: Dvořák Cello Concerto, Hoelscher / Keilberth; Symphony No. 9, MusicWeb International, 2003（フルニエとクーベリックの1955年デッカ盤、ロストロポーヴィチの録音、終楽章の独奏ヴァイオリンとの二重奏）. https://www.musicweb-international.com/classrev/2003/Nov03/Dvorak_cello_NewWorld.htm（閲覧日 2026-11-07）"
   - "HIGHRESAUDIO, „Dvořák: Cello Concerto / Tchaikovsky: Variations on a Rococo Theme, Mstislav Rostropovich“（ロストロポーヴィチ、カラヤン、ベルリン・フィル、DG、1968年録音とする BBC Music Magazine の評、楽章の演奏時間）. https://highresaudio.com/album/view/oui8te/mstislav-rostropovich-dvork-cello-concerto-tchaikovsky-variations-on-a-rococo-theme（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - ニューヨークのナショナル音楽院の院長だった時期の最後に書かれた。作曲は1894年11月8日に始まり、1895年2月9日に完成した。
 > - 帰国後、義姉ヨゼフィーナ・カウニツォヴァー（Josefina Kounicová）の死の後に、終楽章の結尾を60小節の新しい部分に書き換えた。そこには彼女が好んだ自作の歌曲〈ひとりにして〉作品82-1の旋律が独奏ヴァイオリンと独奏チェロに現れる。

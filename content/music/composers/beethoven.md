@@ -1,5 +1,7 @@
 ---
 title: ルートヴィヒ・ヴァン・ベートーヴェン
+seo_title: "ベートーヴェン（1770–1827）｜生涯と交響曲9曲"
+description: "交響曲9曲、ピアノ・ソナタ32曲、弦楽四重奏曲、オペラ《フィデリオ》、ミサ・ソレムニスを書いた作曲家・ピアニスト。1770年にボンで洗礼を受け、1792年にウィーンへ移り、1827年に同地で没した。"
 slug: beethoven
 section: composers
 summary: 1770年12月17日にボンで洗礼を受け、1827年3月26日にウィーンで没した作曲家・ピアニスト。ボンの宮廷楽団で働いたのち1792年11月にウィーンへ移り、ハイドンらに学んだ。交響曲9曲、ピアノ・ソナタ32曲、オペラ《フィデリオ》、ミサ・ソレムニス、後期の弦楽四重奏曲などがある。
@@ -20,7 +22,6 @@ sources:
   - "Tom Huizenga「The Pianist Who First Climbed Beethoven's Mount Everest」, NPR / Ideastream, 2018年3月21日（ピアノ・ソナタ32曲、シュナーベルの1932〜35年の録音、1927年と1933年のベルリン、1936年カーネギー・ホール、米国議会図書館の国家録音登録）. https://www.ideastream.org/2018-03-21/the-pianist-who-first-climbed-beethovens-mount-everest（閲覧日 2026-11-07）"
   - "Review「Kempff: Beethoven – The Complete Wartime Piano Sonata Recordings」（APR7403、1940〜43年）, Gramophone. https://gramophone.co.uk/review/kempff-beethoven-the-complete-wartime-piano-sonata-recordings（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1770年12月17日にボンで洗礼を受け、1827年3月26日にウィーンで没した**。父ヨハンは選帝侯の宮廷のテノール歌手であった。
 > - ボンの宮廷でオルガン奏者・ヴィオラ奏者として働いたのち、**1792年11月にウィーンへ移り**、ハイドン、アルブレヒツベルガー、サリエリに学んだ。

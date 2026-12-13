@@ -1,5 +1,6 @@
 ---
 title: 後期ロマン派
+seo_title: "後期ロマン派の音楽｜楽劇・交響詩・大編成の交響曲"
 slug: late-romantic-music
 section: history
 summary: 1850年代から第一次世界大戦の前まで。和声と管弦楽が拡大し、楽劇・交響詩・大編成の交響曲が書かれた。
@@ -25,7 +26,6 @@ sources:
   - 'Encyclopedia.com（Baker''s Biographical Dictionary of Musicians）「Verdi, Giuseppe」 https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/verdi-giuseppe-fortunino-francesco-0 閲覧日 2026-11-04'
   - 'Encyclopædia Britannica「verismo」 https://www.britannica.com/art/verismo 閲覧日 2026-11-03'
 ---
-
 19世紀の後半から20世紀の初めにかけて、ワーグナーとリストの影響のもとで和声と管弦楽が拡大し、交響曲・楽劇・交響詩が大きくなった時期を、後期ロマン派と呼ぶことが多い。この頁では、[ロマン派の幕開け](/music/history/early-romantics/)（1820〜40年代）に続く時期として、1850年代から第一次世界大戦の前までを扱う。各作曲家と作品の詳細は、リンク先の記事にある。
 
 ## 要点

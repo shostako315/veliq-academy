@@ -1,5 +1,7 @@
 ---
 title: ショパン バラード第1番 ト短調 作品23
+seo_title: "ショパン バラード第1番 作品23の解説"
+description: "ショパンが「バラード」の名を初めてピアノ独奏曲に用いた作品。短い序奏のあと2つの主題が調と性格を変えて現れ、コーダで終わる。ト短調、約8〜10分。1835年にパリで完成した。"
 slug: chopin-ballade-1
 section: works
 summary: ショパンが「バラード」の名を初めてピアノ独奏曲に用いた作品。1831年のウィーン滞在中にスケッチされ、1835年にパリで完成し、1836年にライプツィヒ、ロンドン、パリで出版された。ハノーファーの駐仏大使シュトックハウゼン男爵に献呈。
@@ -18,7 +20,6 @@ sources:
   - "Beth Levin, „Chopin's G minor Ballade“, La Folia, January 2003（序奏、6/4拍子、第2主題の変ホ長調、表情記号、コーダ、録音の演奏時間）. https://lafolia.com/chopins-g-minor-ballade（閲覧日 2026-11-07）"
   - "Biblioteka Narodowa (National Library of Poland), „Interpretation of Chopin's Ballades“（歴史的録音の一覧）. https://bn.org.pl/chopin/index.php/en/catalog/33（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - ショパンが**「バラード」の名を初めてピアノ独奏曲に用いた**作品である。
 > - **1831年**のウィーン滞在中にスケッチされ、**1835年**にパリで完成した。1836年1月9日のブライトコップフ・ウント・ヘルテルとの契約が年代の根拠になっている。

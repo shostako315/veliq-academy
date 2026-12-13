@@ -1,5 +1,7 @@
 ---
 title: ヴェルディ オペラ《アイーダ》
+seo_title: "ヴェルディ オペラ《アイーダ》の解説"
+description: "メンフィスとテーベの王宮、ナイルの岸を舞台にした4幕のオペラ。第2幕の凱旋の場で舞台上のトランペットが吹く。エジプト副王の委嘱で1870年に作曲され、1871年12月24日にカイロで初演された。"
 slug: verdi-aida
 section: works
 summary: エジプト副王（ヘディーヴ）の委嘱で1870年に作曲された4幕のオペラ。筋書きはエジプト学者マリエット、台本はギスランツォーニ。1871年12月24日にカイロのヘディーヴ歌劇場で初演され、ヨーロッパ初演は1872年2月8日のミラノ・スカラ座。
@@ -18,7 +20,6 @@ sources:
   - "MusicWeb International, Review: Verdi Aida, Muti, EMI Classics 5406302, January 2011（1974年7月ウォルサムストウ録音と配役、報酬15万フラン、EMIの1946年・1955年・1967年・1979年の録音、RCAの1970年7月ロンドン録音）. https://musicweb-international.com/classrev/2011/Jan11/Verdi_Aida_5406302.htm（閲覧日 2026-11-07）"
   - "MusicWeb International, Review: Verdi Aida, Santi, Arena di Verona 1992, Arthaus Musik 107253, November 2012（配役、146分、1913年ヴェローナ初演の舞台の復元と1982年の再演、マゼール指揮スカラ座の上演）. https://www.musicweb-international.com/classrev/2012/Nov12/Verdi_Aida_107253.htm（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - エジプト副王（ヘディーヴ）イスマーイール・パシャ（Isma'il Pasha）の委嘱で書かれた4幕のオペラ。筋書きはエジプト学者オーギュスト・マリエット（Auguste Mariette）とカミーユ・デュ・ロクル（Camille du Locle）がヴェルディと作り、アントニオ・ギスランツォーニ（Antonio Ghislanzoni）がイタリア語の韻文にした。
 > - 作曲は1870年。普仏戦争でパリに置かれた舞台装置と衣裳が送れず、初演は1871年12月24日、カイロのヘディーヴ歌劇場まで延びた。指揮はジョヴァンニ・ボッテジーニ（Giovanni Bottesini）。

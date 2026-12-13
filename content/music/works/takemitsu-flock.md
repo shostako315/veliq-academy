@@ -1,5 +1,7 @@
 ---
 title: 武満徹 鳥は星形の庭に降りる
+seo_title: "武満徹 鳥は星形の庭に降りるの解説"
+description: "嬰ヘ音を共通音とする五音の和音から音高が組み立てられた、単一楽章・約13分の管弦楽曲。1977年にサンフランシスコ交響楽団のために書かれ、同年11月30日に初演された。"
 slug: takemitsu-flock
 section: works
 summary: 1977年にサンフランシスコ交響楽団のために書かれた単一楽章の管弦楽曲。1977年11月30日にサンフランシスコで、エド・デ・ワールト指揮サンフランシスコ交響楽団により初演された。嬰ヘ音を共通音とする五音の和音から音高が組み立てられている。
@@ -22,7 +24,6 @@ sources:
   - "uDiscover Music「Deutsche Grammophon Reissues Two Classic Tōru Takemitsu Pieces On Vinyl」（Avantgarde シリーズでの初出、1980年の録音という記述、マン・レイの写真）. https://www.udiscovermusic.com/news/toru-takemitsu-quatrain-a-flock-descends-into-the-pentagonal-garden/（閲覧日 2026-11-07）"
   - "Alan Coady, Bachtrack, 2011-08-19（2011年8月17日エディンバラ、アッシャー・ホール、ケント・ナガノ指揮モントリオール交響楽団の曲目）. https://bachtrack.com/de_DE/review-orchestre-symphonique-de-montreal-edinburgh-festival（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 1977年、サンフランシスコ交響楽団のために書かれた単一楽章の管弦楽曲。初演は**1977年11月30日**、サンフランシスコで、**エド・デ・ワールト**指揮サンフランシスコ交響楽団による。
 > - 武満によれば、マン・レイが撮影した、後頭部を星形に剃ったマルセル・デュシャンの写真を見た後に、**白い鳥の群れが黒い鳥に導かれて星形（五角形）の庭に降りる**夢を見たことが作曲のきっかけである。

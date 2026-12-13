@@ -1,5 +1,6 @@
 ---
 title: "道をたずねる（英語）——ロンドンの街で、劇場への道を聞く"
+seo_title: "道をたずねる（英語）｜フレーズと単語"
 slug: en-way
 section: en
 summary: "道を聞くときは、声をかける・行き先を言う・案内を聞き取る・お礼、の四つです。案内の言葉は命令文で返ってくるので、聞き取る準備をしておきます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」英語・道をたずねる（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==声をかけて <span lang="en">Excuse me, how do I get to</span> 〜? と聞く==

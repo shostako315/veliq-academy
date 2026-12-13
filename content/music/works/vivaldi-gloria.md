@@ -1,5 +1,7 @@
 ---
 title: ヴィヴァルディ グローリア ニ長調 RV 589
+seo_title: "ヴィヴァルディ グローリア RV 589の解説"
+description: "独唱・合唱・管弦楽のための12曲、約30分のグローリア。ニ長調。ヴェネツィアのピエタ慈善院のために1713年から1719年頃に書かれ、1939年9月にシエナで演奏されて広く知られるようになった。"
 slug: vivaldi-gloria
 section: works
 summary: ヴェネツィアのピエタ慈善院のために1713年から1719年頃に書かれた、独唱・合唱・管弦楽のためのグローリア。12曲からなり、終曲のフーガはジョヴァンニ・マリア・ルッジェーリのグローリア（1708年）から取られている。1939年9月にシエナで、アルフレード・カゼッラらの音楽週間で演奏されて広く知られるようになった。
@@ -20,7 +22,6 @@ sources:
   - "Jonathan Woolf, Review: Vivaldi / Ruggieri（Hyperion CDA 66849、キング）, MusicWeb International, 2004年2月（録音日と場所、ルッジェーリのグローリア RV Anh. 23 と1708年）. https://musicweb-international.com/classrev/2004/feb04/Vivaldi_Ruggieri.htm（閲覧日 2026-11-07）"
   - "Tim Ault, „The rediscovery of Vivaldi's Gloria“, Oxford Pro Musica Singers, 2023年6月23日（1939年9月のシエナ、サンタ・マリア・デイ・セルヴィ聖堂、演奏会の曲目、キージ・サラチーニ伯）. https://opms.org.uk/the-rediscovery-of-vivaldis-gloria/（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - ヴェネツィアのピエタ慈善院のために、1713年から1719年頃に書かれた。合唱長の職が空いていたこの時期、ヴィヴァルディはピエタの宗教声楽曲を多く書いた。
 > - ニ長調、12曲からなる。独唱はソプラノ2人とアルト、合唱は混声四部、楽器はオーボエ、トランペット、弦楽、通奏低音で、演奏時間は約30分。

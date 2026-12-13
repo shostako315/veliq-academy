@@ -1,5 +1,8 @@
 ---
 title: シューベルト ピアノ五重奏曲 イ長調 D667《ます》
+seo_title: "シューベルト ピアノ五重奏曲 D667《ます》の解説"
+description: "ピアノ、ヴァイオリン、ヴィオラ、チェロ、コントラバスの五重奏曲。第4楽章は歌曲《ます》の旋律による変奏曲。イ長調、約40分。1819年に書かれたとされ、1829年に出版された。"
+aka: ["ます"]
 slug: schubert-trout
 section: works
 summary: 1819年、上部オーストリアのシュタイアーで、チェロを弾く音楽愛好家パウムガルトナーのために書かれたとされる五重奏曲。編成はピアノ、ヴァイオリン、ヴィオラ、チェロ、コントラバスで、第4楽章は1817年の歌曲《ます》D550の旋律による変奏曲。自筆譜は失われ、作曲者の死後1829年にウィーンのヨーゼフ・チェルニーから作品番号114で出版された。
@@ -25,7 +28,6 @@ sources:
   - "Review: Schubert Trout Quintet, D667（Schiff / Hagen Quartet, Decca）, Gramophone, February 1985. https://gramophone.co.uk/review/schubert-trout-quintet-d667-0（閲覧日 2026-11-07）"
   - "Review: Schubert Trout Quintet, D667; String Quartet, D810（Curzon / Vienna Octet members, Decca Ovation ほか）, Gramophone. https://gramophone.co.uk/review/schubert-trout-quintet-d667-string-quartet-d810（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 1819年夏、シューベルトが歌手フォーグルとともに滞在した上部オーストリアのシュタイアーで、チェロを弾く音楽愛好家パウムガルトナーの希望により書かれたとされる。
 > - 編成はピアノ、ヴァイオリン、ヴィオラ、チェロ、コントラバス。弦楽四重奏とピアノではなく、コントラバスを含む。

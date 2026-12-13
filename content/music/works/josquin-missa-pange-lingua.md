@@ -1,5 +1,7 @@
 ---
 title: ジョスカン・デ・プレ ミサ曲《パンジェ・リングァ》
+seo_title: "ジョスカン・デ・プレ ミサ曲《パンジェ・リングァ》"
+description: "聖体の祝日の讃歌《パンジェ・リングァ》の旋律を4声部すべてに行き渡らせた、約30分のミサ曲。ジョスカン晩年の作で、1515年頃から写本に現れ、没後の1539年に初めて印刷された。"
 slug: josquin-missa-pange-lingua
 section: works
 summary: 聖体の祝日の讃歌《パンジェ・リングァ》の旋律を4声部すべてに行き渡らせた、ジョスカン晩年の4声のミサ曲。1515年頃から各地の写本に現れ、ジョスカンの没後の1539年に、ハンス・オットがニュルンベルクで出した《4声のミサ曲13曲集》で初めて印刷された。
@@ -18,7 +20,6 @@ sources:
   - "Gimell Records「CDGIM 009 Josquin: Missa Pange lingua & Missa La sol fa re mi」（タリス・スコラーズ、ピーター・フィリップス、1987年グラモフォン誌レコード・オブ・ザ・イヤー、BBC Radio 3《Building a Library》2021年2月27日）. https://www.gimell.com/cdgim009-josquin-missa-pange-lingua（閲覧日 2026-11-07）"
   - "MusicWeb International, Review「Josquin CDGIM009/039/042」（1986年オックスフォード、マートン・カレッジ礼拝堂で録音、ミサ曲29分25秒、クレドの開始とエト・インカルナトゥス）. https://www.musicweb-international.com/classrev/2013/May13/Josquin_CDGIM009_039_042.htm（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - トマス・アクィナスの聖体の祝日の讃歌《パンジェ・リングァ》の旋律を、4声部すべてに分けて用いたパラフレーズ・ミサである。
 > - 作曲時期は、ペトルッチの3巻のミサ曲集（最後は1514年）に入っていないことから1514年以後とされてきたが、1515年頃には各地の写本に現れており、ファロウズは1510年頃とする。

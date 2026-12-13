@@ -1,5 +1,6 @@
 ---
 title: "自己紹介（イタリア語）——名前、出身、仕事、趣味"
+seo_title: "自己紹介（イタリア語）｜フレーズと単語"
 slug: u0-presentarsi
 section: it
 summary: "自己紹介は、名前・出身・仕事・好きなことの四つを短く言えれば十分です。動詞の「私」の形（-o）を押さえると、ほとんどの文が作れます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」イタリア語・自己紹介（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==名前は <span lang="it">Mi chiamo</span> 〜.、出身は <span lang="it">Sono giapponese.</span> / <span lang="it">Sono di Tokyo.</span>==

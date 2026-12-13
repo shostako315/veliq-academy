@@ -1,5 +1,8 @@
 ---
 title: シューベルト 弦楽四重奏曲第14番 ニ短調 D810《死と乙女》
+seo_title: "シューベルト 弦楽四重奏曲第14番《死と乙女》の解説"
+description: "第2楽章が自作の歌曲《死と乙女》を主題とする変奏曲で書かれた、ニ短調・4楽章の弦楽四重奏曲。約44分。1824年3月にウィーンで作曲され、1831年に出版された。"
+aka: ["死と乙女"]
 slug: schubert-death-and-maiden
 section: works
 summary: 1824年3月にウィーンで作曲された4楽章の弦楽四重奏曲。第2楽章は1817年の自作の歌曲《死と乙女》のピアノ部分を主題とする変奏曲である。生前には公開で演奏されず、1826年初めに私的に演奏された。1831年2月にウィーンのヨーゼフ・ツェルニーからパート譜で出版された。
@@ -20,7 +23,6 @@ sources:
   - "„Schubert: the 50 greatest recordings“, Gramophone, 1 January 2023（イタリア四重奏団、タカーチ四重奏団の録音）. https://gramophone.co.uk/feature/the-50-greatest-schubert-recordings（閲覧日 2026-11-07）"
   - "„Marine Chamber Orchestra presents Death and the Maiden“, United States Marine Band（マーラーの弦楽合奏編曲とその初演）. https://www.marineband.marines.mil/News/Article/3870611/marine-chamber-orchestra-presents-death-and-the-maiden/（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 1824年3月にウィーンで作曲された。自筆総譜の表紙に「März 1824」とあり、ニューヨークのモーガン・ライブラリーにある。
 > - 第2楽章は1817年2月の自作の歌曲《死と乙女》（マティアス・クラウディウス詩）のピアノ部分、第1〜8小節と第30〜37小節を主題とする変奏曲である。

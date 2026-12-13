@@ -1,5 +1,6 @@
 ---
 title: "あいさつ（イタリア語）——丁寧な Lei と親しい tu、店に入るとき"
+seo_title: "あいさつ（イタリア語）｜フレーズと単語"
 slug: u0-saluti
 section: it
 summary: "イタリア語のあいさつは、相手との距離で使い分けます。知らない人や店の人には Buongiorno と Lei（あなた）、親しい人には Ciao と tu（きみ）。最初はすべて丁寧な形で話せば間違いありません。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」イタリア語・あいさつ（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==店に入るときは <span lang="it">Buongiorno.</span>、午後遅くからは <span lang="it">Buonasera.</span> と言ってから用件に入る==

@@ -1,5 +1,6 @@
 ---
 title: 音名と階名
+seo_title: "音名と階名の違い｜日・英・独・伊の呼び方"
 slug: note-names
 section: theory
 order: 2
@@ -12,7 +13,6 @@ sources:
   - 'Open Music Theory「American Standard Pitch Notation (ASPN)」 https://viva.pressbooks.pub/openmusictheory/chapter/aspn/ 閲覧日 2026-12-08'
   - 'Steinberg Media Technologies「Bravura」（SMuFL 準拠の楽譜用フォント、SIL Open Font License 1.1） https://github.com/steinbergmedia/bravura 閲覧日 2026-12-08'
 ---
-
 音の高さそのものに付けた名前を音名、調の中での位置（何番目の音か）に付けた名前を階名という。音名は調が変わっても変わらず、階名は調が変わると付け替える。
 
 ## 要点

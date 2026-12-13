@@ -1,5 +1,7 @@
 ---
 title: アルフレート・シュニトケ
+seo_title: "シュニトケ（1934–1998）｜「多様式」と合奏協奏曲"
+description: "複数の時代の様式を1つの作品に並べる書き方を自ら「多様式」と呼び、合奏協奏曲第1番、交響曲第1番と60本を超える映画音楽を書いた作曲家。1998年にハンブルクで没した。"
 slug: schnittke
 section: composers
 summary: 1934年11月24日にヴォルガ河畔のエンゲルスで生まれ、1998年8月3日にハンブルクで没した作曲家。モスクワ音楽院で学び、1962〜72年に同校で管弦楽法を教え、60本を超える映画音楽を書いた。複数の時代の様式を1つの作品に並べる書き方を自ら「多様式」と呼び、合奏協奏曲第1番（1977年）、交響曲第1番（1969〜72年）などを書いた。
@@ -17,7 +19,6 @@ sources:
   - "Wise Music Classical「Review – Alfred Schnittke – Symphony No 1」2005年12月1日（交響曲第1番の素材、1974年の地方での1回の上演、1988年ボストン響の米初演）. https://www.wisemusicclassical.com/news/891/Review---Alfred-Schnittke---Symphony-No-1（閲覧日 2026-11-07）"
   - "Compozitor（サンクトペテルブルク）「Schnittke A. Concerto grosso 1. Score. Collected works. Series III, vol. 20」（作品全集の編纂体制、ゴールドスミス・カレッジのシュニトケ・アーカイヴ）. https://compozitor.spb.ru/eng/catalog/orchestras/schnittke-a-concerto-grosso-1-score-collected-works-series-iii-vol-20/（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1934年11月24日、ヴォルガ河畔のエンゲルス生まれ、1998年8月3日ハンブルク没**。母はヴォルガ・ドイツ人、父はユダヤ系のジャーナリスト・翻訳家で、モスクワのノヴォデヴィチ墓地に葬られた。
 > - モスクワ音楽院でエヴゲーニー・ゴルベフとニコライ・ラコフに学び、1962〜72年に同校で管弦楽法を教えた。1962〜84年に劇と映画の音楽を書き、映画音楽は60本を超える。

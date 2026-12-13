@@ -1,5 +1,6 @@
 ---
 title: "買い物（英語）——ロンドンの百貨店で、服を選ぶ"
+seo_title: "買い物（英語）｜フレーズと単語"
 slug: en-shop
 section: en
 summary: "百貨店では、見ているだけと伝える、試着する、サイズや色を聞く、支払う、の流れです。比べる言葉（bigger、smaller）が使えると選ぶのが楽になります。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」英語・買い物（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==声をかけられたら <span lang="en">I'm just looking, thanks.</span> で十分==

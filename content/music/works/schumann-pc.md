@@ -1,5 +1,7 @@
 ---
 title: シューマン ピアノ協奏曲 イ短調 作品54
+seo_title: "シューマン ピアノ協奏曲 イ短調 作品54の解説"
+description: "単一楽章の「幻想曲」に間奏曲と終楽章を加えて作られた、イ短調・3楽章・約31分の協奏曲。1845年12月4日、ドレスデンでクララ・シューマンの独奏により初演された。"
 slug: schumann-pc
 section: works
 summary: 1841年5月にピアノと管弦楽のための単一楽章の「幻想曲」として書かれ、1845年夏に間奏曲と終楽章を加えて3楽章の協奏曲となった。1845年12月4日にドレスデンでクララ・シューマンの独奏、フェルディナント・ヒラーの指揮で初演され、1846年7月にブライトコップフ・ウント・ヘルテルから独奏・管弦楽パート譜が出版された。ヒラーに献呈。
@@ -22,7 +24,6 @@ sources:
   - "Encyclopædia Britannica, „Piano Concerto in A Minor, Op. 54“（初演、1841年8月13日の試演）. https://www.britannica.com/print/article/1932493（閲覧日 2026-11-07）"
   - "„Schumann’s Piano Concerto: a guide to the best recordings“, Gramophone（録音の演奏者・楽団・年）. https://gramophone.co.uk/articles/schumann-s-piano-concerto-a-guide-to-the-best-recordings（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 第1楽章は、1841年5月に単一楽章の「幻想曲」としてライプツィヒで書かれた。同年8月13日にゲヴァントハウス管弦楽団と非公開で試演されたが、出版も公開の演奏も実現しなかった。
 > - 1845年6〜7月、ドレスデンで間奏曲と終楽章が加えられ、3楽章の協奏曲になった。第2楽章から第3楽章へは切れ目なく続く。

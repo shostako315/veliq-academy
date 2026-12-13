@@ -1,5 +1,7 @@
 ---
 title: ハインリヒ・シュッツ
+seo_title: "シュッツ（1585–1672）｜《ダヴィデの詩編》と受難曲"
+description: "《ダヴィデの詩編》《音楽による葬送》《宗教的合唱曲集》と3つの受難曲を書いたドイツの作曲家。ヴェネツィアでジョヴァンニ・ガブリエーリに学び、1617年からザクセン選帝侯の宮廷楽団に仕えた。"
 slug: schutz
 section: composers
 summary: 1585年10月にケストリッツで生まれ、1672年11月6日にドレスデンで没したドイツの作曲家。ヴェネツィアでジョヴァンニ・ガブリエーリに学び、1617年からザクセン選帝侯の宮廷楽団に仕えた。《ダヴィデの詩編》（1619年）、《音楽による葬送》（1636年）、《宗教的合唱曲集》（1648年）、3つの受難曲などを書いた。
@@ -12,7 +14,6 @@ sources:
   - "Fabrice Fitch「Schütz's Musicalische Exequien: the best recordings」, Gramophone, 2024年7月号（ロイス伯ハインリヒ2世ポストゥムス、1636年2月4日の2度目の葬儀と初演、シュッツの不在、棺の聖句、1995年の再発見、3部の構成、録音の一覧）. https://gramophone.co.uk/articles/schutz-s-musicalische-exequien-the-best-recordings（閲覧日 2026-11-07）"
   - "Gramophone「Baroque Vocal (Recording of the Year)」, Gramophone Classical Music Awards 2012（ヴォックス・ルミニス、リオネル・ムニエ、Ricercar RIC311、年間最優秀録音）. https://gramophone.co.uk/awards/gramophone-classical-music-awards-2012/baroque-vocal-recording-of-the-year（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1585年10月ケストリッツ生、1672年11月6日ドレスデン没**。宿屋の息子で、ヘッセン＝カッセル方伯モーリッツに見いだされて宮廷で教育を受けた。
 > - 1609年から**ヴェネツィアでジョヴァンニ・ガブリエーリに学び**、1611年にマドリガーレ集を作品1として出版した。

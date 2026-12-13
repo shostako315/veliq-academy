@@ -1,5 +1,8 @@
 ---
 title: シューベルト 交響曲 ロ短調 D759《未完成》
+seo_title: "シューベルト 交響曲 D759《未完成》の解説"
+description: "完成しているのは2つの楽章だけの交響曲。チェロとコントラバスが低音で旋律を出して始まる。ロ短調、約22分。自筆総譜の日付は1822年10月30日で、1865年12月17日にウィーンで初演された。"
+aka: ["未完成"]
 slug: schubert-unfinished
 section: works
 summary: 自筆総譜の表紙に1822年10月30日の日付がある交響曲。完成しているのは第1楽章 Allegro moderato と第2楽章 Andante con moto（ホ長調）の2楽章で、第3楽章スケルツォはピアノ・スケッチと総譜の冒頭数小節が残る。1865年12月17日にウィーンでヨハン・ヘルベックの指揮により初演され、1867年にウィーンのシュピーナから出版された。
@@ -21,7 +24,6 @@ sources:
   - "Jeremy Pound, „The best recordings of Schubert's 'Unfinished' Symphony“, BBC Music Magazine / classical-music.com, 12 December 2018（ノリントン、ダウスゴー、インマゼール、マッケラスの録音と録音年）. https://www.classical-music.com/features/recordings/best-recordings-schuberts-unfinished-symphony/（閲覧日 2026-11-07）"
   - "„Schubert: the 50 greatest recordings“, Gramophone（ブロムシュテット、マリナーの録音）. https://gramophone.co.uk/feature/the-50-greatest-schubert-recordings（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 自筆総譜の表紙に「Wien den 30. Octob. 1822」の日付がある。完成しているのは第1楽章と第2楽章で、第3楽章スケルツォはピアノ・スケッチと、総譜の冒頭の数小節が残る。
 > - 総譜はアンゼルム・ヒュッテンブレンナーの手元に40年以上置かれ、1865年12月17日にウィーンでヨハン・ヘルベックの指揮により初演された。

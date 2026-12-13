@@ -1,5 +1,8 @@
 ---
 title: ボロディン 《イーゴリ公》より〈ポロヴェツ人の踊り〉
+seo_title: "ボロディン〈ポロヴェツ人の踊り〉（だったん人の踊り）"
+description: "オペラ《イーゴリ公》第2幕の終わりに置かれた、合唱付きの約14分の舞曲。「だったん人の踊り」の名でも呼ばれる。1879〜80年のシーズンに演奏会で先に演奏され、オペラは1890年に初演された。"
+aka: ["だったん人の踊り", "韃靼人の踊り"]
 slug: borodin-polovtsian
 section: works
 summary: オペラ《イーゴリ公》第2幕の終わりに置かれた合唱付きの舞曲。1879〜80年のシーズンに演奏会で先に演奏され、オペラはボロディンの没後にリムスキー＝コルサコフとグラズノフが仕上げて1890年にマリインスキー劇場で初演された。
@@ -18,7 +21,6 @@ sources:
   - "Kylie Bartlett, Concert Notes「Alexander Borodin's Polovtsian Dances from Prince Igor」, The Orchestra Now（Bard College）（オーボエとイングリッシュ・ホルンの旋律、女たちの歌と男たちの頌歌、合唱）. https://ton.bard.edu/alexander-borodins-polovtsian-dances-from-prince-igor/（閲覧日 2026-11-07）"
   - "Paul Serotsky, Programme Note「Borodin: Polovtsian Dances」, MusicWeb International（4つの部分の進み方、リムスキー＝コルサコフの管弦楽法、幕の順序の問題、合唱の省略）. https://musicweb-international.com/programme_notes/borodin_polotdan.htm（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - オペラ《イーゴリ公》第2幕の終わりに置かれた舞曲と合唱の場面。捕らわれたイーゴリ公をもてなすために、ポロヴェツ人の陣営で踊られる。
 > - 《イーゴリ公》は1869年に批評家スターソフが題材を勧め、ボロディンが没する1887年まで18年にわたって書き継がれた。〈ポロヴェツ人の踊り〉は1879〜80年のシーズンに自由音楽学校の演奏会で先に演奏された。

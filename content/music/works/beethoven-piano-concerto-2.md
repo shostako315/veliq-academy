@@ -1,5 +1,7 @@
 ---
 title: ベートーヴェン ピアノ協奏曲第2番 変ロ長調 作品19
+seo_title: "ベートーヴェン ピアノ協奏曲第2番 作品19の解説"
+description: "ベートーヴェンが最初に書いたピアノ協奏曲。変ロ長調、3楽章、約30分。ボン時代の遅くとも1790年までに最初の稿が書かれ、改訂を重ねて1801年12月に出版された。"
 slug: beethoven-piano-concerto-2
 section: works
 summary: ボン時代の遅くとも1790年までに最初の稿が書かれ、1793年、1794年頃、1798年に改訂された、ベートーヴェンが最初に書いたピアノ協奏曲。最終稿は1798年10月にプラハで書かれ、独奏パートは1801年4月に別に書き下ろされた。1801年12月にライプツィヒとウィーンのホフマイスターから出版され、カール・ニクル・フォン・ニッケルスベルクに献呈された。
@@ -28,7 +30,6 @@ sources:
   - "Richard Osborne, Review: Beethoven Piano Concertos etc., Levin / Gardiner（Archiv 459 622-2AH4）, Gramophone, January 2000. https://gramophone.co.uk/review/beethoven-piano-concertos-etc（閲覧日 2026-10-30）"
   - "Gramophone, 「The 50 best Beethoven recordings」, 8 January 2025. https://gramophone.co.uk/feature/the-50-greatest-beethoven-recordings（閲覧日 2026-10-30）"
 ---
-
 ## 成立
 
 ### 最初の協奏曲

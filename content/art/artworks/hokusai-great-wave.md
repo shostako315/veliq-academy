@@ -1,5 +1,7 @@
 ---
 title: 《冨嶽三十六景 神奈川沖浪裏》——葛飾北斎の大波と富士
+seo_title: "葛飾北斎《冨嶽三十六景 神奈川沖浪裏》｜東京国立博物館"
+description: "葛飾北斎の《冨嶽三十六景 神奈川沖浪裏》。1830〜32年ごろの横大判錦絵で、東京国立博物館（縦25.6cm・横38.0cm）やメトロポリタン美術館などが摺りを所蔵する。"
 slug: hokusai-great-wave
 section: artworks
 summary: 葛飾北斎の《冨嶽三十六景 神奈川沖浪裏》。1830〜32年ごろの横大判錦絵で、東京国立博物館（縦25.6cm・横38.0cm）やメトロポリタン美術館などが摺りを所蔵する。波の窪みの奥に小さく置かれた富士、藍とプルシアンブルー、どこで見られるかをまとめる。
@@ -22,7 +24,6 @@ sources:
   - 'ColBase「冨嶽三十六景・神奈川沖浪裏」A-11177-4 https://colbase.nich.go.jp/collection_items/tnm/A-11177-4?locale=ja 閲覧日 2026-11-18'
   - 'The Metropolitan Museum of Art「Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave」JP1847 https://www.metmuseum.org/art/collection/search/45434 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

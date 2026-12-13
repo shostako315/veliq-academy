@@ -1,5 +1,7 @@
 ---
 title: 聖歌と楽譜のはじまり——グレゴリオ聖歌、ネウマ、グイードの譜線
+seo_title: "グレゴリオ聖歌と楽譜のはじまり｜ネウマとグイードの譜線"
+description: "ミサと聖務日課で歌われたグレゴリオ聖歌が、8〜9世紀にまとめられ、譜線のないネウマから11世紀のグイードの譜線と階名へと書き記されてきた経緯を、人物と写本・書物の表で整理する。"
 slug: gregorian-chant-and-notation
 section: history
 summary: ミサと聖務日課で歌われたグレゴリオ聖歌が、どの典礼の枠組みで歌われ、どのように8〜9世紀にまとめられ、譜線のないネウマから11世紀のグイードの譜線と階名へ、さらに19世紀のソレーム修道院の復興へと書き記されてきたかを、人物と写本・書物の表で整理する。
@@ -17,7 +19,6 @@ sources:
   - 'Robert Bernagiewicz「Le radici della semiologia gregoriana」『De musica disserenda』IX/1–2, 2013（ゲランジェ、ポティエ、『音楽古書体学』、ヴァティカン版、モクロー、カルディーヌ） https://ojs.zrc-sazu.si/dmd/article/download/2195/1955/6048 閲覧日 2026-11-03'
   - 'Paraclete Press「Graduale Triplex」（カルディーヌの写本研究） https://paracletepress.com/products/graduale-triplex 閲覧日 2026-11-03'
 ---
-
 ## 要点
 
 - **グレゴリオ聖歌**は、ローマ・カトリック教会の典礼で歌われる、ラテン語の**無伴奏の単旋律**の聖歌である。歌われる場は**ミサ**と**聖務日課**（時課）に分かれる。

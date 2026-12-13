@@ -1,5 +1,7 @@
 ---
 title: ベルリオーズ 幻想交響曲 作品14
+seo_title: "ベルリオーズ 幻想交響曲 作品14の解説"
+description: "恋人を表す旋律「固定楽想」が5つの楽章すべてに現れる、作曲者自身の筋書きをもつ交響曲。約54分。1830年に作曲され、同年12月5日にパリ音楽院のホールで初演された。"
 slug: berlioz-fantastique
 section: works
 summary: 1830年1月から4月にかけて作曲され、同年12月5日にパリ音楽院のホールでアブネックの指揮により初演された5楽章の交響曲。作曲者自身が書いた筋書き（プログラム）をもち、恋人を表す旋律「固定楽想」が全楽章に現れる。総譜は1845年にパリのシュレザンジェから出版され、ロシア皇帝ニコライ1世に献呈された。
@@ -22,7 +24,6 @@ sources:
   - "Neil McKim, „The best recordings of Berlioz's Symphonie Fantastique“, BBC Music Magazine (classical-music.com), 10 January 2025（推薦録音の演奏者・録音年・レーベル、1833年10月の結婚）. https://classical-music.com/features/recordings/best-recordings-berliozs-symphonie-fantastique（閲覧日 2026-11-07）"
   - "All Classical Research, „Symphonie fantastique, Op. 14“（《エルミニー》がローマ賞2等、1830年の1等）. https://research.allclassical.org/composer/berlioz-louis-hector/symphonie-fantastique-op-14/（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1830年1月から4月**に作曲され、**1830年12月5日**、パリ音楽院のホールで**アブネック**の指揮により初演された。
 > - 作曲者が書いた**筋書き（プログラム）**をもつ5楽章の交響曲で、恋人を表す旋律「**固定楽想（idée fixe）**」が全楽章に現れる。

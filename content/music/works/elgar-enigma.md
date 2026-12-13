@@ -1,5 +1,8 @@
 ---
 title: エルガー 創作主題による変奏曲 作品36《エニグマ》
+seo_title: "エルガー《エニグマ変奏曲》（ニムロッド）の解説"
+description: "主題と14の変奏からなる約30分の管弦楽曲。「ここに描かれた友人たちへ」献呈され、第9変奏は〈ニムロッド〉。1899年6月19日、ロンドンでハンス・リヒターの指揮により初演された。"
+aka: ["エニグマ変奏曲"]
 slug: elgar-enigma
 section: works
 summary: 1898年10月に着想し、1899年2月に管弦楽化を終えた主題と14の変奏からなる管弦楽曲。1899年6月19日にロンドンのセント・ジェイムズ・ホールでハンス・リヒターの指揮により初演され、同年9月のウスター音楽祭で終曲のコーダを拡大した版が演奏された。「ここに描かれた友人たちへ」献呈。
@@ -18,7 +21,6 @@ sources:
   - "The Elgar Society「Variations On An Original Theme (Enigma), Op. 36」（約32分、初演、献辞、各変奏の人物、第13変奏をめぐる推測、隠れた旋律の候補）. https://elgarsociety.org/wp-content/uploads/2014/04/Variations-On-An-Original-Theme.pdf（閲覧日 2026-11-07）"
   - "BBC Music Magazine「The Best Recordings of Elgar's Enigma Variations」, classical-music.com, 2018年6月5日（エルダー、ボールト、ブラビンズ、エルガー自演1926年、A. デイヴィスの録音、マイケル・ケネディの説）. https://www.classical-music.com/features/articles/best-recordings-elgars-enigma-variations/（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 1898年10月、エルガー（Edward Elgar）がピアノで弾いた旋律をもとに書き始め、1899年2月に管弦楽化を終えた。主題と14の変奏からなり、各変奏に友人の頭文字や愛称が付く。
 > - 1899年6月19日、ロンドンのセント・ジェイムズ・ホールでハンス・リヒター（Hans Richter）の指揮により初演された。

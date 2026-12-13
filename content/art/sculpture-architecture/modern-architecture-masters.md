@@ -1,5 +1,6 @@
 ---
 title: 近代建築の巨匠——上野から世界遺産へ
+seo_title: "近代建築の巨匠｜ル・コルビュジエ・ライト・ミース"
 slug: modern-architecture-masters
 section: sculpture-architecture
 summary: ル・コルビュジエ、フランク・ロイド・ライト、ミース・ファン・デル・ローエの建物は、上野の国立西洋美術館や犬山の明治村など、日本でも見られる。
@@ -18,7 +19,6 @@ sources:
   - '博物館明治村「帝国ホテル中央玄関」 https://www.meijimura.com/sight/帝国ホテル中央玄関/ 閲覧日 2026-11-03'
   - 'Fundació Mies van der Rohe「The Pavilion」 https://miesbcn.com/the-pavilion/ 閲覧日 2026-11-03'
 ---
-
 ## 要点
 
 - **国立西洋美術館本館**（上野）は**ル・コルビュジエ**の設計、坂倉準三・前川國男・吉阪隆正の監理で1959年3月に竣工し、6月に開館した。2007年に重要文化財、**2016年7月17日に世界遺産**「ル・コルビュジエの建築作品」（7か国17資産）の一つとして登録された

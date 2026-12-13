@@ -1,5 +1,7 @@
 ---
 title: アントニーン・ドヴォルザーク
+seo_title: "ドヴォルザーク（1841–1904）｜《新世界より》の作曲家"
+description: "交響曲第9番《新世界より》、チェロ協奏曲、オペラ《ルサルカ》を書いた作曲家。1892〜95年にニューヨークのナショナル音楽院の院長を務めた。ボヘミアのネラホゼヴェスで生まれ、1904年にプラハで没した。"
 slug: dvorak
 section: composers
 summary: 1841年にボヘミアのネラホゼヴェスで生まれ、1904年にプラハで没した作曲家。仮劇場管弦楽団のヴィオラ奏者を経て、1892〜95年にニューヨークのナショナル音楽院の院長を務め、交響曲第9番《新世界より》とチェロ協奏曲を書いた。1901年にプラハ音楽院の院長となり、同年オペラ《ルサルカ》を初演した。
@@ -12,7 +14,6 @@ sources:
   - "Aspen Music Festival, Steven Ledbetter「Dvořák: Symphony No. 9 in E minor, Opus 95」（1892年9月26日到着、スケッチの日付、1893年5月21日ヘラルド紙のインタビュー、5月24日総譜完成、12月15日ザイドルとニューヨーク・フィルの初演、五音音階、ホルンの動機、《ハイアワサ》、コヴァジークの証言）. https://www.aspenmusicfestival.com/program_notes/view/dvoak-symphony-no.-9-in-e-minor-opus-95-from-the-new-world（閲覧日 2026-11-07）"
   - "Gramophone「Dvořák's Symphony No 9, 'From the New World': A quick guide to the best recordings」2021年5月23日（クーベリック、ケルテス、アンチェル、ハルノンクール、イヴァン・フィッシャー）. https://gramophone.co.uk/feature/dvorak-symphony-no-9-best-recordings（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1841年9月8日、ボヘミアのネラホゼヴェス生まれ、1904年5月1日プラハ没**。父は村の宿屋と肉屋を営んでいた。
 > - プラハのオルガン学校を出て、1862〜71年に仮劇場管弦楽団でヴィオラを弾いた。1875年からオーストリアの国家奨学金を受け、審査員ブラームスの推薦でジムロック社が《スラヴ舞曲集》を出版した。

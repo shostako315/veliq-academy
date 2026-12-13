@@ -1,5 +1,6 @@
 ---
 title: バロックの形式
+seo_title: "バロック音楽の形式｜通奏低音・組曲・合奏協奏曲"
 slug: baroque-forms
 section: history
 summary: バロック音楽の大半は、低音の上に鍵盤やリュートの奏者が和音を即興で補う「通奏低音」の上に組み立てられている。
@@ -14,7 +15,6 @@ sources:
   - "The Morgan Library & Museum, 所蔵目録「Twelve grand concertos in seven parts」（Concerti grossi, op.6、London: J. Walsh, [1740]）. https://www.themorgan.org/print/1217291（閲覧日 2026-12-13）"
   - "Veliq Academy「無伴奏チェロ組曲（全6曲）BWV1007–1012」（各組曲の楽章の並び）. https://veliq-academy.com/music/works/bach-cello-suites/（閲覧日 2026-12-13）"
 ---
-
 バロック（1600〜1750年頃）の音楽は、いくつかの共通の仕組みの上に組み立てられている。伴奏は**通奏低音**、器楽曲の並べ方は**組曲**、合奏の組み方は**合奏協奏曲**、表現の考え方は**アフェクト論**である。この記事では、この4つを順に説明する。時代の全体像は[バロックの音楽（1600〜1750年）](/music/eras/baroque/)にある。
 
 ## 要点

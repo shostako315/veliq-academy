@@ -1,5 +1,7 @@
 ---
 title: エルガー チェロ協奏曲 ホ短調 作品85
+seo_title: "エルガー チェロ協奏曲 作品85の解説"
+description: "独奏チェロだけのレチタティーヴォで始まる、ホ短調・4楽章・約32分の協奏曲。主に1919年夏にサセックスで書かれ、同年10月27日に作曲者指揮ロンドン交響楽団により初演された。"
 slug: elgar-cello-concerto
 section: works
 summary: 1918年3月に主題を書き、主に1919年夏にサセックスのブリンクウェルズで書かれたチェロ協奏曲。1919年10月27日、フェリックス・サモンドの独奏、作曲者指揮ロンドン交響楽団により初演された。シドニー・コルヴィンとフランシス・コルヴィンに献呈。4楽章からなる。
@@ -17,7 +19,6 @@ sources:
   - "The Elgar Society「The Elgar Trail. A Short Illustrated Tour of Elgar's Houses」（セヴァーン・ハウスとブリンクウェルズの居住期間と作品）. https://elgarsociety.org/wp-content/uploads/2014/04/The-Elgar-Trail.-A-Short-Illustrated-Tour-of-Elgars-Houses..pdf（閲覧日 2026-11-07）"
   - "Encyclopedia.com「Elgar, Alice (1848–1920)」（チェロ協奏曲が1919年半ばに書かれたこと、アリスの死）. https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/elgar-alice-1848-1920（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 第1楽章の主題は1918年3月、扁桃腺の手術から回復する間に書かれた。作曲の大部分は1919年夏、サセックスのブリンクウェルズで行われ、8月初めに仕上がった。
 > - 1919年10月27日、ロンドン交響楽団の戦後最初の定期演奏会で、フェリックス・サモンドの独奏、エルガーの指揮で初演された。リハーサルが足りず、演奏は不首尾に終わった。

@@ -1,5 +1,7 @@
 ---
 title: リゲティ アトモスフェール
+seo_title: "リゲティ アトモスフェールの解説"
+description: "打楽器を使わない大管弦楽が、音群とその響きの変化で進む約9分の作品。南西ドイツ放送の委嘱で1961年に作曲され、同年10月22日にドナウエッシンゲン音楽祭でロスバウトの指揮により初演された。"
 slug: ligeti-atmospheres
 section: works
 summary: 南西ドイツ放送（SWF）の委嘱で1961年に作曲された、打楽器を使わない大管弦楽のための作品。1961年10月22日、ドナウエッシンゲン音楽祭でハンス・ロスバウト指揮の南西ドイツ放送交響楽団により初演された。マーチャーシュ・シェイベルの追悼に捧げられている。
@@ -20,7 +22,6 @@ sources:
   - "Gramophone, review「Ligeti Project, Vol 2」（ライヴ録音であること、冒頭の約80の楽器による弱音の入り、アバド盤への言及）. https://www.gramophone.co.uk/review/ligeti-project-vol-2-atmospheres-apparitions-san-francisco-polyphony-lontano-romanian（閲覧日 2026-11-07）"
   - "Qobuz「Ligeti: Atmosphères」（Deutsche Grammophon、アバド指揮ウィーン・フィルの《アトモスフェール》9分4秒、℗1990）. https://www.qobuz.com/be-nl/album/ligeti-atmospheres-multi-interpretes/0002894790568（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **南西ドイツ放送の委嘱で1961年に作曲**され、同年10月22日にドナウエッシンゲン音楽祭で、ハンス・ロスバウト指揮の南西ドイツ放送交響楽団が初演した。
 > - **打楽器を使わない大管弦楽**のための約9分の作品。弦は第1・第2ヴァイオリン各14人、ヴィオラとチェロ各10人、コントラバス8人で、奏者一人ひとりに別のパートが書かれている。

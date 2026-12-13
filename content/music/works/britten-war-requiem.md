@@ -1,5 +1,7 @@
 ---
 title: ブリテン 戦争レクイエム 作品66
+seo_title: "ブリテン 戦争レクイエム 作品66の解説"
+description: "ラテン語の死者のためのミサの典礼文に、ウィルフレッド・オーエンの詩9篇を組み合わせた約80〜85分のレクイエム。新しいコヴェントリー大聖堂の献堂のために書かれ、1962年5月30日に初演された。"
 slug: britten-war-requiem
 section: works
 summary: 新しいコヴェントリー大聖堂の献堂を祝う音楽祭のために書かれ、1961年12月に完成したレクイエム。ラテン語の死者のためのミサの典礼文に、ウィルフレッド・オーエンの詩9篇を組み合わせる。1962年5月30日、聖ミカエル大聖堂でメレディス・デイヴィスと作曲者の指揮により初演された。
@@ -21,7 +23,6 @@ sources:
   - "Berliner Philharmoniker, Digital Concert Hall, programme introduction（タイトルページのオーエンの言葉、ウィリアム・マンの評）. https://www.digitalconcerthall.com/en/concert/3470/programme/introduction（閲覧日 2026-11-08）"
   - "Boosey & Hawkes, „War Requiem, Op. 66 (Full score – Masterworks)“（ブージー・アンド・ホークスのカタログ、Masterworks Library のスタディ・スコア）. https://boosey.com/shop/prod/Britten-Benjamin-War-Requiem-Op-66-study-score/602212（閲覧日 2026-11-08）"
 ---
-
 > 要点
 > - 1940年11月の空襲で焼失したコヴェントリー大聖堂に代わる新しい大聖堂の献堂を祝う音楽祭のために書かれ、**1961年12月に完成**した。
 > - ラテン語の死者のためのミサの典礼文を独唱ソプラノ・混声合唱・大管弦楽と少年合唱が歌い、**ウィルフレッド・オーエンの詩9篇**をテノールとバリトンが室内オーケストラとともに歌う。

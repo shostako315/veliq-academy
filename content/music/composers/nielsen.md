@@ -1,5 +1,7 @@
 ---
 title: カール・ニルセン
+seo_title: "ニルセン（1865–1931）｜6曲の交響曲"
+description: "6曲の交響曲、オペラ《サウルとダヴィデ》《仮面舞踏会》、木管五重奏曲、3曲の協奏曲を書いたデンマークの作曲家・ヴァイオリン奏者・指揮者。フュン島で生まれ、1931年にコペンハーゲンで没した。"
 slug: nielsen
 section: composers
 summary: 1865年にデンマークのフュン島ネーア・リュンデルセ近郊で生まれ、1931年にコペンハーゲンで没した作曲家・ヴァイオリン奏者・指揮者。1889年から1905年まで王立管弦楽団のヴァイオリン奏者を務め、6曲の交響曲、オペラ《サウルとダヴィデ》《仮面舞踏会》、木管五重奏曲、3曲の協奏曲を書いた。
@@ -14,7 +16,6 @@ sources:
   - "Det Kongelige Bibliotek, Carl Nielsen Udgaven, Serie II, Bind 4「Symfoni nr. 4」（クラウス・レルム＝ラーセン校訂、2000年、エディション・ヴィルヘルム・ハンセンとの共同刊行）. https://www.kb.dk/dcm/assets/cnu/pdf/CNU_II_04_symphony_4.pdf（閲覧日 2026-11-07）"
   - "Rob Barnett, Review: Nielsen, The Six Symphonies, San Francisco Symphony / Blomstedt（Decca 443 117-2）, MusicWeb International, September 2004（1987〜89年デイヴィス・シンフォニー・ホールの録音、ブロムシュテットのEMIの第1回全集、オーレ・シュミット1974年）. https://www.musicweb-international.com/classrev/2004/sept04/Nielsen_Blomstedt.htm（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1865年6月9日、デンマークのフュン島ネーア・リュンデルセ近郊のソルテルング生まれ、1931年10月3日コペンハーゲン没**。父は塗装職人で村の楽師でもあった。
 > - 14歳でオーデンセの連隊の軍楽隊に入り、1884〜86年にコペンハーゲンの王立音楽院で学んだ。1889年から1905年まで**王立管弦楽団**の第2ヴァイオリン奏者を務めた。

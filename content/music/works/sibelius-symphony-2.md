@@ -1,5 +1,7 @@
 ---
 title: シベリウス 交響曲第2番 ニ長調 作品43
+seo_title: "シベリウス 交響曲第2番 作品43の解説"
+description: "弦の穏やかな歌で始まり、終楽章ではトランペットが上行する3音の動機で答える、ニ長調・約43〜44分の交響曲。1901〜02年に作曲され、1902年3月8日にヘルシンキで作曲者の指揮により初演された。"
 slug: sibelius-symphony-2
 section: works
 summary: 1901年のイタリア滞在中のスケッチをもとに1901〜02年に作曲され、1902年3月8日にヘルシンキ大学の大講堂で作曲者の指揮により初演された交響曲。改訂を経て1903年9月にヘルシングフォシュ新音楽商会（ファツェル＆ヴェステルンド）から出版され、アクセル・カルペランに献呈された。
@@ -24,7 +26,6 @@ sources:
   - 'Rob Barnett, Review: Kajanus conducts Sibelius vol. 2（Naxos Historical）, MusicWeb International, 2013年3月. https://musicweb-international.com/classrev/2013/Mar13/Sibelius_sy2_8111394p.htm（閲覧日 2026-10-30）'
   - 'Gramophone, Review: Sibelius Symphony No 2（Barbirolli／Elder）. https://gramophone.co.uk/review/sibelius-symphony-no-2（閲覧日 2026-10-30）'
 ---
-
 ## 成立
 
 ### カルペランとイタリア行き

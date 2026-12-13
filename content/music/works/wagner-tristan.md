@@ -1,5 +1,7 @@
 ---
 title: ワーグナー 楽劇《トリスタンとイゾルデ》 WWV 90
+seo_title: "ワーグナー 楽劇《トリスタンとイゾルデ》の解説"
+description: "前奏曲と〈愛の死〉で知られる3幕の作品。約4時間。ワーグナーが自ら台本を書き、1859年8月6日にルツェルンで完成、1865年6月10日にミュンヘンでハンス・フォン・ビューローの指揮により初演された。"
 slug: wagner-tristan
 section: works
 summary: ゴットフリート・フォン・シュトラースブルクの『トリスタン』に基づき、ワーグナーが自ら台本を書いた3幕の作品。《ニーベルングの指環》を中断して1857年8月に散文の草稿を書き始め、1859年8月6日にルツェルンで完成した。ウィーン宮廷歌劇場での上演は70回以上の稽古の末に断念され、1865年6月10日にミュンヘンの宮廷・国民劇場でハンス・フォン・ビューローの指揮により初演された。
@@ -25,7 +27,6 @@ sources:
   - "MusicWeb International, Review: Wagner Tristan und Isolde, Furtwängler, EMI CMS5 67621 2, November 2001（1952年6月9〜23日キングズウェイ・ホール、配役、1947年ベルリンの抜粋）. https://musicweb.expert.services/classrev/2001/Nov01/Wagner_Tristan_Furtwangler.htm（閲覧日 2026-11-07）"
   - "Deutsche Grammophon, Pressestimmen「Glücksmomente der Opernwelt」（ベーム1966年バイロイト、ヴィントガッセン、ニルソン、ルートヴィヒ、シュライアーのバイロイト・デビュー）. https://www.deutschegrammophon.com/de/kuenstler-innen/diverse-kuenstler/pressestimmen/gluecksmomente-der-opernwelt-die-deutsche-grammophon-veroeffentlicht-drei-unvergessliche-aufnahmen-in-bester-tonqualitaet-243869（閲覧日 2026-11-07）"
 ---
-
 > **要点**
 > - 台本と音楽はワーグナー（Richard Wagner）。中世の詩人ゴットフリート・フォン・シュトラースブルク（Gottfried von Straßburg）の『トリスタン』に基づく3幕の作品で、ワーグナーは「Handlung（劇、筋）」と呼んだ。
 > - 1857年7月、《ジークフリート》第2幕まで進んだところで《ニーベルングの指環》を中断し、8月28日に散文の草稿を書き始めた。総譜は1859年8月6日、ルツェルンのホテル・シュヴァイツァーホーフで完成した。

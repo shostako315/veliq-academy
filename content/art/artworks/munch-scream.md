@@ -1,5 +1,7 @@
 ---
 title: 《叫び》（1893年）——ムンクがオスロのフィヨルドを背に描いた絵
+seo_title: "ムンク《叫び》（1893年）｜ノルウェー国立美術館"
+description: "エドヴァルド・ムンクの《叫び》（1893年、オスロ、ノルウェー国立美術館）。エーケベルグの丘から見たクリスチャニア（オスロ）のフィヨルドを背景に、性別の分からない顔がこちらを向く、厚紙にテンペラと油性クレヨンの作品（91×73.5cm）。"
 slug: munch-scream
 section: artworks
 summary: エドヴァルド・ムンクの《叫び》（1893年、オスロ、ノルウェー国立美術館）。エーケベルグの丘から見たクリスチャニア（オスロ）のフィヨルドを背景に、性別の分からない顔がこちらを向く、厚紙にテンペラと油性クレヨンの作品（91×73.5cm）。左上の鉛筆の書き込み、もう一つの彩色版、来歴をまとめる。
@@ -19,7 +21,6 @@ sources:
   - 'Nasjonalmuseet「The Scream」NG.M.00939 https://nasjonalmuseet.no/en/collection/object/NG.M.00939 閲覧日 2026-11-18'
   - 'Encyclopaedia Britannica「Edvard Munch」 https://www.britannica.com/biography/Edvard-Munch 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

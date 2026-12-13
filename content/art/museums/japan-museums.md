@@ -1,5 +1,6 @@
 ---
 title: 日本の美術館と名品——上野・倉敷・熱海
+seo_title: "日本の美術館と名品｜東京国立博物館・大原美術館ほか"
 slug: japan-museums
 section: museums
 summary: 東京国立博物館、国立西洋美術館、大原美術館、MOA美術館は、成り立ちも収蔵品も異なり、それぞれに国宝や西洋美術の名品がある。
@@ -21,7 +22,6 @@ sources:
   - 'MOA Museum of Art「Red and White Plum Blossoms」 https://www.moaart.or.jp/en/collections/053/ 閲覧日 2026-11-03'
   - 'MOA美術館 展覧会資料（2024年）「紅白梅図屏風」 https://www.moaart.or.jp/wp-content/uploads/2024/09/20a9353f4513e0795bc16c943d30992c.pdf 閲覧日 2026-11-03'
 ---
-
 ## 要点
 
 - **東京国立博物館**は1872年（明治5年）3月10日に文部省博物局が**湯島聖堂大成殿**で開いた博覧会を始まりとし、収蔵品約12万件、国宝89件・重要文化財648件をもつ

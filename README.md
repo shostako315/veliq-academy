@@ -82,3 +82,10 @@ cd veliq-academy && python3 -m http.server 8080
 - 記事末は 参考文献 → 次に読む（`next_read`：既にある関連の組から3件。出した行は下の一覧から外す）→ 演奏会・アプリ → Veliq Club（囲み）→ 関連の一覧。前付けや原稿に足すものは無い。原稿に「## 次に読む」がある記事はそちらを使う
 - 分野のほかの記事は、その記事の次から順に並べる
 - 一覧の頁は900pxから2列。見た目は `assets/vq-ui.css` の末尾「vq-article」
+## 2026-12-13 の変更（検索に出る題と説明）
+- 記事の前付けに `seo_title`（検索結果に出る題。`｜Veliq Academy` はビルドが付ける）と `description`（検索結果に出る説明。120字以内）を書ける。書くと `<title>`・meta description・og:title／og:description・Article の description に使う。h1・一覧・パンくず・用語リンクは `title`、頁の冒頭の要約は `summary` のまま。無ければ今までどおり `title` と `summary` を使う
+- 題の型：作品は「作曲家 曲名《通称》作品番号の解説」（調は外す。通称は広く使われるものだけ）、作曲家は「姓（生没年）｜代表作・どんな作曲家か」、楽典・概念は「〜とは｜中身」、名品は「画家《作品名》｜所蔵館」、語学は「場面（言語）｜フレーズと単語」。説明の1文目は「どんな曲か・どんな人か」、成立の事実は2文目
+- 作品の前付け `aka: ["第九", "合唱付き"]` は通称で、MusicComposition の alternateName に出す（用語リンクには使わない）。h1 に《》で通称を足すと、その《》の語が用語リンクの辞書に入る。別の作品と同じ語（《運命》《巨人》など）は足さない
+- Article の構造化データに author（監修者）・datePublished・dateModified が入る。公開日は `tools/published.json`（`python3 tools/published.py` が git の履歴から作る。原稿が最初にコミットされた日）。表に無い頁は `updated` を公開日にするので、記事を足すたびに実行しなくてよい
+- 分野の一覧の題は `tools/build.py` の `INDEX_TITLE`（h1 は分野名のまま）。「Veliq アプリで学ぶ」のリンクは `app_href()` が組み、音楽の頁に `&field=music`、美術の頁に `&field=art` を付ける（語学とトップは付けない）
+- 変えた題の前後の一覧：`docs/title-rewrite-2026-12-13.md`

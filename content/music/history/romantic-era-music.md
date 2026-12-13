@@ -1,5 +1,7 @@
 ---
 title: ロマン派の音楽——交響曲の問題、標題と絶対音楽、新ドイツ派、国民楽派、出版
+seo_title: "ロマン派音楽の歴史｜標題音楽と絶対音楽、国民楽派"
+description: "シューベルトの《グレート》の発見とシューマンの交響曲、リストの交響詩とワーグナー、ハンスリック『音楽美論』、ブルックナーの版の問題、メンデルスゾーンとショパンのピアノ曲、国民楽派までを時代順にたどる。"
 slug: romantic-era-music
 section: history
 summary: シューベルトの《グレート》の発見とシューマンの交響曲、『新音楽時報』の創刊とブレンデルへの移譲、リストの交響詩とワーグナーの「絶対音楽」、ハンスリック『音楽美論』、全ドイツ音楽協会と「新しい道」、ブルックナーの版の問題、シューマンの「歌の年」、メンデルスゾーンとショパンのピアノ曲、国民楽派、リストのリサイタル、旧全集・ペータース版・ベルヌ条約までを、序文・書簡・研究機関の資料にもとづいて時代順にたどる。
@@ -36,9 +38,6 @@ sources:
   - 'Neue Deutsche Biographie「Abraham, Max」 https://www.deutsche-biographie.de/sfz74.html 閲覧日 2026-10-30'
   - 'WIPO「Berne Convention for the Protection of Literary and Artistic Works」 https://www.wipo.int/treaties/en/ip/berne/ 閲覧日 2026-10-30'
 ---
-
-
-
 ## ベートーヴェン以後の交響曲——シューベルトの《グレート》とシューマン
 
 ### 《グレート》の発見と初演

@@ -1,5 +1,7 @@
 ---
 title: バッハ マタイ受難曲 BWV244
+seo_title: "バッハ マタイ受難曲 BWV244の解説"
+description: "2組の合唱と2組の管弦楽で、マタイによる福音書の受難の物語を歌う2部の受難曲。1727年4月11日にライプツィヒの聖トーマス教会で初演されたとされ、1829年にメンデルスゾーンが再演した。"
 slug: bach-matthaus
 section: works
 summary: ピカンダーの自由詩とマタイによる福音書による2部の受難曲。1727年4月11日（聖金曜日）にライプツィヒの聖トーマス教会で初演されたとされ、1736年に改訂された。2組の合唱と2組の管弦楽のために書かれ、1829年3月11日にメンデルスゾーンがベルリンで再演した。
@@ -19,7 +21,6 @@ sources:
   - "Terry Blain「How Mendelssohn helped bring Bach's St Matthew Passion back to life」, BBC Music Magazine / classical-music.com（1829年3月11日・21日・4月17日、合唱158人、アリア10曲とコラール6曲の削除、1824年の楽譜、1841年ライプツィヒ）. https://www.classical-music.com/features/composers/how-mendelssohn-helped-bring-bachs-st-matthew-passion-back-to-life（閲覧日 2026-11-07）"
   - "Deutsche Oper Berlin「Die Matthäus-Passion im 19. Jahrhundert」（1727年の晩課、1729年初演説、1736年の再演、ツェルターと1815年頃の練習、1829年の短縮版）. https://deutscheoperberlin.de/en_EN/die-matthaeus-passion-im-19-jahrhundert（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 1727年4月11日（聖金曜日）、ライプツィヒの聖トーマス教会の晩課で初演されたとされる。
 > - 現在演奏されるのは1736年の改訂稿で、バッハの自筆総譜（ベルリン国立図書館 P 25）はこの稿だけを伝える。

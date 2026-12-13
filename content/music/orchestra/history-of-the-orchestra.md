@@ -1,5 +1,7 @@
 ---
 title: オーケストラの歴史——宮廷の弦楽合奏から放送・録音の時代まで
+seo_title: "オーケストラの歴史｜宮廷の合奏から録音の時代まで"
+description: "1607年《オルフェオ》の楽器、フランス宮廷の「24のヴァイオリン」、古典派の二管、19世紀の演奏会団体と編成の拡大、放送・録音、明治以降の日本のオーケストラ、弦楽器の配置の変遷を時代順に記す。"
 slug: history-of-the-orchestra
 section: orchestra
 summary: 1607年《オルフェオ》の楽器、フランス宮廷の「24のヴァイオリン」、古典派の管楽器の二管、19世紀の演奏会団体（ライプツィヒ、ロンドン、パリ、ウィーン、ニューヨーク、ベルリン）と編成の拡大、自主運営の楽団、放送・録音とオーケストラ、明治以降の日本のオーケストラ、弦楽器の配置の変遷を時代順に記す。
@@ -34,7 +36,6 @@ sources:
   - '公益社団法人日本オーケストラ連盟『日本のプロフェッショナル・オーケストラ年鑑 2012』（1990年7月の18団体による任意団体、1995年1月の社団法人、2012年8月の公益社団法人） https://www.orchestra.or.jp/library/uploads/yearbook2012.pdf 閲覧日 2026-11-04'
   - '配置：Singapore Symphony Orchestra「Seats and Sounds: Orchestral Seating and the Symphony of Sounds」 https://www.sso.org.sg/bravissimo/seats-and-sounds-orchestral-seating-and-the-symphony-of-sounds 、Jacksonville Symphony「Musical Chairs: Why Orchestras Sit the Way They Do」 https://www.jaxsymphony.org/musical-chairs-why-orchestras-sit-the-way-they-do/ 閲覧日 2026-10-29'
 ---
-
 ## 1600年前後——楽器を指定しない合奏から楽器表へ
 
 スピッツァーとザスロー（John Spitzer, Neal Zaslaw）の『オーケストラの誕生』（2004）は、オーケストラという制度の起点を16世紀の弦楽合奏に置き、17世紀半ばのフランスの合奏と、それに続くローマの合奏がヨーロッパ各地の手本になったとする。[（Live Music Exchange）](https://livemusicexchange.org/resources/the-birth-of-the-orchestra-history-of-an-institution-1650-1815/)

@@ -1,5 +1,7 @@
 ---
 title: ヨハン・シュトラウス2世 ワルツ《春の声》作品410
+seo_title: "ヨハン・シュトラウス2世 ワルツ《春の声》の解説"
+description: "ソプラノ独唱と管弦楽のために書かれたワルツ。管弦楽の版は約6分。1883年3月1日にアン・デア・ウィーン劇場で歌の版が、同年3月18日に楽友協会で管弦楽の版が初演された。"
 slug: strauss-j2-fruhlingsstimmen
 section: works
 summary: 1882〜83年に、ソプラノ独唱と管弦楽のためのワルツとして書かれた。歌詞はリヒャルト・ジュネ。1883年3月1日にアン・デア・ウィーン劇場で歌の版が、同年3月18日に楽友協会の黄金のホールで管弦楽の版が初演された。ピアニストのアルフレート・グリュンフェルトに献呈された。
@@ -16,7 +18,6 @@ sources:
   - "John Mangum, program note「Voices of Spring」The Ford（ソプラノと管弦楽のための作、アン・デア・ウィーン劇場での歌手ビアンキ、ジュネの歌詞、コロラトゥーラ）. https://www.theford.com/musicdb/pieces/93/voices-of-spring（閲覧日 2026-11-18）"
   - "Georg Predota「Voices of Spring: When Spring Begins to Waltz」Interlude, 2026年10月25日（宮廷歌劇場のソプラノ、ビアンカ・ビアンキ［本名ベルタ・シュヴァルツ］、慈善の昼の演奏会、初演の反応、1886年のロシアへの演奏旅行、グリュンフェルトへの献呈、編曲）. https://interlude.hk/johann-strauss-jr-born-on-october-25-1825-voices-of-spring-when-spring-begins-to-waltz/（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - 初めはソプラノ独唱と管弦楽のためのワルツとして書かれた。歌詞は《こうもり》の台本作者の一人、リヒャルト・ジュネ（Richard Genée）。
 > - 歌の版の初演は**1883年3月1日、アン・デア・ウィーン劇場**、管弦楽の版の初演は**同年3月18日、楽友協会の黄金のホール**。

@@ -1,5 +1,7 @@
 ---
 title: ヨハン・シュトラウス2世 ワルツ《ウィーンの森の物語》作品325
+seo_title: "ヨハン・シュトラウス2世 ワルツ《ウィーンの森の物語》"
+description: "導入と終結部にツィターが使われるワルツ。導入、5つのワルツとコーダからなる。1868年に書かれ、同年6月19日にウィーンのフォルクスガルテンで作曲者の指揮で公開初演された。"
 slug: strauss-j2-vienna-woods
 section: works
 summary: 1868年に書かれ、コンスタンティン・ツー・ホーエンローエ＝シリングスフュルスト侯に献呈されたワルツ。侯のアウガルテンの宮殿での内輪の演奏ののち、1868年6月19日にウィーンのフォルクスガルテンで作曲者の指揮で公開初演された。導入と終結部にツィターが使われる。
@@ -14,7 +16,6 @@ sources:
   - "IMSLP「G'schichten aus dem Wienerwald, Op.325 (Strauss Jr., Johann)」General Information（調、導入・5つの部分・コーダ、作曲年1868、内輪の初演［1868年夏、献呈先のアウガルテンの宮殿］と公開初演［1868年6月19日、フォルクスガルテン、作曲者指揮］、初版1868年ウィーンのシュピーナ、献呈先、編成とツィターの代奏）. https://imslp.org/wiki/G%27schichten_aus_dem_Wienerwald,_Op.325_(Strauss_Jr.,_Johann)（閲覧日 2026-11-18）"
   - "Maureen Buja「Dancing in the Woods: Strauss II's Tales of the Vienna Woods」Interlude, 2022年8月29日（献呈、侯の宮殿での演奏、導入の鳥とホルンの呼びかけとツィター、レントラーの音楽）. https://interlude.hk/dancing-in-the-woods-johann-strauss-ii-tales-of-the-vienna-woods/（閲覧日 2026-11-18）"
 ---
-
 > 要点
 > - 1868年の作。献呈先はコンスタンティン・ツー・ホーエンローエ＝シリングスフュルスト侯（Constantin zu Hohenlohe-Schillingsfürst）。
 > - 侯のアウガルテンの宮殿での内輪の演奏ののち、**1868年6月19日、ウィーンのフォルクスガルテン**で作曲者の指揮で公開初演された。

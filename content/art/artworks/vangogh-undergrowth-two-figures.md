@@ -1,5 +1,7 @@
 ---
 title: 《ポプラ林の中の二人》——ゴッホが最後の夏にオーヴェールで描いた横長の林
+seo_title: "ゴッホ《ポプラ林の中の二人》｜シンシナティ美術館"
+description: "フィンセント・ファン・ゴッホの《ポプラ林の中の二人》（1890年6月、シンシナティ美術館）。亡くなる前の月にオーヴェール＝シュル＝オワーズで描いた、縦49.5cm・横99.7cmの「ダブルスクエア」の油彩画。"
 slug: vangogh-undergrowth-two-figures
 section: artworks
 summary: フィンセント・ファン・ゴッホの《ポプラ林の中の二人》（1890年6月、シンシナティ美術館）。亡くなる前の月にオーヴェール＝シュル＝オワーズで描いた、縦49.5cm・横99.7cmの「ダブルスクエア」の油彩画。手紙に書かれた幹と花、修復と来歴、東京での展示（上野の森美術館、2027年1月10日まで）をまとめる。
@@ -34,7 +36,6 @@ sources:
   - '美術手帖（展覧会レポート 2頁目） https://bijutsutecho.com/magazine/news/report/33168?page=2 閲覧日 2026-11-24'
   - 'Tokyo Art Beat（展覧会レポート） https://www.tokyoartbeat.com/articles/-/european-masterpieces-cincinnati-art-museum-report-202610 閲覧日 2026-11-24'
 ---
-
 ## 要点
 
 > 要点

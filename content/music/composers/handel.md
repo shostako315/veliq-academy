@@ -1,5 +1,7 @@
 ---
 title: ゲオルク・フリードリヒ・ヘンデル
+seo_title: "ヘンデル（1685–1759）｜《メサイア》《水上の音楽》"
+description: "40曲以上のオペラと、《メサイア》などの英語のオラトリオ、《水上の音楽》《王宮の花火の音楽》を書いた作曲家。1685年にハレで生まれ、1712年からロンドンに定住し、1727年にイギリスに帰化した。"
 slug: handel
 section: composers
 summary: 1685年にハレで生まれ、1759年4月14日にロンドンで没した作曲家。ハンブルクの歌劇場、イタリア滞在、ハノーファー宮廷楽長を経て1712年からロンドンに定住し、1727年にイギリスに帰化した。40曲以上のオペラと、《メサイア》（1742年ダブリン初演）などの英語のオラトリオ、《水上の音楽》《王宮の花火の音楽》を書いた。
@@ -14,7 +16,6 @@ sources:
   - "Gramophone「Classics Reconsidered: Handel's Messiah (English Chamber Orchestra / Charles Mackerras)」（1966年録音、HMV、バジル・ラム版、独唱者、コリン・デイヴィス、ホグウッド）. https://gramophone.co.uk/features/article/classics-reconsidered-handel-s-messiah-english-chamber-orchestra-charles-mackerras（閲覧日 2026-11-07）"
   - "Gramophone「Handel 'Water and Fire'」（B'Rock、シンコフスキー指揮、Pentatone、テレンス・ベスト版）. https://gramophone.co.uk/review/handel-water-and-fire（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1685年2月23日ハレ生まれ（2月24日受洗）、1759年4月14日ロンドン没**。ウェストミンスター寺院に葬られた。
 > - ハンブルクの歌劇場（1703年〜）、イタリア（1706〜1710年）、ハノーファー宮廷楽長（1710年）を経て、1712年にロンドンに定住し、1727年にイギリスに帰化した。

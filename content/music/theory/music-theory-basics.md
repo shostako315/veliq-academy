@@ -1,5 +1,7 @@
 ---
 title: 楽典と理論の基礎——音名から総譜の読み方まで
+seo_title: "楽典の基礎｜音名から総譜の読み方まで"
+description: "音名、音程、音階と調、調号と五度圏、和音と転回形、機能和声、カデンツ、転調、拍子、速度記号と発想記号、楽式、総譜の楽器の並びと移調楽器の記譜を、表を添えて1頁にまとめる。"
 slug: music-theory-basics
 section: theory
 order: 15
@@ -25,7 +27,6 @@ sources:
   - 'G. Henle Verlag, Beethoven, Symphony no. 2 op. 36（HN 9802）序文（1817年12月17日の『一般音楽新聞』のメトロノーム表） https://www.henle.de/media/59/80/94/1697725884/9802-1697725884-sync.pdf 閲覧日 2026-10-29'
   - 'Encyclopædia Britannica「Johann Sebastian Bach summary」（《平均律クラヴィーア曲集》1722年・1742年） https://www.britannica.com/summary/Johann-Sebastian-Bach 閲覧日 2026-11-03'
 ---
-
 ## 音名
 
 音の高さに付けた名前を音名という。日本ではハニホヘトイロの音名を使い、調名も「ハ長調」「イ短調」のように日本の音名で呼ぶ。ドイツ語ではCDEFGAH、英語ではCDEFGABを用い、イタリアとフランスでは ut（do）・re・mi などの階名を音名として用いる。[（コトバンク）](https://kotobank.jp/word/%E9%9F%B3%E5%90%8D-42039)

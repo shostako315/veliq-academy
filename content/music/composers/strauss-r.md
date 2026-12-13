@@ -1,5 +1,7 @@
 ---
 title: リヒャルト・シュトラウス
+seo_title: "R.シュトラウス（1864–1949）｜交響詩と《ばらの騎士》"
+description: "《ドン・ファン》《ツァラトゥストラはかく語りき》などの交響詩と、《サロメ》《エレクトラ》《ばらの騎士》などのオペラを書いたドイツの作曲家・指揮者。1864年にミュンヘンで生まれた。"
 slug: strauss-r
 section: composers
 summary: 1864年にミュンヘンで生まれ、1949年にガルミッシュ＝パルテンキルヒェンで没したドイツの作曲家・指揮者。1890年代までに《ドン・ファン》《ツァラトゥストラはかく語りき》などの交響詩を書き、1905年の《サロメ》以降はオペラを中心に、ホフマンスタールの台本で《エレクトラ》《ばらの騎士》などを書いた。
@@ -17,7 +19,6 @@ sources:
   - "The Metropolitan Opera「Der Rosenkavalier」（ホフマンスタール1874〜1929、《エレクトラ》1909年が最初の共作、1740年代のウィーン、ワルツの時代錯誤）. https://www.metopera.org/season/in-cinemas/2022-23-season/der-rosenkavalier/（閲覧日 2026-11-07）"
   - "Harvard Library「Georg Solti: Opera and Choral — Strauss」（1949年6月11日ミュンヘンで85歳の誕生日の《ばらの騎士》、葬儀での三重唱、1959年12月4日コヴェント・ガーデン）. https://library.harvard.edu/sites/default/files/static/onlineexhibits/solti/opera-choral/strauss/index.html（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1864年6月11日ミュンヘン生まれ、1949年9月8日ガルミッシュ＝パルテンキルヒェン没**。父はミュンヘンの宮廷劇場のホルン奏者フランツ・ヨーゼフ・シュトラウス。
 > - 1890年代に交響詩を書き、《ツァラトゥストラはかく語りき》は1896年11月27日にフランクフルトで自ら指揮して初演した。

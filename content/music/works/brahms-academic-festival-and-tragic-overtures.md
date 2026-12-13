@@ -1,5 +1,7 @@
 ---
 title: ブラームス 大学祝典序曲 作品80／悲劇的序曲 作品81
+seo_title: "ブラームス 大学祝典序曲／悲劇的序曲の解説"
+description: "1880年夏にほぼ同時に書かれた2つの演奏会用序曲。約10分の《大学祝典序曲》はブレスラウ大学の名誉博士号への返礼、約12分の《悲劇的序曲》は特定の機会を持たない。"
 slug: brahms-academic-festival-and-tragic-overtures
 section: works
 summary: 1880年夏にバート・イシュルでほぼ同時に書かれた2つの演奏会用序曲。《大学祝典序曲》はブレスラウ大学の名誉博士号への返礼で、1881年1月4日にブレスラウでブラームスの指揮により初演された。《悲劇的序曲》は特定の機会を持たず、1880年12月26日にウィーンでハンス・リヒターの指揮により初演された。いずれも1881年にジムロックから出版された。
@@ -23,7 +25,6 @@ sources:
   - 'BBC Music Magazine, Brahms''s Academic Festival Overture: how an honorary doctorate inspired his rowdy overture（2023年1月2日）. https://www.classical-music.com/features/works/brahmss-academic-festival-overture（閲覧日 2026-10-30）'
   - 'Gramophone「The 50 best Johannes Brahms albums」（2023年1月1日）. https://gramophone.co.uk/articles/the-50-best-johannes-brahms-albums（閲覧日 2026-10-30）'
 ---
-
 ## 成立
 
 ### 2つの序曲の組

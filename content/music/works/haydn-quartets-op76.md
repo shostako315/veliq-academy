@@ -1,5 +1,7 @@
 ---
 title: ハイドン 弦楽四重奏曲集 作品76 Hob.III:75–80《エルデーディ四重奏曲》
+seo_title: "ハイドン 弦楽四重奏曲 作品76（皇帝・五度・日の出）"
+description: "《五度》《皇帝》《日の出》を含む6曲の弦楽四重奏曲。第3番の第2楽章は《神よ、皇帝フランツを守り給え》を主題とする変奏曲。エルデーディ伯の委嘱で1796〜97年に書かれた。"
 slug: haydn-quartets-op76
 section: works
 summary: ハンガリーの宮廷尚書ヨーゼフ・エルデーディ伯の委嘱で1796〜97年に書かれた6曲の弦楽四重奏曲。第3番の第2楽章は、1797年2月12日に初めて歌われた《神よ、皇帝フランツを守り給え》を主題とする変奏曲である。初版は1799〜1800年にウィーンのアルタリアとロンドンのロングマン・クレメンティ社から出た。
@@ -20,7 +22,6 @@ sources:
   - "Chandos Records, CHAN 10886, Haydn: String Quartets, Op. 76, Doric String Quartet（各曲の調・Hob.番号・楽章の速度表示・演奏時間、2015年6月・7月のポットン・ホールでの録音、ブックレットの要旨：1796〜97年作曲、1799年出版、《天地創造》と同時期）. https://www.chandos.net/products/catalogue/CHAN 10886（閲覧日 2026-11-07）"
   - "Gramophone, Review「HAYDN String Quartets Op 76（London Haydn Quartet; Chiaroscuro Quartet）」（1796〜97年、献呈、作品71・74とアポニー伯、ザロモン、バーニーの評言、ハイペリオン CDA68335、BIS2358）. https://gramophone.co.uk/review/haydn-string-quartets-op-76-london-haydn-quartet-chiaroscuro-quartet（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - ハンガリーの宮廷尚書**ヨーゼフ・エルデーディ伯**（Joseph Erdödy）の委嘱で、**1796〜97年**に書かれた6曲の弦楽四重奏曲。ハイドンが書いた最後の6曲そろいの弦楽四重奏曲集である。
 > - 1797年6月14日にはスウェーデンの外交官シルヴェルストルペがハイドンから四重奏曲を聴かされており、同年9月にはアイゼンシュタットで演奏された。

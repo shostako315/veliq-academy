@@ -1,5 +1,6 @@
 ---
 title: エドヴァルド・ムンク——《叫び》と「生命のフリーズ」のノルウェーの画家
+description: "ムンク（1863–1944）の生涯を年表で追い、家族を早く亡くした子ども時代、1892年のベルリンでの論争、1893年の《叫び》、1902年の「生命のフリーズ」、作品をどこで見られるかをまとめる。"
 slug: munch
 section: artists
 summary: ムンク（1863–1944）の生涯を年表で追い、家族を早く亡くした子ども時代、クリスチャニアの若い芸術家たち、1892年のベルリンでの論争、1893年の《叫び》、1902年の「生命のフリーズ」、1910年のノルウェーへの帰国、作品をどこで見られるかをまとめる。
@@ -14,7 +15,6 @@ sources:
   - 'Encyclopaedia Britannica「Edvard Munch」（summary） https://www.britannica.com/summary/Edvard-Munch 閲覧日 2026-11-18'
   - 'Nasjonalmuseet「The Scream」NG.M.00939 https://nasjonalmuseet.no/en/collection/object/NG.M.00939 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

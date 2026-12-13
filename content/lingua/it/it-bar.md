@@ -1,5 +1,6 @@
 ---
 title: "カフェ（バール）で注文（イタリア語）——ボローニャのバールで、朝のコーヒー"
+seo_title: "カフェ（バール）で注文（イタリア語）｜フレーズと単語"
 slug: it-bar
 section: it
 summary: "イタリアのバールでは、カウンターで立ったまま飲むのが日常です。何を頼むかに加えて、先に払うのか、カウンターか席か、という流れを知っておくと迷いません。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」イタリア語・カフェ（バール）で注文（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==注文は <span lang="it">Un caffè, per favore.</span> / <span lang="it">Vorrei un cappuccino.</span>。<span lang="it">un caffè</span> はエスプレッソのこと==

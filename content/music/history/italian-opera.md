@@ -1,5 +1,6 @@
 ---
 title: イタリア・オペラの名作——ロッシーニからプッチーニまで
+seo_title: "イタリア・オペラの名作｜ロッシーニからプッチーニまで"
 slug: italian-opera
 section: history
 summary: 1816年の《セビリャの理髪師》から1926年の《トゥーランドット》まで、イタリア・オペラの110年を、ベルカントの3人、ヴェルディ、ヴェリズモとプッチーニの3つの時期に分け、各作品が初演された都市と劇場、台本作者を表で整理する。
@@ -21,7 +22,6 @@ sources:
   - 'San Francisco Opera「Works of Puccini」（各オペラの初演の日付と劇場、《蝶々夫人》の改訂、《トゥーランドット》の補筆） https://www.sfopera.com/contentassets/6aa7ce0b12dc468ca5585afc3ba9a0e5/works_puccini.pdf 閲覧日 2026-11-04'
   - 'Encyclopædia Britannica「Giacomo Puccini」（生没、主な作品） https://www.britannica.com/biography/Giacomo-Puccini 閲覧日 2026-11-04'
 ---
-
 ## 要点
 
 - 19世紀前半は**ロッシーニ、ドニゼッティ、ベッリーニ**の3人が「ベルカント」の時代をつくった。

@@ -1,5 +1,7 @@
 ---
 title: 《1808年5月3日、マドリード》——ゴヤが描いた市民の処刑
+seo_title: "ゴヤ《1808年5月3日、マドリード》｜プラド美術館"
+description: "フランシスコ・デ・ゴヤの《1808年5月3日、マドリード（銃殺）》（1814年、プラド美術館）。前日に蜂起した市民が、町はずれでフランス兵に銃殺される夜を描いた縦268cm・横347cmの油彩画。"
 slug: goya-third-of-may
 section: artworks
 summary: フランシスコ・デ・ゴヤの《1808年5月3日、マドリード（銃殺）》（1814年、プラド美術館）。前日に蜂起した市民が、町はずれでフランス兵に銃殺される夜を描いた縦268cm・横347cmの油彩画。対になる《5月2日》、1814年の注文の経緯、見どころをまとめる。
@@ -20,7 +22,6 @@ sources:
   - 'Museo Nacional del Prado「The 3rd of May 1808 in Madrid, or "The Executions"」P000749 https://www.museodelprado.es/en/the-collection/art-work/the-3-of-may-in-madrid-or-the-executions/5e177409-2993-4240-97fb-847a02c6496c 閲覧日 2026-11-18'
   - 'Encyclopaedia Britannica「Francisco de Goya」（summary） https://www.britannica.com/summary/Francisco-Goya 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

@@ -1,5 +1,6 @@
 ---
 title: 《天橋立図》——雪舟が丹後の名所を高い視点から描いた国宝
+seo_title: "雪舟《天橋立図》｜京都国立博物館"
 slug: sesshu-amanohashidate
 section: artworks
 summary: 雪舟筆とされる《天橋立図》（京都国立博物館、国宝）。縦89.5cm・横169.5cmの画面に、天橋立と智恩寺、阿蘇海の向こうの府中の町、成相寺を描く。実景との違い、下絵とみられる理由、どこを見るかをまとめる。
@@ -22,7 +23,6 @@ sources:
   - '京都国立博物館「天橋立図」（名品紹介） https://www.kyohaku.go.jp/jp/collection/meihin/suibokuga/item01/ 閲覧日 2026-11-18'
   - 'コトバンク「雪舟」（日本大百科全書） https://kotobank.jp/word/%E9%9B%AA%E8%88%9F-87263 閲覧日 2026-11-18'
 ---
-
 ## 要点
 
 > 要点

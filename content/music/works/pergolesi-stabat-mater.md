@@ -1,5 +1,7 @@
 ---
 title: ペルゴレージ スターバト・マーテル ヘ短調
+seo_title: "ペルゴレージ スターバト・マーテルの解説"
+description: "ソプラノとアルト独唱、弦楽、通奏低音のための12曲、約40分の作品。ヘ短調。1735〜36年にナポリ近郊ポッツオーリの修道院で書かれ、ペルゴレージは1736年3月に同地で没した。"
 slug: pergolesi-stabat-mater
 section: works
 summary: 1735〜36年、ナポリ近郊ポッツオーリのフランシスコ会修道院で書かれた、ソプラノとアルト独唱、弦楽、通奏低音のための12曲からなるセクエンツィアの作曲。ナポリの信心会のために、アレッサンドロ・スカルラッティの同じ曲に代わるものとして書かれ、ペルゴレージは1736年3月16日にポッツオーリで没した。
@@ -19,7 +21,6 @@ sources:
   - "Review: Pergolesi Stabat mater（Erato 319147-2、ファゾリス）, Gramophone. https://gramophone.co.uk/review/pergolesi-stabat-mater（閲覧日 2026-11-07）"
   - "Jane Schatkin Hettrick, Review of: Pergolesi, Stabat Mater („Wiener Version“), ed. Martin Haselböck, Stuttgart: Carus, 2009, Eighteenth-Century Music 8/2（2011）, pp. 337–339（書誌のみ確認）. https://www.cambridge.org/core/services/aop-cambridge-core/content/view/71133BEB2920FC928C43E64E4C1DE692/S1478570611000145a.pdf/giovanni_battista_pergolesi_17101736_ed_martin_haselbock_stabat_materwiener_versionstuttgart_carus_2009_pp_iv_124.pdf（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - ペルゴレージが**1735〜36年、ナポリ近郊ポッツオーリのフランシスコ会修道院**で書いた。ペルゴレージは**1736年3月16日**にそこで没した。初演はおそらく1736年3月である。
 > - ナポリの信心会が聖金曜日の私的な勤めのために求めたもので、それまで用いていた**アレッサンドロ・スカルラッティ**の《スターバト・マーテル》に代わるものであった。

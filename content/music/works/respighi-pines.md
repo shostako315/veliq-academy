@@ -1,5 +1,7 @@
 ---
 title: レスピーギ 交響詩《ローマの松》
+seo_title: "レスピーギ 交響詩《ローマの松》の解説"
+description: "ボルゲーゼ荘、カタコンベ、ジャニコロ、アッピア街道の松を描く4部、約23分の交響詩。第3部でナイチンゲールの鳴き声の録音を使う。1924年12月14日にローマで初演された。"
 slug: respighi-pines
 section: works
 summary: 1923〜24年に作曲された4部からなる交響詩。1924年12月14日にローマでベルナルディーノ・モリナーリ指揮アウグステオ管弦楽団により初演され、1925年にミラノのリコルディから出版された。第3部でナイチンゲールの鳴き声の録音を、第4部で舞台外の6本のブッチーナを用いる。
@@ -19,7 +21,6 @@ sources:
   - "Encyclopædia Britannica「Ottorino Respighi」（《ローマの噴水》1914〜16年、《ローマの松》1923〜24年、《ローマの祭》1929年、ダンヌンツィオのローマ）. https://www.britannica.com/biography/Ottorino-Respighi（閲覧日 2026-11-07）"
   - "Encyclopedia.com「Respighi, Ottorino」（《ローマの噴水》1917年3月11日、《ローマの祭》1929年2月21日ニューヨークの初演、ナイチンゲールの録音）. https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/ottorino-respighi（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - ローマを題材とするレスピーギ（Ottorino Respighi）の3つの交響詩の第2作。1923〜24年に作曲され、**1924年12月14日にローマでベルナルディーノ・モリナーリ指揮アウグステオ管弦楽団により初演**された。
 > - 〈ボルゲーゼ荘の松〉〈カタコンベのそばの松〉〈ジャニコロの松〉〈アッピア街道の松〉の4部からなる。総譜には各部の情景を記した作曲者の序文がある。

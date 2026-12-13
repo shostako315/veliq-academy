@@ -1,5 +1,7 @@
 ---
 title: ヤナーチェク シンフォニエッタ
+seo_title: "ヤナーチェク シンフォニエッタの解説"
+description: "トランペットを合わせて12本使う5楽章、約22〜25分の管弦楽曲。プラハの全国ソコル祭のために約1か月で書かれ、1926年6月26日にターリヒ指揮チェコ・フィルハーモニーが初演した。"
 slug: janacek-sinfonietta
 section: works
 summary: 1926年3月に着手し、約1か月で書き上げた5楽章の管弦楽曲。プラハの全国ソコル祭のために書かれ、1926年6月26日にプラハ市民会館のスメタナ・ホールでヴァーツラフ・ターリヒ指揮チェコ・フィルハーモニーが初演した。トランペットを合わせて12本使う。
@@ -17,7 +19,6 @@ sources:
   - "Miloš Zapletal「Three places, three acts: the early receptions of Janáček's Sinfonietta」2015年、Masaryk University 書誌と要旨（第8回全国ソコル祭、昼の行進でのファンファーレ、夜の「青少年のための」演奏会、1927年4月3日と1928年5月27日のブルノ市立劇場での演奏）. https://phil.muni.cz/en/research/publishing-and-editorial-activities-of-the-faculty/overview-of-publishing-and-scientific-activities/1311744（閲覧日 2026-11-07）"
   - "Radio Prague International「Janáček's Sinfonietta – an ode to Czechoslovakia – premiered in Prague 95 years ago」2021年（1926年6月26日プラハ、ターリヒ、ソコル祭を前にした時期、5楽章で楽章ごとに楽器の組み合わせが異なる、この曲を指揮した指揮者）. https://english.radio.cz/node/8721308（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - 1925年夏、ヤナーチェクはカミラ・ステスロヴァーとピーセクの公園で軍楽隊の演奏会を聴いた。翌**1926年3月に着手し、約1か月で書き上げた**。
 > - プラハの全国ソコル祭のために書かれ、**1926年6月26日**、プラハ市民会館のスメタナ・ホールで**ヴァーツラフ・ターリヒ指揮チェコ・フィル**が初演した。

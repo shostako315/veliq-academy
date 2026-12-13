@@ -1,5 +1,6 @@
 ---
 title: ケージと音の実験
+seo_title: "ケージと音の実験｜《4分33秒》・プリペアド・ピアノ・偶然性"
 slug: cage-and-sound-experiments
 section: history
 summary: 1950年前後、ケージは沈黙・楽器の改造・偶然性によって「何が音楽か」の範囲を広げ、同じ戦後にリゲティは音の塊を、メシアンは電子楽器を音楽の素材にした。
@@ -18,7 +19,6 @@ sources:
   - "120 Years of Electronic Music「The 'Ondes-Martenot'. Maurice Martenot, France, 1928」（1928年の特許と4月20日のパリ・オペラ座での初披露、指輪と紐、鍵盤、作曲家） https://120years.net/the-ondes-martenotmaurice-martenotfrance1928/ 閲覧日 2026-11-04"
   - "Veliq Academy「20世紀の音楽」（戦後前衛の全体像、電子音楽の始まり）. https://veliq-academy.com/music/history/twentieth-century-music/（閲覧日 2026-11-03）"
 ---
-
 第二次世界大戦の前後、作曲家の中には、旋律や和声ではなく、音そのものの扱い方を変えようとする人々がいた。アメリカのジョン・ケージ（John Cage）は、沈黙、楽器の改造、偶然の手続きを使って作曲した。同じ時代に、ハンガリー出身のリゲティ（György Ligeti）は動きのない音の塊を、フランスのメシアン（Olivier Messiaen）は電子楽器の音を作品に取り入れた。この記事では、5つの方法を1つずつ説明する。
 
 ## 要点

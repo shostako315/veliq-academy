@@ -1,5 +1,6 @@
 ---
 title: "トラットリアで食事（イタリア語）——ボローニャのトラットリアで、予約から会計まで"
+seo_title: "トラットリアで食事（イタリア語）｜フレーズと単語"
 slug: trattoria
 section: it
 summary: "トラットリアでは、予約の確認、飲み物、料理、会計の順にやりとりが進みます。イタリアのコースの組み立て（primo・secondo）を知っておくと、メニューが読めるようになります。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」イタリア語・トラットリアで食事（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==予約は <span lang="it">un tavolo per due a nome Tanaka</span>==

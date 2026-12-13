@@ -1,5 +1,7 @@
 ---
 title: ベートーヴェン ピアノ協奏曲第4番 ト長調 作品58
+seo_title: "ベートーヴェン ピアノ協奏曲第4番 作品58の解説"
+description: "管弦楽の序奏ではなく独奏ピアノで始まり、第2楽章は弦楽器だけが独奏ピアノと向き合う。ト長調、約35分。1805〜06年に作曲され、1808年12月22日にアン・デア・ウィーン劇場で公開演奏された。"
 slug: beethoven-piano-concerto-4
 section: works
 summary: 1804年夏以降に構想され、1805〜06年に作曲された協奏曲。1807年3月、ウィーンのロプコヴィッツ侯邸での2回の演奏会でベートーヴェンの独奏により初演され、1808年12月22日にアン・デア・ウィーン劇場で公開演奏された。1808年8月にウィーンの美術工芸社から出版され、ルドルフ大公に献呈された。5曲のピアノ協奏曲のうち自筆総譜が残らない唯一の曲である。
@@ -30,7 +32,6 @@ sources:
   - "Gramophone, Review: Beethoven Piano Concerto No 4. Overtures, Bezuidenhout / Freiburger Barockorchester / Heras-Casado（harmonia mundi HMM90 2413）. https://gramophone.co.uk/review/beethoven-piano-concerto-no-4-overtures-kristian-bezuidenhout（閲覧日 2026-10-30）"
   - "Gramophone, Review: Beethoven Piano Concertos, Zimerman / Wiener Philharmoniker（DG 435 467-2GH3）. https://gramophone.co.uk/review/beethoven-piano-concertos-6（閲覧日 2026-10-30）"
 ---
-
 ## 成立
 
 ### 構想と作曲

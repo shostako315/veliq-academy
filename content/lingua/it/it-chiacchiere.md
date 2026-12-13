@@ -1,5 +1,6 @@
 ---
 title: "雑談（天気・音楽）（イタリア語）——演奏会のあと、広場のカフェで天気と音楽の話をする"
+seo_title: "雑談（天気・音楽）（イタリア語）｜フレーズと単語"
 slug: it-chiacchiere
 section: it
 summary: "雑談は天気から始まり、相手の好きなものへ広がります。暑さ寒さの fare と、「〜が好き」の piacere の形を覚えると、話が続きます。"
@@ -12,7 +13,6 @@ updated: 2026-11-03
 sources:
   - "Veliq Club 語学コース「場面ノート」イタリア語・雑談（天気・音楽）（veliq-club/lingua-bank.js、2026-11-03 時点）"
 ---
-
 ## 要点
 
 - ==天気は <span lang="it">Fa caldo</span> / <span lang="it">Fa freddo</span>（<span lang="it">fare</span> を使う）、<span lang="it">Che bella giornata.</span>==

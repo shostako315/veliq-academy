@@ -1,5 +1,7 @@
 ---
 title: 古楽とピリオド奏法——バッハ復興から歴史的情報にもとづく演奏まで
+seo_title: "古楽とピリオド奏法｜バッハ復興から歴史的な演奏まで"
+description: "1829年のメンデルスゾーンによる《マタイ受難曲》の蘇演、楽器の復元、アーノンクール、レオンハルト、鈴木雅明らの活動、ピッチ・音律・ヴィブラート・合唱の人数の論点、原典版と批判校訂版を記す。"
 slug: early-music-and-historical-performance
 section: early
 summary: 1829年のメンデルスゾーンによる《マタイ受難曲》の蘇演とバッハ全集、ドルメッチとランドフスカによる楽器の復元、1950〜80年代のアーノンクール、レオンハルト、ブリュッヘン、ホグウッド、ガーディナー、鈴木雅明とバッハ・コレギウム・ジャパンの活動、ピッチ・音律・ヴィブラート・ナチュラル管楽器・テンポと装飾・通奏低音・合唱の人数（リフキンの1パート1人説）の論点、原典版と批判校訂版、モダン・オーケストラへの影響を記す。
@@ -54,7 +56,6 @@ sources:
   - 'Playbill「New Edition of Bach''s Complete Works Finished After Five Decades」2007-06-14（バッハ・アルヒーフとヨハン・ゼバスティアン・バッハ研究所、ベーレンライター、100巻・うちカンタータ41巻） https://playbill.com/article/new-edition-of-bachs-complete-works-finished-after-five-decades 閲覧日 2026-11-04'
   - 'Bach Cantatas Website「Andrew Parrott: The Essential Bach Choir」（ボイデル社2000年、1パート1人説、付録に収めたリフキンの1981年の講演） https://bach-cantatas.com/Books/Book-Parrott-Choir.htm 閲覧日 2026-11-04'
 ---
-
 古い時代の音楽を、作曲当時の楽器と、当時の理論書・楽譜・記録から推定される奏法で演奏しようとする試みを、英語圏では「歴史的情報にもとづく演奏」（historically informed performance, HIP）と呼ぶ。日本では「古楽」「ピリオド奏法」「ピリオド楽器（古楽器）による演奏」などの言い方が使われる。
 
 ## 19世紀のバッハ復興——メンデルスゾーンと全集

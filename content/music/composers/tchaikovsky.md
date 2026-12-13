@@ -1,5 +1,7 @@
 ---
 title: ピョートル・イリイチ・チャイコフスキー
+seo_title: "チャイコフスキー（1840–1893）｜《白鳥の湖》と交響曲6曲"
+description: "交響曲6曲、バレエ《白鳥の湖》《眠れる森の美女》《くるみ割り人形》、オペラ《エフゲニー・オネーギン》を書いた作曲家。モスクワ音楽院で和声を教え、1893年にサンクトペテルブルクで没した。"
 slug: tchaikovsky
 section: composers
 summary: 1840年にロシアのヴォトキンスクで生まれ、1893年にサンクトペテルブルクで没した作曲家。法務省の書記を経てサンクトペテルブルク音楽院で学び、1866〜78年にモスクワ音楽院で和声を教えた。交響曲6曲と《マンフレッド交響曲》、バレエ《白鳥の湖》《眠れる森の美女》《くるみ割り人形》、オペラ《エフゲニー・オネーギン》《スペードの女王》を書いた。
@@ -15,7 +17,6 @@ sources:
   - "Gramophone「Tchaikovsky's Symphony No 6, 'Pathétique': a quick guide to essential recordings」（ムラヴィンスキー、クルレンツィス、プレトニョフ、甥への手紙）. https://gramophone.co.uk/feature/tchaikovsky-symphony-no-6-pathetique（閲覧日 2026-11-07）"
   - "BBC Music Magazine「These are the 31 greatest classical albums to start your collection」（ムラヴィンスキーの交響曲第4〜6番、1960年、ロンドンとウィーンで録音、DG）. https://www.classical-music.com/features/recordings/tchaikovsky-symphonies-nos-4-6（閲覧日 2026-11-07）"
 ---
-
 > 要点
 > - **1840年5月7日（旧暦4月25日）ヴォトキンスク生まれ、1893年11月6日（旧暦10月25日）サンクトペテルブルク没**。父イリヤはカマ＝ヴォトキンスク製鉄所の管理者であった。
 > - 法律学校を出て法務省の書記となった後、**1862年に開校したサンクトペテルブルク音楽院**でアントン・ルビンシテインらに学び、1866年から1878年までモスクワ音楽院で和声を教えた。

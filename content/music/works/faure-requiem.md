@@ -1,5 +1,7 @@
 ---
 title: フォーレ レクイエム ニ短調 作品48
+seo_title: "フォーレ レクイエム 作品48の解説"
+description: "7曲からなるレクイエム。第4曲〈ピエ・イエズ〉はソプラノ独唱、終曲は〈楽園へ〉。ニ短調。1888年1月16日にパリのマドレーヌ教会で5曲の形で初演され、のちに2曲が加わった。"
 slug: faure-requiem
 section: works
 summary: 1887年から1900年にかけて段階的に作られたレクイエム。1888年1月16日、パリのマドレーヌ教会で5曲の形で初演され、のちに〈奉献唱〉と〈リベラ・メ〉が加わって7曲になった。大編成の管弦楽による版は1900年7月12日にパリのトロカデロで初演され、アメル社から1900年にピアノ伴奏譜、1901年に総譜が出版された。
@@ -20,7 +22,6 @@ sources:
   - "Daniels' Orchestral Music Online「Requiem, opus 48 (1893 version, ed. Rutter)」（ルッター校訂1984年、独唱と合唱、7曲）. https://daniels-orchestral.com/gabriel-faure/requiem-opus-48-1893-version-ed-rutter（閲覧日 2026-11-08）"
   - "MusicWeb International, review「Fauré Requiem; Poulenc」EMI Classics for Pleasure（レジャー指揮ケンブリッジ・キングズ・カレッジ合唱団、1982年3月録音、ウィルコックス1968年、クリュイタンス盤）. https://musicweb-international.com/classrev/2007/feb07/Faure_Poulenc_CFP3759062.htm（閲覧日 2026-11-08）"
 ---
-
 > 要点
 > - 1887年に作曲が始まり、1888年1月16日、パリのマドレーヌ教会で建築家ジョゼフ・ルスファシェ（Joseph Lesoufaché）の葬儀において、5曲の形で初演された。指揮はマドレーヌ教会の聖歌隊長だったフォーレ自身。
 > - 1877年に独唱とオルガンのために書かれた〈リベラ・メ〉と、1889年に書かれた〈ホスティアス〉（のちの〈奉献唱〉）が加わり、7曲になった。通常のレクイエムにある〈怒りの日〉は作曲していない。

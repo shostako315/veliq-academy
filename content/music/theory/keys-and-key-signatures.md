@@ -1,5 +1,6 @@
 ---
 title: 調と調号
+seo_title: "調と調号｜♯・♭の付き方と五度圏"
 slug: keys-and-key-signatures
 section: theory
 order: 7
@@ -11,7 +12,6 @@ sources:
   - 'Open Music Theory「Extended Tonicization and Modulation to Closely Related Keys」 https://viva.pressbooks.pub/openmusictheory/chapter/extended-tonicization-and-modulation-to-closely-related-keys/ 閲覧日 2026-12-08'
   - 'Steinberg Media Technologies「Bravura」（SMuFL 準拠の楽譜用フォント、SIL Open Font License 1.1） https://github.com/steinbergmedia/bravura 閲覧日 2026-12-08'
 ---
-
 ある音を中心（主音）にして、長音階または短音階の音で組み立てた音楽のまとまりを調（key）という。主音の名前と長短を合わせて「ハ長調」「イ短調」と呼ぶ。曲の初めに書く♯・♭の組を調号（key signature）といい、調ごとに決まっている。
 
 ## 要点
