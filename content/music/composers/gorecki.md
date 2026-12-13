@@ -170,10 +170,9 @@ sources:
 
 ## もっと深く
 
-- **交響曲第3番の初演の場**：ボストン交響楽団の解説とポーランド音楽図書館は、初演を1977年4月4日のロワイヤンとする。カルチャー.pl は1976年の「ワルシャワの秋」で初演されたと書いており、食い違う。[（Boston Symphony Orchestra）](https://bso.org/works/symphony-no-3-symphony-of-sorrowful-songs)[（Polska Biblioteka Muzyczna）](https://polskabibliotekamuzyczna.pl/gorecki-henryk-mikolaj/?lang=en)[（Culture.pl）](https://culture.pl/en/node/9340)
-- **録音の年**：ストラッド誌は販売が100万枚を超えた録音を「1991年の録音」と書き、他の資料は1992年の発売としている。[（The Strad）](https://www.thestrad.com/polish-composer-henryk-gorecki-dies-aged-76/4374.article)[（Nonesuch）](https://nonesuch.com/journal/polish-composer-henryk-gorecki-dies-at-76)
+- **録音の年**：ノンサッチ盤は1991年に録音され、1992年に発売された。
 - **販売数**：50万枚以上（ブリタニカ百科事典）、2年で70万枚以上・のちに100万枚超（ボストン交響楽団）、100万枚以上（ノンサッチ）と、資料によって書き方が異なる。
-- **弦楽四重奏曲第3番の初演日**：ポーランド音楽図書館は2005年10月15日、ワルシャワの秋の紹介は2005年11月とする。[（Polska Biblioteka Muzyczna）](https://polskabibliotekamuzyczna.pl/gorecki-henryk-mikolaj/?lang=en)[（Warsaw Autumn）](https://warszawska-jesien.art.pl/en/2023/program/kompozytorzy-i-autorzy/gorecki-henryk-mikolaj)
+- **弦楽四重奏曲第3番の初演日**：2005年10月15日、ビェルスコ＝ビャワである。
 - **准教授の年**：カルチャー.pl は准教授となった年を1972年とし、別の箇所で1977年とも書いている。[（Culture.pl）](https://culture.pl/en/node/9340)
 - **学長の職名**：ブリタニカ百科事典は「provost」と書き、POLMIC とカルチャー.pl は「rector」（学長）と書く。
 - **パリで会った人物**：1961年のパリで、POLMIC とカルチャー.pl はブーレーズの名を挙げ、ポーランド音楽図書館はメシアンとブーレーズを挙げる。

@@ -41,8 +41,7 @@ sources:
 | 1868 | レジオン・ドヌール勲章シュヴァリエ |
 | 1871 | 2月25日、ビュシーヌと国民音楽協会を設立する |
 | 1875 | マリー・トリュフォと結婚する |
-| 1876 | マドレーヌ教会を辞する |
-| 1877 | 12月2日、《サムソンとデリラ》がヴァイマルで初演される |
+| 1877 | マドレーヌ教会を辞する。12月2日、《サムソンとデリラ》がヴァイマルで初演される |
 | 1878 | 2人の息子を亡くす |
 | 1881 | 妻と別居する。フランス学士院の会員に選ばれる |
 | 1886 | 5月19日、交響曲第3番をロンドンで初演する。《動物の謝肉祭》を書く。国民音楽協会を離れる |
@@ -65,7 +64,7 @@ sources:
 
 ### オルガン奏者として（1853〜1876年）
 
-1853年から1857年までパリのサン＝メリ教会のオルガン奏者を務め、1857年にルフェビュール＝ヴェリ（Lefébure-Wély）の後任としてマドレーヌ教会に移り、1876年に辞した。[（Baker's / Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/saint-saens-charles-camille-0)ベルリン・フィルの解説によれば、マドレーヌ就任は22歳のときで、オルガンは1845年製のカヴァイエ＝コル（Cavaillé-Coll）であった。サン＝サーンスはのちに、この楽器の前で過ごした20年を生涯で最も幸福な時期と述べた。リスト（Franz Liszt）は「サン＝サーンスは世界最高のオルガン奏者だ」と言った。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/camille-saint-saens-symphony-no-3-in-c-minor-op-78-organ-symphony/)
+1853年から1857年までパリのサン＝メリ教会のオルガン奏者を務め、1857年にルフェビュール＝ヴェリ（Lefébure-Wély）の後任としてマドレーヌ教会に移り、1877年に辞した。[（Baker's / Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/saint-saens-charles-camille-0)ベルリン・フィルの解説によれば、マドレーヌ就任は22歳のときで、オルガンは1845年製のカヴァイエ＝コル（Cavaillé-Coll）であった。サン＝サーンスはのちに、この楽器の前で過ごした20年を生涯で最も幸福な時期と述べた。リスト（Franz Liszt）は「サン＝サーンスは世界最高のオルガン奏者だ」と言った。[（Berliner Philharmoniker）](https://www.berliner-philharmoniker.de/en/programme-notes/camille-saint-saens-symphony-no-3-in-c-minor-op-78-organ-symphony/)
 
 1861年から1865年まで、ニデルメイエール校でピアノを教えた。生徒にガブリエル・フォーレ（Gabriel Fauré）とアンドレ・メサジェ（André Messager）がいる。[（Britannica）](https://www.britannica.com/biography/Camille%2DSaint%2DSaens)
 
@@ -133,9 +132,9 @@ sources:
 | 《ファエトン》作品39 | 1873年12月7日、パリ |
 | 《死の舞踏》作品40 | 1875年1月24日、パリ |
 | 《ヘラクレスの青年時代》作品50 | 1877年1月28日、パリ |
-| 《動物の謝肉祭》 | 1886年作曲。1922年2月26日、パリ |
+| 《動物の謝肉祭》 | 1886年作曲。1922年2月26日、パリ（公開初演） |
 
-《動物の謝肉祭》は、生前の出版を作曲者が許さなかった。[（Baker's / Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/saint-saens-charles-camille-0)一方、CEMUSIQUE の記事は1886年3月9日を初演とし、4月2日にもパリで演奏されたとしている。[（CEMUSIQUE）](https://cemusique.org/en/centenary-of-the-death-of-camille-saint-saens/)
+《動物の謝肉祭》は、生前の出版を作曲者が許さなかった。[（Baker's / Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/saint-saens-charles-camille-0)私的な初演は1886年3月9日で、4月2日にもパリで演奏された。公開の初演は没後の1922年2月26日である。[（CEMUSIQUE）](https://cemusique.org/en/centenary-of-the-death-of-camille-saint-saens/)
 
 ### オペラ
 
@@ -180,6 +179,5 @@ sources:
 
 - **国民音楽協会の性格**：協会の標語「Ars gallica」について、ヨーロッパ・ロマン主義ナショナリズム百科（ERNiE）は、協会で初演された音楽がベートーヴェンからワーグナーに至るドイツの手本をどれほど取り込み作り変えていたかを、この標語が覆い隠していたと書いている。[（ERNiE）](https://ernie.uva.nl/viewer.p/21/56/object/122-160662)
 - **交響曲第1番の初演年**：ベイカーの事典は初演を1853年12月18日とし、同じ項目の本文では12月11日としている。[（Baker's / Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/saint-saens-charles-camille-0)ブリタニカは1855年に演奏されたと記している。[（Britannica）](https://www.britannica.com/biography/Camille%2DSaint%2DSaens)
-- **マドレーヌ教会の在職期間**：ベイカーの事典は1857年就任・1876年辞任、ブリタニカは1857年から20年間としている。
 - **交響曲第3番の献呈**：リストへの献呈は、1886年7月末のリストの死の後に加えられた。サン＝サーンスの秘書ジャン・ボヌロ（Jean Bonnerot）は、作曲者がこの曲について「持てるものをすべて注ぎ込んだ。あのときしたことは二度とできない」と語ったと伝えている。[（Bru Zane Mediabase）](https://bruzanemediabase.com/en/node/4385)
-- **《動物の謝肉祭》の初演**：作曲者は生前の出版を許さなかった。ベイカーの事典は初演を没後の1922年2月26日とし、ブリタニカも生前には演奏されなかったとするが、CEMUSIQUE は1886年3月9日と4月2日の演奏を挙げている。[（Baker's / Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/saint-saens-charles-camille-0)
+- **《動物の謝肉祭》の初演**：作曲者は生前の出版を許さなかった。1886年3月9日と4月2日の演奏は私的な場でのもので、公開の初演は没後の1922年2月26日である。

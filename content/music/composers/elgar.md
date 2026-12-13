@@ -174,7 +174,6 @@ sources:
 
 ## もっと深く
 
-- **初演日の異同**：人名事典の本文は《ゲロンティアスの夢》の初演を1900年10月14日とし、同じ事典の作品表は10月3日としている。[（Encyclopedia.com）](https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/elgar-sir-edward-william-0)バード大学の年表も10月3日とする。[（Victorian Web）](https://victorianweb.org/mt/elgar/chronology.html)本稿は10月3日をとった。
 - **アリスのレッスン**：アリスが1886年に習い始めたものを、ナショナル・トラストはピアノ、アリスの人名事典の項はヴァイオリンとしている。[（National Trust）](https://nationaltrust.org.uk/visit/worcestershire-herefordshire/the-firs/sir-edward-elgar-at-the-firs)[（Encyclopedia.com）](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/elgar-alice-1848-1920)
 - **チェロ協奏曲の作曲地**：エルガー協会の住居案内は、チェロ協奏曲の大部分をセヴァーン・ハウスで書いたとし、ブリンクウェルズの項には室内楽3曲を挙げている。[（Elgar Society）](https://elgarsociety.org/wp-content/uploads/2014/04/The-Elgar-Trail.-A-Short-Illustrated-Tour-of-Elgars-Houses..pdf)作品記事「チェロ協奏曲 ホ短調 作品85」も参照。
 - **妻の役割**：アリスはエルガーの写譜を手伝い、《雪》《飛べ、歌う鳥よ》などに詩を書いた。30年以上にわたり日記をつけた。[（Encyclopedia.com）](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/elgar-alice-1848-1920)

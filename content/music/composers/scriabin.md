@@ -146,6 +146,5 @@ sources:
 
 - **生没日の暦**：ブリタニカは生年月日を「1871年12月25日（新暦1872年1月6日）」、没日を「1915年4月14日（新暦4月27日）」と両方の暦で記す。[（Britannica）](https://www.britannica.com/EBchecked/topic/529937)人名事典（Baker's 系）は新暦の1872年1月6日と1915年4月27日を[（Encyclopedia.com）](https://Encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/scriabin-alexander-nikolaievich)、別の人名事典は旧暦の日付を用いている。[（Encyclopedia of World Biography）](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/alexander-nikolayevich-scriabin)記念館のピアノが弾かれる1月6日と4月27日は新暦の誕生日と命日である。
 - **教職の期間**：モスクワ音楽院で教えた期間を、ブリタニカと Baker's 系の事典は1898〜1903年、スクリャービン協会の伝記は1898年から1902年末まで、別の人名事典は1897〜1903年の6年としている。
-- **《プロメテ》の初演地**：ボストン交響楽団の解説と Baker's 系の事典はモスクワ（1911年3月2日〔旧暦〕＝3月15日〔新暦〕）とし[（Boston Symphony Orchestra）](https://www.bso.org/works/scriabin-prometheus-poem-of-fire)、スクリャービン協会の伝記はペテルブルクとしている。[（Scriabin Association）](https://www.scriabin-association.com/scriabin-biography/)本稿はモスクワをとった。
 - **アメリカ演奏旅行の終わり方**：スクリャービン協会の伝記は、シュレーツェルとの関係をめぐる騒ぎで1907年3月に打ち切られたとする。[（Scriabin Association）](https://www.scriabin-association.com/scriabin-biography/)ブリタニカはサフォーノフ、アルトシューラーと演奏会を開いた期間を1906〜07年とだけ書いている。
 - **交響曲の番号**：《法悦の詩》と《プロメテ》を交響曲第4番・第5番と数える呼び方は、資料によって用いるものと用いないものがある。2曲の題は「詩（Poème）」である。

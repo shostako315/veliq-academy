@@ -154,7 +154,5 @@ sources:
 ## もっと深く
 
 - **ベルリンでの教職の始まり**：ベイカーの事典は王立芸術アカデミーの教授とマスタークラスを1892〜1911年、[（Baker's / Encyclopedia.com）](https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/bruch-max-christian-friedrich)ブリタニカは1890〜1911年、[（Britannica）](https://www.britannica.com/biography/Max-Bruch)ヴァリンは1891年としている。[（BIS）](https://eclassical.textalk.se/shop/17115/art59/4947659-421421-BIS-2069_booklet.pdf)レパートリー・エクスプローラーの序文は、ベルリン高等音楽学校で1890〜1910年に教えたと書く。[（Repertoire Explorer）](https://repertoire-explorer.musikmph.de/wp-content/uploads/vorworte_prefaces/783.html)
-- **《コル・ニドライ》の初演**：ヘンレ版は1880年11月2日のホルマンの独奏とする。インタールードの記事は1881年にハウスマンがリヴァプールで初演したとし、[（Interlude）](https://interlude.hk/max-bruchs-english-interlude-melodies-of-merseyside-died-on-october-2-1920/)レパートリー・エクスプローラーの序文は1881年10月20日、A・フィッシャーの独奏、リヴァプールのユダヤ人共同体の委嘱としている。[（Repertoire Explorer）](https://repertoire-explorer.musikmph.de/wp-content/uploads/vorworte_prefaces/783.html)
-- **《オデュッセウス》の初演年**：ベイカーの事典は1873年バルメン、ブリタニカは1872年としている。
 - **ヴァイオリン協奏曲第1番の権利**：西オーストラリア交響楽団の記事は、権利をクランツ（Cranz）社に250ターラーで一括して売ったとしている。[（WASO）](https://www.waso.com.au/sounds-stories/composer-of-a-classic-victim-of-a-scam)
 - **ユダヤ人との関係**：レオン・ボトスタイン（Leon Botstein）は、ブルッフが当時ありふれた反ユダヤ的な態度をもっていたと書いている。[（The Forward）](https://forward.com/articles/194853/default.htm)

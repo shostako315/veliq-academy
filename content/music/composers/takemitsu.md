@@ -94,7 +94,7 @@ sources:
 
 1981年の《夢の時》は、ネザーランド・ダンス・シアターの委嘱である。[（The Cleveland Orchestra）](https://www.clevelandorchestra.com/works/takemitsu-dreamtime)1985年に黒澤明の映画『乱』の音楽を書いた。[（JapanPitt）](https://japanpitt.pitt.edu/essays-and-articles/culture/brief-history-shakuhachi?page=3)1990年の《ファー・ミー・フロウズ・ホワット・ユー・コール・タイム》は、カーネギー・ホールがボストン交響楽団と小澤征爾のために委嘱し、1990年10月19日にニューヨークで、打楽器アンサンブルのネクサス（Nexus）とボストン交響楽団により初演された。[（IRCAM）](https://brahms.ircam.fr/en/work/from-me-flows-what-you-call-time)1993年の『ライジング・サン』が最初のハリウッド映画の音楽となった。1994年、《ファンタズマ／カントス》でグロマイヤー賞を受けた。[（Schott）](https://www.schott-music.com/fr/person/toru-takemitsu)
 
-1995年に腹部のがんと診断され、同年10月に最後の随筆集『時間の園丁』を出した。[（EBSCO）](https://ebsco.com/research-starters/history/toru-takemitsu)最後の作品は《エア》（1996年）である。[（Schott）](https://www.schott-music.com/fr/person/toru-takemitsu)1996年2月20日、東京で没した。[（IRCAM）](https://brahms.ircam.fr/en/toru-takemitsu)
+1995年に腹部のがんと診断され、同年10月に最後の随筆集『時間の園丁』を出した。[（EBSCO）](https://ebsco.com/research-starters/history/toru-takemitsu)最後の作品は《エア》（1995年）である。[（Schott）](https://www.schott-music.com/fr/person/toru-takemitsu)1996年2月20日、東京で没した。[（IRCAM）](https://brahms.ircam.fr/en/toru-takemitsu)
 
 ## 作風
 
@@ -142,7 +142,7 @@ EBSCO は、《弦楽のためのレクイエム》などで沈黙が旋律の�
 
 ### 室内楽・器楽
 
-ピアノのための《2つのレント》（1950年）と《遮られない休息 I》（1952年）、ヴァイオリンとピアノのための《妖精の距離》（1951年）、13の管楽器のための《室内協奏曲》（1955年）、3人の打楽器奏者のための《雨の樹》（1981年。大江健三郎の文が楽譜に引かれる）[（Les Percussions de Strasbourg）](https://www.percussionsdestrasbourg.com/?p=3645)、《ギターのための12の歌》（1977年）、《エア》（1996年）。
+ピアノのための《2つのレント》（1950年）と《遮られない休息 I》（1952年）、ヴァイオリンとピアノのための《妖精の距離》（1951年）、13の管楽器のための《室内協奏曲》（1955年）、3人の打楽器奏者のための《雨の樹》（1981年。大江健三郎の文が楽譜に引かれる）[（Les Percussions de Strasbourg）](https://www.percussionsdestrasbourg.com/?p=3645)、《ギターのための12の歌》（1977年）、《エア》（1995年）。
 
 ### テープ作品
 
@@ -176,6 +176,5 @@ EBSCO は、《弦楽のためのレクイエム》などで沈黙が旋律の�
 - **ケージとの出会い**：EBSCO は1962年10月の東京、ロサンゼルス・フィルの解説は1964年のハワイ、IRCAM は1964年とする。
 - **最初の映画音楽**：ショットは1956年の『狂った果実』を最初とし、EBSCO はこれを3本目とし、映画音楽を書き始めた年を1955年とする。1952年の『北斎』は採用されなかった。
 - **映画音楽の本数**：EBSCO とロサンゼルス・フィルは93本、nippon.com は約100本、ショットは90〜100本とする。
-- **《雨の樹》の年**：レ・ペルキュシオン・ド・ストラスブールは1981年、クリーヴランド管弦楽団の解説は1980年とする。
 - **グレン・グールド賞**：EBSCO は没後の受賞、ショットは没する直前に発表されたとする。
 - **常勤の教職**：Wise Music Classical は、武満が高等教育を受けず、教職にも就かなかったとする。[（Wise Music Classical）](https://www.wisemusicclassical.com/features/2025/11/takemitsu-at-100/)一方でショットは、1973年のハーヴァード、1975年のイェールなど客員としての教職を挙げる。
