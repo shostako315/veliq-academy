@@ -732,3 +732,33 @@ main td a,main dd a,.va-body li>a:only-child,.va-src a,.wk ul.src a,.va-sup a,.w
 /* 目次は左端から。目録の一覧の題は記事の一覧と同じ太さ */
 html body .va-toc ol{padding-left:0}
 .wk .rl a{font-weight:600}.wk .rl small{font-weight:400}
+
+
+/* vq-article（2026-12-13）記事ページ・一覧ページの型。数値の根拠と測った他サイトは docs/article-design-spec-2026-12-13.md
+   - 題は全幅で24px（PC だけ30pxにしていた指定を外す。字の大きさは5つ）
+   - 題の並び：分野のタグ → 題 → 欧文 → リード → 更新日・監修（13px・灰）
+   - 本文の幅：PC で680px＝1行42字（16px）。目次が横に付く幅（1180px〜）では 680＋56＋260
+   - 目次：横に付かない幅（〜1179px）では章（H2）だけを出す。節（H3）は横の目次にだけ出す
+   - 文中の用語リンク：金の字＋1pxの下線（色だけで区別しない）
+   - 記事末：参考文献 → 次に読む → 演奏会・アプリ → Veliq Club（囲み1つ）→ 関連の一覧
+   - 一覧の頁：900px〜は2列（1行の幅 1040px → 500px） */
+@media(min-width:601px){html body .va-hd h1,html body .wk h1{font-size:var(--fs-h1)!important}}
+.va-hd .va-tag{margin:0 0 4px}
+.va-by{display:flex;flex-wrap:wrap;gap:2px 16px;margin:12px 0 0;font-size:var(--fs-s);line-height:1.6;color:var(--ink-3)}
+.va-by time{font-variant-numeric:tabular-nums}
+.va-art{max-width:680px}
+@media(min-width:1180px){
+  .va-art:has(.va-toc){max-width:996px}
+  .va-art:has(.va-toc) .va-hd,.va-art:has(.va-toc)>:not(.va-body:has(>.va-toc)){max-width:680px}
+  .va-art .va-body:has(>.va-toc){grid-template-columns:minmax(0,680px) 260px}
+}
+@media(max-width:1179px){.va-toc li.l3{display:none}}
+.va-body a.tl,.va-art a.tl{text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:rgba(var(--vq-gold-rgb),.5);text-underline-offset:4px}
+.va-body a.tl:hover,.va-art a.tl:hover{text-decoration-color:currentColor}
+.va-club{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;border:1px solid var(--line);padding:16px}
+html body .va-club>h2{margin:0}
+.va-club .va-acts{margin:0}
+@media(max-width:600px){.va-club .va-acts{flex:1 1 100%}}
+@media(min-width:900px){.va-main>.wrap>.va-sec>.va-list{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:40px}}
+@media(min-width:900px){.va-main>.wrap>.va-sec>.va-list>li{display:flex}.va-main>.wrap>.va-sec>.va-list>li>a{flex:1}}
+.va-skip{color:var(--ink)}
