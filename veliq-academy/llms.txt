@@ -496,7 +496,12 @@
 - [美術館](https://veliq-academy.com/art/museums/)
 
 ## 美術の記事
+- [文化財の指定の仕組み](https://veliq-academy.com/art/basics/cultural-property-designation/): 国は、有形文化財のうち重要なものを重要文化財に指定し、そのうち世界文化の見地から特に価値の高いものを国宝に指定している。登録有形文化財は、指定とは別の、ゆるやかな保護の制度である。
 - [絵の見方の基本](https://veliq-academy.com/art/basics/how-to-look-at-paintings/): 絵は、説明札を読み、何が描かれているか（主題）、何で描かれているか（技法）、どう組み立てられているか（構図と光）の順に見ると、手がかりが増える。
+- [日本の絵の形式](https://veliq-academy.com/art/basics/japanese-painting-formats/): 日本の絵は、屏風・襖・掛軸・絵巻・画帖という形式に仕立てられ、説明札には「紙本墨画」「六曲一双」のように、素材と技法、形式と数が書かれている。
+- [絵の技法と素材](https://veliq-academy.com/art/basics/painting-techniques-and-materials/): 絵の具は色のもとになる顔料と、それをつなぐ展色材からできていて、展色材が卵黄ならテンペラ、油なら油彩、水に溶けるゴムなら水彩になる。
+- [版画の種類](https://veliq-academy.com/art/basics/printmaking-types/): 版画は、版のどこにインクを残すかで凸版（木版）、凹版（銅版）、平版（リトグラフ）、孔版（スクリーンプリント）に分かれ、浮世絵は版元・絵師・彫師・摺師の分業で作る多色摺りの木版画である。
+- [絵の主題の読み方](https://veliq-academy.com/art/basics/reading-subjects-in-paintings/): 西洋の絵は、宗教画・神話画などの歴史画、肖像画、風景画、静物画、風俗画に分けられ、宗教画と神話画では、人物の持物（アトリビュート）から誰が描かれているかが分かる。
 - [西洋美術の流れ](https://veliq-academy.com/art/basics/western-art-history-basics/): 西洋の絵画は、ルネサンス・バロック・新古典主義・ロマン主義・写実主義・印象派・20世紀の美術の順に、何をどう描くかが変わってきた。
 - [光と影のバロック](https://veliq-academy.com/art/western/baroque-light-and-shadow/): 17世紀のカラヴァッジョ、ベラスケス、レンブラントは、深い闇から人物を浮かび上がらせる明暗の対比で、ローマの礼拝堂、マドリードの宮廷、アムステルダムの市民の注文に応えた。
 - [印象派の誕生——1874年、パリで](https://veliq-academy.com/art/western/birth-of-impressionism/): 1874年4月15日にパリで開かれた第1回展から1886年の第8回展まで、官展とは別に自分たちの展覧会を開いた画家たちが「印象派」と呼ばれた。
@@ -675,9 +680,18 @@
 - [《真珠の耳飾りの少女》——フェルメールが架空の人物として描いたターバンの少女](https://veliq-academy.com/art/artworks/vermeer-girl-pearl-earring/): ヨハネス・フェルメールの《真珠の耳飾りの少女》（1665年ごろ、マウリッツハイス美術館）。青と黄の布を巻いた少女が肩ごしにこちらを見る、縦44.5cm・横39cmの油彩画。肖像画ではなく「トローニー」と呼ばれる種類の絵であること、真珠の描き方、1881年に2ギルダー30セントで買われた来歴をまとめる。
 - [《牛乳を注ぐ女》——フェルメールが台所の女中を描いた小さな油彩画](https://veliq-academy.com/art/artworks/vermeer-milkmaid/): ヨハネス・フェルメールの《牛乳を注ぐ女》（1660年ごろ、アムステルダム国立美術館）。明るい部屋で水差しから鍋へ牛乳を注ぐ女中を描いた縦45.5cm・横41cmの油彩画。描かれた物、光の点の描き方、見どころをまとめる。
 - [《鮭》——高橋由一が縦長の紙に油絵具で描いた塩引きの鮭](https://veliq-academy.com/art/artworks/yuichi-sake/): 高橋由一の《鮭》（1877年ごろ、東京藝術大学、重要文化財）。頭を下にして吊るされた塩引きの鮭を、縦140.0cm・横46.5cmの紙に油絵具で描く。描かれ方、紙に油彩という作り、由一が描いたほかの鮭の絵、どこで見られるかをまとめる。
+- [ゴシック大聖堂の見方——尖頭アーチからバラ窓まで](https://veliq-academy.com/art/sculpture-architecture/how-to-look-at-gothic-cathedrals/): ゴシックの大聖堂は、尖頭アーチ、リブ・ヴォールト、フライング・バットレスの3つで石の天井の重さを柱と外の控え壁に流し、空いた壁にステンドグラスとバラ窓を入れた建物である。
+- [日本の寺院建築の見方——和様・大仏様・禅宗様](https://veliq-academy.com/art/sculpture-architecture/how-to-look-at-japanese-temples/): 日本の寺院の建物は、古くからの和様、鎌倉時代に宋から伝わった大仏様と禅宗様の3つの様式に分けられ、塔と金堂の並べ方（伽藍配置）と屋根の形を見ると、時代と性格が分かる。
 - [近代建築の巨匠——上野から世界遺産へ](https://veliq-academy.com/art/sculpture-architecture/modern-architecture-masters/): ル・コルビュジエ、フランク・ロイド・ライト、ミース・ファン・デル・ローエの建物は、上野の国立西洋美術館や犬山の明治村など、日本でも見られる。
+- [ロダンと近代彫刻——国立西洋美術館の前庭から](https://veliq-academy.com/art/sculpture-architecture/rodin-and-modern-sculpture/): オーギュスト・ロダン（1840–1917）は、《青銅時代》《地獄の門》《カレーの市民》で19世紀末の彫刻を変えた。上野の国立西洋美術館の前庭には、ロダンの5点とブールデルの1点が置かれている。
 - [西洋の彫刻——ベルニーニからロダンへ](https://veliq-academy.com/art/sculpture-architecture/western-sculpture/): 17世紀ローマのベルニーニの《アポロンとダフネ》《聖テレジアの法悦》と、19世紀パリのロダンの《考える人》《カレーの市民》は、西洋の彫刻を代表する作品である。
+- [アーティゾン美術館——京橋にある石橋財団コレクションの美術館](https://veliq-academy.com/art/museums/artizon-museum/): アーティゾン美術館は、1952年に石橋正二郎が京橋に開いたブリヂストン美術館を前身とし、2020年1月に新しい建物と名前で開館した。石橋財団の約3000点のコレクションを所蔵する。
 - [日本の美術館と名品——上野・倉敷・熱海](https://veliq-academy.com/art/museums/japan-museums/): 東京国立博物館、国立西洋美術館、大原美術館、MOA美術館は、成り立ちも収蔵品も異なり、それぞれに国宝や西洋美術の名品がある。
+- [ルーヴル美術館——中世の要塞から王宮、そして美術館へ](https://veliq-academy.com/art/museums/louvre-museum/): パリのルーヴル美術館は、1190年に築かれた要塞が王宮になり、フランス革命のさなかの1793年に美術館として公開された。9つの部門に約50万点を所蔵し、約3万点を展示している。
+- [オルセー美術館——1900年の駅舎に入った19世紀後半の美術館](https://veliq-academy.com/art/museums/musee-d-orsay/): パリのオルセー美術館は、1900年のパリ万国博覧会に合わせて建てられたオルセー駅の駅舎を改装して1986年12月に開館し、1848年から1914年までの絵画・彫刻・工芸を収める。
+- [国立西洋美術館——松方コレクションとル・コルビュジエの本館](https://veliq-academy.com/art/museums/national-museum-of-western-art/): 国立西洋美術館は、フランス政府から寄贈返還された松方コレクションを収めるために1959年に上野に開館した美術館で、本館はル・コルビュジエの設計、2016年に世界遺産の構成資産になった。
+- [大原美術館——倉敷にある、日本で最初の西洋美術中心の私立美術館](https://veliq-academy.com/art/museums/ohara-museum-of-art/): 大原美術館は、1930年に倉敷の事業家の大原孫三郎が、画家の児島虎次郎を記念して設立した美術館で、児島がヨーロッパで選んだエル・グレコ、ゴーギャン、モネ、マティスなどの作品を収める。
+- [東京国立博物館——1872年の湯島聖堂博覧会に始まる上野の博物館](https://veliq-academy.com/art/museums/tokyo-national-museum/): 東京国立博物館は、1872年に湯島聖堂で開かれた博覧会を始まりとする上野の博物館で、約12万件の収蔵品に国宝90件・重要文化財652件を含み、6つの展示館で日本とアジアの文化財を展示している。
 - [海外の美術館と名品](https://veliq-academy.com/art/museums/world-museums/): パリのオルセー美術館、マドリードのプラド美術館、ニューヨーク近代美術館、ロンドンのナショナル・ギャラリーには、美術史の教科書に載る作品が集まっている。
 
 ## 語学
