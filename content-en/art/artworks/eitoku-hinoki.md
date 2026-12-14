@@ -11,6 +11,9 @@ size: 'Each 170.0 × 230.4 cm (pair of four-panel screens)'
 collection: 'Tokyo National Museum'
 collection_url: https://www.tnm.jp/modules/r_collection/index.php?controller=dtl&colid=A1069
 designation: 'National Treasure'
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kano%20Eitoku%20-%20Cypress%20Trees.jpg?width=1200"
+image_alt: "A cypress with a thick, twisting trunk spreads its branches across a gold ground, with deep-blue water and rocks behind it."
+image_credit: "Kanō Eitoku, Cypress Trees, 1590, Tokyo National Museum. Wikimedia Commons, public domain"
 updated: 2026-11-18
 sources:
   - 'Cultural Heritage Online, "Hinoki-zu byōbu" (in Japanese) https://online.bunka.go.jp/heritages/detail/519216 retrieved 2026-11-18'

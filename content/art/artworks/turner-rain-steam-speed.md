@@ -16,6 +16,9 @@ held_in: abroad
 aliases:
   - 《雨、蒸気、速度》
 quiz: a-romanticism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Turner%20-%20Rain%2C%20Steam%20and%20Speed%20-%20National%20Gallery%20file.jpg?width=1200"
+image_alt: "雨にかすむ川の上の橋を、黒い蒸気機関車がこちらへ走ってくる風景"
+image_credit: "ターナー《雨、蒸気、速度――グレート・ウェスタン鉄道》1844年、ナショナル・ギャラリー（ロンドン）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'The National Gallery「Rain, Steam, and Speed - The Great Western Railway」NG538 https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-rain-steam-and-speed-the-great-western-railway 閲覧日 2026-11-18'

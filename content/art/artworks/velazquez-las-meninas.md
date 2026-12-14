@@ -18,6 +18,9 @@ aliases:
   - ラス・メニーナス
   - 《女官たち》
 quiz: a-baroque
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Las%20Meninas%2C%20by%20Diego%20Vel%C3%A1zquez%2C%20from%20Prado%20in%20Google%20Earth.jpg?width=1200"
+image_alt: "宮廷の一室で、幼い王女を侍女たちが囲み、左に大きなカンヴァスの前で筆を持つ画家が立っている。奥の鏡に国王夫妻が映っている。"
+image_credit: "ディエゴ・ベラスケス《ラス・メニーナス》1656年、プラド美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Museo Nacional del Prado「Las Meninas」 https://www.museodelprado.es/en/the-collection/art-work/las-meninas/9fdc7800-9ade-48b0-ab8b-edee94ea877f 閲覧日 2026-11-18'

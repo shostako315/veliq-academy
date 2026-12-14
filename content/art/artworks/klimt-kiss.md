@@ -17,6 +17,9 @@ aliases:
   - 《接吻（恋人たち）》
   - クリムトの《接吻》
 quiz: a-20th-century
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Klimt%20-%20Der%20Kuss.jpeg?width=1200"
+image_alt: "金色の衣に包まれた男女が花の咲く草地の端で抱き合い、男が女の頬に口づけしている。"
+image_credit: "グスタフ・クリムト《接吻（恋人たち）》1907/08年、ベルヴェデーレ（ウィーン）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Belvedere「The Kiss by Gustav Klimt」 https://www.belvedere.at/en/kiss-gustav-klimt 閲覧日 2026-11-18'

@@ -17,6 +17,9 @@ aliases:
   - 《ローヌ川の星月夜》
   - ローヌ川の星月夜
 quiz: a-post-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Starry%20Night%20Over%20the%20Rhone.jpg?width=1200"
+image_alt: "夜の川面に岸のガス灯の光が長く映り、空に北斗七星、手前の岸に2人の人物"
+image_credit: "ゴッホ《ローヌ川の星月夜》1888年、オルセー美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-24
 sources:
   - 'オルセー美術館「La Nuit étoilée」 https://www.musee-orsay.fr/fr/oeuvres/la-nuit-etoilee-78696 閲覧日 2026-11-24'

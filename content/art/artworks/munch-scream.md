@@ -16,6 +16,9 @@ held_in: abroad
 aliases:
   - 《叫び》
 quiz: a-20th-century
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Edvard%20Munch%2C%201893%2C%20The%20Scream%2C%20oil%2C%20tempera%20and%20pastel%20on%20cardboard%2C%2091%20x%2073%20cm%2C%20National%20Gallery%20of%20Norway.jpg?width=1200"
+image_alt: "橋の上で、両手を頬に当てて口を開けた人物が正面を向いている。背後に赤くうねる空とフィヨルドがあり、奥に2人の人影が見える。"
+image_credit: "エドヴァルド・ムンク《叫び》1893年、ノルウェー国立美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Nasjonalmuseet「The Scream」NG.M.00939 https://nasjonalmuseet.no/en/collection/object/NG.M.00939 閲覧日 2026-11-18'

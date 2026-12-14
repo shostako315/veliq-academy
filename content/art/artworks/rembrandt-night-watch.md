@@ -16,6 +16,9 @@ held_in: abroad
 aliases:
   - 《夜警》
 quiz: a-baroque
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/La%20ronda%20de%20noche%2C%20por%20Rembrandt%20van%20Rijn.jpg?width=1200"
+image_alt: "暗い門の前に火縄銃や槍を持った市民隊が集まり、中央に黒い服に赤い飾り帯の隊長と黄色い服の副隊長が歩み出ている。左奥に明るく照らされた少女がいる。"
+image_credit: "レンブラント《夜警》1642年、アムステルダム国立美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Rijksmuseum「The Night Watch」SK-C-5 https://www.rijksmuseum.nl/en/collection/SK-C-5 閲覧日 2026-11-18'

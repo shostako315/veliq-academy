@@ -16,6 +16,9 @@ aliases:
   - 《毛皮のコートの自画像》
   - 《1500年の自画像》
 quiz: a-renaissance
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht%20D%C3%BCrer%20-%201500%20self-portrait%20%28High%20resolution%20and%20detail%29.jpg?width=1200"
+image_alt: "暗い背景の前で、長い巻き毛の男性が正面を向き、毛皮の襟に右手の指を添えている。"
+image_credit: "アルブレヒト・デューラー《1500年の自画像》1500年、アルテ・ピナコテーク（ミュンヘン）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Bayerische Staatsgemäldesammlungen「Selbstbildnis im Pelzrock」Inv. 537 https://www.sammlung.pinakothek.de/en/artwork/Qlx2QpQ4Xq/albrecht-duerer/selbstbildnis-im-pelzrock 閲覧日 2026-11-18'

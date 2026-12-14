@@ -17,6 +17,9 @@ aliases:
   - 《天橋立図》
   - 天橋立図
 quiz: a-sesshu
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Sesshu%20-%20View%20of%20Ama-no-Hashidate.jpg?width=1200"
+image_alt: "湾を横切る松並木の砂州と、周囲の山々や寺社を高い視点から描いた水墨画"
+image_credit: "雪舟《天橋立図》室町時代・15〜16世紀、京都国立博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - '文化遺産オンライン「天橋立図」 https://online.bunka.go.jp/heritages/detail/538131 閲覧日 2026-11-18'

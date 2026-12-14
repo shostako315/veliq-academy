@@ -17,6 +17,9 @@ aliases:
   - 《1808年5月3日》
   - 《マドリード、1808年5月3日》
 quiz: a-romanticism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Tres%20de%20Mayo%2C%20by%20Francisco%20de%20Goya%2C%20from%20Prado%20thin%20black%20margin.jpg?width=1200"
+image_alt: "夜、角灯に照らされた白いシャツの男が両腕を広げ、右側に並んだ兵士たちが銃を向けている。足元には倒れた人々がいる。"
+image_credit: "フランシスコ・デ・ゴヤ《1808年5月3日、マドリード》1814年、プラド美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Museo Nacional del Prado「The 3rd of May 1808 in Madrid, or "The Executions"」P000749 https://www.museodelprado.es/en/the-collection/art-work/the-3-of-may-in-madrid-or-the-executions/5e177409-2993-4240-97fb-847a02c6496c 閲覧日 2026-11-18'

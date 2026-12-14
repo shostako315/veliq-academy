@@ -10,6 +10,9 @@ medium: 'Oil on canvas'
 size: '98.2 × 78.8 cm'
 collection: 'Tokyo National Museum (Kuroda Memorial Hall)'
 collection_url: https://www.tnm.jp/modules/r_collection/index.php?controller=dtl&colid=A10937&t=type&id=11
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Woman%20Reading%20%28Kuroda%20Seiki%29.jpg?width=1200"
+image_alt: "A woman sits on a chair reading a book in a room lit through window shutters."
+image_credit: "Kuroda Seiki, Reading, 1891, Tokyo National Museum. Wikimedia Commons, public domain"
 updated: 2026-11-18
 sources:
   - 'Tokyo National Research Institute for Cultural Properties, Kuroda Memorial Hall, "Dokusho" (in Japanese) https://www.tobunken.go.jp/kuroda/image_archives/main/%E8%AA%AD%E6%9B%B8/ retrieved 2026-11-18'

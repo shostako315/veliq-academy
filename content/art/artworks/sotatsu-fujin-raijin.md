@@ -19,6 +19,9 @@ aliases:
   - 風神雷神図屏風
   - 《風神雷神図》
 quiz: a-rinpa-kano
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Wind%20God%20and%20Thunder%20God%20Screens%20by%20Tawaraya%20Sotatsu%20hi-res.png?width=1200"
+image_alt: "金地の屏風の右に風袋を持つ風神、左に太鼓を背負う雷神"
+image_credit: "俵屋宗達《風神雷神図屏風》17世紀、建仁寺（京都国立博物館に寄託）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - '建仁寺「建仁寺の文化財」 https://www.kenninji.jp/property/ 閲覧日 2026-11-18'

@@ -17,6 +17,9 @@ aliases:
   - 《コンポジション8》
   - 《コンポジションVIII》
 quiz: a-20th-century
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kandinsky%20-%20Composition%208%2C%201923.jpg?width=1200"
+image_alt: "淡い色の地の上に、円、半円、三角形、直線、格子などの幾何学的な形が散らばり、左上に黒と紫の大きな円がある。"
+image_credit: "ワシリー・カンディンスキー《コンポジション8》1923年、ソロモン・R・グッゲンハイム美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Solomon R. Guggenheim Museum「Composition 8」 https://www.guggenheim.org/artwork/1924 閲覧日 2026-11-18'

@@ -15,6 +15,9 @@ aliases:
   - 《美しきフェロニエール》
   - 美しきフェロニエール
 quiz: a-renaissance
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Belle%20Ferronni%C3%A8re.jpg?width=1200"
+image_alt: "暗い背景の前で、額に細い鎖の飾りをつけた赤い服の女性が、体を斜めに向けた半身像で描かれている。手前に石の欄干がある。"
+image_credit: "レオナルド・ダ・ヴィンチ《美しきフェロニエール》1490〜1497年頃、ルーヴル美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-24
 sources:
   - '国立新美術館「ルーヴル美術館展 ルネサンス」 https://www.nact.jp/exhibition_special/2026/louvre2026/ 閲覧日 2026-11-24'

@@ -16,6 +16,9 @@ aliases:
   - 《草上の昼食》
   - 草上の昼食
 quiz: a-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Manet%2C%20Edouard%20-%20Le%20D%C3%A9jeuner%20sur%20l%27Herbe%20%28The%20Picnic%29%20%281%29.jpg?width=1200"
+image_alt: "森の中で、裸の女性と服を着た2人の男性が草の上に座っている。手前に果物かごと脱いだ服があり、奥に水浴びをする女性がいる。"
+image_credit: "エドゥアール・マネ《草上の昼食》1863年、オルセー美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Musée d''Orsay「Le Déjeuner sur l''herbe」RF 1668 https://www.musee-orsay.fr/fr/oeuvres/le-dejeuner-sur-lherbe-904 閲覧日 2026-11-18'

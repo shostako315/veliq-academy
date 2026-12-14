@@ -16,6 +16,9 @@ aliases:
   - 《牛乳を注ぐ女》
   - 牛乳を注ぐ女
 quiz: a-baroque
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes%20Vermeer%20-%20Het%20melkmeisje%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "窓から光が入る台所で、黄色い上着と青い前掛けの女性が、陶器の壺から鉢へ牛乳を注いでいる。卓上にパンがある。"
+image_credit: "ヨハネス・フェルメール《牛乳を注ぐ女》1660年ごろ、アムステルダム国立美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Rijksmuseum「The Milkmaid」SK-A-2344 https://www.rijksmuseum.nl/en/collection/SK-A-2344 閲覧日 2026-11-18'

@@ -17,6 +17,9 @@ aliases:
   - 《ポプラ林の中の二人》
   - ポプラ林の中の二人
 quiz: a-post-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20van%20Gogh%20-%20Undergrowth%20with%20Two%20Figures%20%28F773%29.jpg?width=1200"
+image_alt: "まっすぐな幹が並ぶ林の下草の中を、並んで歩く男女を描いた横長の絵"
+image_credit: "ゴッホ《ポプラ林の中の二人》1890年、シンシナティ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-24
 sources:
   - 'シンシナティ美術館「Undergrowth with Two Figures」 https://collection.cincinnatiartmuseum.org/objects/127472/undergrowth-with-two-figures 閲覧日 2026-11-24'

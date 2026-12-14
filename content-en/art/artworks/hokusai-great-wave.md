@@ -11,6 +11,9 @@ medium: 'Colour woodblock print, horizontal ōban'
 size: '25.6 × 38.0 cm (Tokyo National Museum impression)'
 collection: 'Tokyo National Museum (also The Metropolitan Museum of Art and others)'
 collection_url: https://colbase.nich.go.jp/collection_items/tnm/A-11177-4?locale=ja
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami%20by%20hokusai%2019th%20century.jpg?width=1200"
+image_alt: "A large wave rises from the left over three boats, and Mount Fuji appears small in the trough beyond."
+image_credit: "Katsushika Hokusai, Under the Wave off Kanagawa, from Thirty-six Views of Mount Fuji, c. 1830–32, The Metropolitan Museum of Art. Wikimedia Commons, public domain"
 updated: 2026-11-18
 sources:
   - 'Cultural Heritage Online, "Fugaku sanjūrokkei: Kanagawa-oki nami-ura" (Tokyo National Museum, in Japanese) https://online.bunka.go.jp/heritages/detail/483771 retrieved 2026-11-18'

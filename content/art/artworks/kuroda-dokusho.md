@@ -16,6 +16,9 @@ held_in: japan
 aliases:
   - 《読書》
 quiz: a-modern-yoga
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Woman%20Reading%20%28Kuroda%20Seiki%29.jpg?width=1200"
+image_alt: "鎧戸越しの光が入る室内で、女性が椅子に座って本を読んでいる。"
+image_credit: "黒田清輝《読書》1891年、東京国立博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - '東京文化財研究所 黒田記念館「読書」 https://www.tobunken.go.jp/kuroda/image_archives/main/%E8%AA%AD%E6%9B%B8/ 閲覧日 2026-11-18'

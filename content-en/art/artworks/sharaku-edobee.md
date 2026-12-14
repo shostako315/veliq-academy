@@ -11,6 +11,9 @@ size: '36.9 × 23.7 cm'
 collection: 'Tokyo National Museum'
 collection_url: https://emuseum.nich.go.jp/detail?langId=ja&webView=&content_base_id=100297&content_part_id=26&content_pict_id=0
 designation: 'Important Cultural Property'
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Toshusai%20Sharaku-%20Otani%20Oniji%2C%201794.jpg?width=1200"
+image_alt: "Half-length figure of a kabuki actor thrusting both open hands forward, against a dark mica ground"
+image_credit: "Tōshūsai Sharaku, Ōtani Oniji III as Edobei, 1794, woodblock print. Wikimedia Commons, public domain"
 updated: 2026-11-18
 sources:
   - 'Cultural Heritage Online, "Sandaime Ōtani Oniji no Edobei" (in Japanese) https://online.bunka.go.jp/heritages/detail/534012 retrieved 2026-11-18'

@@ -12,6 +12,9 @@ size: 'Each 154.5 × 169.8 cm (pair of two-panel screens)'
 collection: 'Kennin-ji temple (on deposit at the Kyoto National Museum)'
 collection_url: https://www.kenninji.jp/property/
 designation: 'National Treasure (designated 29 March 1952)'
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Wind%20God%20and%20Thunder%20God%20Screens%20by%20Tawaraya%20Sotatsu%20hi-res.png?width=1200"
+image_alt: "A pair of gold-ground screens with the wind god holding a wind bag on the right and the thunder god ringed by drums on the left"
+image_credit: "Tawaraya Sōtatsu, Wind God and Thunder God, 17th century, Kennin-ji (on deposit at the Kyoto National Museum). Wikimedia Commons, public domain"
 updated: 2026-11-18
 sources:
   - 'Kennin-ji, "Cultural properties of Kennin-ji" (in Japanese) https://www.kenninji.jp/property/ retrieved 2026-11-18'
