@@ -18,6 +18,9 @@ aliases:
   - 燕子花図屏風
   - 《燕子花図》
 quiz: a-rinpa-kano
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Irises%20screen%201.jpg?width=1200"
+image_alt: "金地の六曲屏風に、群青の花と緑の葉の燕子花の群れが並ぶ"
+image_credit: "尾形光琳《燕子花図屏風》（一隻）江戸時代・18世紀、根津美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - '根津美術館「特別展 国宝・燕子花図屏風 光琳の生きた時代1658～1716」 https://www.nezu-muse.or.jp/jp/exhibitions/view-97.html 閲覧日 2026-11-18'

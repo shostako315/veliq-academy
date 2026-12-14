@@ -9,6 +9,9 @@ aliases:
   - Sesshū
   - Sesshu
 quiz: a-sesshu
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Bodhidharma.and.Huike-Sesshu.Toyo.jpg?width=1200"
+image_alt: "岩の洞で壁に向かって座る白い衣の達磨と、その後ろに立つ僧を描いた水墨画"
+image_credit: "雪舟《慧可断臂図》1496年、斉年寺（愛知）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'コトバンク「雪舟」（日本大百科全書・世界大百科事典ほか） https://kotobank.jp/word/%E9%9B%AA%E8%88%9F-87263 閲覧日 2026-11-18'

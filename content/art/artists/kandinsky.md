@@ -11,6 +11,9 @@ aliases:
   - Wassily Kandinsky
   - Kandinsky
 quiz: a-20th-century
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Vassily%20Kandinsky%2C%201913%20-%20Composition%207.jpg?width=1200"
+image_alt: "さまざまな色と線、形が画面いっぱいに重なり合う抽象画"
+image_credit: "カンディンスキー《コンポジション VII》1913年、トレチャコフ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Solomon R. Guggenheim Museum「Guggenheim Presents Vasily Kandinsky: Around the Circle」（プレスキット、2021年） https://www.guggenheim.org/wp-content/uploads/2021/10/guggenheim-press-kit-vasily-kandinsky-around-the-circle-20211005.pdf 閲覧日 2026-11-18'

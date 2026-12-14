@@ -12,6 +12,9 @@ size: 'Pair of six-panel screens'
 collection: 'Nezu Museum'
 collection_url: https://www.nezu-muse.or.jp/jp/exhibitions/view-97.html
 designation: 'National Treasure (designated 9 June 1951)'
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Irises%20screen%201.jpg?width=1200"
+image_alt: "Clusters of irises with deep blue flowers and green leaves on a six-panel gold-ground screen"
+image_credit: "Ogata Kōrin, Irises (one of a pair of screens), Edo period, 18th century, Nezu Museum. Wikimedia Commons, public domain"
 updated: 2026-11-18
 sources:
   - 'Nezu Museum, special exhibition "National Treasure Irises Screens" (in Japanese) https://www.nezu-muse.or.jp/jp/exhibitions/view-97.html retrieved 2026-11-18'

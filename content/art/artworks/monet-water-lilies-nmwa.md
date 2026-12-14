@@ -15,6 +15,9 @@ held_in: japan
 aliases:
   - 国立西洋美術館の《睡蓮》
 quiz: a-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%89%E3%83%BB%E3%83%A2%E3%83%8D%EF%BC%88Claude%20Monet%EF%BC%89%E3%80%8A%E7%9D%A1%E8%93%AE%EF%BC%88Water%20Lilies%EF%BC%89%E3%80%8B1916%EF%BC%88%E5%A4%A7%E6%AD%A35%EF%BC%89%E5%B9%B4%E3%80%81%E5%9B%BD%E7%AB%8B%E8%A5%BF%E6%B4%8B%E7%BE%8E%E8%A1%93%E9%A4%A8%EF%BC%88%E6%9D%BE%E6%96%B9%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%EF%BC%89%E3%80%81%E6%9D%B1%E4%BA%AC.jpg?width=1200"
+image_alt: "池の水面に浮かぶ睡蓮の葉と花を、画面いっぱいに描いた絵"
+image_credit: "モネ《睡蓮》1916年、国立西洋美術館（松方コレクション）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - '国立西洋美術館「睡蓮」P.1959-0151 https://www.nmwa.go.jp/jp/collection/1959-0151.html 閲覧日 2026-11-18'

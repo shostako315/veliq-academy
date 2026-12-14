@@ -6,6 +6,9 @@ summary: 横山大観（1868–1958）の生涯を年表で追い、東京美術
 aliases:
   - 横山大観
   - Yokoyama Taikan
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Yokoyama%20Taikan%20-%20Innocence%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "川辺の草の前に、大きすぎる着物を着た子どもが立つ絵"
+image_credit: "横山大観《無我》1897年、東京国立博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'コトバンク「横山大観」（日本大百科全書・世界大百科事典ほか） https://kotobank.jp/word/%E6%A8%AA%E5%B1%B1%E5%A4%A7%E8%A6%B3-22111 閲覧日 2026-11-18'

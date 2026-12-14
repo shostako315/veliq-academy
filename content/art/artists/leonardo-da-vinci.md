@@ -9,7 +9,7 @@ aliases:
   - ダ・ヴィンチ
   - Leonardo da Vinci
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%9Altima%20Cena%20-%20Da%20Vinci%205.jpg?width=1200"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20%281452-1519%29%20-%20The%20Last%20Supper%20%281495-1498%29.jpg?width=1200"
 image_alt: "横長の食卓の中央にキリストが座り、左右に6人ずつの使徒が3人ずつの組になって並ぶ。背後の壁に3つの窓がある。"
 image_credit: "レオナルド・ダ・ヴィンチ《最後の晩餐》1495–98年、サンタ・マリア・デッレ・グラツィエ修道院の食堂（ミラノ）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

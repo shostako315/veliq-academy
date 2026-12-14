@@ -80,7 +80,7 @@ sources:
 
 ミラノ公ルドヴィーコ・スフォルツァの注文で、ドミニコ会のサンタ・マリア・デッレ・グラツィエ修道院の食堂の北の壁に描かれた。ルドヴィーコはこの教会を一族の霊廟とするため、ブラマンテに内陣を改築させてもいた。レオナルドは湿った漆喰に描くフレスコを避け、自分で調合した2層の下地の上にテンペラ（または油彩）で描いた。ゆっくり描いて修正を重ねられる方法だったが、下地はまもなく壁から浮き始め、16世紀の初めには傷みが現れて、半ばには廃墟と呼ばれた。第二次世界大戦後に現代の技術で劣化が止められ、20年にわたる修復が1999年に終わった。見学は1回15分、同時に最大40人で、予約制。1980年9月に教会・修道院とともに世界遺産に登録された。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/%C3%9Altima%20Cena%20-%20Da%20Vinci%205.jpg?width=1000" alt="長い食卓の中央にキリスト、左右に12人の弟子が3人ずつ4組で並ぶ壁画" loading="lazy" decoding="async"><figcaption>レオナルド・ダ・ヴィンチ《最後の晩餐》1495–1498年、サンタ・マリア・デッレ・グラツィエ修道院食堂（ミラノ）。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20%281452-1519%29%20-%20The%20Last%20Supper%20%281495-1498%29.jpg?width=1000" alt="長い食卓の中央にキリスト、左右に12人の弟子が3人ずつ4組で並ぶ壁画" loading="lazy" decoding="async"><figcaption>レオナルド・ダ・ヴィンチ《最後の晩餐》1495–1498年、サンタ・マリア・デッレ・グラツィエ修道院食堂（ミラノ）。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ### システィーナ礼拝堂天井画
 

@@ -9,6 +9,9 @@ aliases:
   - Piet Mondrian
   - Mondrian
 quiz: a-20th-century
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Piet%20Mondrian%2C%201908-10%2C%20Evening%3B%20Red%20Tree%20%28Avond%3B%20De%20rode%20boom%29%2C%20oil%20on%20canvas%2C%2070%20x%2099%20cm%2C%20Gemeentemuseum%20Den%20Haag.jpg?width=1200"
+image_alt: "青い背景に、枝を横に広げた赤い木が1本立つ絵"
+image_credit: "モンドリアン《夕暮れ、赤い木》1908–1910年、デン・ハーグ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Encyclopaedia Britannica「Piet Mondrian」 https://www.britannica.com/biography/Piet-Mondrian 閲覧日 2026-11-18'

@@ -11,6 +11,9 @@ size: 'Right 223.6 × 451.8 cm, left 224.0 × 453.5 cm (pair of six-panel screen
 collection: 'Museum of the Imperial Collections, Sannomaru Shōzōkan'
 collection_url: https://collection.shozokan.nich.go.jp/object/SZK002944
 designation: 'National Treasure'
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kano%20Eitoku%20002.jpg?width=1200"
+image_alt: "Two lions with curling manes and tails walking side by side on a gold-ground folding screen"
+image_credit: "Kanō Eitoku, Chinese Lions (right screen), Momoyama period, 16th century, Museum of the Imperial Collections, Sannomaru Shōzōkan. Wikimedia Commons, public domain"
 updated: 2026-11-18
 sources:
   - 'Museum of the Imperial Collections, Sannomaru Shōzōkan, "Karajishi-zu byōbu" SZK002944 https://collection.shozokan.nich.go.jp/object/SZK002944 retrieved 2026-11-18'
