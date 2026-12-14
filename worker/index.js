@@ -380,7 +380,7 @@ async function catalogPage(env, cat, params) {
 // ---- 画家の目録（/art/catalog/ と /art/catalog/<id>/）----
 // データは /data/art-catalog/index.json（全員の1行分）と e/<n>.json（本体を約100人ずつ）。tools/art_catalog_build.py で作る
 // 見た目は作品目録と同じ（.wk）。型は /art/artists/ のページ。中身は出典の事実だけで、文章は足さない
-const ART_HDR = { "Content-Type": "text/html; charset=utf-8", "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://commons.wikimedia.org https://upload.wikimedia.org; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests" };
+const ART_HDR = { "Content-Type": "text/html; charset=utf-8", "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://commons.wikimedia.org https://upload.wikimedia.org https://thumb.wikimedia.org; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests" };
 let ART = null;
 async function artCatalog(env) {
   if (ART && Date.now() - ART.at < 300000) return ART;
