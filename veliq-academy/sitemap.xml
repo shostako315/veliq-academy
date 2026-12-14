@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://veliq-academy.com/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://veliq-academy.com/art/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://veliq-academy.com/art/artists/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://veliq-academy.com/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/bosch/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/botticelli/</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/bruegel-elder/</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/caillebotte/</loc><lastmod>2026-11-03</lastmod></url>
@@ -10,17 +11,28 @@
   <url><loc>https://veliq-academy.com/art/artists/cassatt/</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/cezanne/</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/constable/</loc><lastmod>2026-11-03</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/courbet/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/david/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/degas/</loc><lastmod>2026-11-03</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/delacroix/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/durer/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/el-greco/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/friedrich/</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/gauguin/</loc><lastmod>2026-11-03</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/giotto/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/goya/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/hasegawa-tohaku/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/henri-rousseau/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/hiroshige/</loc><lastmod>2026-11-03</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/hishida-shunso/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/hokusai/</loc><lastmod>2026-11-03</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/ingres/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/ito-jakuchu/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/kandinsky/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/kano-eitoku/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/kishida-ryusei/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/kitagawa-utamaro/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/klee/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/klimt/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/kuroda-seiki/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/leonardo-da-vinci/</loc><lastmod>2026-11-18</lastmod></url>
@@ -28,8 +40,11 @@
   <url><loc>https://veliq-academy.com/art/artists/maruyama-okyo/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/matisse/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/michelangelo/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/millet/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/modigliani/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/mondrian/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/monet/</loc><lastmod>2026-11-03</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/morisot/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/munch/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/ogata-korin/</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/picasso/</loc><lastmod>2026-11-18</lastmod></url>
@@ -42,10 +57,15 @@
   <url><loc>https://veliq-academy.com/art/artists/schiele/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/sesshu/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/seurat/</loc><lastmod>2026-11-03</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/sisley/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/suzuki-harunobu/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/tawaraya-sotatsu/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/titian/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/toshusai-sharaku/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/toulouse-lautrec/</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/turner/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/utagawa-kuniyoshi/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://veliq-academy.com/art/artists/van-eyck/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/van-gogh/</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/velazquez/</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://veliq-academy.com/art/artists/vermeer/</loc><lastmod>2026-11-03</lastmod></url>
@@ -121,9 +141,9 @@
   <url><loc>https://veliq-academy.com/art/western/renaissance-three-masters/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://veliq-academy.com/art/western/romantic-painters/</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://veliq-academy.com/art/western/twentieth-century-art/</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://veliq-academy.com/concerts/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://veliq-academy.com/concerts/cm1219/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://veliq-academy.com/concerts/vo-vol3-2027-03/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://veliq-academy.com/concerts/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://veliq-academy.com/concerts/cm1219/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://veliq-academy.com/concerts/vo-vol3-2027-03/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://veliq-academy.com/lingua/</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://veliq-academy.com/lingua/en/</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://veliq-academy.com/lingua/en/cafe/</loc><lastmod>2026-11-03</lastmod></url>
@@ -161,8 +181,8 @@
   <url><loc>https://veliq-academy.com/lingua/it/u0-presentarsi/</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://veliq-academy.com/lingua/it/u0-saluti/</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://veliq-academy.com/lingua/it/u0-suono/</loc><lastmod>2026-11-03</lastmod></url>
-  <url><loc>https://veliq-academy.com/music/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://veliq-academy.com/music/composers/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://veliq-academy.com/music/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://veliq-academy.com/music/composers/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://veliq-academy.com/music/composers/adams/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://veliq-academy.com/music/composers/bach-cpe/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://veliq-academy.com/music/composers/bach-js/</loc><lastmod>2026-11-07</lastmod></url>
@@ -276,7 +296,7 @@
   <url><loc>https://veliq-academy.com/music/composers/weber/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://veliq-academy.com/music/composers/webern/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://veliq-academy.com/music/composers/yamada-kosaku/</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://veliq-academy.com/music/concepts/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://veliq-academy.com/music/concepts/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://veliq-academy.com/music/concepts/concept-concerto/</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https://veliq-academy.com/music/concepts/concept-counterpoint/</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https://veliq-academy.com/music/concepts/concept-fugue/</loc><lastmod>2026-11-10</lastmod></url>
@@ -289,7 +309,7 @@
   <url><loc>https://veliq-academy.com/music/conductors/history-of-conducting/</loc><lastmod>2026-10-29</lastmod></url>
   <url><loc>https://veliq-academy.com/music/early/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://veliq-academy.com/music/early/early-music-and-historical-performance/</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://veliq-academy.com/music/eras/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://veliq-academy.com/music/eras/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://veliq-academy.com/music/eras/ancient/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://veliq-academy.com/music/eras/baroque/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://veliq-academy.com/music/eras/classical/</loc><lastmod>2026-12-08</lastmod></url>
@@ -368,8 +388,8 @@
   <url><loc>https://veliq-academy.com/music/theory/staff-and-clefs/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://veliq-academy.com/music/theory/tempo-dynamics-expression/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://veliq-academy.com/music/theory/theory-guide/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://veliq-academy.com/music/timeline/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://veliq-academy.com/music/works/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://veliq-academy.com/music/timeline/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://veliq-academy.com/music/works/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://veliq-academy.com/music/works/adams-short-ride/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://veliq-academy.com/music/works/bach-art-of-fugue/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://veliq-academy.com/music/works/bach-brandenberg/</loc><lastmod>2026-11-07</lastmod></url>
@@ -639,5 +659,5 @@
   <url><loc>https://veliq-academy.com/music/works/weber-freischutz/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://veliq-academy.com/music/works/webern-op6/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://veliq-academy.com/music/works/webern-strauss-schatz-walzer/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://veliq-academy.com/privacy</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://veliq-academy.com/privacy</loc><lastmod>2026-12-15</lastmod></url>
 </urlset>
