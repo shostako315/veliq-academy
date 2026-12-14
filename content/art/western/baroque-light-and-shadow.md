@@ -7,6 +7,9 @@ summary: 17世紀のカラヴァッジョ、ベラスケス、レンブラント
 aliases:
   - テネブリズム
 quiz: a-baroque
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Night%20Watch%20-%20HD.jpg?width=1200"
+image_alt: "暗い背景の前で、黒い服の隊長と黄色い服の副官を先頭に火縄銃手の一隊が歩き出す群像"
+image_credit: "レンブラント《夜警》1642年、アムステルダム国立美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - 'Encyclopædia Britannica「tenebrism」 https://www.britannica.com/art/tenebrism 閲覧日 2026-11-03'
@@ -69,9 +72,13 @@ sources:
 
 ローマのサン・ルイジ・デイ・フランチェージ聖堂コンタレッリ礼拝堂のために、1599年から1602年にかけて描いた聖マタイの連作の一つで、《聖マタイの殉教》とともに礼拝堂を飾る。光の帯がキリストを見る机の男たちの顔を照らし、キリストが画面右端からマタイを指す。==描かれた場所に今も掛かり、ローマの聖堂で見られる==。
 
+<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The%20Calling%20of%20Saint%20Matthew-Caravaggo%20%281599-1600%29.jpg?width=1000" alt="暗い室内で机を囲む男たちに、右から差す光の帯の下でキリストが手を伸ばす場面" loading="lazy" decoding="async"><figcaption>カラヴァッジョ《聖マタイの召命》1599–1600年、サン・ルイジ・デイ・フランチェージ聖堂コンタレッリ礼拝堂（ローマ）。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+
 ### 《ラス・メニーナス》
 
 プラド美術館の記録では、王室コレクションに属し、1700年のアルカサルの目録に番号286で記される。題名は目録ごとに異なり、1794年「フェリペ4世の家族と呼ばれる絵」、1857年の王立美術館目録で「ラス・メニーナスと呼ばれる絵」。中央に王女マルガリータ、両脇に女官マリア・アグスティーナ・サルミエントとイサベル・デ・ベラスコ、後ろに女官長マルセラ・デ・ウリョーアと護衛役、手前右に小人のマリ・バルボラとマスティフ犬をつつくニコラシート・ペルトゥサート、奥の戸口に侍従ホセ・ニエト、鏡にフェリペ4世と王妃マリアナ、左にカンヴァスに向かうベラスケス自身。1724年のパロミーノは場面をアルカサルの「王子の間」とした。
+
+<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Las%20Meninas%2001.jpg?width=1000" alt="中央に王女と侍女たち、左に大きなカンヴァスに向かう画家、奥の鏡に国王夫妻が映る室内" loading="lazy" decoding="async"><figcaption>ベラスケス《ラス・メニーナス》1656年、プラド美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ### 《夜警》
 

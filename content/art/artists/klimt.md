@@ -10,6 +10,9 @@ aliases:
   - Gustav Klimt
   - Klimt
 quiz: a-20th-century
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Gustav%20Klimt%20-%20Judith%20-%204737%20-%20%C3%96sterreichische%20Galerie%20Belvedere.jpg?width=1200"
+image_alt: "金の装飾を背に、胸をはだけた女性が男の首を脇に抱える半身像"
+image_credit: "クリムト《ユディト I》1901年、ベルヴェデーレ宮オーストリア絵画館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Belvedere「Who Was Gustav Klimt?」 https://www.belvedere.at/en/stories/who-was-gustav-klimt 閲覧日 2026-11-18'

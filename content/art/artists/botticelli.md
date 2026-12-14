@@ -10,6 +10,9 @@ aliases:
   - Sandro Botticelli
   - Botticelli
 quiz: a-renaissance
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro%20Botticelli%20-%20La%20nascita%20di%20Venere%20-%20Google%20Art%20Project%20-%20edited.jpg?width=1200"
+image_alt: "大きな貝殻の上に立つ裸の女神と、左から風を吹きかける2人、右から布を差し出す女性"
+image_credit: "ボッティチェリ《ヴィーナスの誕生》1485年頃、ウフィツィ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - 'Encyclopaedia Britannica「Sandro Botticelli」 https://www.britannica.com/EBchecked/topic/75231 閲覧日 2026-11-03'

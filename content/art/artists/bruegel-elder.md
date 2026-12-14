@@ -10,6 +10,9 @@ aliases:
   - Pieter Bruegel the Elder
   - Bruegel
 quiz: a-renaissance
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20Hunters%20in%20the%20Snow%20%28Winter%29%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "雪の丘の上を、猟犬の群れを連れた3人の狩人が村へ下りていく。眼下の凍った池では人々が氷の上で遊んでいる。"
+image_credit: "ピーテル・ブリューゲル（父）《雪中の狩人》1565年、ウィーン美術史美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - 'Flemish Art Collection「Chronology of his Life and Work」 https://bruegel.vlaamsekunstcollectie.be/en/biography/chronology-his-life-and-work 閲覧日 2026-11-03'

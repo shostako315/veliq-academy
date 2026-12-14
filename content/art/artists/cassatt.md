@@ -9,6 +9,9 @@ aliases:
   - Mary Cassatt
   - Cassatt
 quiz: a-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Mary%20Cassatt%20-%20The%20Child%27s%20Bath%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "膝に子どもを抱いた女性が、たらいの水で子どもの足を洗う場面"
+image_credit: "カサット《湯浴み》1893年、シカゴ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - 'Encyclopaedia Britannica「Mary Cassatt」 https://www.britannica.com/biography/Mary-Cassatt 閲覧日 2026-11-03'

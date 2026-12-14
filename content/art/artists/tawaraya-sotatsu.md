@@ -9,6 +9,9 @@ aliases:
   - Tawaraya Sōtatsu
   - Tawaraya Sotatsu
 quiz: a-rinpa-kano
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Tawaraya%20Sotatsu%20-%20Waves%20at%20Matsushima%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "金地の屏風に、岩の島と松、うねる波を描いた六曲一双"
+image_credit: "俵屋宗達《松島図屏風》17世紀、フリーア美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'コトバンク「俵屋宗達」（日本大百科全書・世界大百科事典ほか） https://kotobank.jp/word/%E4%BF%B5%E5%B1%8B%E5%AE%97%E9%81%94-18837 閲覧日 2026-11-18'

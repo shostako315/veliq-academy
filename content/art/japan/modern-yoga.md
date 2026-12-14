@@ -8,6 +8,9 @@ aliases:
   - 近代洋画
   - 洋画
 quiz: a-modern-yoga
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Salmon%20by%20Takahashi%20Yuichi%20%28Geidai%20Museum%29.jpg?width=1200"
+image_alt: "縄で吊るされ、身の一部が切り取られた新巻鮭を縦長の画面に描いた油彩画"
+image_credit: "高橋由一《鮭》1877年頃、東京藝術大学。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - '文化遺産オンライン「鮭〈高橋由一筆/油絵 紙〉」 https://online.bunka.go.jp/heritages/detail/150408 閲覧日 2026-11-03'
@@ -79,9 +82,13 @@ sources:
 
 アーティゾン美術館の解説では、1904年7月半ば、東京美術学校を卒業したばかりの青木が坂本繁二郎・森田恒友・福田たねらと千葉県館山の布良海岸へ写生旅行に出かけ、約1か月半の滞在中に制作した。裸の男10人が鮫3尾を担ぎ、二列縦隊で砂浜を行進する。制作のきっかけを青木自身は語っておらず、研究者はパルテノン神殿のフリーズ彫刻やラファエル前派を挙げる。
 
+<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Gift%20of%20the%20Sea%20by%20Aoki%20Shigeru.jpg?width=1000" alt="大きな鮫を担いで浜を歩く裸の漁師たちの列" loading="lazy" decoding="async"><figcaption>青木繁《海の幸》1904年、石橋財団アーティゾン美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+
 ### 《麗子微笑》
 
 e国宝の記録では、大正10年（1921）、カンヴァスに油彩、44.2×36.4cm、東京国立博物館（A-10568）。愛娘をモデルに8歳の麗子を描き、口角を上げた微笑みは《モナ・リザ》を思わせるとされ、毛糸の質感まで描き込んだ肩掛けが特徴である。劉生は1918年頃から麗子を描き始め、油彩だけでおよそ30点、水彩を含めると100点以上とされる（約70点とする資料もある）。1971年6月22日に重要文化財に指定された。
+
+<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Reiko%20Smiling%20by%20Kishida%20Ryusei%20%28Tokyo%20National%20Museum%29.jpg?width=1000" alt="おかっぱ頭で毛糸の肩掛けをまとい、手に果物を持って微笑む少女の半身像" loading="lazy" decoding="async"><figcaption>岸田劉生《麗子微笑》1921年、東京国立博物館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ## 見方
 

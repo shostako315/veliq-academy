@@ -9,6 +9,9 @@ aliases:
   - Tōshūsai Sharaku
   - Sharaku
 quiz: a-ukiyoe
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Brooklyn%20Museum%20-%20Ichikawa%20Ebizo%20as%20Takemura%20Sadanoshin%20-%20Toshusai%20Sharaku.jpg?width=1200"
+image_alt: "雲母摺の暗い地に、両手を前で組んだ歌舞伎役者の上半身を大きく描いた版画"
+image_credit: "東洲斎写楽《市川鰕蔵の竹村定之進》1794年、木版、ブルックリン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'コトバンク「東洲斎写楽」（日本大百科全書・世界大百科事典ほか） https://kotobank.jp/word/%E6%9D%B1%E6%B4%B2%E6%96%8E%E5%86%99%E6%A5%BD-103689 閲覧日 2026-11-18'

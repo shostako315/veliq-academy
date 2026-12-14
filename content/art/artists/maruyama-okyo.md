@@ -8,6 +8,9 @@ aliases:
   - 応挙
   - Maruyama Ōkyo
   - Maruyama Okyo
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Cracked%20Ice%20Okyo.jpg?width=1200"
+image_alt: "余白の上に、氷の割れ目を数本の線だけで描いた低い二曲屏風"
+image_credit: "円山応挙《氷図屏風》1780年頃、大英博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'コトバンク「円山応挙」（日本大百科全書・世界大百科事典ほか） https://kotobank.jp/word/%E5%86%86%E5%B1%B1%E5%BF%9C%E6%8C%99-16656 閲覧日 2026-11-18'

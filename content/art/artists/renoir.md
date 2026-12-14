@@ -10,6 +10,9 @@ aliases:
   - Pierre-Auguste Renoir
   - Renoir
 quiz: a-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Renoir%20-%20Madame%20Georges%20Charpentier%20et%20ses%20enfants.jpg?width=1200"
+image_alt: "室内の長椅子に座る黒いドレスの女性と、そばの2人の子ども、足もとの大きな犬"
+image_credit: "ルノワール《シャルパンティエ夫人と子どもたち》1878年、メトロポリタン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - 'コトバンク「ルノワール」（日本大百科全書ほか） https://kotobank.jp/word/%E3%83%AB%E3%83%8E%E3%83%AF%E3%83%BC%E3%83%AB-3175679 閲覧日 2026-11-03'

@@ -9,6 +9,9 @@ aliases:
   - Gustave Caillebotte
   - Caillebotte
 quiz: a-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Gustave%20Caillebotte%20-%20Paris%20Street%2C%20Rainy%20Day%20-%201964.336%20-%20Art%20Institute%20of%20Chicago.jpg?width=1200"
+image_alt: "雨に濡れた石畳の交差点を、傘を差した男女が歩いてくる街の風景"
+image_credit: "カイユボット《パリの通り、雨》1877年、シカゴ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - 'Encyclopaedia Britannica「Gustave Caillebotte」 https://www.britannica.com/print/article/88452 閲覧日 2026-11-03'

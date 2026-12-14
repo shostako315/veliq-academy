@@ -7,6 +7,9 @@ aliases:
   - 黒田清輝
   - Kuroda Seiki
 quiz: a-modern-yoga
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Wisdom%20Impression%20Sentiment%20-%20Triptych.jpg?width=1200"
+image_alt: "金地を背に、それぞれ異なる身ぶりで立つ3人の裸婦を描いた3枚組"
+image_credit: "黒田清輝《智・感・情》1899年、東京国立博物館（黒田記念館）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'コトバンク「黒田清輝」（日本大百科全書・世界大百科事典ほか） https://kotobank.jp/word/%E9%BB%92%E7%94%B0%E6%B8%85%E8%BC%9D-16427 閲覧日 2026-11-18'

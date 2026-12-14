@@ -9,6 +9,9 @@ aliases:
   - John Constable
   - Constable
 quiz: a-romanticism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Constable%20-%20The%20Hay%20Wain%20%281821%29.jpg?width=1200"
+image_alt: "浅い川を渡る荷馬車と、左岸の農家、奥に広がる牧草地と雲の多い空"
+image_credit: "コンスタブル《干し草車》1821年、ロンドン・ナショナル・ギャラリー。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - 'Encyclopaedia Britannica「John Constable」 https://britannica.com:443/biography/John-Constable 閲覧日 2026-11-03'

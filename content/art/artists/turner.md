@@ -8,6 +8,9 @@ aliases:
   - ジョゼフ・マロード・ウィリアム・ターナー
   - J. M. W. Turner
 quiz: a-romanticism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Mallord%20William%20Turner%20-%20Fishermen%20at%20Sea%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "月明かりの夜の海で、波に揺れる小さな漁船"
+image_credit: "ターナー《海の漁師たち》1796年、テート。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Encyclopaedia Britannica「J.M.W. Turner」 https://www.britannica.com/biography/J-M-W-Turner 閲覧日 2026-11-18'

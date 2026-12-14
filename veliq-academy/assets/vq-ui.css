@@ -250,6 +250,9 @@ html body .va-home h1{font-size:32px!important}
 .fig figcaption{margin:6px 0 0;font-size:12px;color:var(--ink-3);line-height:1.5}
 .fig img[src*="/illust/"]{aspect-ratio:3/2;object-fit:contain;background:transparent;mix-blend-mode:multiply}
 @media(min-width:601px){.fig img[src*="/illust/"]{aspect-ratio:auto;height:340px;object-position:left center}}
+/* 作品の図版（Wikimedia Commons）：切らずに全体を見せる。縦長は高さを抑えて中央に */
+.fig img[src*="wikimedia.org"]{aspect-ratio:auto;width:auto;max-width:100%;height:auto;max-height:78vh;margin:0 auto;object-fit:contain;background:transparent}
+@media(min-width:601px){.fig img[src*="wikimedia.org"]{max-height:560px}}
 .va-hero{margin:0 -20px 16px}
 .va-hero figcaption{padding:0 20px}
 @media(min-width:601px){.va-hero{margin:8px 0 16px}.va-hero figcaption{padding:0}}

@@ -8,6 +8,9 @@ aliases:
   - 印象派
   - 印象派展
 quiz: a-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Monet%20-%20Impression%2C%20Sunrise.jpg?width=1200"
+image_alt: "朝もやの港に小舟が浮かび、橙色の太陽と水面の反射が短い筆触で描かれた絵"
+image_credit: "モネ《印象、日の出》1872年、マルモッタン・モネ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-04
 sources:
   - 'Encyclopædia Britannica「The eight Impressionist exhibitions」（第1回展の開幕日と会場、出品者の数、各回の出品者、モリゾの1879年の欠席、カサット、スーラとシニャック） https://www.britannica.com/art/the-eight-Impressionist-exhibitions 閲覧日 2026-11-04'
@@ -30,6 +33,8 @@ sources:
 ## 時代と背景
 
 19世紀のフランスで画家が世に出る道は、国が主催する**官展（サロン）**だった。1863年、官展に落選した作品を集めた「落選展」が開かれた。マネの《草上の昼食》は官展の審査に落ちてこの落選展に出品され、裸の女性が服を着た2人の男と座る姿が批評家の反発を招いた。1865年には《オランピア》が官展で騒ぎを起こした。
+
+<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Manet%20Le%20D%C3%A9jeuner%20sur%20l%27Herbe.jpg?width=1000" alt="森の中で、服を着た男性2人と裸の女性が草の上に座り、奥で別の女性が水浴びをする絵" loading="lazy" decoding="async"><figcaption>マネ《草上の昼食》1863年、オルセー美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 モネはル・アーヴルの海岸で長い時間を過ごし、ウジェーヌ・ブーダンを師とした。==官展から独立して展覧会を開くため、モネらは「画家・彫刻家・版画家等芸術家匿名協会」をつくった==。
 

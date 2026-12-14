@@ -6,6 +6,9 @@ section: basics
 order: 1
 summary: 西洋の絵画は、ルネサンス・バロック・新古典主義・ロマン主義・写実主義・印象派・20世紀の美術の順に、何をどう描くかが変わってきた。
 aliases: ["西洋美術の流れ", "西洋美術史"]
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Raphael%20School%20of%20Athens.jpg?width=1200"
+image_alt: "アーチの連なる建物の中に古代の哲学者たちが集まり、中央にプラトンとアリストテレスが立つ壁画"
+image_credit: "ラファエロ《アテネの学堂》1509–1511年、ヴァティカン宮殿「署名の間」。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-13
 sources:
   - "Veliq Academy「ルネサンスの三巨匠」（レオナルド、ミケランジェロ、ラファエロ。1500年前後のフィレンツェとローマ、《モナ・リザ》の所蔵）. https://veliq-academy.com/art/western/renaissance-three-masters/（閲覧日 2026-12-13）"
@@ -50,6 +53,10 @@ sources:
 
 **代表作**：レオナルド《モナ・リザ》（ルーヴル美術館）、ミケランジェロのシスティーナ礼拝堂の天井画（ヴァティカン）。
 
+<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20-%20Mona%20Lisa%20%28Louvre%2C%20Paris%29.jpg?width=1000" alt="山と川の風景を背に、手を重ねて座る女性の半身像" loading="lazy" decoding="async"><figcaption>レオナルド・ダ・ヴィンチ《モナ・リザ》1503–1519年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+
+<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Creation%20of%20Adam.jpg?width=1000" alt="横たわるアダムと、天使に囲まれた神が互いに手を伸ばし、指先が触れ合う直前の場面" loading="lazy" decoding="async"><figcaption>ミケランジェロ《アダムの創造》（システィーナ礼拝堂天井画の一部）1508–1512年、ヴァティカン。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+
 → 詳しくは[ルネサンスの三巨匠](/art/western/renaissance-three-masters/)。
 
 ## バロック（17世紀）
@@ -59,6 +66,8 @@ sources:
 **見るところ**：画面のどこから光が来ているか。光が当たった人物と闇に沈んだ部分の対比が、場面の一瞬を劇的にする。
 
 **代表作**：カラヴァッジョ《聖マタイの召命》（1599〜1602年の連作の1点、ローマのサン・ルイジ・デイ・フランチェージ聖堂）、ベラスケス《ラス・メニーナス》（1656年、プラド美術館）、レンブラント《夜警》（1642年、アムステルダム国立美術館）。
+
+<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The%20Calling%20of%20Saint%20Matthew-Caravaggo%20%281599-1600%29.jpg?width=1000" alt="暗い室内で机を囲む男たちに、右から差す光の帯の下でキリストが手を伸ばす場面" loading="lazy" decoding="async"><figcaption>カラヴァッジョ《聖マタイの召命》1599–1600年、サン・ルイジ・デイ・フランチェージ聖堂コンタレッリ礼拝堂（ローマ）。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 → 詳しくは[光と影のバロック](/art/western/baroque-light-and-shadow/)。
 
@@ -70,6 +79,8 @@ sources:
 
 **代表作**：ダヴィッド《ソクラテスの死》（1787年、メトロポリタン美術館）。
 
+<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/David%20-%20The%20Death%20of%20Socrates.jpg?width=1000" alt="牢の寝台に座るソクラテスが片手を上げ、もう一方の手を毒杯に伸ばし、弟子たちが嘆く場面" loading="lazy" decoding="async"><figcaption>ダヴィッド《ソクラテスの死》1787年、メトロポリタン美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+
 ## ロマン主義（19世紀前半）
 
 ナポレオン戦争の後、王政と革命が入れ替わる時代に、画家たちは同時代の事件や、人の力の及ばない自然を、感情を込めて描いた。
@@ -77,6 +88,8 @@ sources:
 **見るところ**：斜めに走る構図、激しい色、嵐や海や雲の表現。
 
 **代表作**：ジェリコー《メデューズ号の筏》（1818〜19年、ルーヴル美術館）、ドラクロワ《民衆を導く自由の女神》（1830年の七月革命を描く、ルーヴル美術館）、フリードリヒ《雲海の上の旅人》（1817年頃、ハンブルク美術館）。
+
+<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/JEAN%20LOUIS%20TH%C3%89ODORE%20G%C3%89RICAULT%20-%20La%20Balsa%20de%20la%20Medusa%20%28Museo%20del%20Louvre%2C%201818-19%29.jpg?width=1000" alt="荒れた海に浮かぶ筏の上で、生存者たちが水平線の船に向かって布を振る場面" loading="lazy" decoding="async"><figcaption>ジェリコー《メデューズ号の筏》1818–1819年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 → 詳しくは[ロマン主義の画家たち](/art/western/romantic-painters/)。
 
@@ -88,6 +101,8 @@ sources:
 
 **代表作**：クールベ《オルナンの埋葬》（オルセー美術館）。
 
+<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gustave%20Courbet%20-%20A%20Burial%20at%20Ornans%20-%20Google%20Art%20Project%202.jpg?width=1000" alt="掘られた墓穴のまわりに、司祭と黒い服の村人たちが横一列に並ぶ葬儀の場面" loading="lazy" decoding="async"><figcaption>クールベ《オルナンの埋葬》1849–1850年、オルセー美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+
 ## 印象派とポスト印象派（1870〜1900年頃）
 
 19世紀のフランスで画家が世に出る道は、国が開く官展（サロン）だった。モネらは官展とは別に自分たちの展覧会を開き、第1回は1874年4月15日にパリで開幕した。「印象派」の名は、モネの《印象、日の出》の題を皮肉った批評家の記事に由来する。展覧会は1886年まで8回開かれた。
@@ -97,6 +112,8 @@ sources:
 **見るところ**：近づくと短い筆の跡と絵の具の色の並びが見え、離れると光や水面に見える。屋外の光の中で描かれた明るい画面。
 
 **代表作**：モネ《印象、日の出》（1872年、パリのマルモッタン・モネ美術館）。日本では、モネ《睡蓮》（1916年、国立西洋美術館）やゴッホ《ひまわり》（SOMPO美術館）が見られる。[（国立西洋美術館）](https://www.nmwa.go.jp/jp/collection/1959-0151.html)
+
+<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Monet%20-%20Impression%2C%20Sunrise.jpg?width=1000" alt="朝もやの港に小舟が浮かび、橙色の太陽と水面の反射が短い筆触で描かれた絵" loading="lazy" decoding="async"><figcaption>モネ《印象、日の出》1872年、マルモッタン・モネ美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 → 詳しくは[印象派の誕生](/art/western/birth-of-impressionism/)、[ポスト印象派](/art/western/post-impressionism/)。
 

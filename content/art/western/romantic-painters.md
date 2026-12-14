@@ -7,6 +7,9 @@ summary: 19世紀前半のジェリコー、ドラクロワ、ターナー、フ
 aliases:
   - ロマン主義
 quiz: a-romanticism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Delacroix%20-%20Le%2028%20Juillet.%20La%20Libert%C3%A9%20guidant%20le%20peuple.jpg?width=1200"
+image_alt: "三色旗を掲げた女性が、銃を持つ市民たちを率いて倒れた人々の上を進む場面"
+image_credit: "ドラクロワ《民衆を導く自由の女神（1830年7月28日）》1830年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - 'Encyclopaedia Britannica「The Raft of the Medusa」 https://www.britannica.com/print/article/489488 閲覧日 2026-11-03'
@@ -68,6 +71,8 @@ sources:
 
 フランス海軍のメデューズ号は1816年、セネガル沖で遭難した。150人ほどが筏に乗せられ、13日間を海上で過ごした。ジェリコーはこれを1818年から1819年に、縦4.91m・横7.16mの画面に描き、1819年の官展に出品した。1820年にはイギリスへ運ばれて評判を得た。==1824年にジェリコーが亡くなると、ルーヴルの館長が相続人から買い取った==。
 
+<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/JEAN%20LOUIS%20TH%C3%89ODORE%20G%C3%89RICAULT%20-%20La%20Balsa%20de%20la%20Medusa%20%28Museo%20del%20Louvre%2C%201818-19%29.jpg?width=1000" alt="荒れた海に浮かぶ筏の上で、生存者たちが水平線の船に向かって布を振る場面" loading="lazy" decoding="async"><figcaption>ジェリコー《メデューズ号の筏》1818–1819年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+
 ### 《民衆を導く自由の女神》
 
 ルーヴルの解説では、シャルル10世に対してパリ市民が蜂起した1830年7月の「栄光の三日間」を描く。中央の女性像は古代の女神と民衆の女の両方の性格をもち、三色旗を振る。==ドラクロワは1830年10月の兄への手紙で、バリケードを「現代の主題」と呼んだ==。蜂起には加わっていない。1831年の官展で展示されてルイ＝フィリップの政府が買い上げたが、騒乱をあおるおそれから、まもなく展示から外された。1874年にリュクサンブール美術館からルーヴルへ移った。自由の女神はフリギア帽をかぶって旗を掲げ、さまざまな身分の人々を率いてバリケードを越える。前景の少年は、ユゴー『レ・ミゼラブル』のガヴローシュの手本になったとされる。遠景のノートル＝ダムの塔にも旗が見える。X線調査では、女神の顔が初め正面向きに描かれ、のちに横顔に改められたことが分かっている。
@@ -80,9 +85,13 @@ sources:
 
 テメレール号は98門の軍艦で、1805年のトラファルガーの海戦でネルソンの旗艦ヴィクトリー号を守った。海軍省は1838年6月にこれを売却し、艦はシアネスからロザーハイズまで曳航されて9月6日に停泊し、解体された。絵は1839年のロイヤル・アカデミーで初めて展示され、買い手の申し出があったがターナーは1851年に没するまで手放さなかった。
 
+<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The%20Fighting%20Temeraire%2C%20JMW%20Turner%2C%20National%20Gallery.jpg?width=1000" alt="夕日の川で、帆船の軍艦が小さな蒸気曳船に曳かれていく場面" loading="lazy" decoding="async"><figcaption>ターナー《解体のため最後の停泊地へ曳かれていく戦艦テメレール号、1838年》1839年、ナショナル・ギャラリー（ロンドン）。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+
 ### 《雲海の上の旅人》
 
 1817年頃の作。ハンブルク美術館が長期寄託として展示している。背を向けて岩の上に立つ人物が、霧の海を見下ろす。==人物が誰かは、分かっていない==。
+
+<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Caspar%20David%20Friedrich%20-%20Wanderer%20above%20the%20sea%20of%20fog.jpg?width=1000" alt="岩の上に立つ男性の後ろ姿と、その先に広がる霧の海と山々" loading="lazy" decoding="async"><figcaption>フリードリヒ《雲海の上の旅人》1817年頃、ハンブルク美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ## 見方
 

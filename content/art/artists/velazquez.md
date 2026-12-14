@@ -9,6 +9,9 @@ aliases:
   - Diego Velázquez
   - Velazquez
 quiz: a-baroque
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato%20de%20Juan%20Pareja%2C%20by%20Diego%20Vel%C3%A1zquez.jpg?width=1200"
+image_alt: "白い襟の暗い服を着た男性が、こちらをまっすぐ見る半身像"
+image_credit: "ベラスケス《フアン・デ・パレーハ》1650年、メトロポリタン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - 'コトバンク「ベラスケス」（日本大百科全書ほか） https://kotobank.jp/word/%E3%83%99%E3%83%A9%E3%82%B9%E3%82%B1%E3%82%B9-130199 閲覧日 2026-11-03'

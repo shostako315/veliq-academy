@@ -9,6 +9,9 @@ aliases:
   - Claude Monet
   - Monet
 quiz: a-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%20-%20Woman%20with%20a%20Parasol%20-%20Madame%20Monet%20and%20Her%20Son%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "丘の上で日傘を差して振り向く女性と、その奥に立つ少年を、下から見上げて描いた絵"
+image_credit: "モネ《散歩、日傘をさす女性》1875年、ワシントン・ナショナル・ギャラリー。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - 'コトバンク「モネ」（日本大百科全書ほか） https://kotobank.jp/word/%E3%83%A2%E3%83%8D-1600998 閲覧日 2026-11-03'

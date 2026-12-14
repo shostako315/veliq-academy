@@ -9,6 +9,9 @@ aliases:
   - Paul Gauguin
   - Gauguin
 quiz: a-post-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Gauguin%20-%20D%27ou%20venons-nous.jpg?width=1200"
+image_alt: "横長の画面の右に赤ん坊、中央に果実を取る人、左に老女が描かれたタヒチの群像"
+image_credit: "ゴーギャン《我々はどこから来たのか　我々は何者か　我々はどこへ行くのか》1897–1898年、ボストン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - 'コトバンク「ゴーギャン」（日本大百科全書・マイペディアほか） https://kotobank.jp/word/%E3%82%B4%E3%83%BC%E3%82%AE%E3%83%A3%E3%83%B3-3152649 閲覧日 2026-11-03'

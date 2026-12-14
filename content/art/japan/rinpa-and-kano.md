@@ -8,6 +8,9 @@ aliases:
   - 琳派
   - 狩野派
 quiz: a-rinpa-kano
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Wind%20God%20and%20Thunder%20God%20Screens%20by%20Tawaraya%20Sotatsu%20hi-res.png?width=1200"
+image_alt: "金地の屏風の右に風袋を持つ風神、左に太鼓を背負う雷神"
+image_credit: "俵屋宗達《風神雷神図屏風》17世紀、建仁寺（京都国立博物館寄託）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - '京都国立博物館 名品紹介「風神雷神図屏風」 https://www.kyohaku.go.jp/jp/collection/meihin/kinsei/item10/ 閲覧日 2026-11-03'

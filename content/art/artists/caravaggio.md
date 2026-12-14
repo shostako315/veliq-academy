@@ -8,6 +8,9 @@ aliases:
   - ミケランジェロ・メリージ・ダ・カラヴァッジョ
   - Caravaggio
 quiz: a-baroque
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo%20Caravaggio%20052.jpg?width=1200"
+image_alt: "暗い背景の前で、2人の男がキリストの遺体を抱えて石の板の上に立ち、後ろに3人の女性が並ぶ。右端の女性は両腕を上げている。"
+image_credit: "カラヴァッジョ《キリストの埋葬》1602–03年ごろ、ヴァチカン美術館（絵画館）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Encyclopaedia Britannica「Caravaggio」（summary） https://www.britannica.com/summary/Caravaggio 閲覧日 2026-11-18'

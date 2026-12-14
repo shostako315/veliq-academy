@@ -10,6 +10,9 @@ aliases:
   - Egon Schiele
   - Schiele
 quiz: a-20th-century
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Egon%20Schiele%20-%20Portrait%20of%20Wally%20Neuzil%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "黒い服に白い襟の女性が、首を少しかしげてこちらを見る半身像"
+image_credit: "シーレ《ヴァリー・ノイツィルの肖像》1912年、レオポルド美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Encyclopaedia Britannica「Egon Schiele」 https://www.britannica.com/biography/Egon-Schiele 閲覧日 2026-11-18'

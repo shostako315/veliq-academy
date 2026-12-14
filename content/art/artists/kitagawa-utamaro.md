@@ -9,6 +9,9 @@ aliases:
   - Kitagawa Utamaro
   - Utamaro
 quiz: a-ukiyoe
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Utamaro%20%281793%29%20Three%20Beauties%20of%20the%20Present%20Time%2C%20MFAB%2021.6382.jpg?width=1200"
+image_alt: "3人の女性の上半身を三角形に配した版画"
+image_credit: "喜多川歌麿《当時三美人》1793年頃、木版、ボストン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'コトバンク「喜多川歌麿」（日本大百科全書・世界大百科事典ほか） https://kotobank.jp/word/%E5%96%9C%E5%A4%9A%E5%B7%9D%E6%AD%8C%E9%BA%BF-16143 閲覧日 2026-11-18'

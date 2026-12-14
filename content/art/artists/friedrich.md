@@ -8,6 +8,9 @@ aliases:
   - カスパー・ダーヴィト・フリードリヒ
   - Caspar David Friedrich
 quiz: a-romanticism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar%20David%20Friedrich%20-%20Das%20Eismeer%20-%20Hamburger%20Kunsthalle%20-%2002.jpg?width=1200"
+image_alt: "割れた氷の板が画面中央に山のように積み重なり、右手に難破した船の船体の一部が見える。"
+image_credit: "カスパー・ダーヴィト・フリードリヒ《氷の海》1823–24年、ハンブルク美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - 'コトバンク「フリードリヒ」（日本大百科全書ほか） https://kotobank.jp/word/%E3%83%95%E3%83%AA%E3%83%BC%E3%83%89%E3%83%AA%E3%83%92-126900 閲覧日 2026-11-03'

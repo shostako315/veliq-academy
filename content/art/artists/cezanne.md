@@ -9,6 +9,9 @@ aliases:
   - Paul Cézanne
   - Cezanne
 quiz: a-post-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20Joueurs%20de%20cartes%2C%20par%20Paul%20C%C3%A9zanne%2C%20Metropolitan%20Museum%20of%20Art.jpg?width=1200"
+image_alt: "机を囲んでトランプをする3人の男と、後ろに立って見る1人"
+image_credit: "セザンヌ《カード遊びをする人々》1890–1892年、メトロポリタン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - 'コトバンク「セザンヌ」（日本大百科全書・世界大百科事典ほか） https://kotobank.jp/word/%E3%82%BB%E3%82%B6%E3%83%B3%E3%83%8C 閲覧日 2026-11-03'

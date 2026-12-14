@@ -10,6 +10,9 @@ aliases:
   - ニューヨーク近代美術館
   - ナショナル・ギャラリー
 quiz: a-museums-world
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20-%20Mona%20Lisa%20%28Louvre%2C%20Paris%29.jpg?width=1200"
+image_alt: "山と川の風景を背に、手を重ねて座る女性の半身像"
+image_credit: "レオナルド・ダ・ヴィンチ《モナ・リザ》1503–1519年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Encyclopædia Britannica「Musée d''Orsay」 https://www.britannica.com/topic/Musee-dOrsay 閲覧日 2026-11-03'
@@ -75,13 +78,19 @@ sources:
 
 1490年から1500年頃の三連祭壇画で、開くと幅は約4mになる。==左翼はエデンの園（女の創造と最初の誘惑）、中央は人間の世界、右翼は地獄を描く==。いまはマドリードのプラド美術館にある。
 
+<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The%20Garden%20of%20Earthly%20Delights%20by%20Bosch%20High%20Resolution.jpg?width=1000" alt="3枚のパネルからなる祭壇画。左に楽園、中央に裸の人々と大きな果実や鳥、右に暗い地獄の場面" loading="lazy" decoding="async"><figcaption>ボス《快楽の園》1490–1500年頃、プラド美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+
 ### 《星月夜》
 
 MoMAの記録では、油彩、73.7×92.1cm。《星月夜》はゴッホがサン＝レミの療養院にいた時期の作で、1935年のMoMAのゴッホ回顧展に初めて現れ、1941年にリリー・P・ブリス遺贈（交換）によって収蔵された。ゴッホは1889年5月にサン＝レミの療養院に入っている。
 
+<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20-%20Starry%20Night%20-%20Google%20Art%20Project.jpg?width=1000" alt="渦を巻く夜空に星と三日月、手前に糸杉、下に教会の尖塔のある村" loading="lazy" decoding="async"><figcaption>ゴッホ《星月夜》1889年、ニューヨーク近代美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+
 ### 《アルノルフィーニ夫妻の肖像》
 
 ナショナル・ギャラリーの記録では、正式な題名は《ジョヴァンニ（？）・アルノルフィーニとその妻の肖像》。男性はブリュージュで活動したイタリア商人ジョヴァンニ・ディ・ニコラオ・アルノルフィーニとみられ、女性はその2番目の妻とみられるが身元は不明。奥の壁の凸面鏡は戸口から入る2人の男を映し、鏡の上に「Johannes de Eyck fuit hic. 1434」（ヤン・ファン・エイクここにありき、1434年）の銘がある。足元の小さな犬、真鍮のシャンデリアの火のついた蝋燭と消えた蝋燭、寝台、オレンジ、東洋の絨毯が描かれ、シャンデリアは部屋に対して大きすぎ、暖炉がなく、鏡も大きすぎるという不整合がある。
+
+<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Eyck%20-%20Arnolfini%20Portrait.jpg?width=1000" alt="室内で手を取り合って立つ男女。奥の壁に凸面鏡、足もとに小さな犬" loading="lazy" decoding="async"><figcaption>ヤン・ファン・エイク《アルノルフィーニ夫妻の肖像》1434年、ナショナル・ギャラリー（ロンドン）。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ## 見方
 
