@@ -17,6 +17,7 @@ updated: 2026-11-18
 sources:
   - 'Encyclopaedia Britannica「Peter Paul Rubens」 https://www.britannica.com/biography/Peter-Paul-Rubens 閲覧日 2026-11-18'
   - '国立西洋美術館「眠る二人の子供」P.1972-0001 https://www.nmwa.go.jp/jp/collection/1972-0001.html 閲覧日 2026-11-18'
+  - 'アントウェルペン聖母大聖堂「The Descent from the Cross」 https://www.dekathedraal.be/en/rubens-descent-cross 閲覧日 2026-12-15'
 ---
 ## 要点
 
