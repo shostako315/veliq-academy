@@ -16,6 +16,7 @@ updated: 2026-11-03
 sources:
   - 'コトバンク「モネ」（日本大百科全書ほか） https://kotobank.jp/word/%E3%83%A2%E3%83%8D-1600998 閲覧日 2026-11-03'
   - 'Musée Marmottan Monet「Impression, soleil levant」inv. 4014（Veliq Academy「印象派の誕生」の確認記録による） 閲覧日 2026-11-03'
+  - 'Musée Marmottan Monet「Impression, soleil levant」inv. 4014 https://www.marmottan.fr/en/notice/4014/ 閲覧日 2026-12-15'
   - 'Google Arts & Culture／National Gallery of Art「Woman with a Parasol - Madame Monet and Her Son」 https://artsandculture.google.com/asset/woman-with-a-parasol-madame-monet-and-her-son/EwHxeymQQnprMg 閲覧日 2026-11-03'
 ---
 

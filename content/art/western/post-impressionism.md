@@ -20,6 +20,7 @@ sources:
   - 'コトバンク「セザンヌ」（日本大百科全書・世界大百科事典ほか） https://kotobank.jp/word/%E3%82%BB%E3%82%B6%E3%83%B3%E3%83%8C 閲覧日 2026-11-03'
   - 'Encyclopædia Britannica「Paul Cézanne summary」 https://www.britannica.com/summary/Paul-Cezanne 閲覧日 2026-11-03'
   - 'コトバンク「ゴーギャン」（日本大百科全書・マイペディアほか） https://kotobank.jp/word/%E3%82%B4%E3%83%BC%E3%82%AE%E3%83%A3%E3%83%B3-3152649 閲覧日 2026-11-03'
+  - 'ボストン美術館「Where Do We Come From? What Are We? Where Are We Going?」 https://collections.mfa.org/objects/32558 閲覧日 2026-12-15'
 ---
 ## 要点
 
@@ -44,7 +45,7 @@ sources:
 | 1890年7月29日 | ゴッホ没 |
 | 1891年 | ゴーギャン、タヒチへ |
 | 1895年11〜12月 | セザンヌ、画商ヴォラールの画廊で初の個展 |
-| 1897年 | ゴーギャン《我々はどこから来たのか　我々は何者か　我々はどこへ行くのか》 |
+| 1897〜98年 | ゴーギャン《我々はどこから来たのか　我々は何者か　我々はどこへ行くのか》 |
 | 1901年 | ゴーギャン、ヒバオア島アトゥオナへ |
 | 1903年5月8日 | ゴーギャン没 |
 | 1906年10月22日 | セザンヌ没 |
@@ -68,7 +69,7 @@ sources:
 | ゴッホ《ひまわり》（東京の1点） | 1888年11〜12月 | カンヴァスに油彩 | SOMPO美術館（東京・新宿）、1987年収蔵 |
 | スーラ《グランド・ジャット島の日曜日——1884年》 | 1884–1886年（縁取りはその2年後） | カンヴァスに油彩、207.5×308.1cm | シカゴ美術館 1926.224 |
 | セザンヌ サント＝ヴィクトワール山の連作 | — | 油彩・水彩 | 各地 |
-| ゴーギャン《我々はどこから来たのか　我々は何者か　我々はどこへ行くのか》 | 1897年 | 油彩 | — |
+| ゴーギャン《我々はどこから来たのか　我々は何者か　我々はどこへ行くのか》 | 1897〜98年 | 油彩 | — |
 
 ### SOMPO美術館の《ひまわり》
 
@@ -98,9 +99,9 @@ SOMPO美術館の記録では、1888年のカンヴァスに油彩で、1888年1
 
 ### 場所
 
-アルル、エクス、タヒチという「パリから離れた場所」が作品を決めている。ゴーギャンは2度目のタヒチ滞在中の1897年に《我々はどこから来たのか》を描いた。
+アルル、エクス、タヒチという「パリから離れた場所」が作品を決めている。ゴーギャンは2度目のタヒチ滞在中の1897〜98年に《我々はどこから来たのか》を描いた。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Gauguin%20-%20D%27ou%20venons-nous.jpg?width=1000" alt="横長の画面の右に赤ん坊、中央に果実を取る人、左に老女が描かれたタヒチの群像" loading="lazy" decoding="async"><figcaption>ゴーギャン《我々はどこから来たのか　我々は何者か　我々はどこへ行くのか》1897年、ボストン美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Gauguin%20-%20D%27ou%20venons-nous.jpg?width=1000" alt="横長の画面の右に赤ん坊、中央に果実を取る人、左に老女が描かれたタヒチの群像" loading="lazy" decoding="async"><figcaption>ゴーギャン《我々はどこから来たのか　我々は何者か　我々はどこへ行くのか》1897〜98年、ボストン美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ## どこで見られるか
 

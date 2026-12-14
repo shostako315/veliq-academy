@@ -12,11 +12,12 @@ aliases:
 quiz: a-baroque
 image: "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20The%20Descent%20from%20the%20Cross%20%28Antwerp%20Cathedral%29.jpg?width=1200"
 image_alt: "白い布を使って十字架からキリストの体を降ろす人々を描いた祭壇画"
-image_credit: "ルーベンス《キリスト降架》1612–1614年、アントウェルペン聖母大聖堂。Wikimedia Commons、パブリックドメイン"
+image_credit: "ルーベンス《キリスト降架》1611–1614年、アントウェルペン聖母大聖堂。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Encyclopaedia Britannica「Peter Paul Rubens」 https://www.britannica.com/biography/Peter-Paul-Rubens 閲覧日 2026-11-18'
   - '国立西洋美術館「眠る二人の子供」P.1972-0001 https://www.nmwa.go.jp/jp/collection/1972-0001.html 閲覧日 2026-11-18'
+  - 'アントウェルペン聖母大聖堂「The Descent from the Cross」 https://www.dekathedraal.be/en/rubens-descent-cross 閲覧日 2026-12-15'
 ---
 ## 要点
 
