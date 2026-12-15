@@ -10,7 +10,7 @@ aliases:
   - Henri de Toulouse-Lautrec
   - Toulouse-Lautrec
 quiz: a-post-impressionism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20de%20Toulouse-Lautrec%20-%20At%20the%20Moulin%20Rouge%20-%201928.610%20-%20Art%20Institute%20of%20Chicago.jpg?width=1200"
+image: "/assets/art/82290f024c4e.webp"
 image_alt: "ダンスホールの卓を囲む男女と、右手前で緑がかった光に照らされた女性の顔"
 image_credit: "ロートレック《ムーラン・ルージュにて》1892–1895年、シカゴ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03

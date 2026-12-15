@@ -16,7 +16,7 @@ held_in: abroad
 aliases:
   - 《ブロードウェイ・ブギウギ》
 quiz: a-20th-century
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Piet%20Mondrian%2C%201942%20-%20Broadway%20Boogie%20Woogie.jpg?width=1200"
+image: "/assets/art/7b456985f1e3.webp"
 image_alt: "白地の正方形の画面に黄色の線が縦横に走り、線の上に赤・青・灰色の小さな四角が並んでいる。"
 image_credit: "ピート・モンドリアン《ブロードウェイ・ブギウギ》1942〜43年、ニューヨーク近代美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

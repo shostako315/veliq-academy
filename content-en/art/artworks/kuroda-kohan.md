@@ -11,7 +11,7 @@ size: '69.0 × 84.7 cm'
 collection: 'Tokyo National Museum (Kuroda Memorial Hall)'
 collection_url: https://www.tobunken.go.jp/kuroda/image_archives/main/%E6%B9%96%E7%95%94/
 designation: 'Important Cultural Property (designated 7 June 1999)'
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kuroda-seiki-kohan00-6-1b.jpeg?width=1200"
+image: "/assets/art/d4986898ec3b.webp"
 image_alt: "A woman in a yukata sits on a rock at the edge of a lake holding a round fan, with the lake and hills on the far shore behind her."
 image_credit: "Kuroda Seiki, Lakeside, 1897, Tokyo National Museum. Wikimedia Commons, public domain"
 updated: 2026-11-18

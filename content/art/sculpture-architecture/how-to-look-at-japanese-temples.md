@@ -15,7 +15,7 @@ aliases:
   - 寄棟造
   - 切妻造
   - 宝形造
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Horyu-ji10s3200.jpg?width=1200"
+image: "/assets/art/839d3b801e70.webp"
 image_alt: "松の木のあいだに五重塔と二重の門が見え、右に瓦をのせた長い土塀が続く"
 image_credit: "法隆寺 中門と五重塔（奈良県斑鳩町）。Wikimedia Commons、撮影: 663highland、CC BY 2.5"
 updated: 2026-12-15

@@ -7,7 +7,7 @@ aliases:
   - フラゴナール
   - ジャン＝オノレ・フラゴナール
   - Jean-Honoré Fragonard
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Fragonard%2C%20The%20Swing.jpg?width=1200"
+image: "/assets/art/104b0ef2e86b.webp"
 image_alt: "木立の中でピンクのドレスの女性がぶらんこをこぎ、靴を片方飛ばしている。左下の茂みに若い男が寝そべって見上げ、右奥で男が綱を引く"
 image_credit: "フラゴナール《ぶらんこ》1767年ごろ、ウォレス・コレクション。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

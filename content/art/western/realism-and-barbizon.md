@@ -8,7 +8,7 @@ aliases:
   - 写実主義
   - レアリスム
   - バルビゾン派
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Courbet%20LAtelier%20du%20peintre.jpg?width=1200"
+image: "/assets/art/53dad8b07532.webp"
 image_alt: "薄暗い大きなアトリエの中央で、画家が風景画を描き、後ろに裸のモデルが立ち、子どもと白い猫が見ている。左右に大勢の人々が集まる"
 image_credit: "クールベ《画家のアトリエ》1855年、オルセー美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

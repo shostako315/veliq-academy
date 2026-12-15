@@ -8,7 +8,7 @@ aliases:
   - 松園
   - Uemura Shōen
   - Uemura Shoen
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Jo-no-mai%20by%20Uemura%20Shoen.jpg?width=1200"
+image: "/assets/art/144a93e64034.webp"
 image_alt: "無地の背景の前に、朱色の振袖に金の帯を締めた若い女性が立ち、扇を持つ右手をまっすぐ前へ差し出している"
 image_credit: "上村松園《序の舞》1936年、東京藝術大学。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

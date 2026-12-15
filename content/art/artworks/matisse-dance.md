@@ -16,7 +16,7 @@ held_in: abroad
 aliases:
   - 《ダンス（I）》
 quiz: a-20th-century
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Danse%20I%2C%20par%20Henri%20Matisse.jpg?width=1200"
+image: "/assets/art/704d41b9193d.webp"
 image_alt: "青い空と緑の丘を背に、手をつないで輪になって踊る5人の裸の人物"
 image_credit: "マティス《ダンス（I）》1909年、ニューヨーク近代美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

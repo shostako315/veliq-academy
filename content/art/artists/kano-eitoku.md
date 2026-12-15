@@ -9,7 +9,7 @@ aliases:
   - Kanō Eitoku
   - Kano Eitoku
 quiz: a-rinpa-kano
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Birds%20and%20flowers%20of%20the%20four%20seasons.jpg?width=1200"
+image: "/assets/art/7f571d9cead5.webp"
 image_alt: "襖4面にわたって、梅の老木が幹をくねらせて左右に枝を伸ばし、下を水が流れる。枝や岩に小鳥がとまる水墨画"
 image_credit: "狩野永徳 大徳寺聚光院の襖絵《花鳥図》（部分）1566年、大徳寺聚光院（京都）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

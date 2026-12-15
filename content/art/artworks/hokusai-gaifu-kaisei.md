@@ -19,7 +19,7 @@ aliases:
   - 《冨嶽三十六景 凱風快晴》
   - 赤富士
 quiz: a-ukiyoe
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Fuji%20southern%20wind%20clear%20morning.jpg?width=1200"
+image: "/assets/art/754ca394d0eb.webp"
 image_alt: "青空といわし雲を背に、赤く染まった富士山を大きく描いた版画"
 image_credit: "葛飾北斎《冨嶽三十六景　凱風快晴》1830–1832年頃、木版。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

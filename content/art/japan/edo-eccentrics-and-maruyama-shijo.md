@@ -10,7 +10,7 @@ aliases:
   - 円山・四条派
   - 円山四条派
   - 四条派
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Okyo%20Pines%20left.jpg?width=1200"
+image: "/assets/art/3ab6ba325dcb.webp"
 image_alt: "金泥を刷いた六曲屏風に、雪をかぶって枝を横に広げる松が2本、墨と紙の白だけで描かれている"
 image_credit: "円山応挙《雪松図屏風》（左隻）江戸時代、三井記念美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

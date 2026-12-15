@@ -17,7 +17,7 @@ aliases:
   - 《雪松図屏風》
   - 雪松図屏風
   - 《雪松図》
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Okyo%20Pines%20right.jpg?width=1200"
+image: "/assets/art/2f45f374b52b.webp"
 image_alt: "金泥を刷いた六曲屏風に、雪をかぶった松の幹と枝を墨で描いた一隻"
 image_credit: "円山応挙《雪松図屏風》（右隻）江戸時代、三井記念美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

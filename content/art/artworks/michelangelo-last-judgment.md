@@ -16,7 +16,7 @@ aliases:
   - 《最後の審判》
   - 最後の審判
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Last%20Judgement%20%28Michelangelo%29.jpg?width=1200"
+image: "/assets/art/611197fec634.webp"
 image_alt: "中央のキリストのまわりに、天に昇る人々と地獄へ落ちる人々が渦を巻く祭壇壁の壁画"
 image_credit: "ミケランジェロ《最後の審判》1536–1541年、システィーナ礼拝堂。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

@@ -8,7 +8,7 @@ aliases:
   - ジャック・ルイ・ダヴィッド
   - ジャック＝ルイ・ダヴィド
   - Jacques-Louis David
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques-Louis%20David%20-%20The%20Coronation%20of%20Napoleon%20%281805-1807%29.jpg?width=1200"
+image: "/assets/art/bbab76496519.webp"
 image_alt: "大聖堂の中で、ひざまずく皇后ジョゼフィーヌの上にナポレオンが冠を掲げている。後ろに教皇が座り、まわりを廷臣と聖職者が埋める"
 image_credit: "ダヴィッド《ナポレオンの戴冠式》1805–07年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

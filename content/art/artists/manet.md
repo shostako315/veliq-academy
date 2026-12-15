@@ -10,7 +10,7 @@ aliases:
   - Édouard Manet
   - Manet
 quiz: a-impressionism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard%20Manet%20-%20Olympia%20-%20Google%20Art%20Project%203.jpg?width=1200"
+image: "/assets/art/0711af39055e.webp"
 image_alt: "寝台に横たわってこちらを見る裸の女性と、花束を差し出す召使い、足もとの黒猫"
 image_credit: "マネ《オランピア》1863年、オルセー美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

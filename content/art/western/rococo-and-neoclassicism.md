@@ -8,7 +8,7 @@ aliases:
   - ロココ美術
   - 新古典主義美術
   - 雅宴画
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques-Louis%20David%20-%20Oath%20of%20the%20Horatii%20-%20Google%20Art%20Project.jpg?width=1200"
+image: "/assets/art/042f15f730b4.webp"
 image_alt: "3つのアーチの前で、父が掲げる3本の剣に向かって、兜をかぶった兄弟3人が腕を伸ばして誓う。右では女性たちがうなだれている"
 image_credit: "ダヴィッド《ホラティウス兄弟の誓い》1784年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

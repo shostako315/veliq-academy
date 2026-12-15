@@ -9,7 +9,7 @@ aliases:
   - エドヴァルド・ムンク
   - Edvard Munch
 quiz: a-20th-century
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Edvard%20Munch%20-%20The%20Dance%20of%20Life%20-%20NG.M.00941%20-%20National%20Museum%20of%20Art%2C%20Architecture%20and%20Design.jpg?width=1200"
+image: "/assets/art/2dc2e4bda970.webp"
 image_alt: "月の光が海に柱のように映る岸辺で男女が踊る。中央に赤いドレスの女性と黒服の男、左に白いドレスの女性、右に黒いドレスの女性が立つ"
 image_credit: "ムンク《生命のダンス》1899–1900年、オスロ国立美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

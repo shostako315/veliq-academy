@@ -17,7 +17,7 @@ aliases:
   - 《最後の晩餐》
   - 最後の晩餐
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20%281452-1519%29%20-%20The%20Last%20Supper%20%281495-1498%29.jpg?width=1200"
+image: "/assets/art/085f4618ef42.webp"
 image_alt: "横長の食卓の中央にキリストが座り、左右に6人ずつの使徒が3人ずつの組になって並ぶ。背後の壁に3つの窓がある。"
 image_credit: "レオナルド・ダ・ヴィンチ《最後の晩餐》1495–98年、サンタ・マリア・デッレ・グラツィエ修道院の食堂（ミラノ）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

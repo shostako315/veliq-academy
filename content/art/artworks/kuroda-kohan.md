@@ -16,7 +16,7 @@ held_in: japan
 aliases:
   - 《湖畔》
 quiz: a-modern-yoga
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kuroda-seiki-kohan00-6-1b.jpeg?width=1200"
+image: "/assets/art/d4986898ec3b.webp"
 image_alt: "浴衣姿の女性がうちわを手に湖のほとりの岩に腰かけ、背後に湖と対岸の山が見える。"
 image_credit: "黒田清輝《湖畔》1897年、東京国立博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

@@ -9,7 +9,7 @@ aliases:
   - ダ・ヴィンチ
   - Leonardo da Vinci
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20-%20Annunciazione%20-%20Google%20Art%20Project.jpg?width=1200"
+image: "/assets/art/b9c86dcbdf04.webp"
 image_alt: "庭に面した館の前で、左にひざまずいて右手を上げる翼の天使、右に書見台の前に座る青い衣のマリア。奥に糸杉と、港のある山並みが見える"
 image_credit: "レオナルド・ダ・ヴィンチ《受胎告知》1472年ごろ、ウフィツィ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

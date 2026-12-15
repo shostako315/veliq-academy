@@ -18,7 +18,7 @@ aliases:
   - キリスト降架
   - 《十字架降下》
 quiz: a-baroque
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20The%20Descent%20from%20the%20Cross%20%28Antwerp%20Cathedral%29.jpg?width=1200"
+image: "/assets/art/811e3b7900f1.webp"
 image_alt: "白い布を使って十字架からキリストの体を降ろす人々を描いた祭壇画"
 image_credit: "ルーベンス《キリスト降架》1611–14年、アントウェルペン聖母大聖堂。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

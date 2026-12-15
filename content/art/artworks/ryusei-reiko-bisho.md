@@ -19,7 +19,7 @@ aliases:
   - 麗子微笑
   - 《麗子微笑（青果持テル）》
 quiz: a-modern-yoga
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Reiko%20Smiling%20by%20Kishida%20Ryusei%20%28Tokyo%20National%20Museum%29.jpg?width=1200"
+image: "/assets/art/74278ac6db20.webp"
 image_alt: "おかっぱ頭で毛糸の肩掛けをまとい、手に果物を持って微笑む少女の半身像"
 image_credit: "岸田劉生《麗子微笑》1921年、東京国立博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

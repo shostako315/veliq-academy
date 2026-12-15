@@ -7,7 +7,7 @@ aliases:
   - ジョン・シンガー・サージェント
   - ジョン・サージェント
   - John Singer Sargent
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Madame%20X%20%28Madame%20Pierre%20Gautreau%29%2C%20John%20Singer%20Sargent%2C%201884%20%28unfree%20frame%20crop%29.jpg?width=1200"
+image: "/assets/art/f9fecddde694.webp"
 image_alt: "茶色の壁の前に、肩を出した黒いドレスの女性が横顔を見せて立ち、右手を小さな丸卓についている"
 image_credit: "サージェント《マダムX》1883–84年、メトロポリタン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

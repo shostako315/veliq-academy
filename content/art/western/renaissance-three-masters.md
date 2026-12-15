@@ -7,7 +7,7 @@ summary: レオナルド、ミケランジェロ、ラファエロの3人は、1
 aliases:
   - 三巨匠
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20-%20Mona%20Lisa%20%28Louvre%2C%20Paris%29.jpg?width=1200"
+image: "/assets/art/224eb2a8e854.webp"
 image_alt: "山と川の風景を背に、手を重ねて座る女性の半身像"
 image_credit: "レオナルド・ダ・ヴィンチ《モナ・リザ》1503–1519年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-04
@@ -80,13 +80,13 @@ sources:
 
 ミラノ公ルドヴィーコ・スフォルツァの注文で、ドミニコ会のサンタ・マリア・デッレ・グラツィエ修道院の食堂の北の壁に描かれた。ルドヴィーコはこの教会を一族の霊廟とするため、ブラマンテに内陣を改築させてもいた。レオナルドは湿った漆喰に描くフレスコを避け、自分で調合した2層の下地の上にテンペラ（または油彩）で描いた。ゆっくり描いて修正を重ねられる方法だったが、下地はまもなく壁から浮き始め、16世紀の初めには傷みが現れて、半ばには廃墟と呼ばれた。第二次世界大戦後に現代の技術で劣化が止められ、20年にわたる修復が1999年に終わった。見学は1回15分、同時に最大40人で、予約制。1980年9月に教会・修道院とともに世界遺産に登録された。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20%281452-1519%29%20-%20The%20Last%20Supper%20%281495-1498%29.jpg?width=1000" alt="長い食卓の中央にキリスト、左右に12人の弟子が3人ずつ4組で並ぶ壁画" loading="lazy" decoding="async"><figcaption>レオナルド・ダ・ヴィンチ《最後の晩餐》1495–1498年、サンタ・マリア・デッレ・グラツィエ修道院食堂（ミラノ）。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/085f4618ef42.webp" alt="長い食卓の中央にキリスト、左右に12人の弟子が3人ずつ4組で並ぶ壁画" loading="lazy" decoding="async"><figcaption>レオナルド・ダ・ヴィンチ《最後の晩餐》1495–1498年、サンタ・マリア・デッレ・グラツィエ修道院食堂（ミラノ）。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ### システィーナ礼拝堂天井画
 
 1504年5月に天井に長い亀裂が入り、宮殿の建築家ブラマンテが礼拝堂の上に鉄の引張材を入れた。ユリウス2世とミケランジェロの最初の契約は1508年5月8日で、三角小間に12使徒、ほかを装飾とする案だった。ミケランジェロはこれを「貧弱」と考え、教皇は新たに注文し直して構想を彼に任せた。前半は1510年8月、全体は1512年10月31日に完成し、教皇は11月1日に礼拝堂でミサを行った。中央に『創世記』の9場面、玉座に座る12人の預言者と巫女、三角小間と半月形の壁にキリストの祖先、四隅にイスラエルの民の奇跡的な救いの4場面がある。祭壇壁の《最後の審判》は1536–1541年。天井画の洗浄と修復は約10年かけて1989年に終わり、《最後の審判》の修復は1994年に終わった。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Creation%20of%20Adam.jpg?width=1000" alt="横たわるアダムと、天使に囲まれた神が互いに手を伸ばし、指先が触れ合う直前の場面" loading="lazy" decoding="async"><figcaption>ミケランジェロ《アダムの創造》（システィーナ礼拝堂天井画の一部）1508–1512年、ヴァティカン。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/53e444dd5171.webp" alt="横たわるアダムと、天使に囲まれた神が互いに手を伸ばし、指先が触れ合う直前の場面" loading="lazy" decoding="async"><figcaption>ミケランジェロ《アダムの創造》（システィーナ礼拝堂天井画の一部）1508–1512年、ヴァティカン。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ### 《ダヴィデ》
 
@@ -96,7 +96,7 @@ sources:
 
 ラファエロは1508年にユリウス2世に呼ばれ、ヴァティカン宮殿の「署名の間」に壁画を描いた。中央でプラトンが指で天を指し『ティマイオス』を持ち、隣のアリストテレスは『倫理学』を持つ。手前で大理石の塊にもたれて書くヘラクレイトスは、近くのシスティーナ礼拝堂で仕事をしていたミケランジェロの肖像である。右側ではエウクレイデスが弟子に幾何学を教え、ゾロアスターが天球、プトレマイオスが地球を持ち、右端の黒い帽子の人物はラファエロの自画像である。背景の建築は、ブラマンテのサン・ピエトロ大聖堂改築案に着想を得ている。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Raphael%20School%20of%20Athens.jpg?width=1000" alt="アーチの連なる建物の中に古代の哲学者たちが集まり、中央にプラトンとアリストテレスが立つ壁画" loading="lazy" decoding="async"><figcaption>ラファエロ《アテネの学堂》1509–1511年、ヴァティカン宮殿「署名の間」。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/327516ee2452.webp" alt="アーチの連なる建物の中に古代の哲学者たちが集まり、中央にプラトンとアリストテレスが立つ壁画" loading="lazy" decoding="async"><figcaption>ラファエロ《アテネの学堂》1509–1511年、ヴァティカン宮殿「署名の間」。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ## 見方
 

@@ -8,7 +8,7 @@ aliases:
   - 印象派
   - 印象派展
 quiz: a-impressionism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Monet%20-%20Impression%2C%20Sunrise.jpg?width=1200"
+image: "/assets/art/133ec35a39bb.webp"
 image_alt: "朝もやの港に小舟が浮かび、橙色の太陽と水面の反射が短い筆触で描かれた絵"
 image_credit: "モネ《印象、日の出》1872年、マルモッタン・モネ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-04

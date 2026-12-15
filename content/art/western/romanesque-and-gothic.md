@@ -8,7 +8,7 @@ aliases:
   - ロマネスク美術
   - ゴシック美術
   - 中世美術
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Bayeux%20Tapestry%20scene57%20Harold%20death.jpg?width=1200"
+image: "/assets/art/294fb58c5356.webp"
 image_alt: "麻布に毛糸で刺繍した戦いの場面。上にラテン語の文字が並び、馬上の騎士が剣を振るい、斧を持つ兵士が倒れる。下の縁に倒れた兵士と武具"
 image_credit: "《バイユーのタペストリー》（ハロルド王の死の場面）11世紀、バイユー（フランス）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

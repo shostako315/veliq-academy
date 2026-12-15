@@ -10,7 +10,7 @@ aliases:
   - ニューヨーク近代美術館
   - ナショナル・ギャラリー
 quiz: a-museums-world
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20-%20Mona%20Lisa%20%28Louvre%2C%20Paris%29.jpg?width=1200"
+image: "/assets/art/224eb2a8e854.webp"
 image_alt: "山と川の風景を背に、手を重ねて座る女性の半身像"
 image_credit: "レオナルド・ダ・ヴィンチ《モナ・リザ》1503–1519年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

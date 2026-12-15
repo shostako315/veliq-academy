@@ -10,7 +10,7 @@ aliases:
   - Pieter Bruegel the Elder
   - Bruegel
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20Peasant%20Wedding%20-%20Google%20Art%20Project%202.jpg?width=1200"
+image: "/assets/art/1c54f8b9eddf.webp"
 image_alt: "納屋の長い食卓に農民がぎっしり座り、緑の布の前に花嫁がいる。手前で2人が戸板に粥の皿をのせて運び、左で男が壺に酒を注ぐ"
 image_credit: "ブリューゲル《農民の婚宴》1568年、ウィーン美術史美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03

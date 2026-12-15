@@ -9,7 +9,7 @@ aliases:
   - ヴィクトール・ラルー
   - ガエ・アウレンティ
 quiz: a-museums-world
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Musee%20d%27Orsay%20and%20Pont%20Royal%2C%20North-West%20view%20140402%201.jpg?width=1200"
+image: "/assets/art/1c645b2171ba.webp"
 image_alt: "朝のセーヌ川越しに見たオルセー美術館。川に沿って長く延びる石造りの建物の両端に大時計のある塔屋が立ち、左奥に石の橋が見える"
 image_credit: "オルセー美術館（1900年完成の旧オルセー駅）とロワイヤル橋。Wikimedia Commons、撮影: DXR、CC BY-SA 3.0"
 updated: 2026-12-15

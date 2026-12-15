@@ -9,7 +9,7 @@ aliases:
   - Albrecht Dürer
   - Dürer
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht%20D%C3%BCrer%2C%20The%20Four%20Horsemen%2C%201498%2C%20NGA%20142352.jpg?width=1200"
+image: "/assets/art/4288bad150f4.webp"
 image_alt: "弓・剣・天秤を持つ騎士と、やせた馬に乗る死が、人々を踏みこえて駆ける木版画"
 image_credit: "デューラー《黙示録の四騎士》1498年、木版、ワシントン・ナショナル・ギャラリー。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

@@ -18,7 +18,7 @@ aliases:
   - モナ・リザ
   - 《ラ・ジョコンダ》
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Mona%20Lisa%2C%20by%20Leonardo%20da%20Vinci%2C%20from%20C2RMF%20retouched.jpg?width=1200"
+image: "/assets/art/fca586438a0a.webp"
 image_alt: "両手を重ねて座る女性の半身像。背後に曲がりくねった道と川、岩山の風景が広がる。"
 image_credit: "レオナルド・ダ・ヴィンチ《モナ・リザ》1503〜1519年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

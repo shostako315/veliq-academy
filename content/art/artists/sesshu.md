@@ -9,7 +9,7 @@ aliases:
   - Sesshū
   - Sesshu
 quiz: a-sesshu
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/SESSHU-Sansui%20chokan-L.jpg?width=1200"
+image: "/assets/art/f1e567f053e5.webp"
 image_alt: "横長の画巻の一部。手前に岩の道と松の木立、奥に切り立った岩山と家々が、濃い墨の線で描かれている"
 image_credit: "雪舟《四季山水図（山水長巻）》（部分）1486年、毛利博物館（山口）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

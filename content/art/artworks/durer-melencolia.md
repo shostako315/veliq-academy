@@ -17,7 +17,7 @@ aliases:
   - 《メレンコリアI》
   - メレンコリアI
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/D%C3%BCrer%20Melancholia%20I.jpg?width=1200"
+image: "/assets/art/40ee6968fada.webp"
 image_alt: "翼のある人物が頬杖をつき、コンパスを手に座っている。周りに多面体、球、砂時計、天秤、魔方陣、はしご、眠る犬が描かれている。"
 image_credit: "アルブレヒト・デューラー《メレンコリアI》1514年、銅版画。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

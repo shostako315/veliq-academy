@@ -10,7 +10,7 @@ aliases:
   - Peter Paul Rubens
   - Rubens
 quiz: a-baroque
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20Raising%20of%20the%20Cross%20-%201610.jpg?width=1200"
+image: "/assets/art/9c9f9987cd56.webp"
 image_alt: "三連祭壇画。中央で、たくましい男たちがキリストを打ちつけた十字架を斜めに押し上げている。左翼に嘆く女性たち、右翼に馬上の兵士"
 image_credit: "ルーベンス《キリスト昇架》1610–11年、アントウェルペン聖母大聖堂。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

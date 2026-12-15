@@ -8,7 +8,7 @@ aliases:
   - ワトー
   - アントワーヌ・ヴァトー
   - Antoine Watteau
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/L%27Embarquement%20pour%20Cythere%2C%20by%20Antoine%20Watteau%2C%20from%20C2RMF%20retouched.jpg?width=1200"
+image: "/assets/art/e2122be07979.webp"
 image_alt: "木の茂る丘に着飾った男女が連なり、左下の岸の舟へ下りていく。空にはキューピッドが舞い、遠くに霞む山と水辺が見える"
 image_credit: "ヴァトー《シテール島の巡礼》1717年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

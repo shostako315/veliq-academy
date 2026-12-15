@@ -17,7 +17,7 @@ aliases:
   - 《グランド・ジャット島の日曜日の午後》
   - グランド・ジャット島の日曜日の午後
 quiz: a-post-impressionism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Sunday%20on%20La%20Grande%20Jatte%2C%20Georges%20Seurat%2C%201884.jpg?width=1200"
+image: "/assets/art/7a41efafdd79.webp"
 image_alt: "川辺の公園で、日傘をさす女性や芝生に座る人々、犬や猿が、小さな色の点で描かれている。"
 image_credit: "ジョルジュ・スーラ《グランド・ジャット島の日曜日の午後》1884〜86年、シカゴ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

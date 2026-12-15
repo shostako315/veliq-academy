@@ -18,7 +18,7 @@ aliases:
   - システィーナの聖母
   - 《サン・シストの聖母》
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/RAFAEL%20-%20Madonna%20Sixtina%20%28Gem%C3%A4ldegalerie%20Alter%20Meister%2C%20Dresden%2C%201513-14.%20%C3%93leo%20sobre%20lienzo%2C%20265%20x%20196%20cm%29.jpg?width=1200"
+image: "/assets/art/dd3a018a591e.webp"
 image_alt: "左右に開いた緑の幕のあいだ、雲の上を幼子を抱いた聖母が歩み出る。左に金の法衣の老聖人、右にひざまずく聖女、下の縁に頬杖をつく天使2人"
 image_credit: "ラファエロ《システィーナの聖母》1512–13年、ドレスデン美術館 アルテ・マイスター絵画館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

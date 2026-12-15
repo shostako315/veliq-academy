@@ -16,7 +16,7 @@ held_in: abroad
 aliases:
   - 《ジネヴラ・デ・ベンチ》
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20-%20Ginevra%20de%27%20Benci%20-%20Google%20Art%20Project.jpg?width=1200"
+image: "/assets/art/62f1c18b1652.webp"
 image_alt: "ねずの木の茂みを背にした若い女性の、胸から上の肖像。右奥に水辺と木立の風景が見える。"
 image_credit: "レオナルド・ダ・ヴィンチ《ジネヴラ・デ・ベンチ》1474/1478年ごろ、ナショナル・ギャラリー・オブ・アート（ワシントン）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

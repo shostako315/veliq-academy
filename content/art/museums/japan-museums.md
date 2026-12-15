@@ -10,7 +10,7 @@ aliases:
   - 大原美術館
   - MOA美術館
 quiz: a-museums-japan
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Hasegawa%20Tohaku%20-%20Pine%20Trees%20%28Sh%C5%8Drin-zu%20by%C5%8Dbu%29%20-%20left%20hand%20screen.jpg?width=1200"
+image: "/assets/art/606ba6b1ef2f.webp"
 image_alt: "六曲屏風の一隻。霧にかすむ松の木立が墨の濃淡だけで描かれ、紙の白が広く残されている"
 image_credit: "長谷川等伯《松林図屏風》（左隻）安土桃山時代・16世紀、東京国立博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

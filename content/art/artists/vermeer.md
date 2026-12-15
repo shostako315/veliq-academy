@@ -9,7 +9,7 @@ aliases:
   - Johannes Vermeer
   - Vermeer
 quiz: a-baroque
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes%20Vermeer%20-%20View%20of%20Delft%20-%2092%20-%20Mauritshuis.jpg?width=1200"
+image: "/assets/art/c9c17fdf5f14.webp"
 image_alt: "川の向こうに並ぶ町の門と屋根、広い空の雲、手前の岸に立つ数人"
 image_credit: "フェルメール《デルフトの眺望》1660–1661年頃、マウリッツハイス美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03

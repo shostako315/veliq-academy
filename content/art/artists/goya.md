@@ -9,7 +9,7 @@ aliases:
   - Francisco de Goya
   - Goya
 quiz: a-romanticism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/La%20familia%20de%20Carlos%20IV%2C%20por%20Francisco%20de%20Goya.jpg?width=1200"
+image: "/assets/art/908f32e5ba56.webp"
 image_alt: "正装した国王一家が横に並んで立ち、左奥の暗がりにカンヴァスに向かう画家がいる集団肖像"
 image_credit: "ゴヤ《カルロス4世の家族》1800年、プラド美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

@@ -6,7 +6,7 @@ section: basics
 order: 3
 summary: 西洋の絵は、宗教画・神話画などの歴史画、肖像画、風景画、静物画、風俗画に分けられ、宗教画と神話画では、人物の持物（アトリビュート）から誰が描かれているかが分かる。
 aliases: ["絵の主題", "主題の読み方", "持物", "歴史画", "宗教画", "神話画", "風俗画", "静物画", "ヴァニタス", "メメント・モリ", "寓意画"]
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/El%20GRECO%20%28Domenikos%20Theotokopoulos%29%20-%20Annunciation%20-%20Google%20Art%20Project.jpg?width=1200"
+image: "/assets/art/d6be6e2f6c12.webp"
 image_alt: "左下に、書見台の前で振り向く赤い衣に青いマントのマリア。右上に、雲に乗り黄色い衣で翼を広げた大天使ガブリエル。2人の間に白い光が差している"
 image_credit: "エル・グレコ《受胎告知》1590年ごろ–1603年、大原美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

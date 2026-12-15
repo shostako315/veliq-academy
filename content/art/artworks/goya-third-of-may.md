@@ -17,7 +17,7 @@ aliases:
   - 《1808年5月3日》
   - 《マドリード、1808年5月3日》
 quiz: a-romanticism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Tres%20de%20Mayo%2C%20by%20Francisco%20de%20Goya%2C%20from%20Prado%20thin%20black%20margin.jpg?width=1200"
+image: "/assets/art/04fb53437bbd.webp"
 image_alt: "夜、角灯に照らされた白いシャツの男が両腕を広げ、右側に並んだ兵士たちが銃を向けている。足元には倒れた人々がいる。"
 image_credit: "フランシスコ・デ・ゴヤ《1808年5月3日、マドリード》1814年、プラド美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

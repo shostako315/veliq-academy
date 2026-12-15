@@ -17,7 +17,7 @@ aliases:
   - 《唐獅子図屏風》
   - 唐獅子図屏風
 quiz: a-rinpa-kano
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kano%20Eitoku%20002.jpg?width=1200"
+image: "/assets/art/dcd93f44dec1.webp"
 image_alt: "金地の屏風に、たてがみと尾を渦巻かせた2頭の獅子が並んで歩く姿"
 image_credit: "狩野永徳《唐獅子図屏風》（右隻）桃山時代・16世紀、皇居三の丸尚蔵館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

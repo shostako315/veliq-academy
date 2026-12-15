@@ -15,7 +15,7 @@ collection_url: https://www.musee-orsay.fr/fr/oeuvres/des-glaneuses-342
 held_in: abroad
 aliases:
   - 《落穂拾い》
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Fran%C3%A7ois%20Millet%20-%20Gleaners%20-%20Google%20Art%20Project%202.jpg?width=1200"
+image: "/assets/art/21ccf6a3619c.webp"
 image_alt: "刈り入れの済んだ畑で、3人の女性が腰をかがめて落ち穂を拾っている。遠くに積みわらと収穫の人々が見える。"
 image_credit: "ジャン＝フランソワ・ミレー《落穂拾い》1857年、オルセー美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-24

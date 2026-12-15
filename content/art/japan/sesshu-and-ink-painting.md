@@ -8,7 +8,7 @@ aliases:
   - 雪舟
   - 水墨画
 quiz: a-sesshu
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Sesshu%20-%20Haboku-Sansui.jpg?width=1200"
+image: "/assets/art/94cb601f234f.webp"
 image_alt: "薄墨でぼかした遠い山の下に、濃い墨をはね散らすように描いた岩と木立、岸辺の家と小舟"
 image_credit: "雪舟《破墨山水図》（部分）1495年、東京国立博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03

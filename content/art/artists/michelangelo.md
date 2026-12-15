@@ -8,7 +8,7 @@ aliases:
   - ミケランジェロ・ブオナローティ
   - Michelangelo
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo%27s%20Pieta%205450%20cropncleaned%20edit.jpg?width=1200"
+image: "/assets/art/ac947f779261.webp"
 image_alt: "ひざの上に横たわるキリストの体を、頭巾をかぶった聖母マリアが抱きかかえ、左手を広げている大理石像"
 image_credit: "ミケランジェロ《ピエタ》1498年ごろ注文、サン・ピエトロ大聖堂（ヴァチカン）。Wikimedia Commons、撮影: Stanislav Traykov、CC BY 2.5"
 updated: 2026-11-18

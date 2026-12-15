@@ -6,7 +6,7 @@ section: basics
 order: 7
 summary: 国は、有形文化財のうち重要なものを重要文化財に指定し、そのうち世界文化の見地から特に価値の高いものを国宝に指定している。登録有形文化財は、指定とは別の、ゆるやかな保護の制度である。
 aliases: ["文化財の指定", "国宝", "重要文化財", "重文", "登録有形文化財", "有形文化財", "文化財保護法"]
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Irises%20screen%202.jpg?width=1200"
+image: "/assets/art/177703de7217.webp"
 image_alt: "金地の六曲屏風に、群青の花と緑の葉の燕子花の群れが、高さを変えながら横に連なる"
 image_credit: "尾形光琳《燕子花図屏風》（一隻）江戸時代・18世紀、根津美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

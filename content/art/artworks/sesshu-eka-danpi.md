@@ -18,7 +18,7 @@ aliases:
   - 《慧可断臂図》
   - 慧可断臂図
 quiz: a-sesshu
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Bodhidharma.and.Huike-Sesshu.Toyo.jpg?width=1200"
+image: "/assets/art/a1d8041365c0.webp"
 image_alt: "岩の洞で壁に向かって座る白い衣の達磨と、その後ろに立つ僧を描いた水墨画"
 image_credit: "雪舟《慧可断臂図》1496年、斉年寺（愛知）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

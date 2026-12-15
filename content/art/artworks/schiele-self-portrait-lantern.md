@@ -16,7 +16,7 @@ held_in: abroad
 aliases:
   - 《ほおずきの実のある自画像》
 quiz: a-20th-century
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Egon%20Schiele%20-%20Self-Portrait%20with%20Physalis%20-%20Google%20Art%20Project.jpg?width=1200"
+image: "/assets/art/ee01fd9fa5df.webp"
 image_alt: "白い地を背に、黒い服の画家が顔を斜めに向けてこちらを見る半身像。脇に赤いほおずきの実"
 image_credit: "シーレ《ほおずきの実のある自画像》1912年、レオポルト美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

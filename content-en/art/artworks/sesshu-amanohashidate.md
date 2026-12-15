@@ -11,7 +11,7 @@ size: '89.5 × 169.5 cm (one hanging scroll)'
 collection: 'Kyoto National Museum'
 collection_url: https://www.kyohaku.go.jp/jp/collection/meihin/suibokuga/item01/
 designation: 'National Treasure'
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Sesshu%20-%20View%20of%20Ama-no-Hashidate.jpg?width=1200"
+image: "/assets/art/d4a6865badb5.webp"
 image_alt: "An ink painting showing a pine-covered sandbar crossing a bay, with surrounding hills and temples seen from a high viewpoint"
 image_credit: "Sesshū, View of Ama-no-Hashidate, Muromachi period, 15th–16th century, Kyoto National Museum. Wikimedia Commons, public domain"
 updated: 2026-11-18

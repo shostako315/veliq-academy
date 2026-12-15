@@ -18,7 +18,7 @@ aliases:
   - 《鮭》
   - 高橋由一の鮭
 quiz: a-modern-yoga
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Salmon%20by%20Takahashi%20Yuichi%20%28Geidai%20Museum%29.jpg?width=1200"
+image: "/assets/art/0abcd78b8fc4.webp"
 image_alt: "縄で吊るされ、身の一部が切り取られた新巻鮭を縦長の画面に描いた油彩画"
 image_credit: "高橋由一《鮭》1877年頃、東京藝術大学。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

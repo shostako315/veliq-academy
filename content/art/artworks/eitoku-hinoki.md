@@ -17,7 +17,7 @@ aliases:
   - 《檜図屏風》
   - 檜図屏風
 quiz: a-rinpa-kano
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kano%20Eitoku%20-%20Cypress%20Trees.jpg?width=1200"
+image: "/assets/art/d709887f06a6.webp"
 image_alt: "金地の画面いっぱいに、太い幹をくねらせた檜が枝を左右に伸ばし、背後に群青の水面と岩が見える。"
 image_credit: "狩野永徳《檜図屏風》1590年、東京国立博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

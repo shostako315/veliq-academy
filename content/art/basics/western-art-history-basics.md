@@ -6,7 +6,7 @@ section: basics
 order: 1
 summary: 西洋の絵画は、ルネサンス・バロック・新古典主義・ロマン主義・写実主義・印象派・20世紀の美術の順に、何をどう描くかが変わってきた。
 aliases: ["西洋美術の流れ", "西洋美術史"]
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Raphael%20School%20of%20Athens.jpg?width=1200"
+image: "/assets/art/327516ee2452.webp"
 image_alt: "アーチの連なる建物の中に古代の哲学者たちが集まり、中央にプラトンとアリストテレスが立つ壁画"
 image_credit: "ラファエロ《アテネの学堂》1509–1511年、ヴァティカン宮殿「署名の間」。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-13
@@ -53,9 +53,9 @@ sources:
 
 **代表作**：レオナルド《モナ・リザ》（ルーヴル美術館）、ミケランジェロのシスティーナ礼拝堂の天井画（ヴァティカン）。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20-%20Mona%20Lisa%20%28Louvre%2C%20Paris%29.jpg?width=1000" alt="山と川の風景を背に、手を重ねて座る女性の半身像" loading="lazy" decoding="async"><figcaption>レオナルド・ダ・ヴィンチ《モナ・リザ》1503–1519年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/224eb2a8e854.webp" alt="山と川の風景を背に、手を重ねて座る女性の半身像" loading="lazy" decoding="async"><figcaption>レオナルド・ダ・ヴィンチ《モナ・リザ》1503–1519年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Creation%20of%20Adam.jpg?width=1000" alt="横たわるアダムと、天使に囲まれた神が互いに手を伸ばし、指先が触れ合う直前の場面" loading="lazy" decoding="async"><figcaption>ミケランジェロ《アダムの創造》（システィーナ礼拝堂天井画の一部）1508–1512年、ヴァティカン。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/53e444dd5171.webp" alt="横たわるアダムと、天使に囲まれた神が互いに手を伸ばし、指先が触れ合う直前の場面" loading="lazy" decoding="async"><figcaption>ミケランジェロ《アダムの創造》（システィーナ礼拝堂天井画の一部）1508–1512年、ヴァティカン。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 → 詳しくは[ルネサンスの三巨匠](/art/western/renaissance-three-masters/)。
 
@@ -79,7 +79,7 @@ sources:
 
 **代表作**：ダヴィッド《ソクラテスの死》（1787年、メトロポリタン美術館）。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/David%20-%20The%20Death%20of%20Socrates.jpg?width=1000" alt="牢の寝台に座るソクラテスが片手を上げ、もう一方の手を毒杯に伸ばし、弟子たちが嘆く場面" loading="lazy" decoding="async"><figcaption>ダヴィッド《ソクラテスの死》1787年、メトロポリタン美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/f48b17732a93.webp" alt="牢の寝台に座るソクラテスが片手を上げ、もう一方の手を毒杯に伸ばし、弟子たちが嘆く場面" loading="lazy" decoding="async"><figcaption>ダヴィッド《ソクラテスの死》1787年、メトロポリタン美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ## ロマン主義（19世紀前半）
 
@@ -89,7 +89,7 @@ sources:
 
 **代表作**：ジェリコー《メデューズ号の筏》（1818〜19年、ルーヴル美術館）、ドラクロワ《民衆を導く自由の女神》（1830年の七月革命を描く、ルーヴル美術館）、フリードリヒ《雲海の上の旅人》（1817年頃、ハンブルク美術館）。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/JEAN%20LOUIS%20TH%C3%89ODORE%20G%C3%89RICAULT%20-%20La%20Balsa%20de%20la%20Medusa%20%28Museo%20del%20Louvre%2C%201818-19%29.jpg?width=1000" alt="荒れた海に浮かぶ筏の上で、生存者たちが水平線の船に向かって布を振る場面" loading="lazy" decoding="async"><figcaption>ジェリコー《メデューズ号の筏》1818–1819年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/7c088cbc8240.webp" alt="荒れた海に浮かぶ筏の上で、生存者たちが水平線の船に向かって布を振る場面" loading="lazy" decoding="async"><figcaption>ジェリコー《メデューズ号の筏》1818–1819年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 → 詳しくは[ロマン主義の画家たち](/art/western/romantic-painters/)。
 
@@ -101,7 +101,7 @@ sources:
 
 **代表作**：クールベ《オルナンの埋葬》（オルセー美術館）。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gustave%20Courbet%20-%20A%20Burial%20at%20Ornans%20-%20Google%20Art%20Project%202.jpg?width=1000" alt="掘られた墓穴のまわりに、司祭と黒い服の村人たちが横一列に並ぶ葬儀の場面" loading="lazy" decoding="async"><figcaption>クールベ《オルナンの埋葬》1849–1850年、オルセー美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/2e4c74821508.webp" alt="掘られた墓穴のまわりに、司祭と黒い服の村人たちが横一列に並ぶ葬儀の場面" loading="lazy" decoding="async"><figcaption>クールベ《オルナンの埋葬》1849–1850年、オルセー美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ## 印象派とポスト印象派（1870〜1900年頃）
 
@@ -113,7 +113,7 @@ sources:
 
 **代表作**：モネ《印象、日の出》（1872年、パリのマルモッタン・モネ美術館）。日本では、モネ《睡蓮》（1916年、国立西洋美術館）やゴッホ《ひまわり》（SOMPO美術館）が見られる。[（国立西洋美術館）](https://www.nmwa.go.jp/jp/collection/1959-0151.html)
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Monet%20-%20Impression%2C%20Sunrise.jpg?width=1000" alt="朝もやの港に小舟が浮かび、橙色の太陽と水面の反射が短い筆触で描かれた絵" loading="lazy" decoding="async"><figcaption>モネ《印象、日の出》1872年、マルモッタン・モネ美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/133ec35a39bb.webp" alt="朝もやの港に小舟が浮かび、橙色の太陽と水面の反射が短い筆触で描かれた絵" loading="lazy" decoding="async"><figcaption>モネ《印象、日の出》1872年、マルモッタン・モネ美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 → 詳しくは[印象派の誕生](/art/western/birth-of-impressionism/)、[ポスト印象派](/art/western/post-impressionism/)。
 

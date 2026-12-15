@@ -16,7 +16,7 @@ held_in: abroad
 aliases:
   - 《音楽家たち》
 quiz: a-baroque
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Caravaggio%20-%20I%20Musici.jpg?width=1200"
+image: "/assets/art/9247168e5c53.webp"
 image_alt: "リュートを調弦する少年を中央に、角笛を持つ少年、楽譜を見る後ろ向きの少年、左端でぶどうに手を伸ばす翼のあるキューピッドが半身像で描かれている。"
 image_credit: "カラヴァッジョ《音楽家たち》1597年、メトロポリタン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

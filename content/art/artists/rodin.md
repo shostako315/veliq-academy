@@ -8,7 +8,7 @@ aliases:
   - ロダン
   - Auguste Rodin
 quiz: a-sculpture
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Jigoku%20no%20mon.jpg?width=1200"
+image: "/assets/art/a49dc8b067fb.webp"
 image_alt: "木立を背にした白い石の壁に、多くの人体の浮彫りで覆われたブロンズの大きな門がはめ込まれ、左右に立像が1体ずつ置かれている"
 image_credit: "ロダン《地獄の門》1880–90年ごろ・1917年（原型）、1930–33年（鋳造）、国立西洋美術館の前庭。Wikimedia Commons、撮影: Ocdp、CC BY-SA 3.0"
 updated: 2026-12-15

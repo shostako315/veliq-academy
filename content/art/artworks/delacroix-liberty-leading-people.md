@@ -17,7 +17,7 @@ aliases:
   - 《民衆を導く自由の女神》
   - 民衆を導く自由の女神
 quiz: a-romanticism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Delacroix%20-%20Le%2028%20Juillet.%20La%20Libert%C3%A9%20guidant%20le%20peuple.jpg?width=1200"
+image: "/assets/art/940b9908542a.webp"
 image_alt: "三色旗を掲げた女性が、銃を持つ市民たちを率いて倒れた人々の上を進む場面"
 image_credit: "ドラクロワ《民衆を導く自由の女神（1830年7月28日）》1830年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

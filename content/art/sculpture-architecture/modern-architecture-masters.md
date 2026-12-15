@@ -9,7 +9,7 @@ aliases:
   - ル・コルビュジエ
   - 国立西洋美術館本館
 quiz: a-architecture
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/National%20museum%20of%20western%20art05s3200.jpg?width=1200"
+image: "/assets/art/e3a77ac1f83b.webp"
 image_alt: "石敷きの広い前庭の奥に建つ、柱で持ち上げられた窓のない四角い箱形の建物。正面右に外階段がある"
 image_credit: "国立西洋美術館 本館（ル・コルビュジエ設計、1959年竣工）。Wikimedia Commons、撮影: 663highland、CC BY-SA 4.0"
 updated: 2026-11-03

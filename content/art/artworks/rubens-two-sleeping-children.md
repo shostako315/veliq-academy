@@ -15,7 +15,7 @@ held_in: japan
 aliases:
   - 《眠る二人の子供》
 quiz: a-baroque
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20Two%20Sleeping%20Children%20-%20Google%20Art%20Project.jpg?width=1200"
+image: "/assets/art/9e3ec5975ad5.webp"
 image_alt: "白い布にくるまれて並んで眠る、巻き毛で頬の赤い幼子2人の顔"
 image_credit: "ルーベンス《眠る二人の子供》1612–13年ごろ、国立西洋美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

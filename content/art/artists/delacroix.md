@@ -9,7 +9,7 @@ aliases:
   - Eugène Delacroix
   - Delacroix
 quiz: a-romanticism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Delacroix%20-%20Le%20Massacre%20de%20Scio.jpg?width=1200"
+image: "/assets/art/e3aa7ff8761a.webp"
 image_alt: "荒れた野に、傷ついて座り込むギリシャの男女と子どもが集まり、右では馬に乗ったトルコ兵が女性を引きずっている"
 image_credit: "ドラクロワ《キオス島の虐殺》1824年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

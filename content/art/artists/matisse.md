@@ -9,7 +9,7 @@ aliases:
   - Henri Matisse
   - Matisse
 quiz: a-20th-century
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Matisse-Woman-with-a-Hat.jpg?width=1200"
+image: "/assets/art/b043a12561f8.webp"
 image_alt: "大きな飾りの帽子をかぶった女性の半身像。顔や背景に緑・青・橙などの色が置かれている"
 image_credit: "マティス《帽子の女》1905年、サンフランシスコ近代美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

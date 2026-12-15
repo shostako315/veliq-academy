@@ -18,7 +18,7 @@ aliases:
   - 印象、日の出
   - 《印象・日の出》
 quiz: a-impressionism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%2C%20Impression%2C%20soleil%20levant.jpg?width=1200"
+image: "/assets/art/4973e0471864.webp"
 image_alt: "青灰色のもやに包まれた港に橙色の太陽が昇り、水面にその光が映っている。手前に小舟の影がある。"
 image_credit: "クロード・モネ《印象、日の出》1872年、マルモッタン・モネ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

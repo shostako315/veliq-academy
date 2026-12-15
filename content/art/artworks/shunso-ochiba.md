@@ -17,7 +17,7 @@ held_in: japan
 aliases:
   - 《落葉》
   - 菱田春草《落葉》
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Hishida%20Shuns%C5%8D%20-%20Fallen%20Leaves%20%28Eisei%20Bunko%20Museum%29%202.jpg?width=1200"
+image: "/assets/art/fafbd614123e.webp"
 image_alt: "六曲屏風の一隻。落ち葉の積もる林に、幹だけを見せる木々が奥へ薄れながら並び、左寄りに緑の杉の若木が1本立つ"
 image_credit: "菱田春草《落葉》（一隻）1909年、永青文庫。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

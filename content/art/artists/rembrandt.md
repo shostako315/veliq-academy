@@ -9,7 +9,7 @@ aliases:
   - Rembrandt van Rijn
   - Rembrandt
 quiz: a-baroque
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20van%20Rijn%20-%20Self-Portrait%20-%20Google%20Art%20Project.jpg?width=1200"
+image: "/assets/art/0cb30815b518.webp"
 image_alt: "暗い背景の前で、黒いベレー帽をかぶった年配の画家が手を組み、顔だけに光を受けてこちらを見ている"
 image_credit: "レンブラント《自画像》1659年、ワシントン・ナショナル・ギャラリー。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

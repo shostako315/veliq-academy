@@ -11,7 +11,7 @@ aliases:
   - 大和絵
   - 鳥獣戯画
   - 源氏物語絵巻
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Genji%20emaki%20SUZUMUSHI.JPG?width=1200"
+image: "/assets/art/82c4d69880b7.webp"
 image_alt: "絵巻の一場面。屋根を取り払って斜め上から見下ろした御殿の縁側に、黒い装束の貴族たちが並んで座り、奥に緑の御簾が下がる"
 image_credit: "《源氏物語絵巻》鈴虫、12世紀、五島美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

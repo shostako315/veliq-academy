@@ -16,7 +16,7 @@ aliases:
   - 《海の幸》
   - 青木繁の海の幸
 quiz: a-modern-yoga
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Gift%20of%20the%20Sea%20by%20Aoki%20Shigeru.jpg?width=1200"
+image: "/assets/art/4510ea29d4c4.webp"
 image_alt: "大きな鮫を担いで浜を歩く裸の漁師たちの列"
 image_credit: "青木繁《海の幸》1904年、石橋財団アーティゾン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

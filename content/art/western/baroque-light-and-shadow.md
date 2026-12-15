@@ -78,7 +78,7 @@ sources:
 
 プラド美術館の記録では、王室コレクションに属し、1700年のアルカサルの目録に番号286で記される。題名は目録ごとに異なり、1794年「フェリペ4世の家族と呼ばれる絵」、1857年の王立美術館目録で「ラス・メニーナスと呼ばれる絵」。中央に王女マルガリータ、両脇に女官マリア・アグスティーナ・サルミエントとイサベル・デ・ベラスコ、後ろに女官長マルセラ・デ・ウリョーアと護衛役、手前右に小人のマリ・バルボラとマスティフ犬をつつくニコラシート・ペルトゥサート、奥の戸口に侍従ホセ・ニエト、鏡にフェリペ4世と王妃マリアナ、左にカンヴァスに向かうベラスケス自身。1724年のパロミーノは場面をアルカサルの「王子の間」とした。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Las%20Meninas%2001.jpg?width=1000" alt="中央に王女と侍女たち、左に大きなカンヴァスに向かう画家、奥の鏡に国王夫妻が映る室内" loading="lazy" decoding="async"><figcaption>ベラスケス《ラス・メニーナス》1656年、プラド美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/67e65c24d2e2.webp" alt="中央に王女と侍女たち、左に大きなカンヴァスに向かう画家、奥の鏡に国王夫妻が映る室内" loading="lazy" decoding="async"><figcaption>ベラスケス《ラス・メニーナス》1656年、プラド美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ### 《夜警》
 

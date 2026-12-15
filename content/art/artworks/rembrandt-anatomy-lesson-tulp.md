@@ -18,7 +18,7 @@ aliases:
   - テュルプ博士の解剖学講義
   - 《トゥルプ博士の解剖学講義》
 quiz: a-baroque
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20-%20The%20Anatomy%20Lesson%20of%20Dr%20Nicolaes%20Tulp.jpg?width=1200"
+image: "/assets/art/fc6494509d5d.webp"
 image_alt: "解剖台の遺体の腕を示して説明する医師と、身を乗り出して見る7人の男たち"
 image_credit: "レンブラント《テュルプ博士の解剖学講義》1632年、マウリッツハイス美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

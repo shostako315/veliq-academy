@@ -19,7 +19,7 @@ aliases:
   - 紅白梅図屏風
   - 《紅白梅図》
 quiz: a-rinpa-kano
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Ogata%20Korin%20-%20RED%20AND%20WHITE%20PLUM%20BLOSSOMS%20%28National%20Treasure%29%20-%20Google%20Art%20Project.jpg?width=1200"
+image: "/assets/art/68db1a7540e2.webp"
 image_alt: "金地の二曲一双屏風の中央に渦を巻く流水、右に紅梅、左に白梅"
 image_credit: "尾形光琳《紅白梅図屏風》18世紀、MOA美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

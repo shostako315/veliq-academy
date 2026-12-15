@@ -16,7 +16,7 @@ held_in: abroad
 aliases:
   - 《グランド・オダリスク》
   - グランド・オダリスク
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Auguste%20Dominique%20Ingres%2C%20La%20Grande%20Odalisque%2C%201814.jpg?width=1200"
+image: "/assets/art/1c3fcbc0575e.webp"
 image_alt: "青い垂れ幕の前の寝台に、頭に布を巻いた裸の女性が背中を見せて横たわり、肩越しに振り向く。手に孔雀の羽の扇を持つ"
 image_credit: "アングル《グランド・オダリスク》1814年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

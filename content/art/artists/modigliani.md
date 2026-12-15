@@ -10,7 +10,7 @@ aliases:
   - Amedeo Modigliani
   - Modigliani
 quiz: a-20th-century
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Amedeo%20Modigliani%20025.jpg?width=1200"
+image: "/assets/art/1fc1bb2190b9.webp"
 image_alt: "赤茶の髪を結い上げ、黄色いセーターを着た首の長い女性が、椅子に腰かけて首をかしげている。目は瞳のない青で塗られている"
 image_credit: "モディリアーニ《ジャンヌ・エビュテルヌの肖像》1919年、グッゲンハイム美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

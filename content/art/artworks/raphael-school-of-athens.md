@@ -15,7 +15,7 @@ aliases:
   - 《アテネの学堂》
   - アテネの学堂
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/%22The%20School%20of%20Athens%22%20by%20Raffaello%20Sanzio%20da%20Urbino.jpg?width=1200"
+image: "/assets/art/a01f7e4369ca.webp"
 image_alt: "アーチの連なる大きな建物の中に古代の哲学者たちが集まり、中央にプラトンとアリストテレスが並んで立っている。"
 image_credit: "ラファエロ《アテネの学堂》1508〜1511年、ヴァチカン美術館（署名の間）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

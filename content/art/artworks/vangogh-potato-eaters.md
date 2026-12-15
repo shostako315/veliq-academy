@@ -18,7 +18,7 @@ aliases:
   - ジャガイモを食べる人々
   - 《馬鈴薯を食べる人々》
 quiz: a-post-impressionism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/De%20aardappeleters%20-%20s0005V1962%20-%20Van%20Gogh%20Museum.jpg?width=1200"
+image: "/assets/art/953f8cda3557.webp"
 image_alt: "ランプの下で食卓を囲み、ジャガイモを分け合う5人の農民"
 image_credit: "ゴッホ《ジャガイモを食べる人々》1885年、ファン・ゴッホ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

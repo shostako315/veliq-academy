@@ -17,7 +17,7 @@ aliases:
   - 《浅草田甫酉の町詣》
   - 浅草田甫酉の町詣
 quiz: a-ukiyoe
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Hiroshige%2C%20Asakusa%20ricefields%20and%20torinomachi%20festival%2C%201857.jpg?width=1200"
+image: "/assets/art/be150e3c964a.webp"
 image_alt: "格子窓の縁に座って外を見る白い猫と、窓の向こうの田んぼ、遠くの富士山と行列"
 image_credit: "歌川広重《名所江戸百景　浅草田甫酉の町詣》1857年、大判錦絵。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-24

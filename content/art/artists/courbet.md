@@ -8,7 +8,7 @@ aliases:
   - ギュスターヴ・クールベ
   - ギュスターブ・クールベ
   - Gustave Courbet
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Gustave%20Courbet%20-%20A%20Burial%20at%20Ornans%20-%20Google%20Art%20Project%202.jpg?width=1200"
+image: "/assets/art/2e4c74821508.webp"
 image_alt: "掘られた墓穴のまわりに、司祭、十字架を掲げる侍者、黒い喪服の村人たちが横一列に並び、手前に白い犬がいる"
 image_credit: "クールベ《オルナンの埋葬》1849–50年、オルセー美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

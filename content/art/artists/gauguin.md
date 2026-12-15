@@ -9,7 +9,7 @@ aliases:
   - Paul Gauguin
   - Gauguin
 quiz: a-post-impressionism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Gauguin%20Il%20Cristo%20giallo.jpg?width=1200"
+image: "/assets/art/0ffbb95b8ed8.webp"
 image_alt: "黄色く色づいた丘の畑を背に、黄色い肌の十字架のキリスト。足もとにブルターニュの白い頭巾の女性3人が座っている"
 image_credit: "ゴーギャン《黄色いキリスト》1889年、バッファローAKG美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03

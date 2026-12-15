@@ -16,7 +16,7 @@ held_in: japan
 aliases:
   - 《樹花鳥獣図屏風》
   - 樹花鳥獣図屏風
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Ito-Jakuchu-Juka-choujuzu-byoubu%EF%BD%B0Zu.jpg?width=1200"
+image: "/assets/art/6daf14ef3649.webp"
 image_alt: "升目で埋めた画面の中央に白い象、まわりに獣や鳥が集まる屏風の一隻"
 image_credit: "伊藤若冲《樹花鳥獣図屏風》（一隻）18世紀、静岡県立美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

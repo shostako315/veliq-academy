@@ -8,7 +8,7 @@ aliases:
   - 国芳
   - Utagawa Kuniyoshi
 quiz: a-ukiyoe
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Tametomo%20rescued%20from%20the%20sea-momster%20by%20tengu.jpg?width=1200"
+image: "/assets/art/8c56ac674d20.webp"
 image_alt: "三枚続きの画面を横切る巨大な鰐鮫と荒波。波間の小舟の人々を、薄く描かれた烏天狗たちが助けている"
 image_credit: "歌川国芳《讃岐院眷属をして為朝をすくふ図》江戸時代・19世紀、大判錦絵3枚続き。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

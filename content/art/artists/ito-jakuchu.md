@@ -8,7 +8,7 @@ aliases:
   - 若冲
   - Itō Jakuchū
   - Ito Jakuchu
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/It%C5%8D%20Jakuch%C5%AB%20-%20Rooster%20and%20Hen%20with%20Hydrangeas%20%28Colorful%20Realm%20of%20Living%20Beings%29.jpg?width=1200"
+image: "/assets/art/c6bcfda3623a.webp"
 image_alt: "青と白の紫陽花が咲く下で、黒い尾を高く上げた雄鶏が首を下げ、茶色の雌鶏と向き合う。足もとにつつじなどの花"
 image_credit: "伊藤若冲《動植綵絵》のうち〈紫陽花双鶏図〉、1757–66年、皇居三の丸尚蔵館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

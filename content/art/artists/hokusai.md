@@ -9,7 +9,7 @@ aliases:
   - Katsushika Hokusai
   - Hokusai
 quiz: a-ukiyoe
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kajikazawa%20in%20Kai%20Province%20%28Koshu%20Kajikazawa%29.jpg?width=1200"
+image: "/assets/art/c92b881ee6cd.webp"
 image_alt: "荒波に突き出た岩の上で、漁師が身をかがめて綱を引き、そばに子どもが座る。波の向こうに富士山が輪郭だけで浮かぶ、藍色を主にした版画"
 image_credit: "葛飾北斎《冨嶽三十六景 甲州石班沢》1830年代初め、大判錦絵。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03

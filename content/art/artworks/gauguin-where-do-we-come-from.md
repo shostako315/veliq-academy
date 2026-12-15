@@ -18,7 +18,7 @@ aliases:
   - 我々はどこから来たのか 我々は何者か 我々はどこへ行くのか
   - 《我々はどこから来たのか》
 quiz: a-post-impressionism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Gauguin%20-%20D%27ou%20venons-nous.jpg?width=1200"
+image: "/assets/art/557a36c1114a.webp"
 image_alt: "横長の画面の右に赤ん坊、中央に果実を取る人、左に老女が描かれたタヒチの群像"
 image_credit: "ゴーギャン《我々はどこから来たのか　我々は何者か　我々はどこへ行くのか》1897–1898年、ボストン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

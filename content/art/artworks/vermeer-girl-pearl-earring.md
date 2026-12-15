@@ -17,7 +17,7 @@ aliases:
   - 《真珠の耳飾りの少女》
   - 真珠の耳飾りの少女
 quiz: a-baroque
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/1665%20Girl%20with%20a%20Pearl%20Earring.jpg?width=1200"
+image: "/assets/art/8ba0eedbda75.webp"
 image_alt: "暗い背景の前で、青と黄のターバンを巻いた少女が肩越しにこちらを振り向く。耳に大きな真珠が光る"
 image_credit: "フェルメール《真珠の耳飾りの少女》1665年ごろ、マウリッツハイス美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

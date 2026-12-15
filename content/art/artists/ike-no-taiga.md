@@ -7,7 +7,7 @@ aliases:
   - 池大雅
   - 池野大雅
   - Ike no Taiga
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Roukaku%20Sansui%20Zu.jpg?width=1200"
+image: "/assets/art/40d9db23d2c3.webp"
 image_alt: "金地の六曲屏風。中央の楼閣に人々が集い、まわりを岩山と木々が囲む。岸辺や山道に小さな人物が点々と描かれている"
 image_credit: "池大雅《楼閣山水図屏風》（一隻）江戸時代、東京国立博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

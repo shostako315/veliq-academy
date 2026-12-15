@@ -7,7 +7,7 @@ aliases:
   - アンリ・ルソー
   - ドゥアニエ・ルソー
   - Henri Rousseau
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Rousseau%20-%20Le%20R%C3%AAve%20-%20Google%20Art%20Project.jpg?width=1200"
+image: "/assets/art/9ed6256a2f9a.webp"
 image_alt: "月の出た密林で、左の長椅子に裸の女性が横たわり、大きな蓮の花と葉の間からライオン2頭がこちらを見ている。中央に笛を吹く人が立つ"
 image_credit: "アンリ・ルソー《夢》1910年、ニューヨーク近代美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

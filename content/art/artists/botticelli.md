@@ -10,7 +10,7 @@ aliases:
   - Sandro Botticelli
   - Botticelli
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Botticelli%20-%20Adoration%20of%20the%20Magi%20%28Zanobi%20Altar%29%20-%20Uffizi.jpg?width=1200"
+image: "/assets/art/df540ad9bc01.webp"
 image_alt: "崩れた石の建物の下、高い所に聖母子が座り、前に東方の三博士がひざまずく。左右に色とりどりの衣の人々が並び、右端の黄色い衣の男がこちらを向く"
 image_credit: "ボッティチェリ《東方三博士の礼拝》1475年頃、ウフィツィ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03

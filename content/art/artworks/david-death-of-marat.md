@@ -17,7 +17,7 @@ aliases:
   - 《マラーの死》
   - マラーの死
   - 《暗殺されたマラー》
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques-Louis%20David%20-%20La%20Mort%20de%20Marat.jpg?width=1200"
+image: "/assets/art/e232eda6d066.webp"
 image_alt: "浴槽の中で、頭に白い布を巻いた男が胸に傷を負ってこと切れている。垂れた右手にペン、左手に手紙、手前の木箱にインク壺と紙"
 image_credit: "ダヴィッド《マラーの死》1793年、ベルギー王立美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

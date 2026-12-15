@@ -12,7 +12,7 @@ size: 'Pair of six-panel screens'
 collection: 'Mitsui Memorial Museum'
 collection_url: https://www.mitsui-museum.jp/collection/collection.html
 designation: 'National Treasure (designated 29 March 1952)'
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Okyo%20Pines%20right.jpg?width=1200"
+image: "/assets/art/2f45f374b52b.webp"
 image_alt: "A six-panel screen with a snow-covered pine trunk and branches in ink on a ground brushed with gold"
 image_credit: "Maruyama Ōkyo, Pine Trees in Snow (right screen), Edo period, Mitsui Memorial Museum. Wikimedia Commons, public domain"
 updated: 2026-11-18

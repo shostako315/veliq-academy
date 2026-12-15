@@ -8,7 +8,7 @@ aliases:
   - ポスト印象派
   - 点描
 quiz: a-post-impressionism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Sunday%20on%20La%20Grande%20Jatte%2C%20Georges%20Seurat%2C%201884.jpg?width=1200"
+image: "/assets/art/7a41efafdd79.webp"
 image_alt: "川辺の草地に、日傘を差した女性や座って休む人々が点描で描かれた絵"
 image_credit: "スーラ《グランド・ジャット島の日曜日の午後》1884–1886年、シカゴ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
@@ -100,7 +100,7 @@ SOMPO美術館の記録では、1888年のカンヴァスに油彩で、1888年1
 
 アルル、エクス、タヒチという「パリから離れた場所」が作品を決めている。ゴーギャンは2度目のタヒチ滞在中の1897年に《我々はどこから来たのか》を描いた。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Gauguin%20-%20D%27ou%20venons-nous.jpg?width=1000" alt="横長の画面の右に赤ん坊、中央に果実を取る人、左に老女が描かれたタヒチの群像" loading="lazy" decoding="async"><figcaption>ゴーギャン《我々はどこから来たのか　我々は何者か　我々はどこへ行くのか》1897年、ボストン美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/557a36c1114a.webp" alt="横長の画面の右に赤ん坊、中央に果実を取る人、左に老女が描かれたタヒチの群像" loading="lazy" decoding="async"><figcaption>ゴーギャン《我々はどこから来たのか　我々は何者か　我々はどこへ行くのか》1897年、ボストン美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ## どこで見られるか
 

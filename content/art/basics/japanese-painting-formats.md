@@ -6,7 +6,7 @@ section: basics
 order: 6
 summary: 日本の絵は、屏風・襖・掛軸・絵巻・画帖という形式に仕立てられ、説明札には「紙本墨画」「六曲一双」のように、素材と技法、形式と数が書かれている。
 aliases: ["屏風", "襖絵", "掛軸", "画帖", "紙本", "絹本", "金地", "落款", "六曲一双", "表装"]
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Genji%20emaki%20Yadorigi.JPG?width=1200"
+image: "/assets/art/059bd3cef451.webp"
 image_alt: "絵巻の一場面。屋根を取り払って斜め上から見下ろした御殿の一室に、貴族の男女が座っている。左半分は絵の具が落ちて地の色が見える"
 image_credit: "《源氏物語絵巻》宿木、12世紀、徳川美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

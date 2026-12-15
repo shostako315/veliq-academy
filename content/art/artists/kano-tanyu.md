@@ -9,7 +9,7 @@ aliases:
   - Kanō Tan'yū
   - Kano Tanyu
 quiz: a-rinpa-kano
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Arbre%20de%20bambou%20et%20prune%20dans%20la%20neige%20par%20Kan%C5%8D%20Tanny%C5%AB.jpg?width=1200"
+image: "/assets/art/6710254a267d.webp"
 image_alt: "金泥を引いた襖4面。右から雪をかぶった梅の老木が枝を大きく左へ伸ばし、広い余白の中を小鳥が1羽飛ぶ"
 image_credit: "狩野探幽《雪中梅竹鳥図》1634年、名古屋城総合事務所。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
