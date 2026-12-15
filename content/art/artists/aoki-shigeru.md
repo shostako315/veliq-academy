@@ -7,6 +7,9 @@ aliases:
   - 青木繁
   - Aoki Shigeru
 quiz: a-modern-yoga
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Paradise%20under%20the%20Sea%20by%20Aoki%20Shigeru.jpg?width=1200"
+image_alt: "縦に長い画面。木の上に腰掛けた若い男を、下から2人の女性が見上げている。左の女性は赤い衣、右の女性は白い衣で、壺を抱えている"
+image_credit: "青木繁《わだつみのいろこの宮》1907年、アーティゾン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「青木繁」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典・20世紀日本人名事典ほか） https://kotobank.jp/word/%E9%9D%92%E6%9C%A8%E7%B9%81-14293 閲覧日 2026-12-15'

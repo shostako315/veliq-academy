@@ -7,6 +7,9 @@ aliases:
   - 下村観山
   - 観山
   - Shimomura Kanzan
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Yoroboshi%20by%20Shimomura%20Kazan.jpg?width=1200"
+image_alt: "金地の屏風。画面いっぱいに枝を広げた梅の木に白い花が咲き、幹のそばに杖を持った人物が立って手を合わせている"
+image_credit: "下村観山《弱法師》（部分）1915年、東京国立博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「下村観山」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典・20世紀日本人名事典ほか） https://kotobank.jp/word/%E4%B8%8B%E6%9D%91%E8%A6%B3%E5%B1%B1-18249 閲覧日 2026-12-15'

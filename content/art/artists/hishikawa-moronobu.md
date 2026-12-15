@@ -8,6 +8,9 @@ aliases:
   - 師宣
   - Hishikawa Moronobu
 quiz: a-ukiyoe
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Beauty%20looking%20back.jpg?width=1200"
+image_alt: "無地の背景に、赤い地に花の丸模様の着物を着た女性が一人立ち、歩みを止めて肩越しに後ろを振り返っている"
+image_credit: "菱川師宣《見返り美人図》17世紀、東京国立博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「菱川師宣」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典・山川 日本史小辞典ほか） https://kotobank.jp/word/%E8%8F%B1%E5%B7%9D%E5%B8%AB%E5%AE%A3-119634 閲覧日 2026-12-15'

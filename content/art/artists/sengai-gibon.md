@@ -8,6 +8,9 @@ aliases:
   - 仙厓
   - Sengai Gibon
   - Sengai
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/%E4%BB%99%E5%8E%93%E7%BE%A9%E6%A2%B5%E3%80%8A%E5%9D%90%E7%A6%85%E8%9B%99%E7%94%BB%E8%B3%9B%E3%80%8B19%E4%B8%96%E7%B4%80%E3%80%81%E6%B1%9F%E6%88%B8%E6%99%82%E4%BB%A3%E3%80%81%E5%87%BA%E5%85%89%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%80%81%E6%9D%B1%E4%BA%AC.jpg?width=1200"
+image_alt: "数本の墨の線で描いた、笑ったような顔の蛙が座っている。左に賛の文字が書かれている"
+image_credit: "仙厓義梵《坐禅蛙画賛》19世紀、出光美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「仙厓」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典） https://kotobank.jp/word/%E4%BB%99%E5%8E%93-88029 閲覧日 2026-12-15'

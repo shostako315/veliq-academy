@@ -10,6 +10,9 @@ aliases:
   - 三代豊国
   - Utagawa Kunisada
 quiz: a-ukiyoe
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Memorial%20Portrait%20of%20Hiroshige%2C%20by%20Kunisada.jpg?width=1200"
+image_alt: "頭を剃った年配の男性が、青い着物に格子柄の衣を重ねて座っている。上の余白に追悼の文が書かれている"
+image_credit: "歌川国貞（三代豊国）《歌川広重の死絵》1858年。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「歌川国貞」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典・百科事典マイペディアほか） https://kotobank.jp/word/%E6%AD%8C%E5%B7%9D%E5%9B%BD%E8%B2%9E-34703 閲覧日 2026-12-15'

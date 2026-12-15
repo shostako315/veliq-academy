@@ -9,6 +9,9 @@ aliases:
   - 狂斎
   - Kawanabe Kyōsai
   - Kawanabe Kyosai
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9C%A8%E3%81%AB%E9%B4%89%E5%9B%B3-Crow%20on%20a%20Branch%20MET%20DP211814.jpg?width=1200"
+image_alt: "墨で描いた鴉が枯れ木の幹に止まり、首を曲げて羽をつくろっている。上に赤い実のついた枝が見える"
+image_credit: "河鍋暁斎《木に鴉図》メトロポリタン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「河鍋暁斎」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典・日本人名大辞典+Plusほか） https://kotobank.jp/word/%E6%B2%B3%E9%8D%8B%E6%9A%81%E6%96%8E-15933 閲覧日 2026-12-15'

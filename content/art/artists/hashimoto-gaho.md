@@ -8,6 +8,9 @@ aliases:
   - 雅邦
   - Hashimoto Gahō
   - Hashimoto Gaho
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%A9%8B%E6%9C%AC%E9%9B%85%E9%82%A6%E3%80%8A%E9%BE%8D%E8%99%8E%E5%9B%B3%E5%B1%8F%E9%A2%A8%E3%80%8B1895%EF%BC%88%E6%98%8E%E6%B2%BB28%EF%BC%89%E5%B9%B4%E3%80%81%E9%9D%99%E5%98%89%E5%A0%82%E6%96%87%E5%BA%AB%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%80%81%E6%9D%B1%E4%BA%AC.jpg?width=1200"
+image_alt: "屏風の画面。風になびく竹と岩のあいだに2頭の虎がいて、1頭は岩の上で右の雲のほうを向いて吠えている"
+image_credit: "橋本雅邦《龍虎図屏風》（虎の隻）1895年、静嘉堂文庫美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「橋本雅邦」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典・百科事典マイペディアほか） https://kotobank.jp/word/%E6%A9%8B%E6%9C%AC%E9%9B%85%E9%82%A6-14714 閲覧日 2026-12-15'

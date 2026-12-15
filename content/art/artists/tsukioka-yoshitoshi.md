@@ -9,6 +9,9 @@ aliases:
   - 大蘇芳年
   - Tsukioka Yoshitoshi
 quiz: a-ukiyoe
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/NDL-DC%201301408%2002-Tsukioka%20Yoshitoshi-%E8%97%A4%E5%8E%9F%E4%BF%9D%E6%98%8C%E6%9C%88%E4%B8%8B%E5%BC%84%E7%AC%9B%E5%9B%B3-%E6%98%8E%E6%B2%BB16-crd.jpg?width=1200"
+image_alt: "風になびくすすきの野で、烏帽子に黄色の衣の男が横笛を吹いて歩いている。右下に、後ろから忍び寄る人物の一部が見える"
+image_credit: "月岡芳年《藤原保昌月下弄笛図》1883年（三枚続のうち1枚）、国立国会図書館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「月岡芳年」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典・日本人名大辞典+Plusほか） https://kotobank.jp/word/%E6%9C%88%E5%B2%A1%E8%8A%B3%E5%B9%B4-19147 閲覧日 2026-12-15'

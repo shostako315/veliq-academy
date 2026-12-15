@@ -8,6 +8,9 @@ aliases:
   - Asai Chū
   - Asai Chu
 quiz: a-modern-yoga
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Asai%20Chu%20-%20Harvest.jpg?width=1200"
+image_alt: "秋の田。積み上げた稲わらの前で、3人の農民が稲を扱う作業をしている。右手前に籠が置かれている"
+image_credit: "浅井忠《収穫》1890年、東京藝術大学。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「浅井忠」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典・20世紀日本人名事典ほか） https://kotobank.jp/word/%E6%B5%85%E4%BA%95%E5%BF%A0-14514 閲覧日 2026-12-15'

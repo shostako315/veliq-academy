@@ -9,6 +9,9 @@ aliases:
   - 白隠禅師
   - Hakuin Ekaku
   - Hakuin
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Hakuin%20Ekaku%20-%20Portrait%20of%20Daruma%20-%202015.500.9.3%20-%20Metropolitan%20Museum%20of%20Art.jpg?width=1200"
+image_alt: "掛軸。太い墨の線で描いた達磨の半身像。大きな目を見開き、ひげを生やしている。上に賛の文字がある"
+image_credit: "白隠慧鶴《達磨図》メトロポリタン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「白隠」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典・百科事典マイペディアほか） https://kotobank.jp/word/%E7%99%BD%E9%9A%A0-113624 閲覧日 2026-12-15'

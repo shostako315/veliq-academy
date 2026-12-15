@@ -9,6 +9,9 @@ aliases:
   - 鈴木春重
   - Shiba Kōkan
   - Shiba Kokan
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Shiba%20K%C5%8Dkan%20-%20Mimegurinokei.jpg?width=1200"
+image_alt: "川に沿って土手の道が奥へのびる風景。土手を人が歩き、川には小舟が浮かぶ。遠近法で奥行きが描かれている"
+image_credit: "司馬江漢《三囲景図》1783年。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「司馬江漢」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典・百科事典マイペディアほか） https://kotobank.jp/word/%E5%8F%B8%E9%A6%AC%E6%B1%9F%E6%BC%A2-18419 閲覧日 2026-12-15'

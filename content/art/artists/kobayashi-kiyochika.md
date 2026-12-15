@@ -8,6 +8,9 @@ aliases:
   - 清親
   - Kobayashi Kiyochika
 quiz: a-ukiyoe
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kobayashi%20Kiyochika%20%281876%29%20View%20of%20Tokyo%27s%20Shin-Ohashi%20bridge%20in%20Rain.jpg?width=1200"
+image_alt: "雨の川に長い木の橋が架かり、水面に橋と舟の影が映る。右手前の岸を、蛇の目傘をさした女性が歩いている"
+image_credit: "小林清親《東京新大橋雨中図》1876年。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「小林清親」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典・日本人名大辞典+Plusほか） https://kotobank.jp/word/%E5%B0%8F%E6%9E%97%E6%B8%85%E8%A6%AA-16263 閲覧日 2026-12-15'

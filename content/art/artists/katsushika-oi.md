@@ -10,6 +10,9 @@ aliases:
   - Katsushika Ōi
   - Katsushika Oi
 quiz: a-ukiyoe
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Yoshiwara%20K%C5%8Dshisakinozu.jpg?width=1200"
+image_alt: "夜の妓楼。格子の奥の明るい座敷に遊女たちが並び、手前の暗がりに立つ人々が影になっている。足もとに提灯の明かりが落ちている"
+image_credit: "葛飾応為《吉原格子先之図》太田記念美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「葛飾応為」（日本人名大辞典+Plus） https://kotobank.jp/word/%E8%91%9B%E9%A3%BE%E5%BF%9C%E7%82%BA-1065616 閲覧日 2026-12-15'

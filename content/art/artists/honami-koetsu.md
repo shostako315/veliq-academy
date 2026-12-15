@@ -9,6 +9,9 @@ aliases:
   - Hon'ami Kōetsu
   - Honami Koetsu
 quiz: a-rinpa-kano
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Anthology%20with%20Cranes%20II.png?width=1200"
+image_alt: "横に長い巻物の一部。金銀泥で描いた鶴の群れが左右に連なり、その上に和歌が墨で散らし書きされている"
+image_credit: "本阿弥光悦書・俵屋宗達下絵《鶴下絵三十六歌仙和歌巻》（部分）17世紀、京都国立博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「本阿弥光悦」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典・山川 日本史小辞典ほか） https://kotobank.jp/word/%E6%9C%AC%E9%98%BF%E5%BC%A5%E5%85%89%E6%82%A6-15008 閲覧日 2026-12-15'

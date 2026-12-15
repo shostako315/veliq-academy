@@ -7,6 +7,9 @@ aliases:
   - 藤島武二
   - Fujishima Takeji
 quiz: a-modern-yoga
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Fujishima%20Takeji%20-%20Black%20Fan%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "白いベールをかぶった女性の半身像。黒い扇を胸の前に広げて持ち、こちらを見ている。白い衣は大きな筆づかいで描かれている"
+image_credit: "藤島武二《黒扇》1908–09年、アーティゾン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「藤島武二」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典・20世紀日本人名事典ほか） https://kotobank.jp/word/%E8%97%A4%E5%B3%B6%E6%AD%A6%E4%BA%8C-15185 閲覧日 2026-12-15'

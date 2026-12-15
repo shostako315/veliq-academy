@@ -8,6 +8,9 @@ aliases:
   - 芳崖
   - Kanō Hōgai
   - Kano Hogai
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kan%C5%8D%20H%C5%8Dgai%20-%20Hibo%20kannon%20%28Avalokitesvara%20as%20a%20Merciful%20Mother%29.jpg?width=1200"
+image_alt: "縦に長い金色の画面。雲の上に立つ観音が、手に持つ水瓶から水を注ぎ、その下の透明な球の中に赤子がいる"
+image_credit: "狩野芳崖《悲母観音》1888年、東京藝術大学。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「狩野芳崖」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典・山川 日本史小辞典ほか） https://kotobank.jp/word/%E7%8B%A9%E9%87%8E%E8%8A%B3%E5%B4%96-15791 閲覧日 2026-12-15'
