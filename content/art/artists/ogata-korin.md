@@ -9,9 +9,9 @@ aliases:
   - Ogata Kōrin
   - Ogata Korin
 quiz: a-rinpa-kano
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Ogata%20Korin%20-%20RED%20AND%20WHITE%20PLUM%20BLOSSOMS%20%28National%20Treasure%29%20-%20Google%20Art%20Project.jpg?width=1200"
-image_alt: "金地の二曲一双屏風の中央に渦を巻く流水、右に紅梅、左に白梅"
-image_credit: "尾形光琳《紅白梅図屏風》18世紀、MOA美術館。Wikimedia Commons、パブリックドメイン"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%85%AB%E6%A9%8B%E5%9B%B3%E5%B1%8F%E9%A2%A8%20-Irises%20at%20Yatsuhashi%20%28Eight%20Bridges%29%20MET%20DT230.jpg?width=1200"
+image_alt: "金地の六曲屏風。群青の花をつけた燕子花の群れを、折れ曲がりながら続く板橋が斜めに横切る"
+image_credit: "尾形光琳《八橋図屏風》（一隻）1709年以後、メトロポリタン美術館。Wikimedia Commons、パブリックドメイン（CC0）"
 updated: 2026-11-03
 sources:
   - 'コトバンク「尾形光琳」（日本大百科全書ほか） https://kotobank.jp/word/尾形光琳 閲覧日 2026-11-03'

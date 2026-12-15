@@ -9,6 +9,9 @@ aliases:
   - Hasegawa Tōhaku
   - Hasegawa Tohaku
 quiz: a-sesshu
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/TOHAKU-Maple-plants.jpg?width=1200"
+image_alt: "金地の4面に、太い楓の幹が斜めに伸び、赤や緑の葉の下に萩や菊などの秋草が茂る"
+image_credit: "長谷川等伯《楓図》1593年ごろ、智積院（京都）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「長谷川等伯」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典ほか） https://kotobank.jp/word/%E9%95%B7%E8%B0%B7%E5%B7%9D%E7%AD%89%E4%BC%AF-114521 閲覧日 2026-12-15'

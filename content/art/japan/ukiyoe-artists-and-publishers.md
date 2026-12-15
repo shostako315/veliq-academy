@@ -9,6 +9,9 @@ aliases:
   - 錦絵
   - 大首絵
 quiz: a-ukiyoe
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Uwaki%20no%20s%C5%8D%20LCCN2009615034.jpg?width=1200"
+image_alt: "浴衣をはおった女性が手ぬぐいを手に、肩越しに振り向く半身像。背景は無地"
+image_credit: "喜多川歌麿《婦人相学十躰 浮気之相》1792–93年ごろ、大判錦絵、米国議会図書館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - 'コトバンク「鈴木春信」（日本大百科全書ほか） https://kotobank.jp/word/%E9%88%B4%E6%9C%A8%E6%98%A5%E4%BF%A1-83851 閲覧日 2026-11-03'

@@ -7,6 +7,9 @@ aliases:
   - 鈴木春信
   - Suzuki Harunobu
 quiz: a-ukiyoe
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/MET%20DP116432.jpg?width=1200"
+image_alt: "雪の積もった柳の下で、黒い着物の男と白い着物の女が1本の傘に入り、寄り添って歩く版画"
+image_credit: "鈴木春信《雪中相合傘》1760年代後半、中判錦絵、メトロポリタン美術館。Wikimedia Commons、パブリックドメイン（CC0）"
 updated: 2026-12-15
 sources:
   - 'コトバンク「鈴木春信」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典ほか） https://kotobank.jp/word/%E9%88%B4%E6%9C%A8%E6%98%A5%E4%BF%A1-83851 閲覧日 2026-12-15'

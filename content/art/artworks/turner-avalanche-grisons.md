@@ -16,6 +16,9 @@ aliases:
   - 《グリゾン州の雪崩》
   - 《雪崩に破壊される小屋》
 quiz: a-romanticism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Mallord%20William%20Turner%20%281775-1851%29%20-%20The%20Fall%20of%20an%20Avalanche%20in%20the%20Grisons%20-%20N00489%20-%20National%20Gallery.jpg?width=1200"
+image_alt: "暗い雲と雪煙の下、斜面を落ちてきた巨大な岩が、もみの木立のあいだの小屋を押しつぶしている"
+image_credit: "ターナー《グリゾン州の雪崩》1810年、テート。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-24
 sources:
   - 'テート「Joseph Mallord William Turner, The Mer de Glace and Valley of Chamonix」（J.M.W. Turner: Sketchbooks, Drawings and Watercolours） https://www.tate.org.uk/art/research-publications/jmw-turner/joseph-mallord-william-turner-the-mer-de-glace-and-valley-of-chamonix-r1148456 閲覧日 2026-11-24'

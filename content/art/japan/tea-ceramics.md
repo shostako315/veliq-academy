@@ -11,6 +11,9 @@ aliases:
   - 織部焼
   - 曜変天目
 quiz: a-chatou
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Y%C5%8Dhen%20Tenmoku%20%28Seikad%C5%8D%20Bunko%20Art%20Museum%29.jpg?width=1200"
+image_alt: "黒い釉の茶碗を真上から見た写真。内側一面に、青く光る輪に囲まれた丸い斑文が散っている"
+image_credit: "曜変天目（稲葉天目）南宋時代、静嘉堂文庫美術館。写真は『世界陶磁全集』第10巻（1955年）より。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - '樂焼 RAKU WARE「歴史」「樂焼の名称」 https://raku-yaki.or.jp/history/index.html https://www.raku-yaki.or.jp/history/essense.html 閲覧日 2026-11-03'

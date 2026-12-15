@@ -6,6 +6,9 @@ section: basics
 order: 4
 summary: 絵の具は色のもとになる顔料と、それをつなぐ展色材からできていて、展色材が卵黄ならテンペラ、油なら油彩、水に溶けるゴムなら水彩になる。
 aliases: ["絵の技法", "技法と素材", "支持体", "展色材", "水彩", "グワッシュ", "インパスト", "グレーズ"]
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Blue%20Rigi%20painting.jpg?width=1200"
+image_alt: "朝もやの湖の向こうに青い山がうっすらと立ち、空は淡い黄色から青へ移る。手前の水面に水鳥と小舟"
+image_credit: "ターナー《青いリギ山、日の出》1842年、水彩、テート。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - "The National Gallery, London, Glossary「Tempera」（絵の具は顔料と展色材からなること、卵黄を使うエッグ・テンペラ、古代からの使用、初期イタリア絵画、15世紀末の油彩との併用、1500年以後に減ったこと）. https://www.nationalgallery.org.uk/paintings/glossary/tempera（閲覧日 2026-12-15）"

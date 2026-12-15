@@ -8,6 +8,9 @@ aliases:
   - ゲーンズバラ
   - トマス・ゲインズバラ
   - Thomas Gainsborough
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Gainsborough%20-%20Mr%20and%20Mrs%20Andrews.jpg?width=1200"
+image_alt: "左の樫の木の下に、銃を抱えて立つ夫と青いドレスで腰かける妻、足もとに犬。右には麦束の並ぶ畑と丘が広がる"
+image_credit: "ゲインズバラ《アンドルーズ夫妻》1750年ごろ、ロンドン・ナショナル・ギャラリー。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「ゲーンズバラ」（世界大百科事典・日本大百科全書・百科事典マイペディア） https://kotobank.jp/word/%E3%82%B2%E3%83%BC%E3%83%B3%E3%82%BA%E3%83%90%E3%83%A9-3151378 閲覧日 2026-12-15'

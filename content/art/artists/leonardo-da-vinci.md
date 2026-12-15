@@ -9,9 +9,9 @@ aliases:
   - ダ・ヴィンチ
   - Leonardo da Vinci
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20%281452-1519%29%20-%20The%20Last%20Supper%20%281495-1498%29.jpg?width=1200"
-image_alt: "横長の食卓の中央にキリストが座り、左右に6人ずつの使徒が3人ずつの組になって並ぶ。背後の壁に3つの窓がある。"
-image_credit: "レオナルド・ダ・ヴィンチ《最後の晩餐》1495–98年、サンタ・マリア・デッレ・グラツィエ修道院の食堂（ミラノ）。Wikimedia Commons、パブリックドメイン"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20-%20Annunciazione%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "庭に面した館の前で、左にひざまずいて右手を上げる翼の天使、右に書見台の前に座る青い衣のマリア。奥に糸杉と、港のある山並みが見える"
+image_credit: "レオナルド・ダ・ヴィンチ《受胎告知》1472年ごろ、ウフィツィ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Encyclopaedia Britannica「Leonardo da Vinci」（summary） https://www.britannica.com/summary/Leonardo-da-Vinci 閲覧日 2026-11-18'

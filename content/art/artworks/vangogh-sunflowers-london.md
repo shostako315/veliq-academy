@@ -17,6 +17,9 @@ aliases:
   - 《ひまわり》（ロンドン・ナショナル・ギャラリー）
   - ロンドンの《ひまわり》
 quiz: a-post-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20Willem%20van%20Gogh%20127.jpg?width=1200"
+image_alt: "黄色い壁の前、黄色い壺に活けた15本のひまわり。壺に青い字で「Vincent」と署名がある"
+image_credit: "ゴッホ《ひまわり》1888年、ロンドン・ナショナル・ギャラリー。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'The National Gallery「Sunflowers」NG3863 https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-sunflowers 閲覧日 2026-12-15'

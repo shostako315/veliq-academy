@@ -9,6 +9,9 @@ aliases:
   - ハンス・ホルバイン（子）
   - Hans Holbein the Younger
 quiz: a-renaissance
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Holbein%20the%20Younger%20-%20The%20Ambassadors%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "緑の緞帳の前に、毛皮の外套の男と黒い服の男が立ち、間の棚に天球儀・日時計・リュートなどが並ぶ。床の手前に斜めに引き伸ばされた髑髏がある"
+image_credit: "ホルバイン（子）《大使たち》1533年、ロンドン・ナショナル・ギャラリー。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「ホルバイン」（日本大百科全書・世界大百科事典・百科事典マイペディアほか） https://kotobank.jp/word/%E3%83%9B%E3%83%AB%E3%83%90%E3%82%A4%E3%83%B3-134684 閲覧日 2026-12-15'

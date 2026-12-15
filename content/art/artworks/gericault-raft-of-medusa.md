@@ -17,6 +17,9 @@ aliases:
   - メデューズ号の筏
   - 《メデューズ号の筏（いかだ）》
 quiz: a-romanticism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/JEAN%20LOUIS%20TH%C3%89ODORE%20G%C3%89RICAULT%20-%20La%20Balsa%20de%20la%20Medusa%20%28Museo%20del%20Louvre%2C%201818-19%29.jpg?width=1200"
+image_alt: "荒れた海に浮かぶ筏の上に、死者と生存者が折り重なる。右上で男たちが樽に乗り、水平線の小さな船影に向かって布を振っている"
+image_credit: "ジェリコー《メデューズ号の筏》1818–19年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'Musée du Louvre「Le radeau de la Méduse」INV 4884 https://collections.louvre.fr/en/ark:/53355/cl010059199 閲覧日 2026-12-15'

@@ -10,9 +10,9 @@ aliases:
   - Peter Paul Rubens
   - Rubens
 quiz: a-baroque
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20The%20Descent%20from%20the%20Cross%20%28Antwerp%20Cathedral%29.jpg?width=1200"
-image_alt: "白い布を使って十字架からキリストの体を降ろす人々を描いた祭壇画"
-image_credit: "ルーベンス《キリスト降架》1612–1614年、アントウェルペン聖母大聖堂。Wikimedia Commons、パブリックドメイン"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20Raising%20of%20the%20Cross%20-%201610.jpg?width=1200"
+image_alt: "三連祭壇画。中央で、たくましい男たちがキリストを打ちつけた十字架を斜めに押し上げている。左翼に嘆く女性たち、右翼に馬上の兵士"
+image_credit: "ルーベンス《キリスト昇架》1610–11年、アントウェルペン聖母大聖堂。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Encyclopaedia Britannica「Peter Paul Rubens」 https://www.britannica.com/biography/Peter-Paul-Rubens 閲覧日 2026-11-18'

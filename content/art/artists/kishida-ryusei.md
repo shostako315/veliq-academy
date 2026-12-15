@@ -8,6 +8,9 @@ aliases:
   - Kishida Ryūsei
   - Kishida Ryusei
 quiz: a-modern-yoga
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kishida-ryusei000047.jpeg?width=1200"
+image_alt: "青空の下、赤土の坂道が画面の奥へ上っていき、左に白い石垣と塀、右に草の生えた土手がある。道に電柱の影が2本落ちている"
+image_credit: "岸田劉生《道路と土手と塀（切通之写生）》1915年、東京国立近代美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「岸田劉生」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典ほか） https://kotobank.jp/word/%E5%B2%B8%E7%94%B0%E5%8A%89%E7%94%9F-16132 閲覧日 2026-12-15'

@@ -8,6 +8,9 @@ aliases:
   - ギリシャ美術
   - ローマ美術
   - ギリシア美術
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Pantheon%20%28Rome%29%20-%20Dome%20interior.jpg?width=1200"
+image_alt: "真下から見上げたドームの内側。四角いくぼみが同心円状に並び、頂上の丸い開口部から空の光が入る"
+image_credit: "パンテオンのドーム内部（2世紀前半に再建）、ローマ。Wikimedia Commons、撮影: Livioandronico2013、CC BY-SA 4.0"
 updated: 2026-12-15
 sources:
   - 'The Metropolitan Museum of Art, Heilbrunn Timeline of Art History「Greek Art in the Archaic Period」 https://www.metmuseum.org/essays/greek-art-in-the-archaic-period 閲覧日 2026-12-15'

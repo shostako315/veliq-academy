@@ -9,9 +9,9 @@ aliases:
   - John Constable
   - Constable
 quiz: a-romanticism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Constable%20-%20The%20Hay%20Wain%20%281821%29.jpg?width=1200"
-image_alt: "浅い川を渡る荷馬車と、左岸の農家、奥に広がる牧草地と雲の多い空"
-image_credit: "コンスタブル《干し草車》1821年、ロンドン・ナショナル・ギャラリー。Wikimedia Commons、パブリックドメイン"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Leaping%20Horse%20%281825%29%20by%20John%20Constable%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "雲の多い空の下、川沿いの曳き舟道で、赤い服の少年を乗せた馬が木の柵を跳び越える。左に帆を下ろした荷舟と柳の木立"
+image_credit: "コンスタブル《跳ねる馬》1825年、ロイヤル・アカデミー・オブ・アーツ。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - 'Encyclopaedia Britannica「John Constable」 https://britannica.com:443/biography/John-Constable 閲覧日 2026-11-03'

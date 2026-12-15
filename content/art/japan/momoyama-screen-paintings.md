@@ -8,6 +8,9 @@ aliases:
   - 障壁画
   - 桃山美術
   - 金碧障壁画
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Cherry-tree.jpg?width=1200"
+image_alt: "金地の4面に、太い幹の桜が枝を広げ、盛り上げた白い花が一面に咲く。根元に水辺と草花"
+image_credit: "長谷川久蔵《桜図》1591–93年ごろ、智積院（京都）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「桃山美術」（日本大百科全書ほか） https://kotobank.jp/word/桃山美術 閲覧日 2026-12-15'

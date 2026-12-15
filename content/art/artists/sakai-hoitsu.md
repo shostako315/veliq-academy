@@ -9,6 +9,9 @@ aliases:
   - Sakai Hōitsu
   - Sakai Hoitsu
 quiz: a-rinpa-kano
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Sakai%20H%C5%8Ditsu%20-%20Flowers%20of%20the%20Four%20Seasons%20-%201975.268.68%20-%20Metropolitan%20Museum%20of%20Art.jpg?width=1200"
+image_alt: "横長の画巻の一部。太い幹のあいだに、しだれる枝、白と紅の花、朱色の実をつけた枝が並ぶ"
+image_credit: "酒井抱一《四季草花図》（部分）1815年、メトロポリタン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - '文化遺産オンライン「夏秋草図屏風」 https://online.bunka.go.jp/heritages/detail/538818 閲覧日 2026-11-03'

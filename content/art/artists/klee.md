@@ -7,6 +7,9 @@ aliases:
   - パウル・クレー
   - Paul Klee
 quiz: a-20th-century
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Klee%2C%201922%2C%20Senecio%2C%20oil%20on%20gauze%2C%2040.3%20%C3%97%2037.4%20cm%2C%20Kunstmuseum%20Basel.jpg?width=1200"
+image_alt: "オレンジ色の地に、色の四角と三角で区切られた丸い顔。赤い丸の目が2つあり、片方の眉が弓なりに上がっている"
+image_credit: "クレー《セネキオ》1922年、バーゼル市立美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「クレー」（日本大百科全書・ブリタニカ国際大百科事典・百科事典マイペディアほか） https://kotobank.jp/word/%E3%82%AF%E3%83%AC%E3%83%BC-57399 閲覧日 2026-12-15'

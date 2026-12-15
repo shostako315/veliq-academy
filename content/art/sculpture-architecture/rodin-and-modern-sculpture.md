@@ -13,6 +13,9 @@ aliases:
   - ブールデル
   - マイヨール
 quiz: a-sculpture
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Thinker%20in%20Ueno.jpg?width=1200"
+image_alt: "石の台座の上で、右ひじを左ひざにつき、手の甲にあごをのせて座る裸の男のブロンズ像。背後に木立"
+image_credit: "ロダン《考える人（拡大作）》1881–82年（原型）、1902–03年（拡大）、1926年（鋳造）、国立西洋美術館の前庭。Wikimedia Commons、撮影: Golden.weeek、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'Clare Vincent「Auguste Rodin (1840–1917)」, The Metropolitan Museum of Art, Heilbrunn Timeline of Art History, 2004年10月 https://www.metmuseum.org/essays/auguste-rodin-1840-1917 閲覧日 2026-12-15'

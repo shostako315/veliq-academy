@@ -18,6 +18,9 @@ aliases:
   - サント＝ヴィクトワール山
   - 《サント・ヴィクトワール山》
 quiz: a-post-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/C%C3%A9zanne%20-%20Mont%20Sainte-Victoire%201902-06%20Met.jpg?width=1200"
+image_alt: "手前に緑と黄土色の木々と畑が帯のように広がり、奥に青灰色の山が立つ。全体が短い筆のタッチを並べて組み立てられている"
+image_credit: "セザンヌ《サント＝ヴィクトワール山》1902–06年ごろ、メトロポリタン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'The Metropolitan Museum of Art「Mont Sainte-Victoire」1994.420 https://www.metmuseum.org/art/collection/search/435878 閲覧日 2026-12-15'

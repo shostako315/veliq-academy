@@ -10,9 +10,9 @@ aliases:
   - Vincent van Gogh
   - Van Gogh
 quiz: a-post-impressionism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/De%20aardappeleters%20-%20s0005V1962%20-%20Van%20Gogh%20Museum.jpg?width=1200"
-image_alt: "ランプの下で食卓を囲み、ジャガイモを分け合う5人の農民"
-image_credit: "ゴッホ《ジャガイモを食べる人々》1885年、ファン・ゴッホ美術館。Wikimedia Commons、パブリックドメイン"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Wheat-Field-with-Cypresses-%281889%29-Vincent-van-Gogh-Met.jpg?width=1200"
+image_alt: "風に揺れる黄金色の麦畑の右に、濃い緑の糸杉が高く立つ。奥に青い山、空には渦を巻く白い雲"
+image_credit: "ゴッホ《糸杉のある麦畑》1889年、メトロポリタン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - 'コトバンク「ゴッホ」（日本大百科全書ほか） https://kotobank.jp/word/%E3%82%B4%E3%83%83%E3%83%9B-3152534 閲覧日 2026-11-03'

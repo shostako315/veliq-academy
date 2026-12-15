@@ -18,6 +18,9 @@ aliases:
   - ユダヤの花嫁
   - 《イサクとリベカ》
 quiz: a-baroque
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20Harmensz.%20van%20Rijn%20-%20Portret%20van%20een%20paar%20als%20oudtestamentische%20figuren%2C%20genaamd%20%27Het%20Joodse%20bruidje%27%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "金色の袖の男が、赤いドレスの女性の肩を抱き、右手を彼女の胸に当てる。女性はその手に自分の指を添えている"
+image_credit: "レンブラント《ユダヤの花嫁》1665年ごろ–1669年ごろ、アムステルダム国立美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'Rijksmuseum「Isaac and Rebecca, Known as ‘The Jewish Bride’」SK-C-216 https://www.rijksmuseum.nl/en/collection/SK-C-216 閲覧日 2026-12-15'

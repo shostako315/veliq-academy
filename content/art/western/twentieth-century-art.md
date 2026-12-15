@@ -8,6 +8,9 @@ aliases:
   - キュビスム
   - レディメイド
 quiz: a-20th-century
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Vasily%20Kandinsky%20Improvisation%2028%20%28second%20version%29.jpg?width=1200"
+image_alt: "黒い線が斜めに走り、赤・青・黄・緑の色の面がにじむように散らばる抽象的な画面"
+image_credit: "カンディンスキー《即興 28（第2版）》1912年、グッゲンハイム美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-04
 sources:
   - 'Encyclopædia Britannica「Cubism」 https://www.britannica.com/art/Cubism 閲覧日 2026-11-03'

@@ -16,6 +16,9 @@ held_in: japan
 aliases:
   - 《受胎告知》（大原美術館）
   - エル・グレコの受胎告知
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/El%20GRECO%20%28Domenikos%20Theotokopoulos%29%20-%20Annunciation%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "左下に、書見台の前で振り向く赤い衣に青いマントのマリア。右上に、雲に乗り黄色い衣で翼を広げた大天使ガブリエル。2人の間に白い光が差している"
+image_credit: "エル・グレコ《受胎告知》1590年ごろ–1603年、大原美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - '大原美術館 作品紹介「受胎告知」 https://www.ohara.or.jp/collection_detail?product_id=1 閲覧日 2026-12-15'

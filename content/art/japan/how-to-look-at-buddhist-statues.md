@@ -9,6 +9,9 @@ aliases:
   - 脱活乾漆
   - 寄木造
 quiz: a-butsuzo
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/ASURA%20Kohfukuji.jpg?width=1200"
+image_alt: "3つの顔と6本の腕をもつ細身の立像。2本の手を胸の前で合わせ、残りの腕を左右と上に広げている。古い白黒写真"
+image_credit: "興福寺《阿修羅像》（乾漆八部衆立像のうち）734年、興福寺。写真は昭和初期刊の図録より。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - '奈良国立博物館 ならはく教育普及室「仏教美術のきほん」 https://edu.narahaku.go.jp/online-kihon/ 閲覧日 2026-11-03'

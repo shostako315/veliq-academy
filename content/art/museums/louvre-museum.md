@@ -10,6 +10,9 @@ aliases:
   - ルーヴル宮殿
   - ガラスのピラミッド
 quiz: a-museums-world
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Paris%20-%20Palais%20du%20Louvre%2C%20Colonnade%20de%20Perrault%2C%209%20December%202016.jpg?width=1200"
+image_alt: "2本ずつ組になった円柱が長く並び、中央に三角の破風をのせた、石造りの宮殿の東正面を斜めから見た写真"
+image_credit: "ルーヴル宮 東正面の列柱（17世紀）。Wikimedia Commons、撮影: Fred Romero、CC BY 2.0"
 updated: 2026-12-15
 sources:
   - 'Musée du Louvre「The Musée du Louvre at a glance」（プレス資料、2026年） https://presse.louvre.fr/wp-content/uploads/2026/08/5b877a76dae52c34d19a31475dff0b9f.pdf 閲覧日 2026-12-15'

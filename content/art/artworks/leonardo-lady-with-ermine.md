@@ -17,6 +17,9 @@ aliases:
   - 白貂を抱く貴婦人
   - 《白テンを抱く貴婦人》
 quiz: a-renaissance
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Lady%20with%20an%20Ermine%20-%20Leonardo%20da%20Vinci%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "黒い背景の前で、若い女性が体を左に、顔を右に向け、腕に抱いた白い貂を細い指でなでている"
+image_credit: "レオナルド・ダ・ヴィンチ《白貂を抱く貴婦人》1490年ごろ、クラクフ国立美術館（チャルトリスキ美術館）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'Muzeum Narodowe w Krakowie「Lady with an Ermine」MNK XII-209 https://mnk.pl/en/collections/lady-with-an-ermine/ 閲覧日 2026-12-15'

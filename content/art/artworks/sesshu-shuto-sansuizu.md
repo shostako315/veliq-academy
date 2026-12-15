@@ -17,6 +17,9 @@ aliases:
   - 《秋冬山水図》
   - 秋冬山水図
 quiz: a-sesshu
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Sesshu%20%22Autumn%20And%20Winter%20Landscapes%22%20Winter.jpg?width=1200"
+image_alt: "雪の積もった岩山のあいだの道を人が楼閣へ上っていく。画面の中央を、断崖の輪郭の強い線が縦に走る水墨画"
+image_credit: "雪舟《秋冬山水図》のうち冬景、室町時代・15世紀末–16世紀初、東京国立博物館。Wikimedia Commons、出典: ColBase（国立文化財機構所蔵品統合検索システム）、CC BY 4.0"
 updated: 2026-11-18
 sources:
   - '文化遺産オンライン「秋冬山水図」 https://online.bunka.go.jp/heritages/detail/533772 閲覧日 2026-11-18'

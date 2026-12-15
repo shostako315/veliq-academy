@@ -10,6 +10,9 @@ aliases:
   - 石橋財団
   - 石橋正二郎
   - 石橋財団コレクション
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Artizon%20Museum%20Tokyo.jpg?width=1200"
+image_alt: "通りの向かいから見上げた高層ビル。低層部は青いガラス張りで、入口の上に「ARTIZON MUSEUM」の文字がある"
+image_credit: "アーティゾン美術館が入るミュージアムタワー京橋（2019年竣工）。Wikimedia Commons、撮影: Arne Vogel、CC BY-SA 4.0"
 updated: 2026-12-15
 sources:
   - 'アーティゾン美術館「当館について」 https://www.artizon.museum/about-museum/ 閲覧日 2026-12-15'

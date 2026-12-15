@@ -9,6 +9,9 @@ aliases:
   - Tiziano Vecellio
   - Titian
 quiz: a-renaissance
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Titian%20-%20Bacchus%20and%20Ariadne%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "青空の下、豹の引く車から赤い布をなびかせたバッカスが飛び降り、左で青い衣のアリアドネが振り向く。右に従者たちの行列が続く"
+image_credit: "ティツィアーノ《バッカスとアリアドネ》1520–23年、ロンドン・ナショナル・ギャラリー。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'The National Gallery「Titian」 https://www.nationalgallery.org.uk/artists/titian 閲覧日 2026-12-15'

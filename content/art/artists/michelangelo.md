@@ -8,9 +8,9 @@ aliases:
   - ミケランジェロ・ブオナローティ
   - Michelangelo
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Last%20Judgement%20%28Michelangelo%29.jpg?width=1200"
-image_alt: "中央のキリストのまわりに、天に昇る人々と地獄へ落ちる人々が渦を巻く祭壇壁の壁画"
-image_credit: "ミケランジェロ《最後の審判》1536–1541年、システィーナ礼拝堂。Wikimedia Commons、パブリックドメイン"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo%27s%20Pieta%205450%20cropncleaned%20edit.jpg?width=1200"
+image_alt: "ひざの上に横たわるキリストの体を、頭巾をかぶった聖母マリアが抱きかかえ、左手を広げている大理石像"
+image_credit: "ミケランジェロ《ピエタ》1498年ごろ注文、サン・ピエトロ大聖堂（ヴァチカン）。Wikimedia Commons、撮影: Stanislav Traykov、CC BY 2.5"
 updated: 2026-11-18
 sources:
   - 'Encyclopaedia Britannica「Michelangelo」 https://www.britannica.com/biography/Michelangelo 閲覧日 2026-11-18'

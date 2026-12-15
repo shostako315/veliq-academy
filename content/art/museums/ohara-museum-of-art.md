@@ -9,6 +9,9 @@ aliases:
   - 児島虎次郎
   - 児島虎次郎記念館
 quiz: a-museums-japan
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kurashiki%20Ohara%20Art%20Museum02nt3200.jpg?width=1200"
+image_alt: "石段の上に太い円柱が並び、三角の破風をのせた、ギリシャ神殿風の建物の正面。入口の脇にブロンズ像が立つ"
+image_credit: "大原美術館 本館（1930年）。Wikimedia Commons、撮影: 663highland、CC BY 2.5"
 updated: 2026-12-15
 sources:
   - '大原美術館「美術館の歴史」 https://www.ohara.or.jp/history/ 閲覧日 2026-12-15'

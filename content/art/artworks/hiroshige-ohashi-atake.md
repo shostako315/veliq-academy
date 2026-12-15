@@ -18,6 +18,9 @@ aliases:
   - 大はしあたけの夕立
   - 《名所江戸百景 大はしあたけの夕立》
 quiz: a-ukiyoe
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Hiroshige%2C%20Sudden%20shower%20over%20Shin-%C5%8Chashi%20bridge%20and%20Atake%2C%201857.jpg?width=1200"
+image_alt: "夕立の中、木の橋の上を傘や笠で雨をよけながら急ぐ人々を、上から見下ろした版画"
+image_credit: "歌川広重《名所江戸百景 大はしあたけの夕立》1857年、木版。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - '江戸東京博物館 デジタルアーカイブス「名所江戸百景 大はしあたけの夕立」資料番号83200053 https://www.edohakuarchives.jp/detail-1722.html 閲覧日 2026-12-15'

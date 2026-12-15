@@ -16,6 +16,9 @@ aliases:
   - 《ポッピンを吹く娘》
   - ポッピンを吹く娘
 quiz: a-ukiyoe
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%A9%A6%E5%A5%B3%E4%BA%BA%E7%9B%B8%E5%8D%81%E5%93%81%20%E7%9B%B8%E8%A6%B3%E6%AD%8C%E9%BA%BF%E8%80%83%E7%94%BB-Woman%20with%20a%20Glass%20Noisemaker%20%28Popen%29%20MET%20DP135591.jpg?width=1200"
+image_alt: "市松模様の着物の若い女性が振り向きざまにガラスの玩具ポッピンをくわえ、袖がひるがえる。背景は無地"
+image_credit: "喜多川歌麿《婦女人相十品・ポッピンを吹く娘》江戸時代・18世紀、大判錦絵。図版はメトロポリタン美術館所蔵の摺り。Wikimedia Commons、パブリックドメイン（CC0）"
 updated: 2026-11-18
 sources:
   - '文化遺産オンライン「婦女人相十品・ポッピンを吹く娘」 https://online.bunka.go.jp/heritages/detail/511522 閲覧日 2026-11-18'

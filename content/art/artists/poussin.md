@@ -9,6 +9,9 @@ aliases:
   - ニコラ・プッサン
   - Nicolas Poussin
 quiz: a-baroque
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20Poussin%20-%20Et%20in%20Arcadia%20ego%20%28deuxi%C3%A8me%20version%29.jpg?width=1200"
+image_alt: "木立と山を背に、杖を持つ羊飼い3人が石の墓を囲み、1人がひざまずいて碑文を指でなぞっている。右に黄と青の衣の女性が立つ"
+image_credit: "プッサン《アルカディアの牧人》1639年ごろ、ルーヴル美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「プッサン」（世界大百科事典・百科事典マイペディアほか） https://kotobank.jp/word/%E3%83%97%E3%83%83%E3%82%B5%E3%83%B3-619223 閲覧日 2026-12-15'

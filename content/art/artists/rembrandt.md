@@ -9,9 +9,9 @@ aliases:
   - Rembrandt van Rijn
   - Rembrandt
 quiz: a-baroque
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20-%20The%20Anatomy%20Lesson%20of%20Dr%20Nicolaes%20Tulp.jpg?width=1200"
-image_alt: "解剖台の遺体の腕を示して説明する医師と、身を乗り出して見る7人の男たち"
-image_credit: "レンブラント《テュルプ博士の解剖学講義》1632年、マウリッツハイス美術館。Wikimedia Commons、パブリックドメイン"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20van%20Rijn%20-%20Self-Portrait%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "暗い背景の前で、黒いベレー帽をかぶった年配の画家が手を組み、顔だけに光を受けてこちらを見ている"
+image_credit: "レンブラント《自画像》1659年、ワシントン・ナショナル・ギャラリー。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Encyclopaedia Britannica「Rembrandt」（summary） https://www.britannica.com/summary/Rembrandt-van-Rijn 閲覧日 2026-11-18'

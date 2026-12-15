@@ -8,6 +8,9 @@ aliases:
   - ヒエロニムス・ボッシュ
   - Hieronymus Bosch
 quiz: a-renaissance
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/El%20jard%C3%ADn%20de%20las%20Delicias%2C%20de%20El%20Bosco.jpg?width=1200"
+image_alt: "三連の祭壇画。左に楽園のアダムとイヴ、中央に裸の男女と大きな果実や鳥が群れる庭、右に暗い地獄が描かれている"
+image_credit: "ボス《快楽の園》1505–16年ごろ、プラド美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「ボス（Hieronymus Bosch）」（日本大百科全書・改訂新版 世界大百科事典・百科事典マイペディア） https://kotobank.jp/word/%E3%83%9C%E3%82%B9%28Hieronymus%20Bosch%29-1593580 閲覧日 2026-12-15'

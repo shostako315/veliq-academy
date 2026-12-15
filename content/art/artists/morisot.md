@@ -9,6 +9,9 @@ aliases:
   - Berthe Morisot
   - Morisot
 quiz: a-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Berthe%20Morisot%20-%20The%20Cradle%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "黒っぽい服の女性が頬杖をつき、薄い白の覆いが掛かったゆりかごの中で眠る赤ん坊を見つめている"
+image_credit: "モリゾ《ゆりかご》1872年、オルセー美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'The National Gallery「Berthe Morisot」 https://www.nationalgallery.org.uk/artists/berthe-morisot 閲覧日 2026-12-15'

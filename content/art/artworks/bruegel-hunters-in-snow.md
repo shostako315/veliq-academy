@@ -17,6 +17,9 @@ aliases:
   - 《雪中の狩人》
   - 雪中の狩人
 quiz: a-renaissance
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20Hunters%20in%20the%20Snow%20%28Winter%29%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "雪の丘の上を、猟犬の群れを連れた3人の狩人が村へ下りていく。眼下の凍った池では人々が氷の上で遊んでいる"
+image_credit: "ブリューゲル《雪中の狩人》1565年、ウィーン美術史美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'Kunsthistorisches Museum Wien「Jäger im Schnee (Winter)」Gemäldegalerie, 1838 https://www.khm.at/objektdb/detail/327/ 閲覧日 2026-12-15'

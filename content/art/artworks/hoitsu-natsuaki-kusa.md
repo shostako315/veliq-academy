@@ -17,6 +17,9 @@ aliases:
   - 《夏秋草図屏風》
   - 夏秋草図屏風
 quiz: a-rinpa-kano
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Summer%20and%20Autumn%20Flower%20Plants%20%28right%29.jpg?width=1200"
+image_alt: "銀地の二曲屏風。右上に群青の水の流れ、下に雨に打たれてしなだれる緑の薄と、白百合、昼顔などの夏草が描かれている"
+image_credit: "酒井抱一《夏秋草図屏風》（右隻・夏草）江戸時代・19世紀、東京国立博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - '文化遺産オンライン「夏秋草図屏風」 https://online.bunka.go.jp/heritages/detail/538818 閲覧日 2026-11-18'

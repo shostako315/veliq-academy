@@ -18,6 +18,9 @@ aliases:
   - 山下白雨
   - 《冨嶽三十六景 山下白雨》
 quiz: a-ukiyoe
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Lightnings%20below%20the%20summit.jpg?width=1200"
+image_alt: "赤黒い富士山が画面いっぱいにそびえ、すそ野の闇に稲妻が赤い線で走る。左上の空には白い雲が湧いている"
+image_credit: "葛飾北斎《冨嶽三十六景 山下白雨》1830–32年ごろ、木版。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - '東京富士美術館「冨嶽三十六景 山下白雨」 https://www.fujibi.or.jp/collection/artwork/03621/ 閲覧日 2026-12-15'

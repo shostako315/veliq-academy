@@ -7,6 +7,9 @@ aliases:
   - 与謝蕪村
   - 蕪村
   - Yosa Buson
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kite%20and%20Crows%20by%20Buson%20%28Kitamura%20Museum%29L.jpg?width=1200"
+image_alt: "雪の降りしきる中、雪の積もった太い枝に烏が2羽、身を寄せ合ってとまっている水墨画"
+image_credit: "与謝蕪村《鳶・鴉図》のうち鴉図、18世紀、北村美術館（京都）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「与謝蕪村」（ブリタニカ国際大百科事典・精選版日本国語大辞典・デジタル大辞泉ほか） https://kotobank.jp/word/与謝蕪村 閲覧日 2026-12-15'

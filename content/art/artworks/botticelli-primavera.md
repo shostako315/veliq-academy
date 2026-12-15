@@ -19,6 +19,9 @@ aliases:
   - プリマヴェーラ
   - 《春（プリマヴェーラ）》
 quiz: a-renaissance
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Botticelli-primavera.jpg?width=1200"
+image_alt: "オレンジの木立の中央に赤い布をまとったヴィーナスが立つ。左に輪になって踊る三美神とメルクリウス、右に花柄の衣のフローラと、風の神に捕まるニンフ、上に目隠しのクピド"
+image_credit: "ボッティチェリ《春（プリマヴェーラ）》1480年ごろ、ウフィツィ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'Le Gallerie degli Uffizi「Spring」Inv. 1890 n. 8360 https://www.uffizi.it/en/artworks/botticelli-spring 閲覧日 2026-12-15'

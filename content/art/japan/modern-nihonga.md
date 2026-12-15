@@ -10,6 +10,9 @@ aliases:
   - 日本美術院
   - 院展
   - 朦朧体
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kan%C5%8D%20H%C5%8Dgai%20-%20Hibo%20kannon%20%28Avalokitesvara%20as%20a%20Merciful%20Mother%29.jpg?width=1200"
+image_alt: "金色の空に立つ観音が、手にした水瓶から細い水を垂らし、その先の透明な球の中で赤子が見上げている。下に険しい岩山"
+image_credit: "狩野芳崖《悲母観音》1888年、東京藝術大学。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「フェノロサ」（日本大百科全書・世界大百科事典・ブリタニカ国際大百科事典ほか） https://kotobank.jp/word/フェノロサ 閲覧日 2026-12-15'

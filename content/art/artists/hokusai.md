@@ -9,9 +9,9 @@ aliases:
   - Katsushika Hokusai
   - Hokusai
 quiz: a-ukiyoe
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Fuji%20southern%20wind%20clear%20morning.jpg?width=1200"
-image_alt: "青空といわし雲を背に、赤く染まった富士山を大きく描いた版画"
-image_credit: "葛飾北斎《冨嶽三十六景　凱風快晴》1830–1832年頃、木版。Wikimedia Commons、パブリックドメイン"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kajikazawa%20in%20Kai%20Province%20%28Koshu%20Kajikazawa%29.jpg?width=1200"
+image_alt: "荒波に突き出た岩の上で、漁師が身をかがめて綱を引き、そばに子どもが座る。波の向こうに富士山が輪郭だけで浮かぶ、藍色を主にした版画"
+image_credit: "葛飾北斎《冨嶽三十六景 甲州石班沢》1830年代初め、大判錦絵。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - 'コトバンク「葛飾北斎」（日本大百科全書ほか） https://kotobank.jp/word/%E8%91%9B%E9%A3%BE%E5%8C%97%E6%96%8E-15673 閲覧日 2026-11-03'

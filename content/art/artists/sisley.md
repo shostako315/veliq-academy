@@ -9,6 +9,9 @@ aliases:
   - Alfred Sisley
   - Sisley
 quiz: a-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20sisley%2C%20l%27inondazione%20di%20port-marly%2C%201876.JPG?width=1200"
+image_alt: "水につかった通りの左に、黄色と桃色の壁の酒屋が建ち、小舟が行き来する。右に並木と電柱が水面から立ち、空は雲に覆われている。額縁ごと撮影した写真"
+image_credit: "シスレー《ポール＝マルリーの洪水》1876年、オルセー美術館。Wikimedia Commons、撮影: Sailko、CC BY 3.0"
 updated: 2026-12-15
 sources:
   - 'コトバンク「シスレー」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典ほか） https://kotobank.jp/word/%E3%82%B7%E3%82%B9%E3%83%AC%E3%83%BC-73514 閲覧日 2026-12-15'

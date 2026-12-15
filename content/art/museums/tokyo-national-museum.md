@@ -10,6 +10,9 @@ aliases:
   - 帝室博物館
   - 東博コレクション展
 quiz: a-museums-japan
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo%20National%20Museum%2C%20Honkan%202010.jpg?width=1200"
+image_alt: "池の向こうに建つ、コンクリートの壁に瓦屋根をのせた横長の建物。姿が水面に映っている"
+image_credit: "東京国立博物館 本館（渡辺仁設計、1938年開館）。Wikimedia Commons、撮影: Wiiii、CC BY-SA 3.0"
 updated: 2026-12-15
 sources:
   - '東京国立博物館「東京国立博物館とは」 https://www.tnm.jp/modules/r_free_page/index.php?id=2596 閲覧日 2026-12-15'

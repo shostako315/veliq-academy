@@ -9,6 +9,9 @@ aliases:
   - ムハ
   - Alphonse Mucha
   - Alfons Mucha
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Alfons%20Mucha%20-%201894%20-%20Gismonda.jpg?width=1200"
+image_alt: "縦長のポスター。頭に花を飾り、金の刺繍の長い衣を着た女性が棕櫚の枝を持って立ち、上部に「GISMONDA」「BERNHARDT」の文字がある"
+image_credit: "ミュシャ《ジスモンダ》1894年、リトグラフのポスター。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「ミュシャ」（日本大百科全書・世界大百科事典・ブリタニカ国際大百科事典ほか） https://kotobank.jp/word/%E3%83%9F%E3%83%A5%E3%82%B7%E3%83%A3-3172434 閲覧日 2026-12-15'

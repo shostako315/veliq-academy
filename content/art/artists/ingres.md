@@ -8,6 +8,9 @@ aliases:
   - ジャン＝オーギュスト＝ドミニク・アングル
   - Jean-Auguste-Dominique Ingres
   - Ingres
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Auguste-Dominique%20Ingres%20-%20Madame%20Moitessier%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "えんじ色の壁の前に、髪にばらを飾り、肩を出した黒いドレスの女性が立つ。真珠の首飾りを片手でつまみ、もう一方の手に扇を持つ"
+image_credit: "アングル《モワテシエ夫人》1856年、ロンドン・ナショナル・ギャラリー。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「アングル」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典ほか） https://kotobank.jp/word/%E3%81%82%E3%82%93%E3%81%90%E3%82%8B-3142356 閲覧日 2026-12-15'

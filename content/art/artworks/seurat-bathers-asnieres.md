@@ -17,6 +17,9 @@ aliases:
   - 《アニエールの水浴》
   - アニエールの水浴
 quiz: a-post-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Georges%20Seurat%20-%20Une%20baignade%20%C3%A0%20Asni%C3%A8res%20-%20National%20Gallery.jpg?width=1200"
+image_alt: "川岸の草地で休む男たちと、川に入る少年たち。遠くに工場の煙突"
+image_credit: "スーラ《アニエールの水浴》1884年、ロンドン・ナショナル・ギャラリー。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'The National Gallery「Bathers at Asnières」NG3908 https://www.nationalgallery.org.uk/paintings/georges-seurat-bathers-at-asnieres 閲覧日 2026-12-15'

@@ -7,6 +7,9 @@ aliases:
   - ホイッスラー
   - ジェームズ・マクニール・ホイッスラー
   - James McNeill Whistler
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Whistlers%20Mother%20high%20res.jpg?width=1200"
+image_alt: "灰色の壁の前で、黒い服に白い頭巾の老婦人が椅子に座り、横顔を見せている。壁に額入りの版画、左に模様のある暗いカーテンが掛かる"
+image_credit: "ホイッスラー《灰色と黒のアレンジメント第1番――画家の母の肖像》1871年、オルセー美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「ホイッスラー」（日本大百科全書・世界大百科事典・ブリタニカ国際大百科事典ほか） https://kotobank.jp/word/ホイッスラー 閲覧日 2026-12-15'

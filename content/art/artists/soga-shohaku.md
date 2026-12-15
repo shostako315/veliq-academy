@@ -9,6 +9,9 @@ aliases:
   - 蕭白
   - Soga Shōhaku
   - Soga Shohaku
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Sessen%20D%C5%8Dji-zu%20by%20Soga%20Sh%C5%8Dhaku.jpg?width=1200"
+image_alt: "松の枝の上から赤い腰布の童子が身を乗り出し、下で牙をむいて見上げる青い鬼に向かって両手を広げている"
+image_credit: "曾我蕭白《雪山童子図》1764年ごろ、継松寺（三重）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「曾我蕭白」（世界大百科事典・ブリタニカ国際大百科事典・日本人名大辞典ほか） https://kotobank.jp/word/曾我蕭白 閲覧日 2026-12-15'

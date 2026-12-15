@@ -17,6 +17,9 @@ aliases:
   - 《オルガス伯の埋葬》
   - オルガス伯の埋葬
   - 《オルガス伯爵の埋葬》
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Greco%20-%20The%20Burial%20of%20the%20Count%20of%20Orgaz.JPG?width=1200"
+image_alt: "上が半円形の大画面。下半分で、黒服の貴族たちが見守る中、金の祭服の聖人2人が甲冑姿の亡骸を抱えて墓に納める。上半分の雲の上にキリスト、聖母、聖人たち"
+image_credit: "エル・グレコ《オルガス伯の埋葬》1586–88年、サント・トメ教会（トレド）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'Parroquia de Santo Tomé「El Greco」 https://santotome.org/el-greco/ 閲覧日 2026-12-15'

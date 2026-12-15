@@ -7,6 +7,9 @@ summary: 15世紀末から16世紀のヴェネツィアでは、ベッリーニ�
 aliases:
   - ヴェネツィア派
   - ベネチア派
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Tizian%20041.jpg?width=1200"
+image_alt: "アーチ形の大きな祭壇画。下で使徒たちが腕を伸ばして見上げ、中央で赤い衣の聖母が雲と天使に運ばれ、金色の光の中の父なる神のもとへ昇っていく"
+image_credit: "ティツィアーノ《聖母被昇天》1516–18年、サンタ・マリア・グロリオーサ・デイ・フラーリ聖堂（ヴェネツィア）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'The Metropolitan Museum of Art, Heilbrunn Timeline of Art History「Venetian Color and Florentine Design」 https://www.metmuseum.org/essays/venetian-color-and-florentine-design 閲覧日 2026-12-15'

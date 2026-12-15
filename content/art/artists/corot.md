@@ -8,6 +8,9 @@ aliases:
   - カミーユ・コロー
   - ジャン＝バティスト・カミーユ・コロー
   - Camille Corot
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Souvenir%20de%20Mortefontaine%20-%20Jean-Baptiste%20Camille%20Corot%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20MI%20692%20bis.jpg?width=1200"
+image_alt: "霞のかかった湖のほとりで、大きく枝を広げた木の左に立つ細い木へ、女性と子ども2人が手を伸ばしている"
+image_credit: "コロー《モルトフォンテーヌの思い出》1864年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「コロー」（日本大百科全書・世界大百科事典・ブリタニカ国際大百科事典ほか） https://kotobank.jp/word/%E3%82%B3%E3%83%AD%E3%83%BC-3152204 閲覧日 2026-12-15'

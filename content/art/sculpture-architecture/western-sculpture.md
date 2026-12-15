@@ -9,6 +9,9 @@ aliases:
   - ロダン
   - ベルニーニ
 quiz: a-sculpture
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Apollo%20and%20Daphne%20%28Bernini%29%20%28cropped%29.jpg?width=1200"
+image_alt: "大理石の群像。追いついた若い神アポロンの前で、逃げる娘ダフネの指先と髪が月桂樹の枝葉に、足が幹に変わりはじめている"
+image_credit: "ベルニーニ《アポロンとダフネ》1622–1624年、ボルゲーゼ美術館。Wikimedia Commons、撮影: Architas、CC BY-SA 4.0"
 updated: 2026-11-03
 sources:
   - 'National Gallery of Art「Gian Lorenzo Bernini」 https://nga.gov/collection/artist-info.2025.html 閲覧日 2026-11-03'

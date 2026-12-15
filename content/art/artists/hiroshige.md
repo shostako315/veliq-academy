@@ -10,9 +10,9 @@ aliases:
   - Utagawa Hiroshige
   - Hiroshige
 quiz: a-ukiyoe
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Hiroshige%2C%20Sudden%20shower%20over%20Shin-%C5%8Chashi%20bridge%20and%20Atake%2C%201857.jpg?width=1200"
-image_alt: "夕立の中、木の橋の上を傘や笠で雨をよけながら急ぐ人々を、上から見下ろした版画"
-image_credit: "歌川広重《名所江戸百景　大はしあたけの夕立》1857年、木版。Wikimedia Commons、パブリックドメイン"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1%E4%B9%8B%E5%86%85%20%E8%92%B2%E5%8E%9F%20%E5%A4%9C%E3%81%AE%E9%9B%AA-A%20Snowy%20Evening%20at%20Kambara%20Station%20MET%20DP122189.jpg?width=1200"
+image_alt: "夜の雪の中、家々と山が白く積もった坂道を、笠や傘で身をかがめた3人が行き交う版画"
+image_credit: "歌川広重《東海道五拾三次之内 蒲原 夜之雪》1833–34年ごろ、木版、メトロポリタン美術館。Wikimedia Commons、パブリックドメイン（CC0）"
 updated: 2026-11-03
 sources:
   - 'コトバンク「歌川広重」（日本大百科全書ほか） https://kotobank.jp/word/歌川広重-34712 閲覧日 2026-11-03'

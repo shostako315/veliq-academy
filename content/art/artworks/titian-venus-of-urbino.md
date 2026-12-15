@@ -17,6 +17,9 @@ aliases:
   - 《ウルビーノのヴィーナス》
   - ウルビーノのヴィーナス
 quiz: a-renaissance
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Tiziano%20-%20Venere%20di%20Urbino%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "白いシーツの寝台に裸の女性が横たわり、こちらを見る。右手にばらの花を持ち、足もとに小犬が眠り、奥で侍女2人が衣装箱をのぞいている"
+image_credit: "ティツィアーノ《ウルビーノのヴィーナス》1538年、ウフィツィ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'Le Gallerie degli Uffizi「Venus of Urbino」Inv. 1890 no. 1437 https://www.uffizi.it/en/artworks/venus-urbino-titian 閲覧日 2026-12-15'

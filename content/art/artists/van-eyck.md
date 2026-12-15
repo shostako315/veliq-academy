@@ -10,6 +10,9 @@ aliases:
   - ファン・アイク
   - Jan van Eyck
 quiz: a-renaissance
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Lamgods%20open.jpg?width=1200"
+image_alt: "開いた多翼祭壇画。上段中央に赤い衣で玉座に座る人物、左右に聖母と洗礼者ヨハネ、両端にアダムとイヴ。下段中央では草原の祭壇の小羊を人々が囲む"
+image_credit: "ファン・エイク兄弟《ヘントの祭壇画》1432年完成、聖バーフ大聖堂（ヘント）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「ファン・アイク」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典ほか） https://kotobank.jp/word/%E3%81%B5%E3%81%82%E3%82%93%E3%81%82%E3%81%84%E3%81%8F-3166563 閲覧日 2026-12-15'

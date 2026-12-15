@@ -9,6 +9,9 @@ aliases:
   - Edgar Degas
   - Degas
 quiz: a-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Degas%20-%20The%20Ballet%20Class%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "板張りの稽古場で、白いチュチュの踊り子たちが杖をついた年配の教師を囲み、手前の踊り子は背を向けて立っている"
+image_credit: "ドガ《ダンス教室》1873–76年、オルセー美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - 'コトバンク「ドガ」（日本大百科全書ほか） https://kotobank.jp/word/%E3%83%89%E3%82%AC-2851629 閲覧日 2026-11-03'

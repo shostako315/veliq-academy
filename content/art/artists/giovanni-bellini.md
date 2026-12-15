@@ -8,6 +8,9 @@ aliases:
   - ジョバンニ・ベッリーニ
   - Giovanni Bellini
 quiz: a-renaissance
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Bellini%2C%20portrait%20of%20Doge%20Leonardo%20Loredan.jpg?width=1200"
+image_alt: "青い背景の前に、角のような総督帽をかぶり、金糸の織物の衣を着た年配の男の胸像。大きなボタンが縦に並ぶ"
+image_credit: "ジョヴァンニ・ベッリーニ《レオナルド・ロレダン総督》1501–02年ごろ、ロンドン・ナショナル・ギャラリー。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「ベッリーニ」（日本大百科全書） https://kotobank.jp/word/%E3%83%99%E3%83%83%E3%83%AA%E3%83%BC%E3%83%8B-3169152 閲覧日 2026-12-15'

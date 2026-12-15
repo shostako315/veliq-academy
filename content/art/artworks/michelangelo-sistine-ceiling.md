@@ -15,6 +15,9 @@ aliases:
   - システィーナ礼拝堂天井画
   - システィーナ礼拝堂の天井画
 quiz: a-renaissance
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/%27Sistine%20Chapel%20ceiling%27%20by%20Michelangelo%20JBU21.JPG?width=1200"
+image_alt: "礼拝堂の床から見上げた天井。中央に創世記の場面が帯状に並び、その両側に預言者と巫女の座像が描かれている。奥の壁には《最後の審判》が見える"
+image_credit: "ミケランジェロ システィーナ礼拝堂天井画、1508–1512年、ヴァチカン美術館（システィーナ礼拝堂）。Wikimedia Commons、撮影: Jörg Bittner Unna、CC BY 3.0"
 updated: 2026-11-18
 sources:
   - 'Musei Vaticani「Ceiling」（Sistine Chapel） https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta.html 閲覧日 2026-11-18'

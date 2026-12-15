@@ -12,6 +12,9 @@ aliases:
   - フライング・バットレス
   - バラ窓
   - ステンドグラス
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Facade%20de%20la%20Cath%C3%A9drale%20de%20Reims%20-%20Parvis.jpg?width=1200"
+image_alt: "大聖堂の西正面。彫刻で埋まった3つの尖頭アーチの扉口の上に大きなバラ窓があり、左右に2本の塔が立つ"
+image_credit: "ランス大聖堂 西正面（1211年着工）。Wikimedia Commons、撮影: Ludovic Péron、CC BY-SA 3.0"
 updated: 2026-12-15
 sources:
   - 'Julien Chapuis「Gothic Art」, The Metropolitan Museum of Art, Heilbrunn Timeline of Art History, 2002年10月 https://www.metmuseum.org/essays/gothic-art 閲覧日 2026-12-15'

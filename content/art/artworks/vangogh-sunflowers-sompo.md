@@ -16,6 +16,9 @@ held_in: japan
 aliases:
   - SOMPO美術館の《ひまわり》
 quiz: a-post-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20Vase%20with%20Fifteen%20Sunflowers.jpg?width=1200"
+image_alt: "黄色い背景の前、黄色い壺に活けた15本のひまわり。咲いたもの、しおれたもの、種だけになったものが混じる"
+image_credit: "ゴッホ《ひまわり》1888年、SOMPO美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'SOMPO美術館「フィンセント・ファン・ゴッホ《ひまわり》」 https://www.sompo-museum.org/collection/gogh/ 閲覧日 2026-11-18'

@@ -8,6 +8,9 @@ aliases:
   - 北方ルネサンス
   - 初期ネーデルラント絵画
   - 初期フランドル派
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder-%20The%20Harvesters%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "黄金色の麦畑で農民が大鎌で麦を刈り、手前の木の下では車座になって昼食をとり、1人が眠っている。奥に村と入り江が見える"
+image_credit: "ブリューゲル《穀物の収穫》1565年、メトロポリタン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'The Metropolitan Museum of Art, Heilbrunn Timeline of Art History「Painting in Oil in the Low Countries and Its Spread to Southern Europe」 https://www.metmuseum.org/essays/painting-in-oil-in-the-low-countries-and-its-spread-to-southern-europe 閲覧日 2026-12-15'

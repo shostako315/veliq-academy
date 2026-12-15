@@ -17,6 +17,9 @@ aliases:
   - 《バベルの塔》
   - バベルの塔
 quiz: a-renaissance
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20The%20Tower%20of%20Babel%20%28Vienna%29%20-%20Google%20Art%20Project%20-%20edited.jpg?width=1200"
+image_alt: "海辺の町を見下ろす、雲に届く螺旋状の巨大な塔。上の階はまだ建設中で、左下の石切り場に王の一行が立つ"
+image_credit: "ブリューゲル《バベルの塔》1563年、ウィーン美術史美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'Kunsthistorisches Museum Wien「Turmbau zu Babel」Gemäldegalerie, 1026 https://www.khm.at/objektdb/detail/323/ 閲覧日 2026-12-15'

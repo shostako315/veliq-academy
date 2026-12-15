@@ -16,6 +16,9 @@ held_in: japan
 aliases:
   - 国立西洋美術館の《ばら》
 quiz: a-post-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20van%20Gogh%20-%20Roses%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "緑の草むらの中に、白と淡いピンクの花をつけたばらの茂みが、うねる筆づかいで描かれている"
+image_credit: "ゴッホ《ばら》1889年、国立西洋美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - '国立西洋美術館「ばら」P.1959-0193 https://www.nmwa.go.jp/jp/collection/1959-0193.html 閲覧日 2026-11-18'

@@ -20,6 +20,9 @@ aliases:
   - 上杉本洛中洛外図屏風
   - 《洛中洛外図屏風（上杉本）》
 quiz: a-rinpa-kano
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kan%C5%8D%20Eitoku%20-%20Rakuch%C5%AB%20rakugai%20zu%20%28Uesugi%29%20-%20right%20screen.jpg?width=1200"
+image_alt: "金の雲の間に、京都の町並みと寺社、通りを行く人々を細かく描いた六曲屏風"
+image_credit: "狩野永徳《洛中洛外図屏風》（上杉本）右隻、桃山時代・16世紀、米沢市上杉博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - '米沢市上杉博物館「上杉本洛中洛外図屏風」 https://www.denkoku-no-mori.yonezawa.yamagata.jp/rakuchyu_rakugai.htm 閲覧日 2026-12-15'

@@ -9,6 +9,9 @@ aliases:
   - Giotto di Bondone
   - Giotto
 quiz: a-renaissance
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto%2C%201267%20Around-1337%20-%20Maest%C3%A0%20-%20Google%20Art%20Project.jpg?width=1200"
+image_alt: "金地の板絵。尖った屋根の玉座に紺の衣の聖母が幼子を抱いて座り、両脇に天使と聖人が並び、手前で天使2人がひざまずく"
+image_credit: "ジョット《オニサンティの聖母》1300–05年ごろ、ウフィツィ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「ジョット」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典ほか） https://kotobank.jp/word/%E3%81%98%E3%82%88%E3%81%A4%E3%81%A8-3155744 閲覧日 2026-12-15'

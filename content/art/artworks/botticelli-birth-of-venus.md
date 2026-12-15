@@ -17,6 +17,9 @@ aliases:
   - 《ヴィーナスの誕生》
   - ヴィーナスの誕生
 quiz: a-renaissance
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro%20Botticelli%20-%20La%20nascita%20di%20Venere%20-%20Google%20Art%20Project%20-%20edited.jpg?width=1200"
+image_alt: "大きな貝殻の上に立つ裸の女神と、左から風を吹きかける2人、右から布を差し出す女性"
+image_credit: "ボッティチェリ《ヴィーナスの誕生》1485年ごろ、ウフィツィ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'Le Gallerie degli Uffizi「Birth of Venus」Inv. 1890 n. 878 https://www.uffizi.it/en/artworks/birth-of-venus 閲覧日 2026-12-15'

@@ -7,6 +7,9 @@ aliases:
   - 高橋由一
   - Takahashi Yuichi
 quiz: a-modern-yoga
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Bijin%20Oiran.jpg?width=1200"
+image_alt: "べっこうのかんざしを何本も挿した花魁の半身像。白い襟に、虎や波の模様の厚い打掛を重ねている"
+image_credit: "高橋由一《花魁》1872年、東京藝術大学。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「高橋由一」（日本大百科全書・世界大百科事典・ブリタニカ国際大百科事典ほか） https://kotobank.jp/word/高橋由一 閲覧日 2026-12-15'

@@ -10,9 +10,9 @@ aliases:
   - Sandro Botticelli
   - Botticelli
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro%20Botticelli%20-%20La%20nascita%20di%20Venere%20-%20Google%20Art%20Project%20-%20edited.jpg?width=1200"
-image_alt: "大きな貝殻の上に立つ裸の女神と、左から風を吹きかける2人、右から布を差し出す女性"
-image_credit: "ボッティチェリ《ヴィーナスの誕生》1485年頃、ウフィツィ美術館。Wikimedia Commons、パブリックドメイン"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Botticelli%20-%20Adoration%20of%20the%20Magi%20%28Zanobi%20Altar%29%20-%20Uffizi.jpg?width=1200"
+image_alt: "崩れた石の建物の下、高い所に聖母子が座り、前に東方の三博士がひざまずく。左右に色とりどりの衣の人々が並び、右端の黄色い衣の男がこちらを向く"
+image_credit: "ボッティチェリ《東方三博士の礼拝》1475年頃、ウフィツィ美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
 sources:
   - 'Encyclopaedia Britannica「Sandro Botticelli」 https://www.britannica.com/EBchecked/topic/75231 閲覧日 2026-11-03'

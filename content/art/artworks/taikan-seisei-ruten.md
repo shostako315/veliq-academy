@@ -16,6 +16,9 @@ held_in: japan
 aliases:
   - 《生々流転》
   - 生々流転
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Metempsychosis%20by%20Yokoyama%20Taikan%20%28National%20Museum%20of%20Modern%20Art%2C%20Tokyo%29.jpg?width=1200"
+image_alt: "墨の濃淡だけで、渦を巻いて湧き上がる雲のかたまりを描いた画巻の一部分"
+image_credit: "横山大観《生々流転》（部分）1923年、東京国立近代美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - '東京国立近代美術館「Metempsychosis」JI0001 https://www.momat.go.jp/en/collection/ji0001 閲覧日 2026-11-18'

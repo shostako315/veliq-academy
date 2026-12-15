@@ -9,9 +9,9 @@ aliases:
   - Kanō Eitoku
   - Kano Eitoku
 quiz: a-rinpa-kano
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kan%C5%8D%20Eitoku%20-%20Rakuch%C5%AB%20rakugai%20zu%20%28Uesugi%29%20-%20right%20screen.jpg?width=1200"
-image_alt: "金の雲の間に、京都の町並みと寺社、通りを行く人々を細かく描いた六曲屏風"
-image_credit: "狩野永徳《洛中洛外図屏風》（上杉本）右隻、16世紀、米沢市上杉博物館。Wikimedia Commons、パブリックドメイン"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Birds%20and%20flowers%20of%20the%20four%20seasons.jpg?width=1200"
+image_alt: "襖4面にわたって、梅の老木が幹をくねらせて左右に枝を伸ばし、下を水が流れる。枝や岩に小鳥がとまる水墨画"
+image_credit: "狩野永徳 大徳寺聚光院の襖絵《花鳥図》（部分）1566年、大徳寺聚光院（京都）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'コトバンク「狩野永徳」（日本大百科全書・世界大百科事典・ブリタニカ国際大百科事典ほか） https://kotobank.jp/word/%E7%8B%A9%E9%87%8E%E6%B0%B8%E5%BE%B3-15797 閲覧日 2026-11-18'

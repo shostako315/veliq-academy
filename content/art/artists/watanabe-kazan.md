@@ -7,6 +7,9 @@ aliases:
   - 渡辺崋山
   - 崋山
   - Watanabe Kazan
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/A%20portrait%20of%20Takami%20Senseki%20by%20Watanabe%20Kazan.jpg?width=1200"
+image_alt: "烏帽子をかぶり、浅葱色の素襖を着て脇差を差した武士の半身像。顔には陰影がつけられている"
+image_credit: "渡辺崋山《鷹見泉石像》1837年、東京国立博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「渡辺崋山」（日本大百科全書・世界大百科事典・ブリタニカ国際大百科事典ほか） https://kotobank.jp/word/渡辺崋山 閲覧日 2026-12-15'

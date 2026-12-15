@@ -16,6 +16,9 @@ held_in: japan
 aliases:
   - 《動植綵絵》
   - 動植綵絵
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/It%C5%8D%20Jakuch%C5%AB%20-%20Black%20rooster%20and%20nandin%20%28Colorful%20Realm%20of%20Living%20Beings%29.jpg?width=1200"
+image_alt: "赤い実を房のようにつけた南天の下で、黒い雄鶏が片足を踏み出して首をひねる。枝に小鳥、足もとに白い菊"
+image_credit: "伊藤若冲《動植綵絵》のうち〈南天雄鶏図〉、1757–1766年、皇居三の丸尚蔵館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - '皇居三の丸尚蔵館「動植綵絵」SZK002949 https://collection.shozokan.nich.go.jp/object/SZK002949 閲覧日 2026-11-18'

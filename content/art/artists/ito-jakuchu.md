@@ -8,9 +8,9 @@ aliases:
   - 若冲
   - Itō Jakuchū
   - Ito Jakuchu
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Ito-Jakuchu-Juka-choujuzu-byoubu%EF%BD%B0Zu.jpg?width=1200"
-image_alt: "升目で埋めた画面の中央に白い象、まわりに獣や鳥が集まる屏風の一隻"
-image_credit: "伊藤若冲《樹花鳥獣図屏風》（一隻）18世紀、静岡県立美術館。Wikimedia Commons、パブリックドメイン"
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/It%C5%8D%20Jakuch%C5%AB%20-%20Rooster%20and%20Hen%20with%20Hydrangeas%20%28Colorful%20Realm%20of%20Living%20Beings%29.jpg?width=1200"
+image_alt: "青と白の紫陽花が咲く下で、黒い尾を高く上げた雄鶏が首を下げ、茶色の雌鶏と向き合う。足もとにつつじなどの花"
+image_credit: "伊藤若冲《動植綵絵》のうち〈紫陽花双鶏図〉、1757–66年、皇居三の丸尚蔵館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'コトバンク「伊藤若冲」（世界大百科事典・ブリタニカ国際大百科事典・日本大百科全書ほか） https://kotobank.jp/word/%E4%BC%8A%E8%97%A4%E8%8B%A5%E5%86%B2-15402 閲覧日 2026-11-18'

@@ -8,6 +8,9 @@ aliases:
   - ドメニコス・テオトコプーロス
   - El Greco
   - Doménikos Theotokópoulos
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Expolio%2C%20por%20El%20Greco.jpg?width=1200"
+image_alt: "赤い衣のキリストを、兜や槍を持つ群衆がすき間なく取り囲み、右下で男が十字架に穴をあけている"
+image_credit: "エル・グレコ《聖衣剥奪》1577–79年、トレド大聖堂。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'The Metropolitan Museum of Art, Heilbrunn Timeline of Art History「El Greco (1541–1614)」 https://www.metmuseum.org/essays/el-greco-1541-1614 閲覧日 2026-12-15'

@@ -8,6 +8,9 @@ aliases:
   - ピエール・ボナール
   - Pierre Bonnard
 quiz: a-post-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre%20Bonnard%2C%201915%20-%20Caf%C3%A9.jpg?width=1200"
+image_alt: "赤い格子柄のクロスを掛けた食卓の奥で、女性がカップを口に運び、隣の椅子に茶色の犬が座っている"
+image_credit: "ボナール《コーヒー》1915年、テート。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「ボナール」（日本大百科全書・世界大百科事典・ブリタニカ国際大百科事典ほか） https://kotobank.jp/word/ボナール 閲覧日 2026-12-15'

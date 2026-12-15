@@ -8,6 +8,9 @@ aliases:
   - ジャン＝フランソワ・ミレー
   - ジャン・フランソワ・ミレー
   - Jean-François Millet
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/JEAN-FRAN%C3%87OIS%20MILLET%20-%20El%20%C3%81ngelus%20%28Museo%20de%20Orsay%2C%201857-1859.%20%C3%93leo%20sobre%20lienzo%2C%2055.5%20x%2066%20cm%29.jpg?width=1200"
+image_alt: "夕暮れの畑で、帽子を手にした男と手を合わせた女が向かい合ってうつむいている。足もとに籠と農具、右に手押し車、遠くに教会の塔が見える"
+image_credit: "ミレー《晩鐘》1857–59年、オルセー美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「ミレー」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典ほか） https://kotobank.jp/word/%E3%81%BF%E3%82%8C%E3%83%BC-1598750 閲覧日 2026-12-15'

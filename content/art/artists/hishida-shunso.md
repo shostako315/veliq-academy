@@ -7,6 +7,9 @@ aliases:
   - 菱田春草
   - Hishida Shunsō
   - Hishida Shunso
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kuroki%20Neko%20by%20Hishida%20Shunso.jpg?width=1200"
+image_alt: "黄色く色づいた柏の葉の下、斜めに伸びる幹の上に黒い猫がうずくまり、こちらを見ている"
+image_credit: "菱田春草《黒き猫》1910年、永青文庫。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「菱田春草」（日本大百科全書・改訂新版 世界大百科事典・ブリタニカ国際大百科事典ほか） https://kotobank.jp/word/%E8%8F%B1%E7%94%B0%E6%98%A5%E8%8D%89-14884 閲覧日 2026-12-15'

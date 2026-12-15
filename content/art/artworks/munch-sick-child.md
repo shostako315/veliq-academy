@@ -18,6 +18,9 @@ aliases:
   - 病める子
   - 《病める少女》
 quiz: a-20th-century
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Edvard%20Munch%20-%20The%20Sick%20Child%20-%20NG.M.00839%20-%20National%20Museum%20of%20Art%2C%20Architecture%20and%20Design.jpg?width=1200"
+image_alt: "枕にもたれて横を向く少女と、そのそばでうつむく女性"
+image_credit: "ムンク《病める子》1885–86年、ノルウェー国立美術館（オスロ）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'Nasjonalmuseet「Edvard Munch, The Sick Child」NG.M.00839 https://www.nasjonalmuseet.no/en/collection/object/NG.M.00839 閲覧日 2026-12-15'

@@ -19,6 +19,9 @@ aliases:
   - 松林図屏風
   - 《松林図》
 quiz: a-sesshu
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Hasegawa%20Tohaku%20-%20Pine%20Trees%20%28Sh%C5%8Drin-zu%20by%C5%8Dbu%29%20-%20right%20hand%20screen.jpg?width=1200"
+image_alt: "六曲屏風の一隻。霧の中に、濃い墨と薄い墨で松の木立が数本ずつ浮かび、あいだに広い余白がある"
+image_credit: "長谷川等伯《松林図屏風》（右隻）安土桃山時代・16世紀、東京国立博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - '東京国立博物館「松林図屏風」A-10471 https://www.tnm.jp/modules/r_collection/index.php?controller=dtl&colid=A10471 閲覧日 2026-12-15'
