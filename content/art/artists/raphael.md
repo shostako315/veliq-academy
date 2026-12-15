@@ -17,6 +17,8 @@ sources:
   - 'Encyclopaedia Britannica「Raphael」 https://www.britannica.com/biography/Raphael-Italian-painter-and-architect 閲覧日 2026-11-18'
   - 'Musei Vaticani「Room of the Segnatura」 https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/stanza-della-segnatura.html 閲覧日 2026-11-18'
   - 'Musei Vaticani「School of Athens」 https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html 閲覧日 2026-11-18'
+  - 'Smarthistory「Raphael, School of Athens」（1509–1511年） https://smarthistory.org/raphael-school-of-athens-2/ 閲覧日 2026-12-15'
+  - 'Staatliche Kunstsammlungen Dresden Online Collection「Die Sixtinische Madonna」Gal.-Nr. 93（1512/1513年） https://skd-online-collection.skd.museum/Details/Index/372144 閲覧日 2026-12-15'
 ---
 
 ## 要点
@@ -46,7 +48,7 @@ sources:
 | 1506年ごろ | 《ひわの聖母》を描く |
 | 1508年 | ローマに呼ばれ、ヴァチカンの教皇の部屋の装飾を始める |
 | 1508〜11年 | 署名の間の壁画。《アテネの学堂》を含む |
-| 1513年 | 《システィーナの聖母》を描く |
+| 1512〜13年 | 《システィーナの聖母》を描く |
 | ローマ時代 | システィーナ礼拝堂のためのタペストリー10枚の下絵を描く |
 | ブラマンテの死後 | サン・ピエトロ大聖堂の建設を指揮する |
 | 1520年4月6日 | ローマで没する。祭壇画《キリストの変容》が棺の前に置かれた |
@@ -70,7 +72,7 @@ sources:
 
 | 題 | 年 | 所蔵 |
 |---|---|---|
-| [《アテネの学堂》](/art/artworks/raphael-school-of-athens/) | 1508〜11年の署名の間の装飾 | ヴァチカン美術館（署名の間）。フレスコ |
+| [《アテネの学堂》](/art/artworks/raphael-school-of-athens/) | 1509〜11年（署名の間の装飾は1508〜11年） | ヴァチカン美術館（署名の間）。フレスコ |
 | 《キリストの変容》 | 1520年 | 死の直後、棺の前に置かれた祭壇画 |
 
 署名の間は、もとは教皇ユリウス2世の書斎・図書室だった。《聖体の論議》が神学、《アテネの学堂》が哲学、《枢要徳と対神徳と法》が善、《パルナッソス》が美を表す。

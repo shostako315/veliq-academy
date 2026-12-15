@@ -11,7 +11,7 @@ aliases:
 quiz: a-20th-century
 image: "/assets/art/2dc2e4bda970.webp"
 image_alt: "月の光が海に柱のように映る岸辺で男女が踊る。中央に赤いドレスの女性と黒服の男、左に白いドレスの女性、右に黒いドレスの女性が立つ"
-image_credit: "ムンク《生命のダンス》1899–1900年、オスロ国立美術館。Wikimedia Commons、パブリックドメイン"
+image_credit: "ムンク《生命のダンス》1899–1900年、ノルウェー国立美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Encyclopaedia Britannica「Edvard Munch」 https://www.britannica.com/biography/Edvard-Munch 閲覧日 2026-11-18'

@@ -131,7 +131,7 @@ MoMAの記録では、油彩、73.7×92.1cm。《星月夜》はゴッホがサ�
 | アムステルダム国立美術館 | アムステルダム | [レンブラント《夜警》](/art/artworks/rembrandt-night-watch/)、[フェルメール《牛乳を注ぐ女》](/art/artworks/vermeer-milkmaid/) |
 | アルテ・ピナコテーク | ミュンヘン | [デューラー《毛皮のコートの自画像》](/art/artworks/durer-self-portrait-1500/) |
 | ベルヴェデーレ | ウィーン | [クリムト《接吻（恋人たち）》](/art/artworks/klimt-kiss/) |
-| レオポルト美術館 | ウィーン | [シーレ《ほおずきの実のある自画像》](/art/artworks/schiele-self-portrait-lantern/) |
+| レオポルド美術館 | ウィーン | [シーレ《ほおずきの実のある自画像》](/art/artworks/schiele-self-portrait-lantern/) |
 | ノルウェー国立美術館 | オスロ | [ムンク《叫び》](/art/artworks/munch-scream/) |
 | ソフィア王妃芸術センター | マドリード | [ピカソ《ゲルニカ》](/art/artworks/picasso-guernica/) |
 | メトロポリタン美術館 | ニューヨーク | [カラヴァッジョ《音楽家たち》](/art/artworks/caravaggio-musicians/)、[デューラー《メレンコリアI》](/art/artworks/durer-melencolia/)。北斎《神奈川沖浪裏》の摺りも所蔵 |

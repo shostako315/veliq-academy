@@ -20,7 +20,7 @@ sources:
   - 'EBSCO Research Starters「Monet''s Water Lilies Are Shown at the Musée de L''Orangerie」（ブーダン、ジヴェルニー、連作、1927年5月17日） https://www.ebsco.com/research-starters/history/monets-water-lilies-are-shown-musee-de-lorangerie 閲覧日 2026-11-04'
   - 'Musée de l''Orangerie「History of the Water Lilies cycle」（1927年の公開、8つの構図） https://www.musee-orangerie.fr/en/node/33 閲覧日 2026-11-04'
   - 'Encyclopedia.com（Women in World History）「Morisot, Berthe (1841–1895)」（出生、コロー、1864年の官展、第1回展のただ一人の女性、結婚、ジュリー） https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/morisot-berthe-1841-1895 閲覧日 2026-11-04'
-  - 'Encyclopædia Britannica「Édouard Manet」summary（落選展と《草上の昼食》、1865年の《オランピア》、印象派展に加わらなかったこと、《フォリー・ベルジェールのバー》） https://www.britannica.com:443/summary/Edouard-Manet 閲覧日 2026-11-04'
+  - 'Encyclopædia Britannica「Édouard Manet」summary（落選展と《草上の昼食》、1865年の《オランピア》、印象派展に加わらなかったこと、《フォリー＝ベルジェールのバー》） https://www.britannica.com:443/summary/Edouard-Manet 閲覧日 2026-11-04'
 ---
 ## 要点
 
@@ -54,7 +54,7 @@ sources:
 | 作家 | 生没 | 印象派展への出品 | 備考 |
 |---|---|---|---|
 | クロード・モネ（Claude Monet） | 1840年 – 1926年 | 第1回（《印象、日の出》）ほか | 《積みわら》《ルーアン大聖堂》の連作、《睡蓮》 |
-| エドゥアール・マネ（Édouard Manet） | 1832年パリ – 1883年パリ | なし | 1882年《フォリー・ベルジェールのバー》 |
+| エドゥアール・マネ（Édouard Manet） | 1832年パリ – 1883年パリ | なし | 1882年《フォリー＝ベルジェールのバー》 |
 | ベルト・モリゾ（Berthe Morisot） | 1841年ブールジュ – 1895年 | 1879年を除く7回 | 1874年にマネの弟ウジェーヌ・マネと結婚 |
 | カミーユ・ピサロ（Camille Pissarro） | — | 8回すべて | |
 | メアリー・カサット（Mary Cassatt） | — | 1879年から計4回 | ドガの招き |
@@ -68,7 +68,7 @@ sources:
 | モネ《印象、日の出》 | 1872年 | カンヴァスに油彩、50×65cm | マルモッタン・モネ美術館（パリ）inv. 4014 |
 | マネ《草上の昼食》 | 1863年 | 油彩 | — |
 | マネ《オランピア》 | 1865年官展 | 油彩 | — |
-| マネ《フォリー・ベルジェールのバー》 | 1882年 | 油彩 | — |
+| マネ《フォリー＝ベルジェールのバー》 | 1882年 | 油彩 | — |
 | モネ《睡蓮》（オランジュリーの壁画） | 1927年5月17日公開 | 複数の画面をつないだ8つの構図 | オランジュリー美術館 |
 
 ### 《印象、日の出》

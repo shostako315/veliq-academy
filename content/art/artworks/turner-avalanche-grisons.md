@@ -11,6 +11,7 @@ year: 1810年
 medium: 油彩・カンヴァス
 size: 縦90.2cm × 横120.0cm
 collection: テート（ロンドン）
+collection_url: https://www.tate.org.uk/art/artworks/turner-the-fall-of-an-avalanche-in-the-grisons-n00489
 held_in: abroad
 aliases:
   - 《グリゾン州の雪崩》
@@ -35,6 +36,7 @@ sources:
   - 'Tokyo Art Beat（展覧会レポート） https://www.tokyoartbeat.com/articles/-/turner-painting-the-sublime-in-dialogue-with-contemporary-art-report-202610 閲覧日 2026-11-24'
   - 'PR TIMES（音声ガイドのお知らせ） https://prtimes.jp/main/html/rd/p/000000004.000189320.html 閲覧日 2026-11-24'
   - 'Have a Good Holiday（チケット情報） https://www.haveagood-holiday.com/en/articles/artsticker-tate-turner-exhibition-tickets-ueno 閲覧日 2026-11-24'
+  - 'テート「The Fall of an Avalanche in the Grisons」N00489（1810年出品） https://www.tate.org.uk/art/artworks/turner-the-fall-of-an-avalanche-in-the-grisons-n00489 閲覧日 2026-12-15'
 ---
 ## 要点
 

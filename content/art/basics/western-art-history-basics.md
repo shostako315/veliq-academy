@@ -8,7 +8,7 @@ summary: 西洋の絵画は、ルネサンス・バロック・新古典主義�
 aliases: ["西洋美術の流れ", "西洋美術史"]
 image: "/assets/art/327516ee2452.webp"
 image_alt: "アーチの連なる建物の中に古代の哲学者たちが集まり、中央にプラトンとアリストテレスが立つ壁画"
-image_credit: "ラファエロ《アテネの学堂》1509–1511年、ヴァティカン宮殿「署名の間」。Wikimedia Commons、パブリックドメイン"
+image_credit: "ラファエロ《アテネの学堂》1509–1511年、ヴァチカン宮殿「署名の間」。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-13
 sources:
   - "Veliq Academy「ルネサンスの三巨匠」（レオナルド、ミケランジェロ、ラファエロ。1500年前後のフィレンツェとローマ、《モナ・リザ》の所蔵）. https://veliq-academy.com/art/western/renaissance-three-masters/（閲覧日 2026-12-13）"
@@ -51,11 +51,11 @@ sources:
 
 **見るところ**：奥へ向かう線が1点に集まる遠近法で描かれた空間と、筋肉や衣のひだまで正確な人体。
 
-**代表作**：レオナルド《モナ・リザ》（ルーヴル美術館）、ミケランジェロのシスティーナ礼拝堂の天井画（ヴァティカン）。
+**代表作**：レオナルド《モナ・リザ》（ルーヴル美術館）、ミケランジェロのシスティーナ礼拝堂の天井画（ヴァチカン）。
 
 <figure class="fig"><img src="/assets/art/224eb2a8e854.webp" alt="山と川の風景を背に、手を重ねて座る女性の半身像" loading="lazy" decoding="async"><figcaption>レオナルド・ダ・ヴィンチ《モナ・リザ》1503–1519年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
-<figure class="fig"><img src="/assets/art/53e444dd5171.webp" alt="横たわるアダムと、天使に囲まれた神が互いに手を伸ばし、指先が触れ合う直前の場面" loading="lazy" decoding="async"><figcaption>ミケランジェロ《アダムの創造》（システィーナ礼拝堂天井画の一部）1508–1512年、ヴァティカン。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/53e444dd5171.webp" alt="横たわるアダムと、天使に囲まれた神が互いに手を伸ばし、指先が触れ合う直前の場面" loading="lazy" decoding="async"><figcaption>ミケランジェロ《アダムの創造》（システィーナ礼拝堂天井画の一部）1508–1512年、ヴァチカン。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 → 詳しくは[ルネサンスの三巨匠](/art/western/renaissance-three-masters/)。
 

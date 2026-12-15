@@ -6,7 +6,7 @@ section: artworks
 summary: ラファエロの《アテネの学堂》（ヴァチカン美術館、署名の間）。1508〜11年の署名の間の装飾の一つで、プラトンとアリストテレスを中心に古代の哲学者を描くフレスコ。誰が誰か、ミケランジェロの肖像とラファエロの自画像、部屋の役割をまとめる。
 artist: raphael
 original: Scuola di Atene
-year: 1508〜1511年の署名の間の装飾（ブリタニカは1510〜11年）
+year: 1509〜1511年（署名の間の装飾は1508〜11年。ブリタニカは1510〜11年）
 medium: フレスコ
 collection: ヴァチカン美術館（ラファエロの間・署名の間）
 collection_url: https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html
@@ -17,12 +17,13 @@ aliases:
 quiz: a-renaissance
 image: "/assets/art/a01f7e4369ca.webp"
 image_alt: "アーチの連なる大きな建物の中に古代の哲学者たちが集まり、中央にプラトンとアリストテレスが並んで立っている。"
-image_credit: "ラファエロ《アテネの学堂》1508〜1511年、ヴァチカン美術館（署名の間）。Wikimedia Commons、パブリックドメイン"
+image_credit: "ラファエロ《アテネの学堂》1509〜1511年、ヴァチカン美術館（署名の間）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
 sources:
   - 'Musei Vaticani「School of Athens」 https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html 閲覧日 2026-11-18'
   - 'Musei Vaticani「Room of the Segnatura」 https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/stanza-della-segnatura.html 閲覧日 2026-11-18'
   - 'Encyclopaedia Britannica「Raphael」（summary） https://www.britannica.com/summary/Raphael-Italian-painter-and-architect 閲覧日 2026-11-18'
+  - 'Smarthistory「Raphael, School of Athens」（1509–1511年） https://smarthistory.org/raphael-school-of-athens-2/ 閲覧日 2026-12-15'
 ---
 ## 要点
 

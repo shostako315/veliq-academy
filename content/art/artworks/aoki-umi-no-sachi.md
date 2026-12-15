@@ -8,6 +8,7 @@ summary: 青木繁の《海の幸》（1904年、石橋財団アーティゾン�
 original: 海の幸（うみのさち）
 year: 1904年（明治37年）
 medium: 油彩・カンヴァス
+size: 縦70.2cm × 横182.0cm
 collection: 石橋財団アーティゾン美術館（東京）
 collection_url: https://www.artizon.museum/collection/category/detail/9013
 designation: 重要文化財（1967年6月15日指定）
@@ -23,6 +24,7 @@ updated: 2026-12-15
 sources:
   - 'アーティゾン美術館「海の幸」 https://www.artizon.museum/collection/category/detail/9013 閲覧日 2026-12-15'
   - '文化遺産オンライン「海の幸〈青木繁筆／油絵 麻布〉」 https://online.bunka.go.jp/heritages/detail/199370 閲覧日 2026-12-15'
+  - 'アーティゾン美術館 展覧会出品作品リスト（《海の幸》1904年、油彩・カンヴァス、70.2×182.0cm） https://artizon.museum/exhibition/download/116 閲覧日 2026-12-15'
 ---
 ## 要点
 

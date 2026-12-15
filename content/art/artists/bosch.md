@@ -10,11 +10,12 @@ aliases:
 quiz: a-renaissance
 image: "/assets/art/09dfc6aa98bd.webp"
 image_alt: "三連の祭壇画。左に楽園のアダムとイヴ、中央に裸の男女と大きな果実や鳥が群れる庭、右に暗い地獄が描かれている"
-image_credit: "ボス《快楽の園》1505–16年ごろ、プラド美術館。Wikimedia Commons、パブリックドメイン"
+image_credit: "ボス《快楽の園》1490–1500年、プラド美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'コトバンク「ボス（Hieronymus Bosch）」（日本大百科全書・改訂新版 世界大百科事典・百科事典マイペディア） https://kotobank.jp/word/%E3%83%9C%E3%82%B9%28Hieronymus%20Bosch%29-1593580 閲覧日 2026-12-15'
   - 'The National Gallery「Hieronymus Bosch」 https://www.nationalgallery.org.uk/artists/hieronymus-bosch 閲覧日 2026-12-15'
+  - 'Museo Nacional del Prado, The Collection「The Garden of Earthly Delights Triptych」P002823（1490–1500年） https://www.museodelprado.es/en/the-collection/art-work/triptych-garden-earthly-delights/02388242-6d6a-4e9e-a992-e1311eab3609 閲覧日 2026-12-15'
 ---
 
 ## 要点
@@ -66,10 +67,10 @@ sources:
 | 《乾草の車》 | 1485〜1505年ごろ | プラド美術館（マドリード） |
 | 《最後の審判》 | 1485〜1505年ごろ | ウィーン美術大学付属美術館 |
 | 《聖アントニウスの誘惑》 | 中期 | リスボン国立古美術館 |
-| 《快楽の園》 | 1505〜16年ごろ | プラド美術館（マドリード） |
+| 《快楽の園》 | 1490〜1500年 | プラド美術館（マドリード） |
 | 《嘲弄されるキリスト（荊冠のキリスト）》 | 初期とみられる | ナショナル・ギャラリー（ロンドン） |
 
-表の年代は百科事典マイペディアと改訂新版 世界大百科事典の推定による。
+表の年代は百科事典マイペディアと改訂新版 世界大百科事典の推定による。《快楽の園》だけはプラド美術館の作品情報の年代（1490〜1500年）を採った。
 
 ## どこで見られるか
 
@@ -96,7 +97,7 @@ sources:
 
 ### 作品はいつ描かれたか
 
-作品に年記がないため、どれも推定である。《快楽の園》は後期（1505〜16年ごろ）の作とされる。
+作品に年記がないため、どれも推定である。《快楽の園》は、所蔵するプラド美術館が1490〜1500年とする。百科事典には後期（1505〜16年ごろ）の作とするものもある。
 
 ### いつ亡くなったか
 

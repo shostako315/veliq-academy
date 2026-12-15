@@ -9,7 +9,9 @@ artist: leonardo-da-vinci
 original: Portrait de femme, dit à tort La Belle Ferronnière
 year: 1490〜1497年頃（ミラノ時代の後半）
 medium: 油彩・板（クルミ材）
+size: 縦63cm × 横45cm
 collection: ルーヴル美術館（パリ）
+collection_url: https://collections.louvre.fr/en/ark:/53355/cl010062372
 held_in: abroad
 aliases:
   - 《美しきフェロニエール》
@@ -27,6 +29,7 @@ sources:
   - '国立新美術館 音声ガイド解説 no.51 https://www.nact.jp/qrguide/exhibitions/2026/louvre2026/contents/ja/43/ 閲覧日 2026-11-24'
   - '国立新美術館 交通案内 https://www.nact.jp/information/access/ 閲覧日 2026-11-24'
   - '文春オンライン（ルーヴル美術館展の作品解説） https://bunshun.jp/articles/-/92554 閲覧日 2026-11-24'
+  - 'ルーヴル美術館 Collections「Portrait de femme, dit à tort La Belle Ferronnière」INV 778（1490/1497年、クルミ材に油彩、高さ0.63m・幅0.45m） https://collections.louvre.fr/en/ark:/53355/cl010062372 閲覧日 2026-12-15'
 ---
 ## 要点
 

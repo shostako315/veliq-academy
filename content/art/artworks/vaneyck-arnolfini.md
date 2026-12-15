@@ -20,7 +20,7 @@ aliases:
 quiz: a-renaissance
 image: "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Eyck%20-%20Arnolfini%20Portrait.jpg?width=1200"
 image_alt: "寝台のある部屋で、黒い大きな帽子の男と緑のドレスの女が手を取り合って立つ。奥の壁に凸面鏡、天井に真鍮のシャンデリア、足もとに小犬"
-image_credit: "ヤン・ファン・エイク《アルノルフィーニ夫妻像》1434年、ロンドン・ナショナル・ギャラリー。Wikimedia Commons、パブリックドメイン"
+image_credit: "ヤン・ファン・エイク《アルノルフィーニ夫妻の肖像》1434年、ロンドン・ナショナル・ギャラリー。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'The National Gallery「The Arnolfini Portrait」NG186 https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait 閲覧日 2026-12-15'

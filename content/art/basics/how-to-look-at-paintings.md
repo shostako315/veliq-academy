@@ -19,6 +19,7 @@ sources:
   - "The National Gallery, London, Glossary「Oil paint」（亜麻仁油・クルミ油・ケシ油、13〜14世紀の北ヨーロッパでの使用、ファン・エイクとカンピンの工夫と15世紀初めのイタリアへの伝播、ゆっくり乾くこと）. https://www.nationalgallery.org.uk/paintings/glossary/oil-paint（閲覧日 2026-12-13）"
   - "The National Gallery, London, Glossary「Perspective」（線遠近法と消失点、ブルネレスキの考案、アルベルティ『絵画論』、15世紀初めのフィレンツェ）. https://www.nationalgallery.org.uk/paintings/glossary/perspective（閲覧日 2026-12-13）"
   - "Veliq Academy「光と影のバロック」（テネブリズムの定義とカラヴァッジョ）. https://veliq-academy.com/art/western/baroque-light-and-shadow/（閲覧日 2026-12-13）"
+  - "Tate, Art Terms「Genres」（フランス王立アカデミーが定めた序列：歴史画、肖像画、風俗画、風景画、静物画の順）. https://www.tate.org.uk/art/art-terms/g/genres（閲覧日 2026-12-15）"
 ---
 美術館で絵の前に立っても、何を見ればよいか分からないことがある。絵には、見る人が手がかりにできる情報がいくつも含まれている。この記事では、説明札の読み方から始めて、主題・技法・構図と光の順に、絵を見るときの手がかりを説明する。
 
@@ -59,7 +60,7 @@ sources:
 
 ### 絵の種類
 
-西洋の絵は、描くものによっていくつかの種類（ジャンル）に分けられる。16世紀以降のヨーロッパでは、この種類に序列が付けられ、美術学校の教育の基礎になった。[（The National Gallery）](https://nationalgallery.org.uk/paintings/glossary/the-genres)
+西洋の絵は、描くものによっていくつかの種類（ジャンル）に分けられる。16世紀以降のヨーロッパでは、この種類に序列が付けられ、美術学校の教育の基礎になった。[（The National Gallery）](https://nationalgallery.org.uk/paintings/glossary/the-genres) 表の順は、フランスの王立アカデミーが定めた序列による。[（Tate）](https://www.tate.org.uk/art/art-terms/g/genres)
 
 | 序列 | 種類 | 描くもの |
 |---|---|---|
