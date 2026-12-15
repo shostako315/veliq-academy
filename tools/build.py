@@ -372,6 +372,7 @@ def number_headings(body):
     目次は最初の h2 の直前（＝リード文と要約表の後）に置く"""
     toc, n2, n3 = [], 0, 0
     out, pos, faq_start = [], 0, None
+    h2_seen = key_first = False
     seen_ids = set()
 
     def hid_of(text, fallback):
@@ -398,7 +399,16 @@ def number_headings(body):
             continue
         if faq_start is not None:
             continue
+        if lv == "2" and not h2_seen and text == "要点":
+            # 最初の章が「要点」のとき：番号を付けず、目次にも入れない（2026-12-15 瑛吾：要点のすぐ後ろの目次に「1 要点」が出るのは変）。
+            # 要点は目次の前に箱として出るので、目次と章番号は次の章を 1 として始める
+            h2_seen = key_first = True
+            out.append(body[pos:m.start()])
+            out.append(f'<h2 id="{hid_of(text, "key")}">{inner}</h2>')
+            pos = m.end()
+            continue
         if lv == "2":
+            h2_seen = True
             n2 += 1
             n3 = 0
             num, hid = f"{n2}", hid_of(text, f"s{n2}")
@@ -417,19 +427,20 @@ def number_headings(body):
         body = body[:faq_start] + '<section class="va-faq">' + body[faq_start:] + "</section>"
         # 質問（h3）と答え
         body = re.sub(r'(<section class="va-faq">.*)', lambda m: re.sub(r"<h3>(.*?)</h3>", r'<h3 class="va-q">\1</h3>', m.group(1), flags=re.S), body, flags=re.S)
-    if toc:
+    if toc or key_first:
         heads = list(re.finditer(r'<h2 id="', body))
         if heads:
             at = heads[0].start()
             # 最初の章が「要点」なら箱として先に出し、目次はその後ろに置く
-            if toc[0][2] == "要点" and toc[0][3] == 2:
+            if key_first:
                 end = heads[1].start() if len(heads) > 1 else len(body)
                 seg = body[at:end]
                 # 「## 要点」の直下が「> 要点」の箱なら、箱を外して中身だけにする（罫線の二重を避ける）
                 seg = re.sub(r'(</h2>\s*)<aside class="va-key"><p class="va-key-h">要点</p>(.*?)</aside>', r"\1\2", seg, count=1, flags=re.S)
                 body = body[:at] + '<section class="va-key-sec">' + seg + "</section>" + body[end:]
                 at = at + len('<section class="va-key-sec"></section>') + len(seg)
-            body = body[:at] + toc_html(toc) + body[at:]
+            if toc:
+                body = body[:at] + toc_html(toc) + body[at:]
     return body, toc
 
 
