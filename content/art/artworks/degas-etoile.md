@@ -19,6 +19,9 @@ aliases:
   - 《バレエ（エトワール）》
   - 舞台の踊り子
 quiz: a-impressionism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Degas%20-%20Ballet%20%28L%27%C3%89toile%29.jpg?width=1200"
+image_alt: "上から見下ろした舞台で、白いチュチュの踊り子が片脚を引いて両腕を広げる。腰に花飾り。左奥の舞台袖には、黒い服の男と踊り子たちの脚が見える"
+image_credit: "エドガー・ドガ《エトワール》1876年ごろ、オルセー美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'Musée du Louvre, Collections「Danseuse sur la scène」RF 12258（オルセー美術館蔵、パステル、1894年カイユボット遺贈） https://collections.louvre.fr/en/ark:/53355/cl020026135 閲覧日 2026-12-15'

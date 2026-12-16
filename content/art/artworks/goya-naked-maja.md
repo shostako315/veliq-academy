@@ -17,6 +17,9 @@ aliases:
   - 裸のマハ
   - マハ
 quiz: a-romanticism
+image: "https://commons.wikimedia.org/wiki/Special:FilePath/Goya%20Maja%20naga2.jpg?width=1200"
+image_alt: "緑のビロードの寝椅子に白い枕を重ね、裸の女性が両腕を頭の後ろに組んで横たわり、こちらを見ている"
+image_credit: "フランシスコ・デ・ゴヤ《裸のマハ》プラド美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
 sources:
   - 'Fundación Goya en Aragón「La maja desnuda」（1795–1800年、98×191cm、P00742、来歴） https://fundaciongoyaenaragon.es/eng/obra/la-maja-desnuda/582 閲覧日 2026-12-15'

@@ -1516,7 +1516,7 @@ def works_section(S, a_html, ws):
             return None
         pre, n, sub = m.groups()
         body = {"op": r"(?:作品|Op\.?\s?)", "k": r"K\.?\s?", "bwv": r"BWV\s?", "hwv": r"HWV\s?", "rv": r"RV\s?",
-                "d": r"D\.?\s?", "s": r"S\.?\s?"}[pre] + re.escape(n) + (rf"(?:の|-|‐|\s?No\.?\s?){sub}" if sub else "") + r"(?![0-9a-z])"
+                "d": r"D\.?\s?", "s": r"S\.?\s?"}[pre] + re.escape(n) + (rf"(?:の|-|‐|\s?No\.?\s?){sub}" if sub else "") + r"(?![0-9a-z〜～–\-])"
         return re.compile(r"(?:(?:交響曲|ピアノ協奏曲|ヴァイオリン協奏曲|協奏曲|ピアノ・ソナタ|弦楽四重奏曲)?第\d+番\s?(?:[^\s、。<（(]{1,4}調\s?)?)?" + body + r"(?:\s?《[^》<]{1,20}》)?")
     for v in ws:
         if v["id"] in used:
