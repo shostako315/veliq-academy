@@ -767,3 +767,18 @@ html body .va-club>h2{margin:0}
 @media(min-width:900px){.va-main>.wrap>.va-sec>.va-list{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:40px}}
 @media(min-width:900px){.va-main>.wrap>.va-sec>.va-list>li{display:flex}.va-main>.wrap>.va-sec>.va-list>li>a{flex:1}}
 .va-skip{color:var(--ink)}
+
+/* 作曲家の「主な作品」：記事のある作品を頭に、長い表は小見出しごとにたたむ（2026-12-16） */
+.va-wk{margin:12px 0 20px}
+.va-wkh{font-size:var(--fs-s);color:#6E6E73;margin:0 0 4px}
+.va-body details.va-fold{border-radius:0;border-bottom:1px solid var(--line);margin:0}
+.va-body details.va-fold>summary{display:flex;align-items:center;gap:12px;min-height:56px;margin:0;color:var(--ink);list-style:none;cursor:pointer}
+.va-body details.va-fold>summary::-webkit-details-marker{display:none}
+.va-body details.va-fold>summary h3{margin:0!important;flex:1}
+.va-body details.va-fold>summary .va-cnt{font-size:var(--fs-s);color:#6E6E73;white-space:nowrap}
+.va-body details.va-fold>summary::after{content:"›";color:#B5B5B5;font-size:18px;transform:rotate(90deg);transition:transform .2s}
+.va-body details.va-fold[open]>summary::after{transform:rotate(-90deg)}
+.va-body details.va-fold[open]{padding-bottom:12px}
+.va-body .va-wk .va-list{padding-left:0!important;margin:0!important}
+.va-body .va-wk .va-list li{margin:0!important;padding-left:0!important}
+.va-body .va-wk .va-list li::before{content:none!important}

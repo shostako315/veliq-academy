@@ -9,3 +9,6 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false)})
 (function(){function hide(img){var f=img.closest("figure");(f||img).style.display="none"}
 document.querySelectorAll("figure img").forEach(function(img){if(img.complete&&img.naturalWidth===0)hide(img);else img.addEventListener("error",function(){hide(img)})});
 })();
+
+// 目次から、たたんだ小見出し（作曲家の主な作品）へ飛ぶときは開く
+(function(){function o(){var h=decodeURIComponent(location.hash.slice(1));if(!h)return;var e=document.getElementById(h);var d=e&&e.closest&&e.closest("details");if(d&&!d.open){d.open=true;e.scrollIntoView();}}addEventListener("hashchange",o);if(document.readyState!=="loading")o();else addEventListener("DOMContentLoaded",o);})();

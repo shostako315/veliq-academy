@@ -18,6 +18,7 @@ import html
 import json
 import os
 import re
+import unicodedata
 import shutil
 import sys
 from pathlib import Path
@@ -45,7 +46,7 @@ QUIZ_BANK = (Path(os.environ["VELIQ_CLUB_DIR"]) / "quiz-bank.js" if os.environ.g
 APP = "https://veliqclub.com/app.html"
 CLUB = "https://veliqclub.com/"
 VO = "https://variorchestra.com/"
-CSS_V = "30"
+CSS_V = "31"
 
 SUPERVISOR = "佐藤瑛吾"
 SUPERVISOR_ROLE = "指揮者・VariOrchestra 音楽監督"
@@ -647,7 +648,7 @@ TERM_EXCLUDE = {"J. C. バッハ", "J.C.バッハ", "J. C. Bach", "ヨハン・�
 TERM_INITIALS = {"J. S. バッハ": "bach-js", "J.S.バッハ": "bach-js", "J. S. Bach": "bach-js", "J.S. Bach": "bach-js",
                  "C. P. E. バッハ": "bach-cpe", "C.P.E.バッハ": "bach-cpe", "C. P. E. Bach": "bach-cpe", "C.P.E. Bach": "bach-cpe",
                  "R. シュトラウス": "strauss-r", "R.シュトラウス": "strauss-r", "R. Strauss": "strauss-r"}
-ALIAS_DENY = {"パート", "リスト", "山田", "團", "細川", "武満", "美術館", "博物館"}  # 一般語と紛れる姓
+ALIAS_DENY = {"Claude", "グラス", "プレ", "パート", "リスト", "山田", "團", "細川", "武満", "美術館", "博物館"}  # 一般語と紛れる姓
 TERM_PIN = {"印象派": "/art/western/birth-of-impressionism/", "印象派展": "/art/western/birth-of-impressionism/"}
 TERM_SECTIONS = {"theory", "instruments", "glossary"}  # 見出しを用語にする分野
 
@@ -816,6 +817,12 @@ def _link_text(S, text, self_path, used, prev="", nxt=""):
             return t
         path, anchor = hit
         if path == self_path or (path, anchor) in used:
+            return t
+        # 音楽と美術をまたぐ自動リンクはしない。「作品番号」「色彩」「ルネサンス」は分野で指す記事が違い、
+        # 人名も「ベッリーニ」（作曲家と画家）「フリードリヒ」のように別人に飛ぶ（2026-12-16）
+        d_self, d_to = str(self_path or "").split("/")[1:2], path.split("/")[1:2]
+        if d_self and d_to and d_self != d_to and d_self[0] in ("music", "art") and d_to[0] in ("music", "art") \
+                :
             return t
         used.add((path, anchor))
         href = path + (f"#{quote(anchor)}" if anchor else "")
@@ -1377,6 +1384,139 @@ def kv_table(rows_):
     return '<div class="va-tbl tbl"><table class="va-kv">' + "".join(f"<tr><th>{esc(k)}</th><td>{v}</td></tr>" for k, v in rows_) + "</table></div>"
 
 
+
+# ---------------------------------------------------------------- 作曲家の「主な作品」：記事のある曲へリンクし、長い表はたたむ
+# 2026-12-16 瑛吾：曲目が羅列になっている。記事がある曲へはそこから飛べるように
+_CAT_PATS = [
+    (re.compile(r"作品\s*(\d+[a-z]?)\s*(?:の|-|―|‐|ー|No\.?\s*|第)\s*(\d+)"), lambda m: f"op{m.group(1)}no{m.group(2)}"),
+    (re.compile(r"作品\s*(\d+[a-z]?)"), lambda m: f"op{m.group(1)}"),
+    (re.compile(r"Op\.?\s*(\d+[a-z]?)\s*(?:,\s*)?No\.?\s*(\d+)", re.I), lambda m: f"op{m.group(1)}no{m.group(2)}".lower()),
+    (re.compile(r"Op\.?\s*(\d+[a-z]?)", re.I), lambda m: f"op{m.group(1)}".lower()),
+    (re.compile(r"\bK\.?\s*V?\.?\s*(\d+[a-z]?)"), lambda m: f"k{m.group(1)}"),
+    (re.compile(r"\bBWV\s*(\d+[a-z]?)"), lambda m: f"bwv{m.group(1)}"),
+    (re.compile(r"\bHWV\s*(\d+[a-z]?)"), lambda m: f"hwv{m.group(1)}"),
+    (re.compile(r"\bRV\s*(\d+[a-z]?)"), lambda m: f"rv{m.group(1)}"),
+    (re.compile(r"\bD\.?\s*(\d{2,4})\b"), lambda m: f"d{m.group(1)}"),
+    (re.compile(r"\bHob\.?\s*([IVXL]+)\s*:\s*(\d+)"), lambda m: f"hob{m.group(1)}:{m.group(2)}".lower()),
+    (re.compile(r"\bS\.?\s*(\d{2,3})\b"), lambda m: f"s{m.group(1)}"),
+    (re.compile(r"\bTrV\s*(\d+)"), lambda m: f"trv{m.group(1)}"),
+]
+
+
+def _cat_keys(t):
+    """文字列から作品番号を取り出す（Op.68 と 作品68 を同じ形に）"""
+    t = unicodedata.normalize("NFKC", str(t or ""))
+    for rx, fn in _CAT_PATS:
+        m = rx.search(t)
+        if m:
+            return fn(m)
+    return ""
+
+
+def _nos(t):
+    return re.findall(r"第\s*(\d+)\s*番", unicodedata.normalize("NFKC", str(t or "")))
+
+
+def _core_title(v):
+    t = v["title"]
+    c = v.get("composer") or {}
+    for nm in [c.get("name"), S_short_name(c)]:
+        if nm and t.startswith(nm):
+            t = t[len(nm):]
+    return t.strip()
+
+
+def S_short_name(c):
+    nm = (c or {}).get("name") or ""
+    return nm.split("・")[-1] if nm else ""
+
+
+def _norm_t(t):
+    t = unicodedata.normalize("NFKC", re.sub(r"<[^>]+>", "", str(t or "")))
+    return re.sub(r"[\s・、,《》「」]", "", t)
+
+
+def _paren_inner(t):
+    m = re.search(r"《([^》]+)》", t or "")
+    if not m:
+        return ""
+    return re.sub(r"[（(].*?[）)]", "", m.group(1)).strip()
+
+
+def _match_work(cell, ws, used):
+    """表の1列目の文字 → 作品（同じ作曲家の作品だけ）"""
+    txt = html.unescape(re.sub(r"<[^>]+>", "", cell))
+    ck, nos, pin, nt = _cat_keys(txt), _nos(txt), _paren_inner(txt), _norm_t(txt)
+    for v in ws:
+        if v["id"] in used:
+            continue
+        vc = _cat_keys(v.get("catalog")) or _cat_keys(v["title"])
+        vn = _nos(v["title"])
+        if ck and vc and ck == vc and (not nos or not vn or nos[0] == vn[0]):
+            return v
+    for v in ws:
+        if v["id"] in used:
+            continue
+        vp = _paren_inner(v["title"])
+        # 抜粋の記事（序曲・〈〉の1曲・「より」）は、表の側も抜粋のときだけ結ぶ（《こうもり》を序曲の記事に結ばない）
+        part = re.search(r"序曲|より|〈", _core_title(v)) and not re.search(r"序曲|より|〈", txt)
+        if pin and vp and pin == vp and not part:
+            return v
+        core = _norm_t(_core_title(v))
+        if len(core) >= 4 and (nt == core or (nt.startswith(core) and re.search(r"\d", core))):
+            return v
+    return None
+
+
+def works_section(S, a_html, ws):
+    """作曲家記事の「主な作品」の節：表の曲名に記事へのリンクを付け、記事のある曲を節の頭にまとめ、
+    長い表（9曲以上）は小見出しごとにたたむ。節が無ければそのまま返す（2つ目の値は節を処理したか）"""
+    m = re.search(r'<h2 id="(主な作品|作品)">', a_html)
+    if not m:
+        return a_html, False
+    st = m.start()
+    nx = a_html.find("<h2", m.end())
+    nx = len(a_html) if nx < 0 else nx
+    secd = a_html[st:nx]
+    used = []
+
+    def link_td(mm):
+        cell = mm.group(1)
+        if "<a " in cell:
+            return mm.group(0)
+        v = _match_work(cell, ws, set(used))
+        if not v:
+            return mm.group(0)
+        used.append(v["id"])
+        return f'<tr>\n<td><a href="{v["path"]}">{cell}</a></td>'
+    secd = re.sub(r"<tr>\s*<td>(.*?)</td>", link_td, secd, flags=re.S)
+    # 小見出しごとにたたむ
+    parts = re.split(r'(?=<h3 )', secd)
+    out = [parts[0]]
+    for blk in parts[1:]:
+        hm = re.match(r'(<h3 [^>]*>)(.*?)</h3>', blk, re.S)
+        n = len(re.findall(r"<tr>\s*<td>", blk)) + len(re.findall(r"<li>", blk))
+        if not hm or n < 9:
+            out.append(blk)
+            continue
+        k = len(re.findall(r'<td><a href="/music/works/', blk))
+        cnt = f'{n}曲' + (f'・記事{k}' if k else "")
+        rest = blk[hm.end():]
+        out.append(f'<details class="va-fold"><summary>{hm.group(1)}{hm.group(2)}</h3>'
+                   f'<span class="va-cnt">{cnt}</span></summary>{rest}</details>')
+    secd = "".join(out)
+    # 記事のある作品を節の頭に
+    have = [v for v in ws if ("works", v["id"]) in S.articles or v.get("data")]
+    if have:
+        lst = rows([(v["path"], _core_title(v) or v["title"], f'{v["year_str"]}年' if v["year_str"] else "") for v in have])
+        h2e = secd.find("</h2>") + 5
+        # 節の最初の説明（p）のあとに置く
+        pm = re.match(r"(\s*<p>.*?</p>)*", secd[h2e:], re.S)
+        ins = h2e + (pm.end() if pm else 0)
+        secd = secd[:ins] + f'\n<div class="va-wk"><p class="va-wkh">このサイトで読める作品</p>{lst}</div>\n' + secd[ins:]
+    return a_html[:st] + secd + a_html[nx:], True
+
+
 def build_composer(S, c):
     """作曲家：記事があれば記事、無ければデータから同じ骨組みの頁を組む
     基本情報 → 生涯（年表）→ 作風 → 代表作 → 関連章 → 聴く → 出典"""
@@ -1393,8 +1533,10 @@ def build_composer(S, c):
     body = ""
     if a:
         body += (a.get("hero") or "") + sec("基本情報", basic)
-        body += f'<div class="va-body">{autolink(S, a["html"], path)}</div>'
+        ah, ws_done = works_section(S, a["html"], ws)
+        body += f'<div class="va-body">{autolink(S, ah, path)}</div>'
     else:
+        ws_done = False
         body += figure(c.get("portrait"), f'{c["name"]}の肖像', c.get("portraitCredit"), hero=True) if c.get("portrait") else ""
         body += sec("基本情報", basic)
         bio = ""
@@ -1404,7 +1546,7 @@ def build_composer(S, c):
         if c.get("longBio") and c["longBio"] != c.get("shortBio"):
             bio += f'<p>{esc(c["longBio"])}</p>'
         body += sec("生涯", autolink(S, bio, path), "va-body")
-    if ws:
+    if ws and not ws_done:
         tr = "".join(f'<tr><td><a href="{x["path"]}">{esc(x["title"])}</a></td><td>{esc(x["year_str"]) if x["year_str"] else "—"}</td><td>{esc(x["genre"] or "")}</td></tr>' for x in ws)
         body += sec("代表作", f'<div class="va-tbl tbl"><table><thead><tr><th>作品</th><th>年</th><th>ジャンル</th></tr></thead><tbody>{tr}</tbody></table></div>')
     ch = S.chapters_for(c["id"])
