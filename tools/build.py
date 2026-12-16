@@ -1473,6 +1473,10 @@ def _match_work(cell, ws, used, genre=""):
         core = _norm_t(_core_title(v))
         if len(core) >= 4 and (nt == core or (nt.startswith(core) and re.search(r"\d", core))):
             return v
+        # 表が短い名（「交響曲第1番」「《幻想交響曲》」）で、記事の題がその先に調・番号・愛称を続けるとき
+        if len(nt) >= 4 and core.startswith(nt) and not part and _nos(nt)[:1] == _nos(core)[:1] \
+                and not re.match(r"\d", core[len(nt):len(nt) + 1] or "x"):
+            return v
     return None
 
 
@@ -1504,6 +1508,43 @@ def works_section(S, a_html, ws):
         used.append(v["id"])
         return f'<tr>\n<td><a href="{v["path"]}">{cell}</a></td>'
     secd = re.sub(r"<h3 [^>]*>.*?</h3>|<tr>\s*<td>(.*?)</td>", link_td, secd, flags=re.S)
+    # 箇条書き・段落の中の作品番号（「第40番 K.550」「作品61」）にもリンクする。表で結んでいない作品だけ
+    def cat_rx(v):
+        ck = _cat_keys(v.get("catalog")) or _cat_keys(v["title"])
+        m = re.fullmatch(r"(op|k|bwv|hwv|rv|d|s)(\d+[a-z]?)(?:no(\d+))?", ck or "")
+        if not m:
+            return None
+        pre, n, sub = m.groups()
+        body = {"op": r"(?:作品|Op\.?\s?)", "k": r"K\.?\s?", "bwv": r"BWV\s?", "hwv": r"HWV\s?", "rv": r"RV\s?",
+                "d": r"D\.?\s?", "s": r"S\.?\s?"}[pre] + re.escape(n) + (rf"(?:の|-|‐|\s?No\.?\s?){sub}" if sub else "") + r"(?![0-9a-z])"
+        return re.compile(r"(?:(?:交響曲|ピアノ協奏曲|ヴァイオリン協奏曲|協奏曲|ピアノ・ソナタ|弦楽四重奏曲)?第\d+番\s?(?:[^\s、。<（(]{1,4}調\s?)?)?" + body + r"(?:\s?《[^》<]{1,20}》)?")
+    for v in ws:
+        if v["id"] in used:
+            continue
+        rx = cat_rx(v)
+        if not rx:
+            continue
+        nos = _nos(v["title"])
+        def sub_txt(seg):
+            def rep(mm):
+                t = mm.group(0)
+                if nos and _nos(t) and _nos(t)[0] != nos[0]:
+                    return t
+                return f'<a href="{v["path"]}">{t}</a>'
+            return rx.sub(rep, seg, count=1)
+        # <a> の外のテキストだけを対象に、最初の1か所
+        pieces = re.split(r"(<a [^>]*>.*?</a>|<[^>]+>)", secd)
+        done = False
+        for k2, pc in enumerate(pieces):
+            if done or not pc or pc.startswith("<"):
+                continue
+            nv = sub_txt(pc)
+            if nv != pc:
+                pieces[k2] = nv
+                done = True
+        if done:
+            secd = "".join(pieces)
+            used.append(v["id"])
     # 小見出しごとにたたむ
     parts = re.split(r'(?=<h3 )', secd)
     out = [parts[0]]
