@@ -17,7 +17,7 @@ aliases:
   - 《戦艦テメレール号》
   - 戦艦テメレール号
 quiz: a-romanticism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Fighting%20Temeraire%2C%20JMW%20Turner%2C%20National%20Gallery.jpg?width=1200"
+image: "/assets/art/67c5df357387.webp"
 image_alt: "夕日の川で、帆船の軍艦が小さな蒸気曳船に曳かれていく場面"
 image_credit: "ターナー《解体のため最後の停泊地へ曳かれていく戦艦テメレール号、1838年》1839年、ナショナル・ギャラリー（ロンドン）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

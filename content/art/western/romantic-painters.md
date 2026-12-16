@@ -85,7 +85,7 @@ sources:
 
 テメレール号は98門の軍艦で、1805年のトラファルガーの海戦でネルソンの旗艦ヴィクトリー号を守った。海軍省は1838年6月にこれを売却し、艦はシアネスからロザーハイズまで曳航されて9月6日に停泊し、解体された。絵は1839年のロイヤル・アカデミーで初めて展示され、買い手の申し出があったがターナーは1851年に没するまで手放さなかった。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The%20Fighting%20Temeraire%2C%20JMW%20Turner%2C%20National%20Gallery.jpg?width=1000" alt="夕日の川で、帆船の軍艦が小さな蒸気曳船に曳かれていく場面" loading="lazy" decoding="async"><figcaption>ターナー《解体のため最後の停泊地へ曳かれていく戦艦テメレール号、1838年》1839年、ナショナル・ギャラリー（ロンドン）。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/67c5df357387.webp" alt="夕日の川で、帆船の軍艦が小さな蒸気曳船に曳かれていく場面" loading="lazy" decoding="async"><figcaption>ターナー《解体のため最後の停泊地へ曳かれていく戦艦テメレール号、1838年》1839年、ナショナル・ギャラリー（ロンドン）。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ### 《雲海の上の旅人》
 

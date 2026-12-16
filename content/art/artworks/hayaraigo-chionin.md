@@ -18,7 +18,7 @@ aliases:
   - 《早来迎》
   - 早来迎
   - 阿弥陀二十五菩薩来迎図
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Rapid%20descent.jpg?width=1200"
+image: "/assets/art/0718fc222f1e.webp"
 image_alt: "左上から右下へ斜めに流れる白い雲に乗り、金色の阿弥陀如来と菩薩たちが険しい山の上を降りてくる。右下の建物の中に人が坐り、右上の空には楼閣が浮かぶ"
 image_credit: "《阿弥陀二十五菩薩来迎図（早来迎）》鎌倉時代・14世紀、知恩院。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-16

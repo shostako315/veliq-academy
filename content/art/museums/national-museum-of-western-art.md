@@ -9,7 +9,7 @@ aliases:
   - 松方コレクション
   - 松方幸次郎
 quiz: a-museums-japan
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo%20National%20Museum%20of%20Western%20Art%20seen%20from%20the%20west.jpg?width=1200"
+image: "/assets/art/a2bac306c631.webp"
 image_alt: "植え込みのある前庭の向こうに建つ、柱で持ち上げられた窓のない四角い箱形の建物"
 image_credit: "国立西洋美術館 本館（ル・コルビュジエ設計、1959年）。Wikimedia Commons、撮影: Ymblanter、CC BY-SA 4.0"
 updated: 2026-12-15

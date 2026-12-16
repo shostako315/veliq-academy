@@ -19,7 +19,7 @@ aliases:
   - 農民の婚礼
   - 百姓の婚宴
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20Peasant%20Wedding%20-%20Google%20Art%20Project%202.jpg?width=1200"
+image: "/assets/art/1c54f8b9eddf.webp"
 image_alt: "藁の積まれた納屋の中、長い食卓に農民たちが並ぶ。奥の緑の布の前に女性が座り、頭上に紙の冠が下がる。手前では二人の男が外した扉板に載せた皿を運び、左で男が水差しに酒を注ぎ、床に座った赤い帽子の子どもが皿を抱えている"
 image_credit: "ピーテル・ブリューゲル（父）《農民の婚宴》1568年ごろ、ウィーン美術史美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-16

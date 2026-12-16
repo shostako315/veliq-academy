@@ -18,7 +18,7 @@ aliases:
   - 大使たち
   - ジャン・ド・ダントヴィルとジョルジュ・ド・セルヴ
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Holbein%20the%20Younger%20-%20The%20Ambassadors%20-%20Google%20Art%20Project.jpg?width=1200"
+image: "/assets/art/4f010bc11c21.webp"
 image_alt: "緑のカーテンの前で、毛皮の外套の男と黒い長衣の男が二段の棚をはさんで立つ。上の段に天球儀や日時計、下の段に地球儀、リュート、開いた本が並ぶ。二人の足もとに、斜めに引き伸ばされた白い形が横たわる"
 image_credit: "ハンス・ホルバイン（子）《大使たち》1533年、ナショナル・ギャラリー（ロンドン）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-16

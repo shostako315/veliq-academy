@@ -9,7 +9,7 @@ aliases:
   - 芦雪
   - 蘆雪
   - Nagasawa Rosetsu
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Tiger%2C%20by%20Nagasawa%20Rosetsu.jpg?width=1200"
+image: "/assets/art/8e1b76a2b129.webp"
 image_alt: "横に並んだ襖6面のうち中ほどの面いっぱいに、前足をそろえて身をかがめる大きな虎が墨で描かれ、右の面に岩と笹がある"
 image_credit: "長沢芦雪《虎図》1786年ごろ、無量寺・串本応挙芦雪館（和歌山）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

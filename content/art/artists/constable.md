@@ -9,7 +9,7 @@ aliases:
   - John Constable
   - Constable
 quiz: a-romanticism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Leaping%20Horse%20%281825%29%20by%20John%20Constable%20-%20Google%20Art%20Project.jpg?width=1200"
+image: "/assets/art/2df7fdd772ad.webp"
 image_alt: "雲の多い空の下、川沿いの曳き舟道で、赤い服の少年を乗せた馬が木の柵を跳び越える。左に帆を下ろした荷舟と柳の木立"
 image_credit: "コンスタブル《跳ねる馬》1825年、ロイヤル・アカデミー・オブ・アーツ。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03

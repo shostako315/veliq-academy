@@ -18,7 +18,7 @@ aliases:
   - 信貴山縁起絵巻
   - 《信貴山縁起》
   - 信貴山縁起
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Sigisanengi%20tobikura.jpg?width=1200"
+image: "/assets/art/0b39c01cad52.webp"
 image_alt: "山崎長者巻の一場面。鉢の上に載って宙に浮いた米倉を、地上の人々が手を上げて見上げ、騒いでいる"
 image_credit: "《信貴山縁起絵巻》山崎長者巻（部分）平安時代・12世紀、朝護孫子寺。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-16

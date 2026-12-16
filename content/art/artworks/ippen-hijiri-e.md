@@ -18,7 +18,7 @@ aliases:
   - 一遍聖絵
   - 《一遍上人絵伝》
   - 一遍上人絵伝
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Hogen%20En%E2%80%99i%20-%20Illustrated%20Biography%20of%20Priest%20Ippen%2C%20Vol.%207%20-%20Google%20Art%20Project.jpg?width=1200"
+image: "/assets/art/7e54bb6c35ad.webp"
 image_alt: "横に長い巻第七の一部。草地の中の建物のまわりに大勢の人が詰めかけ、右には鳥居と橋、牛車が描かれている"
 image_credit: "法眼円伊《一遍聖絵》巻第七（部分）1299年、東京国立博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-16

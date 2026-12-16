@@ -18,7 +18,7 @@ aliases:
   - 伝源頼朝像
   - 《源頼朝像》
   - 神護寺三像
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Minamoto%20no%20Yoritomo.jpg?width=1200"
+image: "/assets/art/07d7066950b8.webp"
 image_alt: "黒い束帯に冠をつけた男性が、太刀の柄をのぞかせて畳の上に坐る。衣は角ばった形に大きく広がっている"
 image_credit: "《伝源頼朝像》鎌倉時代・13世紀、神護寺。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-16

@@ -17,7 +17,7 @@ aliases:
   - 《牡丹図》
   - 牡丹図
   - 大覚寺 牡丹図
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Pivoine%20sur%20paravent%202%20par%20Kan%C5%8D%20Sanraku.jpg?width=1200"
+image: "/assets/art/a4f1d1799326.webp"
 image_alt: "金地の4面の襖に、白い花をつけた牡丹の株が枝を広げ、右寄りに青緑色の岩が置かれ、右端に薄紅の牡丹が咲く"
 image_credit: "狩野山楽《牡丹図》（部分）江戸時代・17世紀、大覚寺（京都）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-16

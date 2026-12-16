@@ -18,7 +18,7 @@ aliases:
   - ムーラン・ド・ラ・ギャレットの舞踏会
   - ムーラン・ド・ラ・ギャレット
 quiz: a-impressionism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Auguste%20Renoir%2C%20Le%20Moulin%20de%20la%20Galette.jpg?width=1200"
+image: "/assets/art/365605d699a0.webp"
 image_alt: "木々の下の野外の舞踏場に人がひしめき、奥で男女が踊る。手前のテーブルでは縞の服の女性と麦わら帽子の男たちが話し、枝から丸い灯りが下がる"
 image_credit: "ピエール＝オーギュスト・ルノワール《ムーラン・ド・ラ・ギャレットの舞踏会》1876年、オルセー美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

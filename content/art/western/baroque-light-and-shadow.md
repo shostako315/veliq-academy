@@ -7,7 +7,7 @@ summary: 17世紀のカラヴァッジョ、ベラスケス、レンブラント
 aliases:
   - テネブリズム
 quiz: a-baroque
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Night%20Watch%20-%20HD.jpg?width=1200"
+image: "/assets/art/7f710738b2aa.webp"
 image_alt: "暗い背景の前で、黒い服の隊長と黄色い服の副官を先頭に火縄銃手の一隊が歩き出す群像"
 image_credit: "レンブラント《夜警》1642年、アムステルダム国立美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03
@@ -72,7 +72,7 @@ sources:
 
 ローマのサン・ルイジ・デイ・フランチェージ聖堂コンタレッリ礼拝堂のために、1599年から1602年にかけて描いた聖マタイの連作の一つで、《聖マタイの殉教》とともに礼拝堂を飾る。光の帯がキリストを見る机の男たちの顔を照らし、キリストが画面右端からマタイを指す。==描かれた場所に今も掛かり、ローマの聖堂で見られる==。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The%20Calling%20of%20Saint%20Matthew-Caravaggo%20%281599-1600%29.jpg?width=1000" alt="暗い室内で机を囲む男たちに、右から差す光の帯の下でキリストが手を伸ばす場面" loading="lazy" decoding="async"><figcaption>カラヴァッジョ《聖マタイの召命》1599–1600年、サン・ルイジ・デイ・フランチェージ聖堂コンタレッリ礼拝堂（ローマ）。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/2ef81c1e457c.webp" alt="暗い室内で机を囲む男たちに、右から差す光の帯の下でキリストが手を伸ばす場面" loading="lazy" decoding="async"><figcaption>カラヴァッジョ《聖マタイの召命》1599–1600年、サン・ルイジ・デイ・フランチェージ聖堂コンタレッリ礼拝堂（ローマ）。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ### 《ラス・メニーナス》
 

@@ -6,7 +6,7 @@ section: basics
 order: 5
 summary: 版画は、版のどこにインクを残すかで凸版（木版）、凹版（銅版）、平版（リトグラフ）、孔版（スクリーンプリント）に分かれ、浮世絵は版元・絵師・彫師・摺師の分業で作る多色摺りの木版画である。
 aliases: ["木版画", "凸版", "凹版", "平版", "エングレーヴィング", "エッチング", "スクリーンプリント", "エディション"]
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami%20by%20hokusai%2019th%20century.jpg?width=1200"
+image: "/assets/art/e630b1de3b60.webp"
 image_alt: "左から大きな波が立ち上がって3艘の舟にかぶさろうとし、波の谷間の奥に小さく富士山が見える"
 image_credit: "葛飾北斎《冨嶽三十六景 神奈川沖浪裏》1830–32年ごろ、木版、メトロポリタン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

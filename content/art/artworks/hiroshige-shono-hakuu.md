@@ -19,7 +19,7 @@ aliases:
   - 《東海道五拾三次之内 庄野 白雨》
   - 《東海道五十三次 庄野 白雨》
 quiz: a-ukiyoe
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Utagawa%20Hiroshige%20%28the%20first%29%20-%20Shono%20from%20the%20Fifty-three%20Stations%20on%20Tokaido%20Highway%2C%20Hoeido%20version%20-%20Google%20Art%20Project.jpg?width=1200"
+image: "/assets/art/af27c336c2dd.webp"
 image_alt: "激しい夕立の坂道を、駕籠かきと、笠や傘の旅人が身をかがめて駆け上がり、駆け下りる。奥の竹やぶが風になびき、濃淡2層の影になっている"
 image_credit: "歌川広重《東海道五拾三次之内 庄野 白雨》1833–34年、東京富士美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

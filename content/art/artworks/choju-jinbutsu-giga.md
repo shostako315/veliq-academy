@@ -18,7 +18,7 @@ aliases:
   - 鳥獣人物戯画
   - 《鳥獣戯画》
   - 鳥獣戯画
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Chouju%20sumou.jpg?width=1200"
+image: "/assets/art/cb52bea043bf.webp"
 image_alt: "甲巻の一場面を写した白黒の写真。蛙の前で兎が仰向けにひっくり返り、左では別の蛙たちが倒れた蛙のまわりにいる"
 image_credit: "《鳥獣人物戯画》甲巻（部分）平安時代・12世紀、高山寺。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-16

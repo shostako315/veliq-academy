@@ -67,7 +67,7 @@ sources:
 
 **代表作**：カラヴァッジョ《聖マタイの召命》（1599〜1602年の連作の1点、ローマのサン・ルイジ・デイ・フランチェージ聖堂）、ベラスケス《ラス・メニーナス》（1656年、プラド美術館）、レンブラント《夜警》（1642年、アムステルダム国立美術館）。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The%20Calling%20of%20Saint%20Matthew-Caravaggo%20%281599-1600%29.jpg?width=1000" alt="暗い室内で机を囲む男たちに、右から差す光の帯の下でキリストが手を伸ばす場面" loading="lazy" decoding="async"><figcaption>カラヴァッジョ《聖マタイの召命》1599–1600年、サン・ルイジ・デイ・フランチェージ聖堂コンタレッリ礼拝堂（ローマ）。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/2ef81c1e457c.webp" alt="暗い室内で机を囲む男たちに、右から差す光の帯の下でキリストが手を伸ばす場面" loading="lazy" decoding="async"><figcaption>カラヴァッジョ《聖マタイの召命》1599–1600年、サン・ルイジ・デイ・フランチェージ聖堂コンタレッリ礼拝堂（ローマ）。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 → 詳しくは[光と影のバロック](/art/western/baroque-light-and-shadow/)。
 

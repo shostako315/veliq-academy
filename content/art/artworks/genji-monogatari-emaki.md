@@ -17,7 +17,7 @@ aliases:
   - 《源氏物語絵巻》
   - 源氏物語絵巻
   - 隆能源氏
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Genji%20emaki%2001003%20009.jpg?width=1200"
+image: "/assets/art/2bf7269407d5.webp"
 image_alt: "「夕霧」の場面。屋根を取り払って上から見た室内で、手紙を読む男の背後から女が近づき、右下では障子の陰に女房が2人いる"
 image_credit: "《源氏物語絵巻》夕霧、平安時代・12世紀、五島美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-16

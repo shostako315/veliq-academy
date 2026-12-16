@@ -18,7 +18,7 @@ aliases:
   - 《黒き猫》
   - 黒き猫
   - 《黒き猫図》
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kuroki%20Neko%20by%20Hishida%20Shunso.jpg?width=1200"
+image: "/assets/art/7a0730385902.webp"
 image_alt: "縦長の画面の上に黄ばんだ柏の葉と枝が広がり、下の太い幹の上に黒猫がうずくまってこちらを見ている。足もとに落ち葉が一枚"
 image_credit: "菱田春草《黒き猫》1910年、永青文庫。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-16

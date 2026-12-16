@@ -9,7 +9,7 @@ aliases:
   - Camille Pissarro
   - Pissarro
 quiz: a-impressionism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Boulevard%20Montmartre%20on%20a%20Winter%20Morning%20MET%20DT1906.jpg?width=1200"
+image: "/assets/art/beb0a9cabf98.webp"
 image_alt: "並木の大通りを行き交う馬車と人々を、高い窓から見下ろした冬の街の風景"
 image_credit: "ピサロ《モンマルトル大通り、冬の朝》1897年、メトロポリタン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03

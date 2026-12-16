@@ -16,7 +16,7 @@ held_in: abroad
 aliases:
   - 《オフィーリア》
   - ミレイのオフィーリア
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Everett%20Millais%20-%20Ophelia%20-%20Google%20Art%20Project.jpg?width=1200"
+image: "/assets/art/958449e6e06d.webp"
 image_alt: "草木の茂る川面に、銀の刺繍のドレスの女性が仰向けに浮かび、口を少し開け、両手を水面から上げている。周りに赤や青の花が浮き、岸には白い花の茂み、柳の枝、葦が描かれている"
 image_credit: "ジョン・エヴァレット・ミレイ《オフィーリア》1851–52年、テート（ロンドン）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-16

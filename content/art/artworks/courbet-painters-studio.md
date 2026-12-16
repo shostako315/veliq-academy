@@ -17,7 +17,7 @@ aliases:
   - 《画家のアトリエ》
   - 画家のアトリエ（現実的寓意）
   - 現実的寓意
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Courbet%20LAtelier%20du%20peintre.jpg?width=1200"
+image: "/assets/art/53dad8b07532.webp"
 image_alt: "薄暗い大きなアトリエの中央で、画家が画架の風景画に筆を入れ、その後ろに白い布を抱えた裸の女性が立ち、足もとで少年が絵を見上げ、白い猫がいる。左側には粗末な身なりの人々や猟師、犬が集まり、右側には本を読む男や着飾った男女など大勢が並ぶ"
 image_credit: "ギュスターヴ・クールベ《画家のアトリエ》1854–55年、オルセー美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-16

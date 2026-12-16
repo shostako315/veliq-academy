@@ -18,7 +18,7 @@ aliases:
   - 平治物語絵巻
   - 《平治物語絵巻 六波羅行幸巻》
   - 《平治物語絵詞》
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Heiji%20Monogatari%20Emaki%20-%20Rokuhara%20scroll%20part%203.jpg?width=1200"
+image: "/assets/art/704388531ef5.webp"
 image_alt: "六波羅行幸巻の一場面。屋根付きの牛車のまわりを、武具を手にした武士たちが取り囲んで進み、右には朱塗りの柱の建物がある"
 image_credit: "《平治物語絵巻 六波羅行幸巻》（部分）鎌倉時代・13世紀、東京国立博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-16

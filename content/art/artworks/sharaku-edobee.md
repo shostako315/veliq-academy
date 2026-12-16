@@ -17,7 +17,7 @@ aliases:
   - 《三代目大谷鬼次の江戸兵衛》
   - 三代目大谷鬼次の江戸兵衛
 quiz: a-ukiyoe
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Toshusai%20Sharaku-%20Otani%20Oniji%2C%201794.jpg?width=1200"
+image: "/assets/art/4bd43106ffb9.webp"
 image_alt: "暗い雲母摺の地に、両手を開いて前に突き出し、口を引き結んだ歌舞伎役者の上半身"
 image_credit: "東洲斎写楽《三代目大谷鬼次の江戸兵衛》1794年、大判錦絵。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

@@ -17,7 +17,7 @@ held_in: japan
 aliases:
   - 《鷹見泉石像》
   - 鷹見泉石像
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/A%20portrait%20of%20Takami%20Senseki%20by%20Watanabe%20Kazan.jpg?width=1200"
+image: "/assets/art/c81278117597.webp"
 image_alt: "無地の背景に、烏帽子をかぶり、水色の裃に脇差を差した男性の半身像。顔は斜め左を向き、右下に款記と印がある"
 image_credit: "渡辺崋山《鷹見泉石像》1837年、東京国立博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-16

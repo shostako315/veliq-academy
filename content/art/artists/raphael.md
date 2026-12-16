@@ -8,7 +8,7 @@ aliases:
   - ラファエロ・サンティ
   - ラファエッロ
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Transfiguration%20Raphael.jpg?width=1200"
+image: "/assets/art/94b3cdb9216d.webp"
 image_alt: "上半分に、光の中で宙に浮くキリストと左右のモーセとエリヤ、山上に伏す3人の弟子。下半分に、悪霊に憑かれた少年を囲む使徒たちと群衆。"
 image_credit: "ラファエロ《キリストの変容》1518–20年、ヴァチカン美術館（絵画館）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18

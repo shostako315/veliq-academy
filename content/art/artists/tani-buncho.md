@@ -8,7 +8,7 @@ aliases:
   - 文晁
   - Tani Bunchō
   - Tani Buncho
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Tani%20Bunch%C5%8D%20-%20Landscape%20with%20Waterfall%20-%202015.300.192%20-%20Metropolitan%20Museum%20of%20Art.jpg?width=1200"
+image: "/assets/art/bffac32864e5.webp"
 image_alt: "墨の掛軸。岩山から滝がまっすぐ落ち、下の流れのそばに木立がある。上の山は霞の中にかすんでいる"
 image_credit: "谷文晁《瀑布のある山水図》メトロポリタン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

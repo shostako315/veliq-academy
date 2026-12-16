@@ -18,7 +18,7 @@ aliases:
   - 聖マタイの召命
   - 《聖マタイのお召し》
 quiz: a-baroque
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Calling%20of%20Saint%20Matthew-Caravaggo%20%281599-1600%29.jpg?width=1200"
+image: "/assets/art/2ef81c1e457c.webp"
 image_alt: "暗い室内で机を囲む男たちに、右から差す光の帯の下でキリストが手を伸ばす場面"
 image_credit: "カラヴァッジョ《聖マタイの召命》1599–1600年、サン・ルイジ・デイ・フランチェージ聖堂コンタレッリ礼拝堂（ローマ）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

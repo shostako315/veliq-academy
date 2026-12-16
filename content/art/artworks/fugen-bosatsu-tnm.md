@@ -17,7 +17,7 @@ aliases:
   - 《普賢菩薩像》
   - 普賢菩薩像
   - 《絹本著色普賢菩薩像》
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Fugen%20Bosatsu.jpg?width=1200"
+image: "/assets/art/0a1ff8b61369.webp"
 image_alt: "暗い地に、白い象の背の蓮台に坐り胸の前で手を合わせる普賢菩薩。頭上に花の天蓋が浮かび、まわりに花が散っている"
 image_credit: "《普賢菩薩像》平安時代・12世紀、東京国立博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-16

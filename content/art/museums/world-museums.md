@@ -78,7 +78,7 @@ sources:
 
 1490年から1500年頃の三連祭壇画で、開くと幅は約4mになる。==左翼はエデンの園（女の創造と最初の誘惑）、中央は人間の世界、右翼は地獄を描く==。いまはマドリードのプラド美術館にある。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/The%20Garden%20of%20Earthly%20Delights%20by%20Bosch%20High%20Resolution.jpg?width=1000" alt="3枚のパネルからなる祭壇画。左に楽園、中央に裸の人々と大きな果実や鳥、右に暗い地獄の場面" loading="lazy" decoding="async"><figcaption>ボス《快楽の園》1490–1500年頃、プラド美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/51282a15fc79.webp" alt="3枚のパネルからなる祭壇画。左に楽園、中央に裸の人々と大きな果実や鳥、右に暗い地獄の場面" loading="lazy" decoding="async"><figcaption>ボス《快楽の園》1490–1500年頃、プラド美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ### 《星月夜》
 

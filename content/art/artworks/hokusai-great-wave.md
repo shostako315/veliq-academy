@@ -18,7 +18,7 @@ aliases:
   - 神奈川沖浪裏
   - 《冨嶽三十六景 神奈川沖浪裏》
 quiz: a-ukiyoe
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami%20by%20hokusai%2019th%20century.jpg?width=1200"
+image: "/assets/art/e630b1de3b60.webp"
 image_alt: "左から大きな波が立ち上がって3艘の舟にかぶさろうとし、波の谷間の奥に小さく富士山が見える。"
 image_credit: "葛飾北斎《冨嶽三十六景 神奈川沖浪裏》1830〜32年ごろ、メトロポリタン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-18
