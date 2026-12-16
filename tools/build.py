@@ -1443,9 +1443,17 @@ def _paren_inner(t):
     return re.sub(r"[（(].*?[）)]", "", m.group(1)).strip()
 
 
-def _match_work(cell, ws, used):
-    """表の1列目の文字 → 作品（同じ作曲家の作品だけ）"""
+def _match_work(cell, ws, used, genre=""):
+    """表の1列目の文字 → 作品（同じ作曲家の作品だけ）。「第1番」だけの行は、小見出し（交響曲など）を前に付けて照らす"""
     txt = html.unescape(re.sub(r"<[^>]+>", "", cell))
+    if genre and re.match(r"\s*第\s*\d+\s*番", txt):
+        n0 = _nos(txt)[0]
+        for v in ws:
+            if v["id"] in used:
+                continue
+            core = _core_title(v)
+            if core.startswith(genre) and _nos(core)[:1] == [n0] and not re.search(r"序曲|より|〈", core):
+                return v
     ck, nos, pin, nt = _cat_keys(txt), _nos(txt), _paren_inner(txt), _norm_t(txt)
     for v in ws:
         if v["id"] in used:
@@ -1480,16 +1488,22 @@ def works_section(S, a_html, ws):
     secd = a_html[st:nx]
     used = []
 
+    genre = [""]
+
     def link_td(mm):
+        if mm.group(0).startswith("<h3"):
+            g = re.sub(r"<[^>]+>|\d+-\d+", "", mm.group(0)).strip()
+            genre[0] = re.match(r"[^\s（(・、]*", g).group(0)
+            return mm.group(0)
         cell = mm.group(1)
         if "<a " in cell:
             return mm.group(0)
-        v = _match_work(cell, ws, set(used))
+        v = _match_work(cell, ws, set(used), genre[0])
         if not v:
             return mm.group(0)
         used.append(v["id"])
         return f'<tr>\n<td><a href="{v["path"]}">{cell}</a></td>'
-    secd = re.sub(r"<tr>\s*<td>(.*?)</td>", link_td, secd, flags=re.S)
+    secd = re.sub(r"<h3 [^>]*>.*?</h3>|<tr>\s*<td>(.*?)</td>", link_td, secd, flags=re.S)
     # 小見出しごとにたたむ
     parts = re.split(r'(?=<h3 )', secd)
     out = [parts[0]]
