@@ -10,7 +10,7 @@ aliases:
   - Bartolomé Esteban Murillo
   - Murillo
 quiz: a-baroque
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Bartolom%C3%A9%20Esteban%20Murillo%20-%20The%20Young%20Beggar.JPG?width=1200"
+image: "/assets/art/15087dd2834a.webp"
 image_alt: "窓から光の差す薄暗い部屋の隅で、破れた服の裸足の少年が床に座り、うつむいて胸もとの服を両手でつまんでいる。左に水がめ、床に籠と果物、海老の殻が散らばる"
 image_credit: "ムリーリョ《乞食の少年》1647–48年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

@@ -7,7 +7,7 @@ summary: 15世紀のフィレンツェでは、ブルネレスキが線遠近法
 aliases:
   - 初期ルネサンス
   - クアトロチェント
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Masaccio7.jpg?width=1200"
+image: "/assets/art/81cbc0a327ac.webp"
 image_alt: "山並みを背に、中央でキリストを囲んで使徒たちが立ち、手前に背を向けた短い衣の男がいる。左端の水辺に1人がかがみ、右の建物の前で2人が向き合う"
 image_credit: "マザッチョ《貢の銭》1426–27年、サンタ・マリア・デル・カルミネ聖堂ブランカッチ礼拝堂（フィレンツェ）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
@@ -101,7 +101,7 @@ sources:
 
 サン・マルコ修道院の北の廊下の壁に描かれたフレスコである。円柱の並ぶ回廊の下で、左に天使、右に腰掛けた聖母が向き合う。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Fra%20Angelico%20-%20The%20Annunciation%20-%20WGA00555.jpg?width=1000" alt="円柱の並ぶ回廊の下で、左に色とりどりの翼の天使が身をかがめ、右に腰掛けた聖母が胸の前で両腕を交差させている。左奥に柵と木立の庭が見える" loading="lazy" decoding="async"><figcaption>フラ・アンジェリコ《受胎告知》1440年代、サン・マルコ修道院（フィレンツェ）。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/90adc5a4b537.webp" alt="円柱の並ぶ回廊の下で、左に色とりどりの翼の天使が身をかがめ、右に腰掛けた聖母が胸の前で両腕を交差させている。左奥に柵と木立の庭が見える" loading="lazy" decoding="async"><figcaption>フラ・アンジェリコ《受胎告知》1440年代、サン・マルコ修道院（フィレンツェ）。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ### 《春》と《ヴィーナスの誕生》
 

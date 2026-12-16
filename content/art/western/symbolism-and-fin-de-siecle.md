@@ -94,7 +94,7 @@ sources:
 
 ルドンは前半生を木炭と石版画の黒で通し、1890年ごろから色に移った。《花の中のオフィーリア》では、花の大きな群れが画面の中央に広がり、右下に目を閉じた女性の横顔が淡く描かれている。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Odilon%20Redon%2C%20Ophelia%20among%20the%20Flowers%2C%20The%20National%20Gallery%2C%20London.jpg?width=1000" alt="青、赤、緑の花の大きな群れが画面の中央に広がり、右下に目を閉じた女性の横顔が淡く描かれている。背景は黄と青と桃色のぼかし" loading="lazy" decoding="async"><figcaption>オディロン・ルドン《花の中のオフィーリア》1905–08年ごろ、ナショナル・ギャラリー（ロンドン）。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/b62f2403200d.webp" alt="青、赤、緑の花の大きな群れが画面の中央に広がり、右下に目を閉じた女性の横顔が淡く描かれている。背景は黄と青と桃色のぼかし" loading="lazy" decoding="async"><figcaption>オディロン・ルドン《花の中のオフィーリア》1905–08年ごろ、ナショナル・ギャラリー（ロンドン）。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ### 《叫び》
 

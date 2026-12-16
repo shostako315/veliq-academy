@@ -10,7 +10,7 @@ aliases:
   - Paolo Veronese
   - Veronese
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20Noces%20de%20Cana%20-%20Paolo%20Veronese%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%20142%20%3B%20MR%20384.jpg?width=1200"
+image: "/assets/art/1c7c73df8ef3.webp"
 image_alt: "円柱の並ぶ建物と青空を背に、長い食卓を囲む大勢の客。中央にキリストが座り、手前で楽士たちが楽器を弾く。上の欄干にも人が行き交う"
 image_credit: "ヴェロネーゼ《カナの婚礼》1562–63年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

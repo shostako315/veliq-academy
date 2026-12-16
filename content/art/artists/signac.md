@@ -9,7 +9,7 @@ aliases:
   - Paul Signac
   - Signac
 quiz: a-post-impressionism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Signac%20-%20The%20Port%20of%20Saint-Tropez%20-%20Google%20Art%20Project.jpg?width=1200"
+image: "/assets/art/5f668b533a29.webp"
 image_alt: "桃色と黄の空の下の港。右に帆を上げた船と色とりどりの旗、奥に家並みと塔、手前の岸に荷を扱う人影。全体が細かな色の点と短い筆あとで描かれている"
 image_credit: "ポール・シニャック《サン＝トロペの港》1901–1902年、国立西洋美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

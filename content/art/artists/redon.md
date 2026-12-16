@@ -8,7 +8,7 @@ aliases:
   - オディロン・ルドン
   - Odilon Redon
   - Redon
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Odilon%20Redon%2C%20Ophelia%20among%20the%20Flowers%2C%20The%20National%20Gallery%2C%20London.jpg?width=1200"
+image: "/assets/art/b62f2403200d.webp"
 image_alt: "青、赤、緑の花の大きな群れが画面の中央に広がり、右下に目を閉じた女性の横顔が淡く描かれている。背景は黄と青と桃色のぼかし"
 image_credit: "オディロン・ルドン《花の中のオフィーリア》1905–08年ごろ、ナショナル・ギャラリー（ロンドン）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

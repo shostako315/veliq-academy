@@ -10,7 +10,7 @@ aliases:
   - Claude Gellée
   - Claude
 quiz: a-baroque
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Lorrain%20008.jpg?width=1200"
+image: "/assets/art/e76df7e37621.webp"
 image_alt: "朝日が水平線の上に低くかかる港。左に崩れた円柱の建物と帆船、右に柱廊のある宮殿と階段、奥に丸い塔。岸と小舟に小さな人々がいる"
 image_credit: "クロード・ロラン《シバの女王の乗船》1648年、ナショナル・ギャラリー（ロンドン）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

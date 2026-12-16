@@ -9,7 +9,7 @@ aliases:
   - Georges Seurat
   - Seurat
 quiz: a-post-impressionism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Georges%20Seurat%2C%201891%2C%20Le%20Cirque%20%28The%20Circus%29%2C%20oil%20on%20canvas%2C%20185%20x%20152%20cm%2C%20Mus%C3%A9e%20d%27Orsay.jpg?width=1200"
+image: "/assets/art/270694e76e84.webp"
 image_alt: "点描で描いたサーカスの場内。白馬の背に立つ黄色い衣装の曲馬師、宙返りする道化、鞭を持つ団長。手前に背を向けた道化、奥に階段状の客席がある"
 image_credit: "スーラ《サーカス》1891年（未完）、オルセー美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-11-03

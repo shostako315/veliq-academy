@@ -8,7 +8,7 @@ aliases:
   - ジョヴァンニ・アントニオ・カナル
   - Canaletto
   - Giovanni Antonio Canal
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Canaletto%20-%20The%20Stonemason%27s%20Yard.jpg?width=1200"
+image: "/assets/art/27d70459736e.webp"
 image_alt: "朝の光の広場に切りかけの石が散らばり、右手前に木の小屋。奥の運河の向こうに教会と高い鐘楼、左右に古びた家々が建つ"
 image_credit: "カナレット《石工の仕事場》1725年ごろ、ナショナル・ギャラリー（ロンドン）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

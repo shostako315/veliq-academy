@@ -112,7 +112,7 @@ sources:
 
 ムリーリョが描いた街の貧しい子どもの風俗画で、薄暗い部屋の隅に座る少年に窓から光が当たる。服についた蚤か虱を取る姿で、19世紀には「虱を取る少年」の題でも呼ばれた。ルーヴル美術館にある。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bartolom%C3%A9%20Esteban%20Murillo%20-%20The%20Young%20Beggar.JPG?width=1000" alt="窓から光の差す薄暗い部屋の隅で、破れた服の裸足の少年が床に座り、うつむいて胸もとの服を両手でつまんでいる。左に水がめ、床に籠と果物、海老の殻が散らばる" loading="lazy" decoding="async"><figcaption>ムリーリョ《乞食の少年》1647–48年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/15087dd2834a.webp" alt="窓から光の差す薄暗い部屋の隅で、破れた服の裸足の少年が床に座り、うつむいて胸もとの服を両手でつまんでいる。左に水がめ、床に籠と果物、海老の殻が散らばる" loading="lazy" decoding="async"><figcaption>ムリーリョ《乞食の少年》1647–48年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ## 見方
 

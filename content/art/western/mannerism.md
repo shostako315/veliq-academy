@@ -7,7 +7,7 @@ summary: マニエリスムは、1520年ごろから1600年ごろのイタリア
 aliases:
   - マニエリスム
   - マニエラ
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Jacopo%20Tintoretto%20-%20The%20Origin%20of%20the%20Milky%20Way%20-%20Google%20Art%20Project.jpg?width=1200"
+image: "/assets/art/39b136732dda.webp"
 image_alt: "雲と星の空で、赤い衣をひるがえした男が赤子を裸の女神の胸に差し出す。胸から星が飛び散り、まわりに幼い天使、鷲、孔雀が描かれている"
 image_credit: "ティントレット《天の川の起源》1575年ごろ、ナショナル・ギャラリー（ロンドン）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

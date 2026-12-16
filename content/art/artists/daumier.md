@@ -8,7 +8,7 @@ aliases:
   - オノレ・ドーミエ
   - Honoré Daumier
   - Daumier
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Honor%C3%A9%20Daumier%2C%20The%20Third-Class%20Carriage%20-%20The%20Metropolitan%20Museum%20of%20Art.jpg?width=1200"
+image: "/assets/art/8e95511e95ea.webp"
 image_alt: "列車の木の座席に、乳飲み子を抱く若い女性、籠を膝に置いて手を組む年配の女性、眠る少年が並んで座る。後ろに帽子の乗客たちが詰めて座っている"
 image_credit: "オノレ・ドーミエ《三等客車》1864年、メトロポリタン美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

@@ -8,7 +8,7 @@ aliases:
   - フランソワ・ブーシェ
   - François Boucher
   - Boucher
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Boucher%20Diane%20sortant%20du%20bain%20Louvre%202712.jpg?width=1200"
+image: "/assets/art/28106dc1a6de.webp"
 image_alt: "木陰の水辺に裸の女性が2人。右の女性は青い布の上に腰掛けて脚を組み、左の女性は身をかがめて見上げている。左下に矢筒、右下に弓と獲物、左端に犬"
 image_credit: "ブーシェ《水浴のディアナ》1742年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

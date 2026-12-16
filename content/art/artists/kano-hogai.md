@@ -8,7 +8,7 @@ aliases:
   - 芳崖
   - Kanō Hōgai
   - Kano Hogai
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Kan%C5%8D%20H%C5%8Dgai%20-%20Hibo%20kannon%20%28Avalokitesvara%20as%20a%20Merciful%20Mother%29.jpg?width=1200"
+image: "/assets/art/68419e17ad1a.webp"
 image_alt: "縦に長い金色の画面。雲の上に立つ観音が、手に持つ水瓶から水を注ぎ、その下の透明な球の中に赤子がいる"
 image_credit: "狩野芳崖《悲母観音》1888年、東京藝術大学。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

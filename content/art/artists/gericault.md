@@ -9,7 +9,7 @@ aliases:
   - Théodore Géricault
   - Géricault
 quiz: a-romanticism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Derby%20de%201821%20%C3%A0%20Epsom%20-%20Th%C3%A9odore%20G%C3%A9ricault%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20MI%20708.jpg?width=1200"
+image: "/assets/art/8d3ef57b1289.webp"
 image_alt: "暗い雲の下の草地を、騎手を乗せた4頭の馬が脚を前後に伸ばして左へ駆けていく。右奥に白い柱が立つ"
 image_credit: "ジェリコー《エプソムの競馬》1821年、ルーヴル美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

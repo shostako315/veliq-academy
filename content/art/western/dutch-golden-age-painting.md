@@ -90,7 +90,7 @@ sources:
 
 《漂白場のあるハールレムの眺望》は、画面の3分の2を雲の多い空が占める。手前の野には白い布が帯のように並び、地平線に大きな教会のある町が見える。メトロポリタン美術館の解説は、オランダの風景画は象徴であることは少ないが、見る人にさまざまな連想を呼び起こしたと述べている。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jacob%20van%20Ruisdael%20-%20View%20of%20Haarlem%20with%20Bleaching%20Grounds%20-%20155%20-%20Mauritshuis.jpg?width=1000" alt="画面の3分の2を占める雲の多い空の下、平らな土地が広がる。手前の野に白い布が帯のように並べられ、地平線に大きな教会のある町が見える" loading="lazy" decoding="async"><figcaption>ヤーコプ・ファン・ロイスダール《漂白場のあるハールレムの眺望》1670–75年ごろ、マウリッツハイス美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/fcffbca83642.webp" alt="画面の3分の2を占める雲の多い空の下、平らな土地が広がる。手前の野に白い布が帯のように並べられ、地平線に大きな教会のある町が見える" loading="lazy" decoding="async"><figcaption>ヤーコプ・ファン・ロイスダール《漂白場のあるハールレムの眺望》1670–75年ごろ、マウリッツハイス美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ### 風俗画
 

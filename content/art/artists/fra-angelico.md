@@ -10,7 +10,7 @@ aliases:
   - グイード・ディ・ピエトロ
   - フラ・ジョヴァンニ・ダ・フィエーゾレ
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Fra%20Angelico%20-%20The%20Annunciation%20-%20WGA00555.jpg?width=1200"
+image: "/assets/art/90adc5a4b537.webp"
 image_alt: "円柱の並ぶ回廊の下で、左に色とりどりの翼の天使が身をかがめ、右に腰掛けた聖母が胸の前で両腕を交差させている。左奥に柵と木立の庭が見える"
 image_credit: "フラ・アンジェリコ《受胎告知》1440年代、サン・マルコ修道院（フィレンツェ）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

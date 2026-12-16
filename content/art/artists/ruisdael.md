@@ -9,7 +9,7 @@ aliases:
   - ライスダール
   - Jacob van Ruisdael
 quiz: a-baroque
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob%20van%20Ruisdael%20-%20View%20of%20Haarlem%20with%20Bleaching%20Grounds%20-%20155%20-%20Mauritshuis.jpg?width=1200"
+image: "/assets/art/fcffbca83642.webp"
 image_alt: "画面の3分の2を占める雲の多い空の下、平らな土地が広がる。手前の野に白い布が帯のように並べられ、地平線に大きな教会のある町が見える"
 image_credit: "ヤーコプ・ファン・ロイスダール《漂白場のあるハールレムの眺望》1670–75年ごろ、マウリッツハイス美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

@@ -9,7 +9,7 @@ aliases:
   - Masaccio
   - トンマーゾ・ディ・セル・ジョヴァンニ・カッサイ
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Masaccio7.jpg?width=1200"
+image: "/assets/art/81cbc0a327ac.webp"
 image_alt: "山並みを背に、中央でキリストを囲んで使徒たちが立ち、手前に背を向けた短い衣の男がいる。左端の水辺に1人がかがみ、右の建物の前で2人が向き合う"
 image_credit: "マザッチョ《貢の銭》1426–27年、サンタ・マリア・デル・カルミネ聖堂ブランカッチ礼拝堂（フィレンツェ）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

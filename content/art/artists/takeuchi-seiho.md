@@ -9,7 +9,7 @@ aliases:
   - 竹内棲鳳
   - Takeuchi Seihō
   - Takeuchi Seiho
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Madaraneko%20by%20Takeuchi%20Seiho.jpg?width=1200"
+image: "/assets/art/ee25512b4893.webp"
 image_alt: "何もない淡い金色の地に、縞と斑のある猫が一匹。背を丸めて毛づくろいをしながら、緑の目でこちらを見上げている"
 image_credit: "竹内栖鳳《班猫》1924年、山種美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

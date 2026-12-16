@@ -122,7 +122,7 @@ sources:
 
 芳崖は長府藩の御用絵師の家に生まれ、1846年に江戸へ出て狩野勝川院雅信に入門した。雅邦は木挽町の狩野家の屋敷で生まれ、同じ師に学んだ。芳崖は1884年にフェノロサに認められ、1888年の《悲母観音》が絶筆になった。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kan%C5%8D%20H%C5%8Dgai%20-%20Hibo%20kannon%20%28Avalokitesvara%20as%20a%20Merciful%20Mother%29.jpg?width=1000" alt="縦に長い金色の画面。雲の上に立つ観音が、手に持つ水瓶から水を注ぎ、その下の透明な球の中に赤子がいる" loading="lazy" decoding="async"><figcaption>狩野芳崖《悲母観音》1888年、東京藝術大学。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/68419e17ad1a.webp" alt="縦に長い金色の画面。雲の上に立つ観音が、手に持つ水瓶から水を注ぎ、その下の透明な球の中に赤子がいる" loading="lazy" decoding="async"><figcaption>狩野芳崖《悲母観音》1888年、東京藝術大学。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ## 見方
 

@@ -8,7 +8,7 @@ aliases:
   - ブレイク
   - William Blake
 quiz: a-romanticism
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Newton-WilliamBlake.jpg?width=1200"
+image: "/assets/art/aaed503f825f.webp"
 image_alt: "苔に覆われた岩に裸の男が腰掛け、深く身をかがめて、足もとの巻物にコンパスを当てている"
 image_credit: "ウィリアム・ブレイク《ニュートン》1795–1805年ごろ、テート。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

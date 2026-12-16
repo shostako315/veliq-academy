@@ -6,7 +6,7 @@ section: basics
 order: 8
 summary: 遠近法は、平らな画面に奥行きを表す方法である。線を1点に集める線遠近法は15世紀の初めにフィレンツェで生まれ、大気による色の変化で距離を表す空気遠近法、中国の山水画の三遠、遠いものを上に置く東洋の方法などと並んで使われてきた。日本には18世紀に伝わり、浮絵が作られた。
 aliases: ["遠近法", "線遠近法", "透視図法", "消失点", "空気遠近法", "三遠", "浮絵", "逆遠近法"]
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Masaccio7.jpg?width=1200"
+image: "/assets/art/81cbc0a327ac.webp"
 image_alt: "山並みを背に、中央でキリストを囲んで使徒たちが立ち、手前に背を向けた短い衣の男がいる。左端の水辺に1人がかがみ、右の建物の前で2人が向き合う"
 image_credit: "マザッチョ《貢の銭》1426–27年、サンタ・マリア・デル・カルミネ聖堂ブランカッチ礼拝堂（フィレンツェ）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
@@ -106,7 +106,7 @@ sources:
 
 レンズを通してのぞく**眼鏡絵**も同じころに流行し、円山応挙が一時その制作にかかわった。平賀源内が指導した秋田蘭画や[司馬江漢](/art/artists/shiba-kokan/)は、銅版画などを通じて西洋の画法と遠近法を学んだ。[葛飾北斎](/art/artists/hokusai/)と[歌川広重](/art/artists/hiroshige/)も、浮世絵に遠近法を使った。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Shiba%20K%C5%8Dkan%20-%20Mimegurinokei.jpg?width=1000" alt="川に沿って土手の道が奥へのびる風景。土手を人が歩き、川には小舟が浮かぶ。遠近法で奥行きが描かれている" loading="lazy" decoding="async"><figcaption>司馬江漢《三囲景図》1783年。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/d9b68cbfe5ab.webp" alt="川に沿って土手の道が奥へのびる風景。土手を人が歩き、川には小舟が浮かぶ。遠近法で奥行きが描かれている" loading="lazy" decoding="async"><figcaption>司馬江漢《三囲景図》1783年。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ## よくある質問
 

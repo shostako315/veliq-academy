@@ -8,7 +8,7 @@ aliases:
   - ラファエル前派
   - ラファエル前派兄弟団
   - PRB
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Everett%20Millais%20-%20Ophelia%20-%20Google%20Art%20Project.jpg?width=1200"
+image: "/assets/art/958449e6e06d.webp"
 image_alt: "草木の茂る小川に、ドレスの女性が仰向けに浮かぶ。両手を水の上に開き、口を少し開け、まわりの水面に花が散っている"
 image_credit: "ジョン・エヴァレット・ミレイ《オフィーリア》1851–52年、テート。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

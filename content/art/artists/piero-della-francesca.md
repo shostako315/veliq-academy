@@ -8,7 +8,7 @@ aliases:
   - ピエロ・デッラ・フランチェスカ
   - Piero della Francesca
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Piero%20della%20Francesca%20-%20Battesimo%20di%20Cristo%20%28National%20Gallery%2C%20London%29.jpg?width=1200"
+image: "/assets/art/384fbe36d998.webp"
 image_alt: "木の下の浅い流れに、腰布をつけたキリストが手を合わせて立ち、右の洗礼者ヨハネが頭上に鉢の水を注ぐ。頭の上に白い鳩、左に3人の天使、右奥に衣を脱ぐ男"
 image_credit: "ピエロ・デラ・フランチェスカ《キリストの洗礼》1437–45年ごろ、ナショナル・ギャラリー（ロンドン）。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

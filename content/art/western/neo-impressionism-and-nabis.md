@@ -91,7 +91,7 @@ sources:
 
 この絵では、桃色と黄の空の下の港が、細かな色の点と短い筆あとで描かれている。東京の国立西洋美術館にある。
 
-<figure class="fig"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Signac%20-%20The%20Port%20of%20Saint-Tropez%20-%20Google%20Art%20Project.jpg?width=1000" alt="桃色と黄の空の下の港。右に帆を上げた船と色とりどりの旗、奥に家並みと塔、手前の岸に荷を扱う人影。全体が細かな色の点と短い筆あとで描かれている" loading="lazy" decoding="async"><figcaption>ポール・シニャック《サン＝トロペの港》1901–1902年、国立西洋美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
+<figure class="fig"><img src="/assets/art/5f668b533a29.webp" alt="桃色と黄の空の下の港。右に帆を上げた船と色とりどりの旗、奥に家並みと塔、手前の岸に荷を扱う人影。全体が細かな色の点と短い筆あとで描かれている" loading="lazy" decoding="async"><figcaption>ポール・シニャック《サン＝トロペの港》1901–1902年、国立西洋美術館。Wikimedia Commons、パブリックドメイン</figcaption></figure>
 
 ### 《タリスマン》
 

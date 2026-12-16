@@ -8,7 +8,7 @@ aliases:
   - Asai Chū
   - Asai Chu
 quiz: a-modern-yoga
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Asai%20Chu%20-%20Harvest.jpg?width=1200"
+image: "/assets/art/d7e4369a3a1d.webp"
 image_alt: "秋の田。積み上げた稲わらの前で、3人の農民が稲を扱う作業をしている。右手前に籠が置かれている"
 image_credit: "浅井忠《収穫》1890年、東京藝術大学。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

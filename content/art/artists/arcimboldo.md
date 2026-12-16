@@ -9,7 +9,7 @@ aliases:
   - Giuseppe Arcimboldo
   - Arcimboldo
 quiz: a-renaissance
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Giuseppe%20Arcimboldo%20-%20Summer%20-%20Google%20Art%20Project.jpg?width=1200"
+image: "/assets/art/81306705c325.webp"
 image_alt: "暗い背景に右向きの横顔の胸像。頬は桃、鼻は細長い瓜、口はさくらんぼ、頭は果物と葉で組まれ、麦わらを編んだ服の胸からアーティチョークが出ている"
 image_credit: "アルチンボルド《夏》1563年、ウィーン美術史美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

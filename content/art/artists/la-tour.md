@@ -9,7 +9,7 @@ aliases:
   - Georges de La Tour
   - La Tour
 quiz: a-baroque
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Georges%20de%20La%20Tour.%20St.%20Joseph%2C%20the%20Carpenter.JPG?width=1200"
+image: "/assets/art/1da4c2ab8e32.webp"
 image_alt: "暗い室内で、身をかがめた老人が足もとの木材に道具を当てている。向かいに座る子どもがろうそくを持ち、炎を手でかばう。光が子どもの顔と手を照らす"
 image_credit: "ジョルジュ・ド・ラ・トゥール《大工の聖ヨセフ》1642–44年ごろ、ルーヴル美術館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15

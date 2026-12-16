@@ -9,7 +9,7 @@ aliases:
   - Hon'ami Kōetsu
   - Honami Koetsu
 quiz: a-rinpa-kano
-image: "https://commons.wikimedia.org/wiki/Special:FilePath/Anthology%20with%20Cranes%20II.png?width=1200"
+image: "/assets/art/d826564bad35.webp"
 image_alt: "横に長い巻物の一部。金銀泥で描いた鶴の群れが左右に連なり、その上に和歌が墨で散らし書きされている"
 image_credit: "本阿弥光悦書・俵屋宗達下絵《鶴下絵三十六歌仙和歌巻》（部分）17世紀、京都国立博物館。Wikimedia Commons、パブリックドメイン"
 updated: 2026-12-15
